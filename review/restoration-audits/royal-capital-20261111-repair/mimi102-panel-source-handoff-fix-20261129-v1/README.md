@@ -1,0 +1,7 @@
+# Retire an old subtitle snapshot when the next panel opens
+
+The ordinary102→103 capture showed two subtitle bubbles. Captured logs confirm the old outgoing DOM snapshot remains attached after the next panel opens. The recovered native View.ShowTextPanel deactivates its previous panel before the next Open. The canonical source fix retires only outgoing snapshots of that same source canvas at panelIn; it preserves non-awaiting Close, independent quotation canvases and late cleanup.
+
+One canonical source file was committed as c9d14b826d76fc887e28847f16d904752d3c787b. Seven actual-class CPU lifecycle cases,syntax and ARM production build passed. Sites could not find the old project and listed no accessible sites; canonical has no configured remote. No Site/remote/project ID was created or changed. The original authenticated Cloudflare Worker deployment path was used, preserving account,DB binding,variables and domain. Actual Worker version d80edb68-8afe-40ce-9030-47d0fcdc716b serves the exact built module SHA6843365116be572e48a16f3eadc2f182b26af5d164e3b101058e42f6d24a17ed and Studio200. This audit stores the full source before/after,patch and native/log proof in the configured data remote; it does not claim a nonexistent canonical source remote push.
+
+One earlier Python HTTP request returned403 without retaining its body; cause remains unknown. Subsequent separate Node requests returned200 and exact module bytes. Browser pixel/timing verification is pending; no full scene or mouth/motion acceptance is granted.
