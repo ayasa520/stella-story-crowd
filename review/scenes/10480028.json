@@ -4676,20 +4676,6 @@
             "video",
             "voice"
           ]
-        },
-        {
-          "code": "missing_transition",
-          "severity": "warning",
-          "message": "Final1464.997blue―完―andseparateCLEAR1473.997observed; native ending identity unknown.",
-          "scenarioId": 42,
-          "branchId": 421
-        },
-        {
-          "code": "transition_review_pending",
-          "severity": "warning",
-          "message": "This explicit route still needs evidence review.",
-          "scenarioId": 42,
-          "branchId": 421
         }
       ],
       "branches": [
@@ -4697,38 +4683,77 @@
           "branchId": 421,
           "stableKey": "s10480028-p36-at1465-next",
           "nativeIdOrigin": "authored",
-          "verification": "pending",
-          "state": "missing",
+          "verification": "observed",
+          "state": "confirmed",
           "evidence": [
             {
-              "segmentId": "p36-s10480028",
-              "start": 1464.997,
-              "end": 1466.497,
-              "sourceAnchorSeconds": 1465,
-              "ocrReviewed": true,
-              "frame": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/36/coarse-1hz/crops/043980-dialogue.png",
-              "ocrEventId": "merged-0376",
-              "sourceSha256": "a768567c946aea2c46c9b09479dc9b06261d1e76cfbf3ef6d23f7361a1b4d237",
-              "sourceVideo": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/36-remote-qn32.mp4",
-              "originalOCRText": "—完—",
-              "ocrConfidence": 0.75557,
-              "ocrReviewReasons": [
-                "low_confidence"
-              ],
-              "visualReviewer": "root",
-              "rootDecision": {
-                "interval": [
-                  1464.997,
-                  1466.497
-                ],
-                "canonicalAnchorSeconds": 1465,
-                "speaker": "",
-                "scenarioType": 1,
-                "text": "―完―",
-                "witnessTime": 1465.997
+              "kind": "delegated-source-and-independent-image-review-of-recorded-Ram-route-ending",
+              "primarySourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+                "bytes": 9699,
+                "sha256": "7a56cee97287b83d9629cd68242c8e6a56ec7226babfbc9a1e459788731b0395"
               },
-              "rootReviewWitnessTime": 1465.997,
-              "recordingId": "bili-capital-36"
+              "primarySymbolicCandidate": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/authored-suffix.candidate.rootfalse.json",
+                "bytes": 11821,
+                "sha256": "4ba0a1de5cd0b3d37b1d67bf131cf1c45aed55b82f37320242dbb0422df97a23"
+              },
+              "primaryImageLedger": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/image-view-ledger.rootfalse.json",
+                "bytes": 20975,
+                "sha256": "fbfcc2460a014683a05df35cd73334c341223f2af81b343ce824416074f1515b"
+              },
+              "independentReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-ending-source-order-independent-peer-20261129-v1/review.rootfalse.json",
+                "bytes": 9426,
+                "sha256": "be72a3c8f7dfcd33888642e64b395903b5a86c56d70c5b4ec3d1f2d4cddac4fc"
+              },
+              "independentWitnessLedger": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-ending-source-order-independent-peer-20261129-v1/witness-ledger.rootfalse.json.gz",
+                "bytes": 3997,
+                "sha256": "725014af7f4e7acbdff35131bb7d3c4a9e80a15439c4bce7de065cf70c16c2c0"
+              },
+              "sourceIdentity": {
+                "path": "data/native_recovery/royal-capital-20261110/source-quality/36-remote-qn32.mp4",
+                "bytes": 171765452,
+                "sha256": "a768567c946aea2c46c9b09479dc9b06261d1e76cfbf3ef6d23f7361a1b4d237"
+              },
+              "recordingId": "bili-capital-36",
+              "sourceObservedSequence": [
+                "42 ―完― narration",
+                "VIDEO adv_dive01_out",
+                "TITLE CLEAR / 本編：ラムVer.",
+                "same-route episode10 clear reward"
+              ],
+              "sampling": "Existing27 2Hz overview frames,11 original movie samples and4 full source frames, reviewed by both delegated agents. Approximate historical sample times; no frame-exact phase/duration acceptance.",
+              "originalScenarioIdsRecovered": false,
+              "originalCSVRecovered": false,
+              "bodyFaceAccepted": false,
+              "sourceTimingAccepted": false,
+              "rootConfirmed": false
+            },
+            {
+              "kind": "Ram-route-CLEAR-and-route-clear-reward-with-no-observed-external-successor",
+              "primarySourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+                "bytes": 9699,
+                "sha256": "7a56cee97287b83d9629cd68242c8e6a56ec7226babfbc9a1e459788731b0395"
+              },
+              "independentReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-ending-source-order-independent-peer-20261129-v1/review.rootfalse.json",
+                "bytes": 9426,
+                "sha256": "be72a3c8f7dfcd33888642e64b395903b5a86c56d70c5b4ec3d1f2d4cddac4fc"
+              },
+              "sourceFrameLedger": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/image-view-ledger.rootfalse.json",
+                "bytes": 20975,
+                "sha256": "fbfcc2460a014683a05df35cd73334c341223f2af81b343ce824416074f1515b"
+              },
+              "nativeScene": 10480028,
+              "nativeSection": 1048,
+              "route": "本編：ラムVer.",
+              "decision": "Authored current-route completion intent, not a recovered literal original transition. Directory no-successor facts corroborate source CLEAR/reward; is_end alone is not the evidence.",
+              "rootConfirmed": false
             }
           ],
           "gainPointsRecovered": false
@@ -4739,6 +4764,521 @@
           "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-high/10480028.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
+        }
+      }
+    },
+    "43": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10480028-p36-ending-video",
+      "sourceText": "",
+      "translation": "",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "kind": "delegated-source-and-independent-image-review-of-recorded-Ram-route-ending",
+          "primarySourceReview": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+            "bytes": 9699,
+            "sha256": "7a56cee97287b83d9629cd68242c8e6a56ec7226babfbc9a1e459788731b0395"
+          },
+          "primarySymbolicCandidate": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/authored-suffix.candidate.rootfalse.json",
+            "bytes": 11821,
+            "sha256": "4ba0a1de5cd0b3d37b1d67bf131cf1c45aed55b82f37320242dbb0422df97a23"
+          },
+          "primaryImageLedger": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/image-view-ledger.rootfalse.json",
+            "bytes": 20975,
+            "sha256": "fbfcc2460a014683a05df35cd73334c341223f2af81b343ce824416074f1515b"
+          },
+          "independentReview": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-ending-source-order-independent-peer-20261129-v1/review.rootfalse.json",
+            "bytes": 9426,
+            "sha256": "be72a3c8f7dfcd33888642e64b395903b5a86c56d70c5b4ec3d1f2d4cddac4fc"
+          },
+          "independentWitnessLedger": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-ending-source-order-independent-peer-20261129-v1/witness-ledger.rootfalse.json.gz",
+            "bytes": 3997,
+            "sha256": "725014af7f4e7acbdff35131bb7d3c4a9e80a15439c4bce7de065cf70c16c2c0"
+          },
+          "sourceIdentity": {
+            "path": "data/native_recovery/royal-capital-20261110/source-quality/36-remote-qn32.mp4",
+            "bytes": 171765452,
+            "sha256": "a768567c946aea2c46c9b09479dc9b06261d1e76cfbf3ef6d23f7361a1b4d237"
+          },
+          "recordingId": "bili-capital-36",
+          "sourceObservedSequence": [
+            "42 ―完― narration",
+            "VIDEO adv_dive01_out",
+            "TITLE CLEAR / 本編：ラムVer.",
+            "same-route episode10 clear reward"
+          ],
+          "sampling": "Existing27 2Hz overview frames,11 original movie samples and4 full source frames, reviewed by both delegated agents. Approximate historical sample times; no frame-exact phase/duration acceptance.",
+          "originalScenarioIdsRecovered": false,
+          "originalCSVRecovered": false,
+          "bodyFaceAccepted": false,
+          "sourceTimingAccepted": false,
+          "rootConfirmed": false
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "voice"
+      ],
+      "issues": [],
+      "branches": [
+        {
+          "branchId": 431,
+          "stableKey": "s10480028-p36-ending-video-next",
+          "nativeIdOrigin": "authored",
+          "gainPointsRecovered": false,
+          "state": "confirmed",
+          "verification": "observed",
+          "evidence": [
+            {
+              "kind": "delegated-source-and-independent-image-review-of-recorded-Ram-route-ending",
+              "primarySourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+                "bytes": 9699,
+                "sha256": "7a56cee97287b83d9629cd68242c8e6a56ec7226babfbc9a1e459788731b0395"
+              },
+              "primarySymbolicCandidate": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/authored-suffix.candidate.rootfalse.json",
+                "bytes": 11821,
+                "sha256": "4ba0a1de5cd0b3d37b1d67bf131cf1c45aed55b82f37320242dbb0422df97a23"
+              },
+              "primaryImageLedger": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/image-view-ledger.rootfalse.json",
+                "bytes": 20975,
+                "sha256": "fbfcc2460a014683a05df35cd73334c341223f2af81b343ce824416074f1515b"
+              },
+              "independentReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-ending-source-order-independent-peer-20261129-v1/review.rootfalse.json",
+                "bytes": 9426,
+                "sha256": "be72a3c8f7dfcd33888642e64b395903b5a86c56d70c5b4ec3d1f2d4cddac4fc"
+              },
+              "independentWitnessLedger": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-ending-source-order-independent-peer-20261129-v1/witness-ledger.rootfalse.json.gz",
+                "bytes": 3997,
+                "sha256": "725014af7f4e7acbdff35131bb7d3c4a9e80a15439c4bce7de065cf70c16c2c0"
+              },
+              "sourceIdentity": {
+                "path": "data/native_recovery/royal-capital-20261110/source-quality/36-remote-qn32.mp4",
+                "bytes": 171765452,
+                "sha256": "a768567c946aea2c46c9b09479dc9b06261d1e76cfbf3ef6d23f7361a1b4d237"
+              },
+              "recordingId": "bili-capital-36",
+              "sourceObservedSequence": [
+                "42 ―完― narration",
+                "VIDEO adv_dive01_out",
+                "TITLE CLEAR / 本編：ラムVer.",
+                "same-route episode10 clear reward"
+              ],
+              "sampling": "Existing27 2Hz overview frames,11 original movie samples and4 full source frames, reviewed by both delegated agents. Approximate historical sample times; no frame-exact phase/duration acceptance.",
+              "originalScenarioIdsRecovered": false,
+              "originalCSVRecovered": false,
+              "bodyFaceAccepted": false,
+              "sourceTimingAccepted": false,
+              "rootConfirmed": false
+            },
+            {
+              "kind": "Ram-route-CLEAR-and-route-clear-reward-with-no-observed-external-successor",
+              "primarySourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+                "bytes": 9699,
+                "sha256": "7a56cee97287b83d9629cd68242c8e6a56ec7226babfbc9a1e459788731b0395"
+              },
+              "independentReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-ending-source-order-independent-peer-20261129-v1/review.rootfalse.json",
+                "bytes": 9426,
+                "sha256": "be72a3c8f7dfcd33888642e64b395903b5a86c56d70c5b4ec3d1f2d4cddac4fc"
+              },
+              "sourceFrameLedger": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/image-view-ledger.rootfalse.json",
+                "bytes": 20975,
+                "sha256": "fbfcc2460a014683a05df35cd73334c341223f2af81b343ce824416074f1515b"
+              },
+              "nativeScene": 10480028,
+              "nativeSection": 1048,
+              "route": "本編：ラムVer.",
+              "decision": "Authored current-route completion intent, not a recovered literal original transition. Directory no-successor facts corroborate source CLEAR/reward; is_end alone is not the evidence.",
+              "rootConfirmed": false
+            }
+          ]
+        }
+      ],
+      "repairEvidence": {
+        "ending": {
+          "packet": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-complete-ending-normal-root-preparation-20261129-v1/ending-sequence.root-approved.json",
+          "evidence": [
+            {
+              "kind": "delegated-source-and-independent-image-review-of-recorded-Ram-route-ending",
+              "primarySourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+                "bytes": 9699,
+                "sha256": "7a56cee97287b83d9629cd68242c8e6a56ec7226babfbc9a1e459788731b0395"
+              },
+              "primarySymbolicCandidate": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/authored-suffix.candidate.rootfalse.json",
+                "bytes": 11821,
+                "sha256": "4ba0a1de5cd0b3d37b1d67bf131cf1c45aed55b82f37320242dbb0422df97a23"
+              },
+              "primaryImageLedger": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/image-view-ledger.rootfalse.json",
+                "bytes": 20975,
+                "sha256": "fbfcc2460a014683a05df35cd73334c341223f2af81b343ce824416074f1515b"
+              },
+              "independentReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-ending-source-order-independent-peer-20261129-v1/review.rootfalse.json",
+                "bytes": 9426,
+                "sha256": "be72a3c8f7dfcd33888642e64b395903b5a86c56d70c5b4ec3d1f2d4cddac4fc"
+              },
+              "independentWitnessLedger": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-ending-source-order-independent-peer-20261129-v1/witness-ledger.rootfalse.json.gz",
+                "bytes": 3997,
+                "sha256": "725014af7f4e7acbdff35131bb7d3c4a9e80a15439c4bce7de065cf70c16c2c0"
+              },
+              "sourceIdentity": {
+                "path": "data/native_recovery/royal-capital-20261110/source-quality/36-remote-qn32.mp4",
+                "bytes": 171765452,
+                "sha256": "a768567c946aea2c46c9b09479dc9b06261d1e76cfbf3ef6d23f7361a1b4d237"
+              },
+              "recordingId": "bili-capital-36",
+              "sourceObservedSequence": [
+                "42 ―完― narration",
+                "VIDEO adv_dive01_out",
+                "TITLE CLEAR / 本編：ラムVer.",
+                "same-route episode10 clear reward"
+              ],
+              "sampling": "Existing27 2Hz overview frames,11 original movie samples and4 full source frames, reviewed by both delegated agents. Approximate historical sample times; no frame-exact phase/duration acceptance.",
+              "originalScenarioIdsRecovered": false,
+              "originalCSVRecovered": false,
+              "bodyFaceAccepted": false,
+              "sourceTimingAccepted": false,
+              "rootConfirmed": false
+            },
+            {
+              "kind": "Ram-route-CLEAR-and-route-clear-reward-with-no-observed-external-successor",
+              "primarySourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+                "bytes": 9699,
+                "sha256": "7a56cee97287b83d9629cd68242c8e6a56ec7226babfbc9a1e459788731b0395"
+              },
+              "independentReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-ending-source-order-independent-peer-20261129-v1/review.rootfalse.json",
+                "bytes": 9426,
+                "sha256": "be72a3c8f7dfcd33888642e64b395903b5a86c56d70c5b4ec3d1f2d4cddac4fc"
+              },
+              "sourceFrameLedger": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/image-view-ledger.rootfalse.json",
+                "bytes": 20975,
+                "sha256": "fbfcc2460a014683a05df35cd73334c341223f2af81b343ce824416074f1515b"
+              },
+              "nativeScene": 10480028,
+              "nativeSection": 1048,
+              "route": "本編：ラムVer.",
+              "decision": "Authored current-route completion intent, not a recovered literal original transition. Directory no-successor facts corroborate source CLEAR/reward; is_end alone is not the evidence.",
+              "rootConfirmed": false
+            }
+          ],
+          "originalScenarioIdRecovered": false
+        }
+      }
+    },
+    "44": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10480028-p36-ending-clear",
+      "sourceText": "CLEAR",
+      "translation": "通关",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "kind": "delegated-source-and-independent-image-review-of-recorded-Ram-route-ending",
+          "primarySourceReview": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+            "bytes": 9699,
+            "sha256": "7a56cee97287b83d9629cd68242c8e6a56ec7226babfbc9a1e459788731b0395"
+          },
+          "primarySymbolicCandidate": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/authored-suffix.candidate.rootfalse.json",
+            "bytes": 11821,
+            "sha256": "4ba0a1de5cd0b3d37b1d67bf131cf1c45aed55b82f37320242dbb0422df97a23"
+          },
+          "primaryImageLedger": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/image-view-ledger.rootfalse.json",
+            "bytes": 20975,
+            "sha256": "fbfcc2460a014683a05df35cd73334c341223f2af81b343ce824416074f1515b"
+          },
+          "independentReview": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-ending-source-order-independent-peer-20261129-v1/review.rootfalse.json",
+            "bytes": 9426,
+            "sha256": "be72a3c8f7dfcd33888642e64b395903b5a86c56d70c5b4ec3d1f2d4cddac4fc"
+          },
+          "independentWitnessLedger": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-ending-source-order-independent-peer-20261129-v1/witness-ledger.rootfalse.json.gz",
+            "bytes": 3997,
+            "sha256": "725014af7f4e7acbdff35131bb7d3c4a9e80a15439c4bce7de065cf70c16c2c0"
+          },
+          "sourceIdentity": {
+            "path": "data/native_recovery/royal-capital-20261110/source-quality/36-remote-qn32.mp4",
+            "bytes": 171765452,
+            "sha256": "a768567c946aea2c46c9b09479dc9b06261d1e76cfbf3ef6d23f7361a1b4d237"
+          },
+          "recordingId": "bili-capital-36",
+          "sourceObservedSequence": [
+            "42 ―完― narration",
+            "VIDEO adv_dive01_out",
+            "TITLE CLEAR / 本編：ラムVer.",
+            "same-route episode10 clear reward"
+          ],
+          "sampling": "Existing27 2Hz overview frames,11 original movie samples and4 full source frames, reviewed by both delegated agents. Approximate historical sample times; no frame-exact phase/duration acceptance.",
+          "originalScenarioIdsRecovered": false,
+          "originalCSVRecovered": false,
+          "bodyFaceAccepted": false,
+          "sourceTimingAccepted": false,
+          "rootConfirmed": false
+        },
+        {
+          "kind": "Ram-route-CLEAR-and-route-clear-reward-with-no-observed-external-successor",
+          "primarySourceReview": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+            "bytes": 9699,
+            "sha256": "7a56cee97287b83d9629cd68242c8e6a56ec7226babfbc9a1e459788731b0395"
+          },
+          "independentReview": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-ending-source-order-independent-peer-20261129-v1/review.rootfalse.json",
+            "bytes": 9426,
+            "sha256": "be72a3c8f7dfcd33888642e64b395903b5a86c56d70c5b4ec3d1f2d4cddac4fc"
+          },
+          "sourceFrameLedger": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/image-view-ledger.rootfalse.json",
+            "bytes": 20975,
+            "sha256": "fbfcc2460a014683a05df35cd73334c341223f2af81b343ce824416074f1515b"
+          },
+          "nativeScene": 10480028,
+          "nativeSection": 1048,
+          "route": "本編：ラムVer.",
+          "decision": "Authored current-route completion intent, not a recovered literal original transition. Directory no-successor facts corroborate source CLEAR/reward; is_end alone is not the evidence.",
+          "rootConfirmed": false
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [],
+      "branches": [
+        {
+          "branchId": 441,
+          "stableKey": "s10480028-p36-ending-clear-next",
+          "nativeIdOrigin": "authored",
+          "gainPointsRecovered": false,
+          "state": "confirmed",
+          "verification": "observed",
+          "evidence": [
+            {
+              "kind": "delegated-source-and-independent-image-review-of-recorded-Ram-route-ending",
+              "primarySourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+                "bytes": 9699,
+                "sha256": "7a56cee97287b83d9629cd68242c8e6a56ec7226babfbc9a1e459788731b0395"
+              },
+              "primarySymbolicCandidate": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/authored-suffix.candidate.rootfalse.json",
+                "bytes": 11821,
+                "sha256": "4ba0a1de5cd0b3d37b1d67bf131cf1c45aed55b82f37320242dbb0422df97a23"
+              },
+              "primaryImageLedger": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/image-view-ledger.rootfalse.json",
+                "bytes": 20975,
+                "sha256": "fbfcc2460a014683a05df35cd73334c341223f2af81b343ce824416074f1515b"
+              },
+              "independentReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-ending-source-order-independent-peer-20261129-v1/review.rootfalse.json",
+                "bytes": 9426,
+                "sha256": "be72a3c8f7dfcd33888642e64b395903b5a86c56d70c5b4ec3d1f2d4cddac4fc"
+              },
+              "independentWitnessLedger": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-ending-source-order-independent-peer-20261129-v1/witness-ledger.rootfalse.json.gz",
+                "bytes": 3997,
+                "sha256": "725014af7f4e7acbdff35131bb7d3c4a9e80a15439c4bce7de065cf70c16c2c0"
+              },
+              "sourceIdentity": {
+                "path": "data/native_recovery/royal-capital-20261110/source-quality/36-remote-qn32.mp4",
+                "bytes": 171765452,
+                "sha256": "a768567c946aea2c46c9b09479dc9b06261d1e76cfbf3ef6d23f7361a1b4d237"
+              },
+              "recordingId": "bili-capital-36",
+              "sourceObservedSequence": [
+                "42 ―完― narration",
+                "VIDEO adv_dive01_out",
+                "TITLE CLEAR / 本編：ラムVer.",
+                "same-route episode10 clear reward"
+              ],
+              "sampling": "Existing27 2Hz overview frames,11 original movie samples and4 full source frames, reviewed by both delegated agents. Approximate historical sample times; no frame-exact phase/duration acceptance.",
+              "originalScenarioIdsRecovered": false,
+              "originalCSVRecovered": false,
+              "bodyFaceAccepted": false,
+              "sourceTimingAccepted": false,
+              "rootConfirmed": false
+            },
+            {
+              "kind": "Ram-route-CLEAR-and-route-clear-reward-with-no-observed-external-successor",
+              "primarySourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+                "bytes": 9699,
+                "sha256": "7a56cee97287b83d9629cd68242c8e6a56ec7226babfbc9a1e459788731b0395"
+              },
+              "independentReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-ending-source-order-independent-peer-20261129-v1/review.rootfalse.json",
+                "bytes": 9426,
+                "sha256": "be72a3c8f7dfcd33888642e64b395903b5a86c56d70c5b4ec3d1f2d4cddac4fc"
+              },
+              "sourceFrameLedger": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/image-view-ledger.rootfalse.json",
+                "bytes": 20975,
+                "sha256": "fbfcc2460a014683a05df35cd73334c341223f2af81b343ce824416074f1515b"
+              },
+              "nativeScene": 10480028,
+              "nativeSection": 1048,
+              "route": "本編：ラムVer.",
+              "decision": "Authored current-route completion intent, not a recovered literal original transition. Directory no-successor facts corroborate source CLEAR/reward; is_end alone is not the evidence.",
+              "rootConfirmed": false
+            }
+          ],
+          "nativeTransitionOrigin": "authored",
+          "originalPayloadRecovered": false,
+          "terminal": {
+            "kind": "finish-without-successor",
+            "nativeRepresentation": "omitted-destination-fields",
+            "rootConfirmed": true,
+            "originalPayloadRecovered": false,
+            "evidence": [
+              {
+                "kind": "Ram-route-CLEAR-and-route-clear-reward-with-no-observed-external-successor",
+                "primarySourceReview": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+                  "bytes": 9699,
+                  "sha256": "7a56cee97287b83d9629cd68242c8e6a56ec7226babfbc9a1e459788731b0395"
+                },
+                "independentReview": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-ending-source-order-independent-peer-20261129-v1/review.rootfalse.json",
+                  "bytes": 9426,
+                  "sha256": "be72a3c8f7dfcd33888642e64b395903b5a86c56d70c5b4ec3d1f2d4cddac4fc"
+                },
+                "sourceFrameLedger": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/image-view-ledger.rootfalse.json",
+                  "bytes": 20975,
+                  "sha256": "fbfcc2460a014683a05df35cd73334c341223f2af81b343ce824416074f1515b"
+                },
+                "nativeScene": 10480028,
+                "nativeSection": 1048,
+                "route": "本編：ラムVer.",
+                "decision": "Authored current-route completion intent, not a recovered literal original transition. Directory no-successor facts corroborate source CLEAR/reward; is_end alone is not the evidence.",
+                "rootConfirmed": false
+              }
+            ]
+          }
+        }
+      ],
+      "repairEvidence": {
+        "ending": {
+          "packet": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-complete-ending-normal-root-preparation-20261129-v1/ending-sequence.root-approved.json",
+          "evidence": [
+            {
+              "kind": "delegated-source-and-independent-image-review-of-recorded-Ram-route-ending",
+              "primarySourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+                "bytes": 9699,
+                "sha256": "7a56cee97287b83d9629cd68242c8e6a56ec7226babfbc9a1e459788731b0395"
+              },
+              "primarySymbolicCandidate": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/authored-suffix.candidate.rootfalse.json",
+                "bytes": 11821,
+                "sha256": "4ba0a1de5cd0b3d37b1d67bf131cf1c45aed55b82f37320242dbb0422df97a23"
+              },
+              "primaryImageLedger": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/image-view-ledger.rootfalse.json",
+                "bytes": 20975,
+                "sha256": "fbfcc2460a014683a05df35cd73334c341223f2af81b343ce824416074f1515b"
+              },
+              "independentReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-ending-source-order-independent-peer-20261129-v1/review.rootfalse.json",
+                "bytes": 9426,
+                "sha256": "be72a3c8f7dfcd33888642e64b395903b5a86c56d70c5b4ec3d1f2d4cddac4fc"
+              },
+              "independentWitnessLedger": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-ending-source-order-independent-peer-20261129-v1/witness-ledger.rootfalse.json.gz",
+                "bytes": 3997,
+                "sha256": "725014af7f4e7acbdff35131bb7d3c4a9e80a15439c4bce7de065cf70c16c2c0"
+              },
+              "sourceIdentity": {
+                "path": "data/native_recovery/royal-capital-20261110/source-quality/36-remote-qn32.mp4",
+                "bytes": 171765452,
+                "sha256": "a768567c946aea2c46c9b09479dc9b06261d1e76cfbf3ef6d23f7361a1b4d237"
+              },
+              "recordingId": "bili-capital-36",
+              "sourceObservedSequence": [
+                "42 ―完― narration",
+                "VIDEO adv_dive01_out",
+                "TITLE CLEAR / 本編：ラムVer.",
+                "same-route episode10 clear reward"
+              ],
+              "sampling": "Existing27 2Hz overview frames,11 original movie samples and4 full source frames, reviewed by both delegated agents. Approximate historical sample times; no frame-exact phase/duration acceptance.",
+              "originalScenarioIdsRecovered": false,
+              "originalCSVRecovered": false,
+              "bodyFaceAccepted": false,
+              "sourceTimingAccepted": false,
+              "rootConfirmed": false
+            },
+            {
+              "kind": "Ram-route-CLEAR-and-route-clear-reward-with-no-observed-external-successor",
+              "primarySourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+                "bytes": 9699,
+                "sha256": "7a56cee97287b83d9629cd68242c8e6a56ec7226babfbc9a1e459788731b0395"
+              },
+              "independentReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-ending-source-order-independent-peer-20261129-v1/review.rootfalse.json",
+                "bytes": 9426,
+                "sha256": "be72a3c8f7dfcd33888642e64b395903b5a86c56d70c5b4ec3d1f2d4cddac4fc"
+              },
+              "sourceFrameLedger": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/image-view-ledger.rootfalse.json",
+                "bytes": 20975,
+                "sha256": "fbfcc2460a014683a05df35cd73334c341223f2af81b343ce824416074f1515b"
+              },
+              "nativeScene": 10480028,
+              "nativeSection": 1048,
+              "route": "本編：ラムVer.",
+              "decision": "Authored current-route completion intent, not a recovered literal original transition. Directory no-successor facts corroborate source CLEAR/reward; is_end alone is not the evidence.",
+              "rootConfirmed": false
+            }
+          ],
+          "originalScenarioIdRecovered": false
         }
       }
     }
@@ -5833,20 +6373,6 @@
         "video",
         "voice"
       ]
-    },
-    {
-      "code": "missing_transition",
-      "severity": "warning",
-      "message": "Final1464.997blue―完―andseparateCLEAR1473.997observed; native ending identity unknown.",
-      "scenarioId": 42,
-      "branchId": 421
-    },
-    {
-      "code": "transition_review_pending",
-      "severity": "warning",
-      "message": "This explicit route still needs evidence review.",
-      "scenarioId": 42,
-      "branchId": 421
     }
   ],
   "unresolvedBranches": [
@@ -5855,12 +6381,6 @@
       "branchId": 302,
       "stableKey": "s10480028-p36-at1412-left",
       "reason": "This side is not recorded here; reconcile its explicitly identified sibling recording before filling the destination."
-    },
-    {
-      "scenarioId": 42,
-      "branchId": 421,
-      "stableKey": "s10480028-p36-at1465-next",
-      "reason": "Final1464.997blue―完―andseparateCLEAR1473.997observed; native ending identity unknown."
     }
   ],
   "restorationStatus": "rough",
@@ -6076,6 +6596,16 @@
       "stableKey": "s10480028-p36-at1465",
       "scenarioId": 42,
       "order": 14750.0
+    },
+    {
+      "stableKey": "s10480028-p36-ending-video",
+      "scenarioId": 43,
+      "order": 14751.0
+    },
+    {
+      "stableKey": "s10480028-p36-ending-clear",
+      "scenarioId": 44,
+      "order": 14752.0
     }
   ],
   "sceneSegments": [
@@ -6320,5 +6850,44 @@
       "recordingId": "bili-capital-36"
     }
   ],
-  "transitionEvidence": []
+  "transitionEvidence": [],
+  "repairEvidence": {
+    "terminalEndings": [
+      {
+        "packet": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-complete-ending-normal-root-preparation-20261129-v1/ending-sequence.root-approved.json",
+        "terminal": {
+          "kind": "finish-without-successor",
+          "nativeRepresentation": "omitted-destination-fields",
+          "rootConfirmed": true,
+          "originalPayloadRecovered": false,
+          "evidence": [
+            {
+              "kind": "Ram-route-CLEAR-and-route-clear-reward-with-no-observed-external-successor",
+              "primarySourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+                "bytes": 9699,
+                "sha256": "7a56cee97287b83d9629cd68242c8e6a56ec7226babfbc9a1e459788731b0395"
+              },
+              "independentReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-ending-source-order-independent-peer-20261129-v1/review.rootfalse.json",
+                "bytes": 9426,
+                "sha256": "be72a3c8f7dfcd33888642e64b395903b5a86c56d70c5b4ec3d1f2d4cddac4fc"
+              },
+              "sourceFrameLedger": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p36-scene10480028-tail-source-review-rootfalse-20261129-v1/image-view-ledger.rootfalse.json",
+                "bytes": 20975,
+                "sha256": "fbfcc2460a014683a05df35cd73334c341223f2af81b343ce824416074f1515b"
+              },
+              "nativeScene": 10480028,
+              "nativeSection": 1048,
+              "route": "本編：ラムVer.",
+              "decision": "Authored current-route completion intent, not a recovered literal original transition. Directory no-successor facts corroborate source CLEAR/reward; is_end alone is not the evidence.",
+              "rootConfirmed": false
+            }
+          ]
+        },
+        "originalPayloadRecovered": false
+      }
+    ]
+  }
 }
