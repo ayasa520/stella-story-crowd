@@ -7267,20 +7267,6 @@
             "video",
             "voice"
           ]
-        },
-        {
-          "code": "missing_transition",
-          "severity": "warning",
-          "message": "Final narrative982.998 and separateCLEAR991.998 are observed; native ending identity remains unknown.",
-          "scenarioId": 63,
-          "branchId": 631
-        },
-        {
-          "code": "transition_review_pending",
-          "severity": "warning",
-          "message": "This explicit route still needs evidence review.",
-          "scenarioId": 63,
-          "branchId": 631
         }
       ],
       "branches": [
@@ -7288,38 +7274,60 @@
           "branchId": 631,
           "stableKey": "s10460040-p34-at0983-next",
           "nativeIdOrigin": "authored",
-          "verification": "pending",
-          "state": "missing",
+          "verification": "observed",
+          "state": "confirmed",
           "evidence": [
             {
-              "segmentId": "p34-s10460040",
-              "start": 982.998,
-              "end": 983.998,
-              "sourceAnchorSeconds": 982.998,
-              "ocrReviewed": true,
-              "frame": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/34/coarse-1hz/crops/029490-dialogue.png",
-              "ocrEventId": "merged-0238",
-              "sourceSha256": "6bd54c69e08ccd0be43b61357824c7c825530ca778a3c8b89d2d2f19781ba183",
-              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/34 10本篇Ver威尔海姆 「剑鬼、再临」.mp4",
-              "originalOCRText": "—完一",
-              "ocrConfidence": 0.70926,
-              "ocrReviewReasons": [
-                "low_confidence"
-              ],
-              "visualReviewer": "root",
-              "rootDecision": {
-                "interval": [
-                  982.998,
-                  983.998
-                ],
-                "canonicalAnchorSeconds": 982.998,
-                "speaker": "",
-                "text": "―完―",
-                "scenarioType": 1,
-                "witnessTime": 982.998
+              "kind": "same-recording-dual-source-review-observed-ending-with-authored-new-identities",
+              "rootConfirmed": false,
+              "attribution": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-attribution.rootfalse.json",
+                "bytes": 11754,
+                "sha256": "561500ece32637edc8b2ac1224609ce5aafe62cd58d8d76c4f687096141273d7"
               },
-              "rootReviewWitnessTime": 982.998,
-              "recordingId": "bili-capital-34"
+              "primaryReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-scene10460040-ending-source-backed-rootfalse-20261129-v1/source-review.rootfalse.json",
+                "bytes": 28708,
+                "sha256": "7126069a58099b59d1baf9e72216fa5319f2975e1ff8188e6c5c2e6a797d8a72"
+              },
+              "independentReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-scene10460040-ending-independent-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+                "bytes": 76710,
+                "sha256": "fe6947705e3b11621c2d9ef223b52db7e1ab422d341d539b65514252f343ffed"
+              },
+              "sourceVideo": {
+                "path": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/34 10本篇Ver威尔海姆 「剑鬼、再临」.mp4",
+                "bytes": 115896544,
+                "sha256": "6bd54c69e08ccd0be43b61357824c7c825530ca778a3c8b89d2d2f19781ba183"
+              },
+              "observedSequence": [
+                "63 narration",
+                "VIDEO adv_dive01_out",
+                "TITLE CLEAR / 通关",
+                "own END and same-route clear reward"
+              ],
+              "originalScenarioIDsRecovered": false,
+              "originalCommandPhaseRecovered": false
+            },
+            {
+              "kind": "registered-original-closing-door-resource-supported-by-both-image-reviews",
+              "rootConfirmed": false,
+              "attribution": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-attribution.rootfalse.json",
+                "bytes": 11754,
+                "sha256": "561500ece32637edc8b2ac1224609ce5aafe62cd58d8d76c4f687096141273d7"
+              },
+              "resource": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/data-checkout/assets/movies/adv_dive01_out.mp4",
+                "bytes": 1199214,
+                "sha256": "b32614c0929effd463d14950b900f8eb370f780056e753581cb31410b1a53c5c"
+              },
+              "originalResource": {
+                "path": "/home/rikka/Projects/stella/data/extracted_archives/limeos/LIMEOS/videos/adv_dive01_out.mp4",
+                "bytes": 1199214,
+                "sha256": "b32614c0929effd463d14950b900f8eb370f780056e753581cb31410b1a53c5c"
+              },
+              "sourcePhaseEntryAndRateAccepted": false
             }
           ],
           "gainPointsRecovered": false
@@ -7330,6 +7338,388 @@
           "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-high/10460040.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
+        }
+      }
+    },
+    "64": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10460040-p34-ending-video",
+      "sourceText": "",
+      "translation": "",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "kind": "dual-reviewed-observed-order-with-authored-default-execution",
+          "rootConfirmed": false,
+          "attribution": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-attribution.rootfalse.json",
+            "bytes": 11754,
+            "sha256": "561500ece32637edc8b2ac1224609ce5aafe62cd58d8d76c4f687096141273d7"
+          },
+          "primaryReview": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-scene10460040-ending-source-backed-rootfalse-20261129-v1/source-review.rootfalse.json",
+            "bytes": 28708,
+            "sha256": "7126069a58099b59d1baf9e72216fa5319f2975e1ff8188e6c5c2e6a797d8a72"
+          },
+          "independentReview": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-scene10460040-ending-independent-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+            "bytes": 76710,
+            "sha256": "fe6947705e3b11621c2d9ef223b52db7e1ab422d341d539b65514252f343ffed"
+          }
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "voice"
+      ],
+      "issues": [],
+      "branches": [
+        {
+          "branchId": 641,
+          "stableKey": "s10460040-p34-ending-video-next",
+          "nativeIdOrigin": "authored",
+          "gainPointsRecovered": false,
+          "state": "confirmed",
+          "verification": "observed",
+          "evidence": [
+            {
+              "kind": "same-recording-dual-source-review-observed-ending-with-authored-new-identities",
+              "rootConfirmed": false,
+              "attribution": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-attribution.rootfalse.json",
+                "bytes": 11754,
+                "sha256": "561500ece32637edc8b2ac1224609ce5aafe62cd58d8d76c4f687096141273d7"
+              },
+              "primaryReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-scene10460040-ending-source-backed-rootfalse-20261129-v1/source-review.rootfalse.json",
+                "bytes": 28708,
+                "sha256": "7126069a58099b59d1baf9e72216fa5319f2975e1ff8188e6c5c2e6a797d8a72"
+              },
+              "independentReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-scene10460040-ending-independent-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+                "bytes": 76710,
+                "sha256": "fe6947705e3b11621c2d9ef223b52db7e1ab422d341d539b65514252f343ffed"
+              },
+              "sourceVideo": {
+                "path": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/34 10本篇Ver威尔海姆 「剑鬼、再临」.mp4",
+                "bytes": 115896544,
+                "sha256": "6bd54c69e08ccd0be43b61357824c7c825530ca778a3c8b89d2d2f19781ba183"
+              },
+              "observedSequence": [
+                "63 narration",
+                "VIDEO adv_dive01_out",
+                "TITLE CLEAR / 通关",
+                "own END and same-route clear reward"
+              ],
+              "originalScenarioIDsRecovered": false,
+              "originalCommandPhaseRecovered": false
+            },
+            {
+              "kind": "registered-original-closing-door-resource-supported-by-both-image-reviews",
+              "rootConfirmed": false,
+              "attribution": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-attribution.rootfalse.json",
+                "bytes": 11754,
+                "sha256": "561500ece32637edc8b2ac1224609ce5aafe62cd58d8d76c4f687096141273d7"
+              },
+              "resource": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/data-checkout/assets/movies/adv_dive01_out.mp4",
+                "bytes": 1199214,
+                "sha256": "b32614c0929effd463d14950b900f8eb370f780056e753581cb31410b1a53c5c"
+              },
+              "originalResource": {
+                "path": "/home/rikka/Projects/stella/data/extracted_archives/limeos/LIMEOS/videos/adv_dive01_out.mp4",
+                "bytes": 1199214,
+                "sha256": "b32614c0929effd463d14950b900f8eb370f780056e753581cb31410b1a53c5c"
+              },
+              "sourcePhaseEntryAndRateAccepted": false
+            }
+          ]
+        }
+      ],
+      "repairEvidence": {
+        "ending": {
+          "packet": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-complete-ending-normal-root-preparation-20261129-v1/ending-sequence.root-approved.json",
+          "evidence": [
+            {
+              "kind": "same-recording-dual-source-review-observed-ending-with-authored-new-identities",
+              "rootConfirmed": false,
+              "attribution": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-attribution.rootfalse.json",
+                "bytes": 11754,
+                "sha256": "561500ece32637edc8b2ac1224609ce5aafe62cd58d8d76c4f687096141273d7"
+              },
+              "primaryReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-scene10460040-ending-source-backed-rootfalse-20261129-v1/source-review.rootfalse.json",
+                "bytes": 28708,
+                "sha256": "7126069a58099b59d1baf9e72216fa5319f2975e1ff8188e6c5c2e6a797d8a72"
+              },
+              "independentReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-scene10460040-ending-independent-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+                "bytes": 76710,
+                "sha256": "fe6947705e3b11621c2d9ef223b52db7e1ab422d341d539b65514252f343ffed"
+              },
+              "sourceVideo": {
+                "path": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/34 10本篇Ver威尔海姆 「剑鬼、再临」.mp4",
+                "bytes": 115896544,
+                "sha256": "6bd54c69e08ccd0be43b61357824c7c825530ca778a3c8b89d2d2f19781ba183"
+              },
+              "observedSequence": [
+                "63 narration",
+                "VIDEO adv_dive01_out",
+                "TITLE CLEAR / 通关",
+                "own END and same-route clear reward"
+              ],
+              "originalScenarioIDsRecovered": false,
+              "originalCommandPhaseRecovered": false
+            },
+            {
+              "kind": "registered-original-closing-door-resource-supported-by-both-image-reviews",
+              "rootConfirmed": false,
+              "attribution": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-attribution.rootfalse.json",
+                "bytes": 11754,
+                "sha256": "561500ece32637edc8b2ac1224609ce5aafe62cd58d8d76c4f687096141273d7"
+              },
+              "resource": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/data-checkout/assets/movies/adv_dive01_out.mp4",
+                "bytes": 1199214,
+                "sha256": "b32614c0929effd463d14950b900f8eb370f780056e753581cb31410b1a53c5c"
+              },
+              "originalResource": {
+                "path": "/home/rikka/Projects/stella/data/extracted_archives/limeos/LIMEOS/videos/adv_dive01_out.mp4",
+                "bytes": 1199214,
+                "sha256": "b32614c0929effd463d14950b900f8eb370f780056e753581cb31410b1a53c5c"
+              },
+              "sourcePhaseEntryAndRateAccepted": false
+            }
+          ],
+          "originalScenarioIdRecovered": false
+        }
+      }
+    },
+    "65": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10460040-p34-ending-clear",
+      "sourceText": "CLEAR",
+      "translation": "通关",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "kind": "dual-reviewed-observed-order-with-authored-default-execution",
+          "rootConfirmed": false,
+          "attribution": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-attribution.rootfalse.json",
+            "bytes": 11754,
+            "sha256": "561500ece32637edc8b2ac1224609ce5aafe62cd58d8d76c4f687096141273d7"
+          },
+          "primaryReview": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-scene10460040-ending-source-backed-rootfalse-20261129-v1/source-review.rootfalse.json",
+            "bytes": 28708,
+            "sha256": "7126069a58099b59d1baf9e72216fa5319f2975e1ff8188e6c5c2e6a797d8a72"
+          },
+          "independentReview": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-scene10460040-ending-independent-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+            "bytes": 76710,
+            "sha256": "fe6947705e3b11621c2d9ef223b52db7e1ab422d341d539b65514252f343ffed"
+          }
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [],
+      "branches": [
+        {
+          "branchId": 651,
+          "stableKey": "s10460040-p34-ending-clear-next",
+          "nativeIdOrigin": "authored",
+          "gainPointsRecovered": false,
+          "state": "confirmed",
+          "verification": "observed",
+          "evidence": [
+            {
+              "kind": "same-recording-dual-source-review-observed-ending-with-authored-new-identities",
+              "rootConfirmed": false,
+              "attribution": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-attribution.rootfalse.json",
+                "bytes": 11754,
+                "sha256": "561500ece32637edc8b2ac1224609ce5aafe62cd58d8d76c4f687096141273d7"
+              },
+              "primaryReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-scene10460040-ending-source-backed-rootfalse-20261129-v1/source-review.rootfalse.json",
+                "bytes": 28708,
+                "sha256": "7126069a58099b59d1baf9e72216fa5319f2975e1ff8188e6c5c2e6a797d8a72"
+              },
+              "independentReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-scene10460040-ending-independent-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+                "bytes": 76710,
+                "sha256": "fe6947705e3b11621c2d9ef223b52db7e1ab422d341d539b65514252f343ffed"
+              },
+              "sourceVideo": {
+                "path": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/34 10本篇Ver威尔海姆 「剑鬼、再临」.mp4",
+                "bytes": 115896544,
+                "sha256": "6bd54c69e08ccd0be43b61357824c7c825530ca778a3c8b89d2d2f19781ba183"
+              },
+              "observedSequence": [
+                "63 narration",
+                "VIDEO adv_dive01_out",
+                "TITLE CLEAR / 通关",
+                "own END and same-route clear reward"
+              ],
+              "originalScenarioIDsRecovered": false,
+              "originalCommandPhaseRecovered": false
+            },
+            {
+              "kind": "registered-original-closing-door-resource-supported-by-both-image-reviews",
+              "rootConfirmed": false,
+              "attribution": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-attribution.rootfalse.json",
+                "bytes": 11754,
+                "sha256": "561500ece32637edc8b2ac1224609ce5aafe62cd58d8d76c4f687096141273d7"
+              },
+              "resource": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/data-checkout/assets/movies/adv_dive01_out.mp4",
+                "bytes": 1199214,
+                "sha256": "b32614c0929effd463d14950b900f8eb370f780056e753581cb31410b1a53c5c"
+              },
+              "originalResource": {
+                "path": "/home/rikka/Projects/stella/data/extracted_archives/limeos/LIMEOS/videos/adv_dive01_out.mp4",
+                "bytes": 1199214,
+                "sha256": "b32614c0929effd463d14950b900f8eb370f780056e753581cb31410b1a53c5c"
+              },
+              "sourcePhaseEntryAndRateAccepted": false
+            }
+          ],
+          "nativeTransitionOrigin": "authored",
+          "originalPayloadRecovered": false,
+          "terminal": {
+            "kind": "finish-without-successor",
+            "nativeRepresentation": "omitted-destination-fields",
+            "rootConfirmed": true,
+            "originalPayloadRecovered": false,
+            "evidence": [
+              {
+                "kind": "same-recording-own-END-and-same-route-chapter10-reward",
+                "rootConfirmed": false,
+                "attribution": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-attribution.rootfalse.json",
+                  "bytes": 11754,
+                  "sha256": "561500ece32637edc8b2ac1224609ce5aafe62cd58d8d76c4f687096141273d7"
+                },
+                "primaryReview": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-scene10460040-ending-source-backed-rootfalse-20261129-v1/source-review.rootfalse.json",
+                  "bytes": 28708,
+                  "sha256": "7126069a58099b59d1baf9e72216fa5319f2975e1ff8188e6c5c2e6a797d8a72"
+                },
+                "independentReview": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-scene10460040-ending-independent-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+                  "bytes": 76710,
+                  "sha256": "fe6947705e3b11621c2d9ef223b52db7e1ab422d341d539b65514252f343ffed"
+                },
+                "ownEndFullFrame": {
+                  "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/34/root-review/frames/6bd54c69e08c-029820.jpg",
+                  "bytes": 100655,
+                  "sha256": "9aaa65488243994c03c9edc344916bdf6bb90a01712d61bf8b3474a61f8d424a"
+                },
+                "routeRewardFullFrame": {
+                  "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/34/root-review/frames/6bd54c69e08c-029940.jpg",
+                  "bytes": 86985,
+                  "sha256": "8552e25314111afb7e01f0bd143241600e921d3bafd518cae8b16485aeb2e2d0"
+                },
+                "directoryCorroborationOnly": {
+                  "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/native-directory.json",
+                  "bytes": 1079155,
+                  "sha256": "46a5ef005a10c4b4bf95537b32b71e39adec75f336b859e1d079b4613b561653"
+                },
+                "noSuccessorProposed": true
+              }
+            ]
+          }
+        }
+      ],
+      "repairEvidence": {
+        "ending": {
+          "packet": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-complete-ending-normal-root-preparation-20261129-v1/ending-sequence.root-approved.json",
+          "evidence": [
+            {
+              "kind": "same-recording-dual-source-review-observed-ending-with-authored-new-identities",
+              "rootConfirmed": false,
+              "attribution": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-attribution.rootfalse.json",
+                "bytes": 11754,
+                "sha256": "561500ece32637edc8b2ac1224609ce5aafe62cd58d8d76c4f687096141273d7"
+              },
+              "primaryReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-scene10460040-ending-source-backed-rootfalse-20261129-v1/source-review.rootfalse.json",
+                "bytes": 28708,
+                "sha256": "7126069a58099b59d1baf9e72216fa5319f2975e1ff8188e6c5c2e6a797d8a72"
+              },
+              "independentReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-scene10460040-ending-independent-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+                "bytes": 76710,
+                "sha256": "fe6947705e3b11621c2d9ef223b52db7e1ab422d341d539b65514252f343ffed"
+              },
+              "sourceVideo": {
+                "path": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/34 10本篇Ver威尔海姆 「剑鬼、再临」.mp4",
+                "bytes": 115896544,
+                "sha256": "6bd54c69e08ccd0be43b61357824c7c825530ca778a3c8b89d2d2f19781ba183"
+              },
+              "observedSequence": [
+                "63 narration",
+                "VIDEO adv_dive01_out",
+                "TITLE CLEAR / 通关",
+                "own END and same-route clear reward"
+              ],
+              "originalScenarioIDsRecovered": false,
+              "originalCommandPhaseRecovered": false
+            },
+            {
+              "kind": "registered-original-closing-door-resource-supported-by-both-image-reviews",
+              "rootConfirmed": false,
+              "attribution": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-attribution.rootfalse.json",
+                "bytes": 11754,
+                "sha256": "561500ece32637edc8b2ac1224609ce5aafe62cd58d8d76c4f687096141273d7"
+              },
+              "resource": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/data-checkout/assets/movies/adv_dive01_out.mp4",
+                "bytes": 1199214,
+                "sha256": "b32614c0929effd463d14950b900f8eb370f780056e753581cb31410b1a53c5c"
+              },
+              "originalResource": {
+                "path": "/home/rikka/Projects/stella/data/extracted_archives/limeos/LIMEOS/videos/adv_dive01_out.mp4",
+                "bytes": 1199214,
+                "sha256": "b32614c0929effd463d14950b900f8eb370f780056e753581cb31410b1a53c5c"
+              },
+              "sourcePhaseEntryAndRateAccepted": false
+            }
+          ],
+          "originalScenarioIdRecovered": false
         }
       }
     }
@@ -8915,20 +9305,6 @@
         "video",
         "voice"
       ]
-    },
-    {
-      "code": "missing_transition",
-      "severity": "warning",
-      "message": "Final narrative982.998 and separateCLEAR991.998 are observed; native ending identity remains unknown.",
-      "scenarioId": 63,
-      "branchId": 631
-    },
-    {
-      "code": "transition_review_pending",
-      "severity": "warning",
-      "message": "This explicit route still needs evidence review.",
-      "scenarioId": 63,
-      "branchId": 631
     }
   ],
   "unresolvedBranches": [
@@ -8949,12 +9325,6 @@
       "branchId": 512,
       "stableKey": "s10460040-p34-at0921-left",
       "reason": "This side is not recorded here; reconcile its explicitly identified sibling recording before filling the destination."
-    },
-    {
-      "scenarioId": 63,
-      "branchId": 631,
-      "stableKey": "s10460040-p34-at0983-next",
-      "reason": "Final narrative982.998 and separateCLEAR991.998 are observed; native ending identity remains unknown."
     }
   ],
   "restorationStatus": "rough",
@@ -9275,6 +9645,16 @@
       "stableKey": "s10460040-p34-at0983",
       "scenarioId": 63,
       "order": 9929.98
+    },
+    {
+      "stableKey": "s10460040-p34-ending-video",
+      "scenarioId": 64,
+      "order": 9930.98
+    },
+    {
+      "stableKey": "s10460040-p34-ending-clear",
+      "scenarioId": 65,
+      "order": 9931.98
     }
   ],
   "sceneSegments": [
@@ -9518,5 +9898,56 @@
       "recordingId": "bili-capital-34"
     }
   ],
-  "transitionEvidence": []
+  "transitionEvidence": [],
+  "repairEvidence": {
+    "terminalEndings": [
+      {
+        "packet": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-complete-ending-normal-root-preparation-20261129-v1/ending-sequence.root-approved.json",
+        "terminal": {
+          "kind": "finish-without-successor",
+          "nativeRepresentation": "omitted-destination-fields",
+          "rootConfirmed": true,
+          "originalPayloadRecovered": false,
+          "evidence": [
+            {
+              "kind": "same-recording-own-END-and-same-route-chapter10-reward",
+              "rootConfirmed": false,
+              "attribution": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-attribution.rootfalse.json",
+                "bytes": 11754,
+                "sha256": "561500ece32637edc8b2ac1224609ce5aafe62cd58d8d76c4f687096141273d7"
+              },
+              "primaryReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-scene10460040-ending-source-backed-rootfalse-20261129-v1/source-review.rootfalse.json",
+                "bytes": 28708,
+                "sha256": "7126069a58099b59d1baf9e72216fa5319f2975e1ff8188e6c5c2e6a797d8a72"
+              },
+              "independentReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p34-scene10460040-ending-independent-source-review-rootfalse-20261129-v1/report.rootfalse.json",
+                "bytes": 76710,
+                "sha256": "fe6947705e3b11621c2d9ef223b52db7e1ab422d341d539b65514252f343ffed"
+              },
+              "ownEndFullFrame": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/34/root-review/frames/6bd54c69e08c-029820.jpg",
+                "bytes": 100655,
+                "sha256": "9aaa65488243994c03c9edc344916bdf6bb90a01712d61bf8b3474a61f8d424a"
+              },
+              "routeRewardFullFrame": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/34/root-review/frames/6bd54c69e08c-029940.jpg",
+                "bytes": 86985,
+                "sha256": "8552e25314111afb7e01f0bd143241600e921d3bafd518cae8b16485aeb2e2d0"
+              },
+              "directoryCorroborationOnly": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/native-directory.json",
+                "bytes": 1079155,
+                "sha256": "46a5ef005a10c4b4bf95537b32b71e39adec75f336b859e1d079b4613b561653"
+              },
+              "noSuccessorProposed": true
+            }
+          ]
+        },
+        "originalPayloadRecovered": false
+      }
+    ]
+  }
 }
