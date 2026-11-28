@@ -1,0 +1,3 @@
+# Follow-up disk cleanup, batch 1
+
+Explicit user-requested retirement of 1,387 used files frees 469,729,280 allocated bytes. All delegated-review witnesses, original movies and game assets, ARM environment, pending B2 inputs and unrelated work are preserved. This includes recomputable media feature caches, exact migration metadata duplicates, completed non-witness JPEGs and an interrupted download whose bytes equal the complete retained movie prefix. The manifests record each retired identity and retained SHA. No scene or player source changed; the full restoration goal remains active. Pending B2 requires a fresh formal-data binding after this audit-only commit.
