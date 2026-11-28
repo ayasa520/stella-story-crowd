@@ -1,0 +1,7 @@
+# Ordinary saved background and panel regression
+
+All1210 recorded frames were covered by delegated image reviewers after the one browser and all media processes had closed. Scene10040052 node25 shows the source-backed031a interior, nodes26–28 inherit it correctly, and the choice menu appears without a selected branch. Two independent reviewers of592 Mimi frames found no recurrence of the old102 text ghost or independently overlapping old/new panel, and the same Mimi remains for103. Only16 selected comparison witnesses are copied; full recordings and remaining images stay at their indexed local locations.
+
+This does not accept native fade timing, acting, audio or whole scenes. The two reviewers differ on how much old text is discernible in frame553; neither sees simultaneous old/new text in the handoff. A long actor-free interval remains: ordinals229–523, first Mimi524, recordedPTS endpoints11527ms apart. RecordingPTS, browserperformance and wall clocks are distinct;135 adjacent repeatedPTS in the Mimi clip are all retained. Fifteen Normal frame hitches remain logged. Loading cause is UNKNOWN and is being investigated from actual logs. No fitted Wait, timing constant or scripted workaround is added.
+
+Original source IDs, programs and before states were used without aliases or overrides. Both target native/review pairs remain byte-identical after the unrelated P34/P36 ending publications. The complete restoration goal remains active.
