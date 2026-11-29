@@ -1,0 +1,9 @@
+# Four original recorded-route interjections
+
+Normal native_repair/native_install restored only these four empty voice leaves:10020013/36 Subaru tamerai;10020021/23 Ferris kangaeru;10020034/18 Mimi gimon;10020050/22 Rom kangaeru. Two independent raw-frame reviewers covered complete prior-card/entry/stable windows; two independent pure-array implementations checked original cue identity against configured banks, complete-template containment, independent subwindows and rival/reversed/offset controls. P10 fullNCC0.982663 differs from effective0.983769; Mimi newFIR fullNCC0.958063 remains lower than legacy0.989203 without inventing a reason or changing a threshold. All actual values and limits are preserved.
+
+Each complete native object is reproduced by undoing only its selected voice leaf. Complete reviews differ only by the permitted evidence append and voice warning removals; all summaries, staged hashes, normal resource validation,275 other data guards,98 unchanged source guards and22 baseline files were checked. The complete saved manifest and ownership ledger have only expected four-summary/eight-hash/one-batch changes. No resources, structural links, other dialogue or row order changed. P17 Japanese small-tsu correction is deliberately separate.
+
+Existing canonical cue/DSP/helper payloads are referenced losslessly through the prior P09 committed audit rather than copied twice. All four continuous contact sequences and critical native witnesses are included here. Saved native/review files are the committed business payloads; their hashes in the stage manifest and saved verification reproduce the reviewed stage without another duplicate snapshot.
+
+This accepts voice resource identity and visible-card attribution only. Original CSV/phase/exact audioPTS, listening, motion/body/face and whole performance remain unaccepted, and saved continuous gameplay is still pending. The full restoration goal remains active.
