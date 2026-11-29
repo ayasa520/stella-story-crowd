@@ -1,0 +1,5 @@
+# Archived raw audit retirement and final storage verification
+
+305 consumed raw audit files were removed only after the root independently verified each current committed gzip blob, decompressed byte length and SHA-256 against the raw file. 296 committed lossless gzip keepers remain. Two pending B6 input matches were conservatively held. The exact retirement manifest maps every old path to its committed replacement. B5 logs/movie and B6 preparations were preserved; only its already archived inventory raw copy was retired.
+
+Together with the preceding cold-log and reviewed-image batches, 19,370 raw files were retired and 65 cold duplicates share storage. Per-file allocation reduction is 1,259,216,896 bytes before new audit metadata. No original film, active script/asset, ARM dependency, project revision or unrelated dirty work was removed. All selected absent paths and retained bytes were checked, resolving the retired P37 index through its exact committed gzip. The full restoration goal remains active.
