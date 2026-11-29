@@ -1,0 +1,123 @@
+{
+  "schema": "stella.closed-review-evidence.archive-plan.v1",
+  "rootConfirmed": true,
+  "archiveAuthorized": true,
+  "executionAuthorized": true,
+  "dataRoot": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/data-checkout",
+  "expectedHead": "7a5b5bcc14593138d91943f5641091df08071a31",
+  "savedDataFiles": {},
+  "targetRelativeDirectory": "review/restoration-audits/royal-capital-20261111-repair/asset-provider-diagnostics-live-86b710b7-20261130-v1",
+  "entries": [
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/asset-upstream-failure-root-preparation-20261130-v1/final-worker-publication.root-receipt.json",
+      "sourceBytes": 1599,
+      "sourceSHA256": "c366ad5b654494b0be9281c443ab26e8c9295b83ff9277d6c9c88b315c1f4fab",
+      "destination": "publication/final-worker-publication.root-receipt.json.gz",
+      "encoding": "gzip"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/asset-upstream-failure-root-preparation-20261130-v1/cloudflare-deploy.original.stdout.log",
+      "sourceBytes": 48195,
+      "sourceSHA256": "5a60d176b87e3d22160020747c1a77808b3ff5af9759ba608c96af3555c04055",
+      "destination": "publication/cloudflare-deploy.original.stdout.log.gz",
+      "encoding": "gzip"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/asset-upstream-failure-root-preparation-20261130-v1/cloudflare-deploy.original.stderr.log",
+      "sourceBytes": 0,
+      "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "destination": "publication/cloudflare-deploy.original.stderr.log",
+      "encoding": "identity"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/asset-upstream-failure-root-preparation-20261130-v1/worker-publication.root-approval.json",
+      "sourceBytes": 660,
+      "sourceSHA256": "78a96f1a81c184036aee2e74178f277d64a135974578062b6a1d8711e4094cd5",
+      "destination": "publication/worker-publication.root-approval.json.gz",
+      "encoding": "gzip"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/asset-upstream-failure-root-preparation-20261130-v1/data-source-backup-commit.root-receipt.json",
+      "sourceBytes": 660,
+      "sourceSHA256": "7bfc7abc517943f8044f4d7743f477b1c5212132b28d399f7192d4b024d03fbe",
+      "destination": "source-backup/data-source-backup-commit.root-receipt.json.gz",
+      "encoding": "gzip"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/asset-upstream-failure-root-preparation-20261130-v1/contribution-sync.before-push.root-receipt.json",
+      "sourceBytes": 429,
+      "sourceSHA256": "3dffe413ed714ac8817fec359a9d67fea9fc32e55276f642eb7285857eab045d",
+      "destination": "source-backup/contribution-sync.before-push.root-receipt.json.gz",
+      "encoding": "gzip"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/asset-upstream-failure-root-preparation-20261130-v1/final-remote-heads.original.stdout.log",
+      "sourceBytes": 130,
+      "sourceSHA256": "03032d1c3f9681d291466333f8b584293d0faa4ebb695c156e904fb797627926",
+      "destination": "source-backup/final-remote-heads.original.stdout.log",
+      "encoding": "identity"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/asset-upstream-failure-root-preparation-20261130-v1/two-original-gets.root-probe-plan.json",
+      "sourceBytes": 1909,
+      "sourceSHA256": "53b5403425867382fbb084dceb52a4fb380a068af45796dde4e5c932cbcedd9b",
+      "destination": "actual-provider-check/two-original-gets.root-probe-plan.json.gz",
+      "encoding": "gzip"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/asset-upstream-failure-root-preparation-20261130-v1/missing-control-matched.root-receipt.json",
+      "sourceBytes": 2501,
+      "sourceSHA256": "354e1f33beaba734d0a631bf7d9bcd87ff20f61380eaf10a3805657c31b959fc",
+      "destination": "actual-provider-check/missing-control-matched.root-receipt.json.gz",
+      "encoding": "gzip"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/asset-upstream-failure-root-preparation-20261130-v1/two-original-gets.safe-root-receipt.json",
+      "sourceBytes": 5166,
+      "sourceSHA256": "42cf9d4cb5ea2193b09c86d1f0c7a589214e60138aa6b9f7f396c4facd15cead",
+      "destination": "actual-provider-check/two-original-gets.safe-root-receipt.json.gz",
+      "encoding": "gzip"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/asset-upstream-failure-root-preparation-20261130-v1/tail-closure.root-receipt.json",
+      "sourceBytes": 580,
+      "sourceSHA256": "71973474051f4566008241d03310c6615db2fa838713b295a8bd55b33e1e58ea",
+      "destination": "actual-provider-check/tail-closure.root-receipt.json.gz",
+      "encoding": "gzip"
+    }
+  ],
+  "readme": "# Live bounded asset-provider diagnostics\n\nCanonical bc32113 was built and deployed to the existing stella-preview Worker version86b710b7. The two-file incremental source, original build, static peer and first commit failure are already preserved in data commit7a5b5; they are not copied again here. Existing DB, secrets, routes and project identity were retained.\n\nExactly two own anonymous GETs were made without retry under one unique header filter. A Git-confirmed absent direct-resource member returned404. Its actual Worker diagnostic retained the original provider404,14-byte body and safe GitHub request headers. Provider metadata redacted the query as revision=REDACTED; correlation therefore uses the exact own tag, method, origin/path and the Worker diagnostic actual revision, without rewriting original logs. The previously failed Subaru resource then returned200 with6747 bytes exactly matching the committed Opus. This proves current request availability and the diagnostic path, not a global quota-policy recovery or continuous gameplay. The prior N8 exit1 remains failed.\n\nRaw tail request headers, cookies, CF/client IP metadata and full private HTTP records are excluded. Only validated safe projections, byte digests and OS closure are published. The actual tail owner and CLI exited0, no timeout; all owned PIDs and PGID were independently absent. No browser or decoder was used. New full-episode acceptances:0; full restoration remains active.\n",
+  "originalRunStatus": {
+    "schema": "stella.asset-provider-bounded-diagnostics.final-live-publication.v1",
+    "canonicalHead": "bc32113f2ab2c02e53f05edd28b46447767d921a",
+    "canonicalParent": "31928b07c7c0aef427e1e0b36a98099c06dad9e1",
+    "sourceIncrementalBackupMain": "7a5b5bcc14593138d91943f5641091df08071a31",
+    "sourceBackupMainAndContributionsExactACK": true,
+    "contributionsAtSourcePublication": "09b7ec8ef447e5d0e79577ce6785ff4d717a372b",
+    "officialBuildExitCode": 0,
+    "dryRunExitCode": 0,
+    "originalDeploy": {
+      "session": 60911,
+      "exitCode": 0,
+      "terminal": "382d0c",
+      "workerVersion": "86b710b7-da46-45ef-a450-a678a19e052b",
+      "uploadedClientAssets": 4
+    },
+    "workerName": "stella-preview",
+    "originalExistingConfigurationSHA256": "73d2831c8f0819b604e7735740bfbbd636cdb91a91c628eb2517709229303c1a",
+    "DBOrSecretsRoutesAudienceProjectIdentityModified": false,
+    "actualSafeRuntimeEvidence": {
+      "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/asset-upstream-failure-root-preparation-20261130-v1/two-original-gets.safe-root-receipt.json",
+      "sha256": "42cf9d4cb5ea2193b09c86d1f0c7a589214e60138aa6b9f7f396c4facd15cead"
+    },
+    "actualFailureDiagnostic404StatusBodyAndProviderHeadersVerified": true,
+    "originalSubaruVoiceRequestNow200Full6747BytesExact": true,
+    "onlyTwoOriginalGETsNoRetries": true,
+    "allLogTailOwnedProcessesClosed": true,
+    "priorN8HTTP429RemainsFailed": true,
+    "global429QuotaPolicyOrRecoveryProven": false,
+    "normalSavedContinuousPlaybackAccepted": false,
+    "fullRestorationGoalActive": true,
+    "observedUnix": 1795977032.3901973
+  }
+}
