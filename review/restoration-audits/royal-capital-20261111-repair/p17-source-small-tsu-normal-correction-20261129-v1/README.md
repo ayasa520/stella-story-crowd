@@ -1,0 +1,3 @@
+# P17 source small-tsu correction
+
+Independent original-image review confirms one U+3064 to U+3063 sourceText correction at scenario22 of10020050. Complete normal translations coverage preserves62 unrelated rows; normal repair/install stage, independent whole-byte inverse and saved verification pass. Native JSON bytes, Chinese, voice, historical OCR/selected-witness readings, manifest and all other metadata remain exact. The ownership change is one review hash plus one batch append. Parent9b0c9f51 retains all complete before blobs; duplicate stage native/review and parent manifest/ownership payload copies are omitted because the committed data and exact hashes bind them. No new acting, timing or whole-scene acceptance is claimed.
