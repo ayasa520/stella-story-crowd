@@ -2575,20 +2575,6 @@
             "video",
             "voice"
           ]
-        },
-        {
-          "code": "missing_transition",
-          "severity": "warning",
-          "message": "IF Otto route CLEAR572.999 followed by reward/unlock UI; no unobserved next-section scenario destination is inferred.",
-          "scenarioId": 22,
-          "branchId": 221
-        },
-        {
-          "code": "transition_review_pending",
-          "severity": "warning",
-          "message": "This explicit route still needs evidence review.",
-          "scenarioId": 22,
-          "branchId": 221
         }
       ],
       "branches": [
@@ -2596,37 +2582,44 @@
           "branchId": 221,
           "stableKey": "s10410061-p37-at0561-next",
           "nativeIdOrigin": "authored",
-          "verification": "pending",
-          "state": "missing",
+          "verification": "observed",
+          "state": "confirmed",
           "evidence": [
             {
-              "segmentId": "p37-s10410061",
-              "start": 560.999,
-              "end": 563.999,
-              "sourceAnchorSeconds": 560.999,
-              "ocrReviewed": true,
-              "frame": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/37/coarse-1hz/crops/016920-dialogue.png",
-              "ocrEventId": "merged-0121",
-              "sourceSha256": "1c1b89aeb4ae6fe53d8808c30ec8cbbf5cd1a04e66e7074ef6543efc5d67bce2",
-              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/37 10本篇「『剑圣』登场」.mp4",
-              "originalOCRText": "俺の目的は、まだ終わっちゃいねえんだからな！",
-              "ocrConfidence": 0.98196,
-              "ocrReviewReasons": [
-                "content_variant_conflict"
-              ],
-              "visualReviewer": "root",
-              "rootDecision": {
-                "interval": [
-                  560.999,
-                  563.999
-                ],
-                "canonicalAnchorSeconds": 560.999,
-                "speaker": "スバル",
-                "text": "俺の目的は、\nまだ終わっちゃいねえんだからな！",
-                "witnessTime": 563.999
+              "kind": "complete-native-window-plus-postclear-own-IF-END-delegated-source-review",
+              "sourceBinding": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p37-if-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-binding-and-failed-capture-scope.rootfalse.json",
+                "bytes": 11604,
+                "sha256": "35e5a72ec33717c050bbc8faa7341934b3030524414e57c330a002ad9631762d"
               },
-              "rootReviewWitnessTime": 563.999,
-              "recordingId": "bili-capital-37"
+              "observedSequence": [
+                "22 final Japanese panel",
+                "VIDEO full registered adv_dive01_out",
+                "TITLE CLEAR / IFルート：オットー",
+                "own 足止め / エルザを引き止めた → END",
+                "reward/save/Next UI; external destination not followed"
+              ],
+              "originalPostclearCLIExitCode": 1,
+              "originalPostclearCollectorEOF": false,
+              "retained172TargetFramesDataCoverageAcceptedUnderRootRelease": true,
+              "originalMediaJobNotReclassified": true,
+              "rootConfirmed": false
+            },
+            {
+              "kind": "source-own-IF-END-with-no-external-destination-observed",
+              "sourceBinding": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p37-if-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-binding-and-failed-capture-scope.rootfalse.json",
+                "bytes": 11604,
+                "sha256": "35e5a72ec33717c050bbc8faa7341934b3030524414e57c330a002ad9631762d"
+              },
+              "sceneId": 10410061,
+              "route": "IFルート：オットー",
+              "ownScene": "足止め",
+              "ownOutcome": "エルザを引き止めた",
+              "rootConfirmed": false,
+              "originalPayloadRecovered": false,
+              "originalCSVLabelRecovered": false,
+              "noNextSceneOrSectionFromGenericNextOrDirectorySuccessors": true
             }
           ],
           "gainPointsRecovered": false
@@ -2637,6 +2630,323 @@
           "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-high/10410061.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
+        }
+      }
+    },
+    "23": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10410061-p37-if-ending-video",
+      "sourceText": "",
+      "translation": "",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "kind": "complete-native-window-plus-postclear-own-IF-END-delegated-source-review",
+          "sourceBinding": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p37-if-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-binding-and-failed-capture-scope.rootfalse.json",
+            "bytes": 11604,
+            "sha256": "35e5a72ec33717c050bbc8faa7341934b3030524414e57c330a002ad9631762d"
+          },
+          "observedSequence": [
+            "22 final Japanese panel",
+            "VIDEO full registered adv_dive01_out",
+            "TITLE CLEAR / IFルート：オットー",
+            "own 足止め / エルザを引き止めた → END",
+            "reward/save/Next UI; external destination not followed"
+          ],
+          "originalPostclearCLIExitCode": 1,
+          "originalPostclearCollectorEOF": false,
+          "retained172TargetFramesDataCoverageAcceptedUnderRootRelease": true,
+          "originalMediaJobNotReclassified": true,
+          "rootConfirmed": false
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "voice"
+      ],
+      "issues": [],
+      "branches": [
+        {
+          "branchId": 231,
+          "stableKey": "s10410061-p37-if-ending-video-next",
+          "nativeIdOrigin": "authored",
+          "gainPointsRecovered": false,
+          "state": "confirmed",
+          "verification": "observed",
+          "evidence": [
+            {
+              "kind": "complete-native-window-plus-postclear-own-IF-END-delegated-source-review",
+              "sourceBinding": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p37-if-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-binding-and-failed-capture-scope.rootfalse.json",
+                "bytes": 11604,
+                "sha256": "35e5a72ec33717c050bbc8faa7341934b3030524414e57c330a002ad9631762d"
+              },
+              "observedSequence": [
+                "22 final Japanese panel",
+                "VIDEO full registered adv_dive01_out",
+                "TITLE CLEAR / IFルート：オットー",
+                "own 足止め / エルザを引き止めた → END",
+                "reward/save/Next UI; external destination not followed"
+              ],
+              "originalPostclearCLIExitCode": 1,
+              "originalPostclearCollectorEOF": false,
+              "retained172TargetFramesDataCoverageAcceptedUnderRootRelease": true,
+              "originalMediaJobNotReclassified": true,
+              "rootConfirmed": false
+            },
+            {
+              "kind": "source-own-IF-END-with-no-external-destination-observed",
+              "sourceBinding": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p37-if-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-binding-and-failed-capture-scope.rootfalse.json",
+                "bytes": 11604,
+                "sha256": "35e5a72ec33717c050bbc8faa7341934b3030524414e57c330a002ad9631762d"
+              },
+              "sceneId": 10410061,
+              "route": "IFルート：オットー",
+              "ownScene": "足止め",
+              "ownOutcome": "エルザを引き止めた",
+              "rootConfirmed": false,
+              "originalPayloadRecovered": false,
+              "originalCSVLabelRecovered": false,
+              "noNextSceneOrSectionFromGenericNextOrDirectorySuccessors": true
+            }
+          ]
+        }
+      ],
+      "repairEvidence": {
+        "ending": {
+          "packet": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p37-if-complete-ending-normal-root-preparation-20261129-v1/ending-sequence.root-approved.json",
+          "evidence": [
+            {
+              "kind": "complete-native-window-plus-postclear-own-IF-END-delegated-source-review",
+              "sourceBinding": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p37-if-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-binding-and-failed-capture-scope.rootfalse.json",
+                "bytes": 11604,
+                "sha256": "35e5a72ec33717c050bbc8faa7341934b3030524414e57c330a002ad9631762d"
+              },
+              "observedSequence": [
+                "22 final Japanese panel",
+                "VIDEO full registered adv_dive01_out",
+                "TITLE CLEAR / IFルート：オットー",
+                "own 足止め / エルザを引き止めた → END",
+                "reward/save/Next UI; external destination not followed"
+              ],
+              "originalPostclearCLIExitCode": 1,
+              "originalPostclearCollectorEOF": false,
+              "retained172TargetFramesDataCoverageAcceptedUnderRootRelease": true,
+              "originalMediaJobNotReclassified": true,
+              "rootConfirmed": false
+            },
+            {
+              "kind": "source-own-IF-END-with-no-external-destination-observed",
+              "sourceBinding": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p37-if-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-binding-and-failed-capture-scope.rootfalse.json",
+                "bytes": 11604,
+                "sha256": "35e5a72ec33717c050bbc8faa7341934b3030524414e57c330a002ad9631762d"
+              },
+              "sceneId": 10410061,
+              "route": "IFルート：オットー",
+              "ownScene": "足止め",
+              "ownOutcome": "エルザを引き止めた",
+              "rootConfirmed": false,
+              "originalPayloadRecovered": false,
+              "originalCSVLabelRecovered": false,
+              "noNextSceneOrSectionFromGenericNextOrDirectorySuccessors": true
+            }
+          ],
+          "originalScenarioIdRecovered": false
+        }
+      }
+    },
+    "24": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10410061-p37-if-ending-clear",
+      "sourceText": "CLEAR",
+      "translation": "通关",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "kind": "complete-native-window-plus-postclear-own-IF-END-delegated-source-review",
+          "sourceBinding": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p37-if-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-binding-and-failed-capture-scope.rootfalse.json",
+            "bytes": 11604,
+            "sha256": "35e5a72ec33717c050bbc8faa7341934b3030524414e57c330a002ad9631762d"
+          },
+          "observedSequence": [
+            "22 final Japanese panel",
+            "VIDEO full registered adv_dive01_out",
+            "TITLE CLEAR / IFルート：オットー",
+            "own 足止め / エルザを引き止めた → END",
+            "reward/save/Next UI; external destination not followed"
+          ],
+          "originalPostclearCLIExitCode": 1,
+          "originalPostclearCollectorEOF": false,
+          "retained172TargetFramesDataCoverageAcceptedUnderRootRelease": true,
+          "originalMediaJobNotReclassified": true,
+          "rootConfirmed": false
+        },
+        {
+          "kind": "source-own-IF-END-with-no-external-destination-observed",
+          "sourceBinding": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p37-if-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-binding-and-failed-capture-scope.rootfalse.json",
+            "bytes": 11604,
+            "sha256": "35e5a72ec33717c050bbc8faa7341934b3030524414e57c330a002ad9631762d"
+          },
+          "sceneId": 10410061,
+          "route": "IFルート：オットー",
+          "ownScene": "足止め",
+          "ownOutcome": "エルザを引き止めた",
+          "rootConfirmed": false,
+          "originalPayloadRecovered": false,
+          "originalCSVLabelRecovered": false,
+          "noNextSceneOrSectionFromGenericNextOrDirectorySuccessors": true
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [],
+      "branches": [
+        {
+          "branchId": 241,
+          "stableKey": "s10410061-p37-if-ending-clear-next",
+          "nativeIdOrigin": "authored",
+          "gainPointsRecovered": false,
+          "state": "confirmed",
+          "verification": "observed",
+          "evidence": [
+            {
+              "kind": "complete-native-window-plus-postclear-own-IF-END-delegated-source-review",
+              "sourceBinding": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p37-if-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-binding-and-failed-capture-scope.rootfalse.json",
+                "bytes": 11604,
+                "sha256": "35e5a72ec33717c050bbc8faa7341934b3030524414e57c330a002ad9631762d"
+              },
+              "observedSequence": [
+                "22 final Japanese panel",
+                "VIDEO full registered adv_dive01_out",
+                "TITLE CLEAR / IFルート：オットー",
+                "own 足止め / エルザを引き止めた → END",
+                "reward/save/Next UI; external destination not followed"
+              ],
+              "originalPostclearCLIExitCode": 1,
+              "originalPostclearCollectorEOF": false,
+              "retained172TargetFramesDataCoverageAcceptedUnderRootRelease": true,
+              "originalMediaJobNotReclassified": true,
+              "rootConfirmed": false
+            },
+            {
+              "kind": "source-own-IF-END-with-no-external-destination-observed",
+              "sourceBinding": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p37-if-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-binding-and-failed-capture-scope.rootfalse.json",
+                "bytes": 11604,
+                "sha256": "35e5a72ec33717c050bbc8faa7341934b3030524414e57c330a002ad9631762d"
+              },
+              "sceneId": 10410061,
+              "route": "IFルート：オットー",
+              "ownScene": "足止め",
+              "ownOutcome": "エルザを引き止めた",
+              "rootConfirmed": false,
+              "originalPayloadRecovered": false,
+              "originalCSVLabelRecovered": false,
+              "noNextSceneOrSectionFromGenericNextOrDirectorySuccessors": true
+            }
+          ],
+          "nativeTransitionOrigin": "authored",
+          "originalPayloadRecovered": false,
+          "terminal": {
+            "kind": "finish-without-successor",
+            "nativeRepresentation": "omitted-destination-fields",
+            "rootConfirmed": true,
+            "originalPayloadRecovered": false,
+            "evidence": [
+              {
+                "kind": "source-own-IF-END-with-no-external-destination-observed",
+                "sourceBinding": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p37-if-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-binding-and-failed-capture-scope.rootfalse.json",
+                  "bytes": 11604,
+                  "sha256": "35e5a72ec33717c050bbc8faa7341934b3030524414e57c330a002ad9631762d"
+                },
+                "sceneId": 10410061,
+                "route": "IFルート：オットー",
+                "ownScene": "足止め",
+                "ownOutcome": "エルザを引き止めた",
+                "rootConfirmed": false,
+                "originalPayloadRecovered": false,
+                "originalCSVLabelRecovered": false,
+                "noNextSceneOrSectionFromGenericNextOrDirectorySuccessors": true
+              }
+            ]
+          }
+        }
+      ],
+      "repairEvidence": {
+        "ending": {
+          "packet": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p37-if-complete-ending-normal-root-preparation-20261129-v1/ending-sequence.root-approved.json",
+          "evidence": [
+            {
+              "kind": "complete-native-window-plus-postclear-own-IF-END-delegated-source-review",
+              "sourceBinding": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p37-if-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-binding-and-failed-capture-scope.rootfalse.json",
+                "bytes": 11604,
+                "sha256": "35e5a72ec33717c050bbc8faa7341934b3030524414e57c330a002ad9631762d"
+              },
+              "observedSequence": [
+                "22 final Japanese panel",
+                "VIDEO full registered adv_dive01_out",
+                "TITLE CLEAR / IFルート：オットー",
+                "own 足止め / エルザを引き止めた → END",
+                "reward/save/Next UI; external destination not followed"
+              ],
+              "originalPostclearCLIExitCode": 1,
+              "originalPostclearCollectorEOF": false,
+              "retained172TargetFramesDataCoverageAcceptedUnderRootRelease": true,
+              "originalMediaJobNotReclassified": true,
+              "rootConfirmed": false
+            },
+            {
+              "kind": "source-own-IF-END-with-no-external-destination-observed",
+              "sourceBinding": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p37-if-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-binding-and-failed-capture-scope.rootfalse.json",
+                "bytes": 11604,
+                "sha256": "35e5a72ec33717c050bbc8faa7341934b3030524414e57c330a002ad9631762d"
+              },
+              "sceneId": 10410061,
+              "route": "IFルート：オットー",
+              "ownScene": "足止め",
+              "ownOutcome": "エルザを引き止めた",
+              "rootConfirmed": false,
+              "originalPayloadRecovered": false,
+              "originalCSVLabelRecovered": false,
+              "noNextSceneOrSectionFromGenericNextOrDirectorySuccessors": true
+            }
+          ],
+          "originalScenarioIdRecovered": false
         }
       }
     }
@@ -3210,20 +3520,6 @@
         "video",
         "voice"
       ]
-    },
-    {
-      "code": "missing_transition",
-      "severity": "warning",
-      "message": "IF Otto route CLEAR572.999 followed by reward/unlock UI; no unobserved next-section scenario destination is inferred.",
-      "scenarioId": 22,
-      "branchId": 221
-    },
-    {
-      "code": "transition_review_pending",
-      "severity": "warning",
-      "message": "This explicit route still needs evidence review.",
-      "scenarioId": 22,
-      "branchId": 221
     }
   ],
   "unresolvedBranches": [
@@ -3238,12 +3534,6 @@
       "branchId": 132,
       "stableKey": "s10410061-p37-at0504p5-left",
       "reason": "This side is not recorded here; reconcile its explicitly identified sibling recording before filling the destination."
-    },
-    {
-      "scenarioId": 22,
-      "branchId": 221,
-      "stableKey": "s10410061-p37-at0561-next",
-      "reason": "IF Otto route CLEAR572.999 followed by reward/unlock UI; no unobserved next-section scenario destination is inferred."
     }
   ],
   "restorationStatus": "rough",
@@ -3359,6 +3649,16 @@
       "stableKey": "s10410061-p37-at0561",
       "scenarioId": 22,
       "order": 5709.99
+    },
+    {
+      "stableKey": "s10410061-p37-if-ending-video",
+      "scenarioId": 23,
+      "order": 5710.99
+    },
+    {
+      "stableKey": "s10410061-p37-if-ending-clear",
+      "scenarioId": 24,
+      "order": 5711.99
     }
   ],
   "sceneSegments": [
@@ -3622,5 +3922,37 @@
       "rootReviewLedger": "data/native_recovery/royal-capital-20261110/root-review/37-decisions.json",
       "rootReviewSha256": "9e00b8055668fcde57d9388ec782522351625b8e017580138b5d6519fb764da3"
     }
-  ]
+  ],
+  "repairEvidence": {
+    "terminalEndings": [
+      {
+        "packet": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p37-if-complete-ending-normal-root-preparation-20261129-v1/ending-sequence.root-approved.json",
+        "terminal": {
+          "kind": "finish-without-successor",
+          "nativeRepresentation": "omitted-destination-fields",
+          "rootConfirmed": true,
+          "originalPayloadRecovered": false,
+          "evidence": [
+            {
+              "kind": "source-own-IF-END-with-no-external-destination-observed",
+              "sourceBinding": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p37-if-complete-ending-normal-preparation-draft-rootfalse-20261129-v1/source-binding-and-failed-capture-scope.rootfalse.json",
+                "bytes": 11604,
+                "sha256": "35e5a72ec33717c050bbc8faa7341934b3030524414e57c330a002ad9631762d"
+              },
+              "sceneId": 10410061,
+              "route": "IFルート：オットー",
+              "ownScene": "足止め",
+              "ownOutcome": "エルザを引き止めた",
+              "rootConfirmed": false,
+              "originalPayloadRecovered": false,
+              "originalCSVLabelRecovered": false,
+              "noNextSceneOrSectionFromGenericNextOrDirectorySuccessors": true
+            }
+          ]
+        },
+        "originalPayloadRecovered": false
+      }
+    ]
+  }
 }
