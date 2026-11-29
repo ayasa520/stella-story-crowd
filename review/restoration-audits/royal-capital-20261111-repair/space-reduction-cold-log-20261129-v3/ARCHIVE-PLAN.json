@@ -1,0 +1,27 @@
+{
+  "rootConfirmed": true,
+  "archiveAuthorized": true,
+  "dataRoot": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/data-checkout",
+  "expectedHead": "e0885cec6c8e144279ddad9265011882772c49ce",
+  "savedDataFiles": {
+    "manifest.json": "fb834706b0c71a3035ea40c42c1e32e395e10250f481f942cef5193981288e4c"
+  },
+  "targetRelativeDirectory": "review/restoration-audits/royal-capital-20261111-repair/space-reduction-cold-log-20261129-v3",
+  "entries": [
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-space-reduction-20261129-v3/baseline.json",
+      "sourceBytes": 4144,
+      "sourceSHA256": "c1ff408f6ed6456b497f7cea7bbb6ce2b6fd30aec8925fcde641feb482e1bbda",
+      "destination": "baseline.json",
+      "encoding": "identity"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-space-reduction-20261129-v3/cold-log-retirement.json",
+      "sourceBytes": 887,
+      "sourceSHA256": "53979cd32b1202a08b1b3545fe0fede845970cf7d658b9f7cdfdb0214b89b19d",
+      "destination": "cold-log-retirement.json",
+      "encoding": "identity"
+    }
+  ],
+  "readme": "# Storage reduction: cold migration log\n\nCurrent user requested removal of consumed investigation files. The 186,716,126-byte cold migration log was losslessly gzipped, decoded and matched by byte length and SHA-256 before its raw copy was removed. The active project logs, original films, source scripts, game assets and ARM environment were not modified. See the receipt for allocation measurements and the retained gzip path. This is a storage-only change; the restoration goal remains active.\n"
+}
