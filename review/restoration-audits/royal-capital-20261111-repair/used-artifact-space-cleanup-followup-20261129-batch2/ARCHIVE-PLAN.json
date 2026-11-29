@@ -1,0 +1,82 @@
+{
+  "rootConfirmed": true,
+  "archiveAuthorized": true,
+  "dataRoot": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/data-checkout",
+  "expectedHead": "9182cc1e45f2ee3c6df7d6b83c7512456969402c",
+  "savedDataFiles": {},
+  "targetRelativeDirectory": "review/restoration-audits/royal-capital-20261111-repair/used-artifact-space-cleanup-followup-20261129-batch2",
+  "originalRunStatus": "Compression9061 exit0/4f1a65; raw retirement40763 exit0/1241e1; all full decoded bytes and retained repository hashes verified",
+  "entries": [
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/space-cleanup-followup-20261129/compress-retired-text.py",
+      "sourceBytes": 3998,
+      "sourceSHA256": "74081767ef3fce373c6ea320ecc47983c338cde58e941db3200c6107a04e059c",
+      "destination": "compress-retired-text.py.gz",
+      "encoding": "gzip"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/space-cleanup-followup-20261129/cold-text-compression-plan.root-approved.json",
+      "sourceBytes": 53738,
+      "sourceSHA256": "9f6a31a3c571606b05c3401b039da95cb2a576278eab49965b3cb0c3804be623",
+      "destination": "cold-text-compression-plan.root-approved.json.gz",
+      "encoding": "gzip"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/space-cleanup-followup-20261129/compressed-text.verification.json",
+      "sourceBytes": 74090,
+      "sourceSHA256": "ef0fdfed5eb27df608cf219bdff95bfba7fe64f9e91d4d6c25d4362c40c29e65",
+      "destination": "compressed-text.verification.json.gz",
+      "encoding": "gzip"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/space-cleanup-followup-20261129/compression.original.stdout.log",
+      "sourceBytes": 9478,
+      "sourceSHA256": "36dc6bd23aaf2d8da944a5921963df6e13e7a2a9e3e85e23ad9979aafd74e4db",
+      "destination": "compression.original.stdout.log.gz",
+      "encoding": "gzip"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/space-cleanup-followup-20261129/compression.original.stderr.log",
+      "sourceBytes": 0,
+      "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "destination": "compression.original.stderr.log.gz",
+      "encoding": "gzip"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/space-cleanup-followup-20261129/batch2-plan.root-approved.json",
+      "sourceBytes": 89959,
+      "sourceSHA256": "1ef9e03ec3e4d908430d1fcaeac7f18202d8b6a23396c44ec26cec32e4f35af5",
+      "destination": "batch2-plan.root-approved.json.gz",
+      "encoding": "gzip"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/space-cleanup-followup-20261129/batch2-retirement-manifest.json.gz",
+      "sourceBytes": 18904,
+      "sourceSHA256": "5c07f70f20d15d63daa0ea6ae4c9766c3596512fded451037af8c4ddae81cc8a",
+      "destination": "batch2-retirement-manifest.json.gz",
+      "encoding": "identity"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/space-cleanup-followup-20261129/batch2-receipt.json",
+      "sourceBytes": 445,
+      "sourceSHA256": "a5e16f201e975000e1f224896a61709b4317a16ae447f063ef95966a8eaa40c5",
+      "destination": "batch2-receipt.json.gz",
+      "encoding": "gzip"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/pre-tar-logs-text-gzip-readonly-inventory-20261129-v1/report.rootfalse.json",
+      "sourceBytes": 14637,
+      "sourceSHA256": "fc422b162705b7111d3ab5ddead17ee929ef69e28c0655f9d36d7895f2ecceb7",
+      "destination": "readonly-report.rootfalse.json.gz",
+      "encoding": "gzip"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/pre-tar-logs-text-gzip-readonly-inventory-20261129-v1/protected-references.rootfalse.json",
+      "sourceBytes": 151090,
+      "sourceSHA256": "aecefaaf81acb694553f3b7c5ae4d2b96bf619f00bc9da842a4ce03de1a5a725",
+      "destination": "readonly-protected-references.rootfalse.json.gz",
+      "encoding": "gzip"
+    }
+  ],
+  "readme": "# Inactive text storage cleanup\n\n129 inactive migration text documents retain every original byte in verified sibling gzip files. Exact original and compressed SHA256, sizes and retired path aliases are in the manifests. This audit stores metadata only; it does not duplicate the compressed log payload into Git. Raw allocation 1,429,184,512 bytes becomes 926,339,072 bytes. A further 12,746,752-byte redundant failure JSON already had a verified exact gzip. Total net allocated saving is 515,592,192 bytes.\n\nNo original movie, native binary, game asset, live ARM dependency, configuration or scene field changed. Existing failure states remain failures. B2 runtime remains unlaunched; full restoration is active.\n"
+}

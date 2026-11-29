@@ -6496,7 +6496,6 @@
       "unknownFields": [
         "bg_music",
         "bg_picture",
-        "character",
         "character_image",
         "command",
         "motion",
@@ -6517,7 +6516,6 @@
           "fields": [
             "bg_music",
             "bg_picture",
-            "character",
             "character_image",
             "command",
             "motion",
@@ -6580,7 +6578,75 @@
           "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-high/10040023.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
-        }
+        },
+        "performance": [
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37if-upstream-two-card-character-root-preparation-37c0fdf6-20261129-v1/node-fields.per-change.root-approved.json",
+            "fields": [
+              "character"
+            ],
+            "evidence": {
+              "sourceWindowIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37if-final-card-entry-nativepts-material-rootfalse-20261129-v1/p35-final-card-entry/index.rootfalse.json",
+                "bytes": 110787,
+                "sha256": "e7c2f945219e9d1ae58c470eb8a97c99971f02c3f51bee2942a2cdd6d7f12a86"
+              },
+              "sourceNativeFullSizeWitnesses": [
+                {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37if-final-card-entry-nativepts-material-rootfalse-20261129-v1/p35-final-card-entry/frames/0000.jpg",
+                  "bytes": 88895,
+                  "sha256": "c6985aa2e9d8a98ed5d2734347d451f4df50d0d45b1a64965b5c090639335027",
+                  "ordinal": 0,
+                  "originalPTS": 11792336,
+                  "timeBase": "1/16000",
+                  "sourcePTSSeconds": 737.021
+                },
+                {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37if-final-card-entry-nativepts-material-rootfalse-20261129-v1/p35-final-card-entry/frames/0039.jpg",
+                  "bytes": 85797,
+                  "sha256": "5071d2d4ae0c8e6a6929244861afedc3cd6ebcbbec8523fe39b6c54473b1da0b",
+                  "ordinal": 39,
+                  "originalPTS": 11813136,
+                  "timeBase": "1/16000",
+                  "sourcePTSSeconds": 738.321
+                }
+              ],
+              "sourceVideo": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/35-remote-qn32.mp4",
+                "bytes": 87647836,
+                "sha256": "8463711d05c8f20bc21711c6459591f417590d34057fd6bd64a08e49ea2c2f61"
+              },
+              "directVisualIdentity": "Young spiked forelock/temple silhouette, same eye construction, light-gray zip front, black shoulders/sleeves, orange joining shoulder band and upright inner collar, distinctive slanted black/orange N chest emblem. These are actual source pixels and match the already directly reviewed original subaru01 texture/model linkage. Warm scene color is not assigned a separate clothing variant.",
+              "fullRowGuardAvailableInIdentityReview": true,
+              "sourceJPExactMatch": true,
+              "sourceWindowBeginsWithActorHeld": true,
+              "bodyFaceVoiceNotRecovered": true,
+              "characterOnly": true,
+              "primaryIdentityReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37if-prior-card-character-identity-primary-rootfalse-20261129-v1/identity-review.rootfalse.json",
+                "bytes": 30587,
+                "sha256": "8ee201e899c2cad9475c775bbe2de8c9cfc96a5f9bb1fc96f45d0b4b90061954"
+              },
+              "independentJPAndIdentityPeer": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37if-previous-card-identity-only-independent-peer-rootfalse-20261129-v1/receipt.rootfalse.json",
+                "bytes": 15696,
+                "sha256": "f4bf5cb60001b1fa4fe800081c550f788931c34c6bd5d00c47811a6011131ba7"
+              },
+              "legacyResourceIdentityProof": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37if-final-card-identity-only-independent-resource-peer-rootfalse-20261129-v1/receipt.rootfalse.json",
+                "bytes": 16141,
+                "sha256": "fad1fbb309fda4c5c68ae3efaefc1c2b3f8e4268b777f2d940ba839db93ea3bb"
+              },
+              "mediaClosure": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37if-final-card-entry-root-preparation-20261129-v1/after-media.root-closure.json",
+                "bytes": 865,
+                "sha256": "0dea38d0866aa2b44222cd2df5c609168d55c33921b403b28876fe0d7e015f5d"
+              },
+              "scope": "Only upstream actor/model identity is supported. Native JP panels, route and neighbor are delegated to sealed reviewers; no body/face/voice/motion/entry/timing or playback acceptance.",
+              "bodyFaceMotionEntryOrWholePerformanceAccepted": false
+            }
+          }
+        ]
       }
     },
     "60": {
@@ -6625,7 +6691,6 @@
       "unknownFields": [
         "bg_music",
         "bg_picture",
-        "character",
         "character_image",
         "command",
         "motion",
@@ -6646,7 +6711,6 @@
           "fields": [
             "bg_music",
             "bg_picture",
-            "character",
             "character_image",
             "command",
             "motion",
@@ -6658,20 +6722,6 @@
             "video",
             "voice"
           ]
-        },
-        {
-          "code": "missing_transition",
-          "severity": "warning",
-          "message": "Final story738.498 then CLEAR748.998 and flowmap751.998 observed; original native ending identity unknown.",
-          "scenarioId": 60,
-          "branchId": 601
-        },
-        {
-          "code": "transition_review_pending",
-          "severity": "warning",
-          "message": "This explicit route still needs evidence review.",
-          "scenarioId": 60,
-          "branchId": 601
         }
       ],
       "branches": [
@@ -6679,38 +6729,75 @@
           "branchId": 601,
           "stableKey": "s10040023-p35-at0738p5-next",
           "nativeIdOrigin": "authored",
-          "verification": "pending",
-          "state": "missing",
+          "verification": "observed",
+          "state": "confirmed",
           "evidence": [
             {
-              "segmentId": "p35-s10040023",
-              "start": 738.498,
-              "end": 740.998,
-              "sourceAnchorSeconds": 738.498,
-              "ocrReviewed": true,
-              "frame": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/35/coarse-1hz/crops/022200-dialogue.png",
-              "ocrEventId": "merged-0218",
-              "sourceSha256": "8463711d05c8f20bc21711c6459591f417590d34057fd6bd64a08e49ea2c2f61",
-              "sourceVideo": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/35-remote-qn32.mp4",
-              "originalOCRText": "ちょっと！ 待ってくれーっ！！",
-              "ocrConfidence": 0.91884,
-              "ocrReviewReasons": [],
-              "visualReviewer": "root",
-              "rootDecision": {
-                "interval": [
-                  738.498,
-                  740.998
-                ],
-                "canonicalAnchorSeconds": 738.498,
-                "speaker": "スバル",
-                "text": "ちょっと！ 待ってくれーっ！！",
-                "witnessTimes": [
-                  739.998,
-                  740.998
-                ]
+              "kind": "same-recording-complete-native-ending-window-and-positive-own-END",
+              "sourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/review.rootfalse.json",
+                "bytes": 24630,
+                "sha256": "5b3fc18a147354ce4d7ec171995d173fff86bb3753debbbd85c198f6b529e334"
               },
-              "rootReviewWitnessTime": null,
-              "recordingId": "bili-capital-35"
+              "sourceIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-material-rootfalse-20261129-v1/p35/index.rootfalse.json",
+                "bytes": 232413,
+                "sha256": "8eff8a1b7e7ae6318cc0e0e57e8f92543b476a6e2639aa1e5f3ef58401778156"
+              },
+              "sourceVideo": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/35-remote-qn32.mp4",
+                "bytes": 87647836,
+                "sha256": "8463711d05c8f20bc21711c6459591f417590d34057fd6bd64a08e49ea2c2f61"
+              },
+              "ownEndFullFrame": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/35/root-review/frames/8463711d05c8-022560.jpg",
+                "bytes": 116894,
+                "sha256": "8edac0bd7a4b937b79fd9bff1b9de39bc3dafa5cbfbbe7892aa1ec0050384293"
+              },
+              "rewardFullFrame": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/35/root-review/frames/8463711d05c8-022590.jpg",
+                "bytes": 98274,
+                "sha256": "71dac12ac7506e73b76da02d6ed64c9519b009693747b39e49fd7e912928b8b7"
+              },
+              "observedSequence": [
+                "60 complete final panel",
+                "VIDEO adv_dive01_out",
+                "TITLE CLEAR",
+                "own END"
+              ],
+              "nativeOriginalScenarioIdRecovered": false,
+              "rootConfirmed": false
+            },
+            {
+              "kind": "independent-complete-native-window-and-own-terminal-source-review",
+              "independentSourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-continuity-independent-peer-rootfalse-20261129-v1/review.rootfalse.json",
+                "bytes": 22801,
+                "sha256": "6804fa0ea6ac2978438796c61d3e1ad5c5e986f4d1239d8d018571f3d742233d"
+              },
+              "primarySourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/review.rootfalse.json",
+                "bytes": 24630,
+                "sha256": "5b3fc18a147354ce4d7ec171995d173fff86bb3753debbbd85c198f6b529e334"
+              },
+              "complete300FrameIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-material-rootfalse-20261129-v1/p35/index.rootfalse.json",
+                "bytes": 232413,
+                "sha256": "8eff8a1b7e7ae6318cc0e0e57e8f92543b476a6e2639aa1e5f3ef58401778156"
+              },
+              "rootMediaClosure": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-source-rootfalse-20261129-v1/media-after.root-closure.json",
+                "bytes": 1647,
+                "sha256": "3d92c8f42ba633571a693e1d43391ff17217f594fbffec2b946bad59631f60ae"
+              },
+              "selectedWitnessManifest": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/retained-witnesses.rootfalse.json",
+                "bytes": 6141,
+                "sha256": "adab64a19cc7ed34c3f74df55bff7a8d8dd0f30288c6540a721971b2b20c636c"
+              },
+              "sourceJudgmentsAreDelegated": true,
+              "rootConfirmed": false,
+              "bodyFaceTimingAudioAndWholeSceneAccepted": false
             }
           ],
           "gainPointsRecovered": false
@@ -6721,6 +6808,630 @@
           "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-high/10040023.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
+        },
+        "performance": [
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37if-final-card-character-normal-root-preparation-5e523c84-20261129-v1/node-fields.root-approved.json",
+            "fields": [
+              "character"
+            ],
+            "evidence": {
+              "primaryIdentityReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37if-final-card-identity-only-candidate-rootfalse-20261129-v1/identity-review.rootfalse.json",
+                "bytes": 13376,
+                "sha256": "cef4de6363b6e56d426c1760952cabcefdac568e2341a573791680421a96b7ba"
+              },
+              "independentOriginalResourcePeer": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37if-final-card-identity-only-independent-resource-peer-rootfalse-20261129-v1/receipt.rootfalse.json",
+                "bytes": 16141,
+                "sha256": "fad1fbb309fda4c5c68ae3efaefc1c2b3f8e4268b777f2d940ba839db93ea3bb"
+              },
+              "originalCandidate": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37if-final-card-identity-only-candidate-rootfalse-20261129-v1/node-fields.rootfalse.json",
+                "bytes": 11326,
+                "sha256": "6a2c99d3e771ab6c90728208ad707d97f07a8913601f0bacf75de57df6df4ba1"
+              },
+              "sourceWindowIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-material-rootfalse-20261129-v1/p35/index.rootfalse.json",
+                "bytes": 232413,
+                "sha256": "8eff8a1b7e7ae6318cc0e0e57e8f92543b476a6e2639aa1e5f3ef58401778156"
+              },
+              "sourceNativeFullSizeWitness": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-material-rootfalse-20261129-v1/p35/frames/0000.jpg",
+                "bytes": 84394,
+                "sha256": "14c5d269b79af80c3083fb7da4caa6d7890793954a356aeae98b8885723a6487",
+                "ordinal": 0,
+                "originalPTS": 11840336,
+                "timeBase": "1/16000",
+                "sourcePTSSeconds": 740.021
+              },
+              "sourceVideoIdentityFromSealedReview": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/35-remote-qn32.mp4",
+                "bytes": 87647836,
+                "sha256": "8463711d05c8f20bc21711c6459591f417590d34057fd6bd64a08e49ea2c2f61"
+              },
+              "sourceVideoRehashedHere": false,
+              "sourceJapanesePreserved": "ちょっと！ 待ってくれーっ！！",
+              "acceptedScope": "Static visible model and costume identity only. Existing source windows start with the actor held; entry, body/face/motion/pose, exact timing and gameplay remain unsigned.",
+              "characterOnly": true,
+              "bodyFaceMotionEntryOrWholePerformanceAccepted": false,
+              "resourceBinding": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37if-final-card-character-normal-preparation-rootfalse-20261129-v1/source-and-resource-binding.rootfalse.json",
+                "bytes": 9697,
+                "sha256": "f8fba47bcd91998bd775e5ef9c3b75fa6df11754230a560c451851e3897a07d1"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "61": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10040023-p35-ending-video",
+      "sourceText": "",
+      "translation": "",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "kind": "same-recording-complete-native-ending-window-and-positive-own-END",
+          "sourceReview": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/review.rootfalse.json",
+            "bytes": 24630,
+            "sha256": "5b3fc18a147354ce4d7ec171995d173fff86bb3753debbbd85c198f6b529e334"
+          },
+          "sourceIndex": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-material-rootfalse-20261129-v1/p35/index.rootfalse.json",
+            "bytes": 232413,
+            "sha256": "8eff8a1b7e7ae6318cc0e0e57e8f92543b476a6e2639aa1e5f3ef58401778156"
+          },
+          "sourceVideo": {
+            "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/35-remote-qn32.mp4",
+            "bytes": 87647836,
+            "sha256": "8463711d05c8f20bc21711c6459591f417590d34057fd6bd64a08e49ea2c2f61"
+          },
+          "ownEndFullFrame": {
+            "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/35/root-review/frames/8463711d05c8-022560.jpg",
+            "bytes": 116894,
+            "sha256": "8edac0bd7a4b937b79fd9bff1b9de39bc3dafa5cbfbbe7892aa1ec0050384293"
+          },
+          "rewardFullFrame": {
+            "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/35/root-review/frames/8463711d05c8-022590.jpg",
+            "bytes": 98274,
+            "sha256": "71dac12ac7506e73b76da02d6ed64c9519b009693747b39e49fd7e912928b8b7"
+          },
+          "observedSequence": [
+            "60 complete final panel",
+            "VIDEO adv_dive01_out",
+            "TITLE CLEAR",
+            "own END"
+          ],
+          "nativeOriginalScenarioIdRecovered": false,
+          "rootConfirmed": false
+        },
+        {
+          "kind": "independent-complete-native-window-and-own-terminal-source-review",
+          "independentSourceReview": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-continuity-independent-peer-rootfalse-20261129-v1/review.rootfalse.json",
+            "bytes": 22801,
+            "sha256": "6804fa0ea6ac2978438796c61d3e1ad5c5e986f4d1239d8d018571f3d742233d"
+          },
+          "primarySourceReview": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/review.rootfalse.json",
+            "bytes": 24630,
+            "sha256": "5b3fc18a147354ce4d7ec171995d173fff86bb3753debbbd85c198f6b529e334"
+          },
+          "complete300FrameIndex": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-material-rootfalse-20261129-v1/p35/index.rootfalse.json",
+            "bytes": 232413,
+            "sha256": "8eff8a1b7e7ae6318cc0e0e57e8f92543b476a6e2639aa1e5f3ef58401778156"
+          },
+          "rootMediaClosure": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-source-rootfalse-20261129-v1/media-after.root-closure.json",
+            "bytes": 1647,
+            "sha256": "3d92c8f42ba633571a693e1d43391ff17217f594fbffec2b946bad59631f60ae"
+          },
+          "selectedWitnessManifest": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/retained-witnesses.rootfalse.json",
+            "bytes": 6141,
+            "sha256": "adab64a19cc7ed34c3f74df55bff7a8d8dd0f30288c6540a721971b2b20c636c"
+          },
+          "sourceJudgmentsAreDelegated": true,
+          "rootConfirmed": false,
+          "bodyFaceTimingAudioAndWholeSceneAccepted": false
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "voice"
+      ],
+      "issues": [],
+      "branches": [
+        {
+          "branchId": 611,
+          "stableKey": "s10040023-p35-ending-video-next",
+          "nativeIdOrigin": "authored",
+          "gainPointsRecovered": false,
+          "state": "confirmed",
+          "verification": "observed",
+          "evidence": [
+            {
+              "kind": "same-recording-complete-native-ending-window-and-positive-own-END",
+              "sourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/review.rootfalse.json",
+                "bytes": 24630,
+                "sha256": "5b3fc18a147354ce4d7ec171995d173fff86bb3753debbbd85c198f6b529e334"
+              },
+              "sourceIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-material-rootfalse-20261129-v1/p35/index.rootfalse.json",
+                "bytes": 232413,
+                "sha256": "8eff8a1b7e7ae6318cc0e0e57e8f92543b476a6e2639aa1e5f3ef58401778156"
+              },
+              "sourceVideo": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/35-remote-qn32.mp4",
+                "bytes": 87647836,
+                "sha256": "8463711d05c8f20bc21711c6459591f417590d34057fd6bd64a08e49ea2c2f61"
+              },
+              "ownEndFullFrame": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/35/root-review/frames/8463711d05c8-022560.jpg",
+                "bytes": 116894,
+                "sha256": "8edac0bd7a4b937b79fd9bff1b9de39bc3dafa5cbfbbe7892aa1ec0050384293"
+              },
+              "rewardFullFrame": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/35/root-review/frames/8463711d05c8-022590.jpg",
+                "bytes": 98274,
+                "sha256": "71dac12ac7506e73b76da02d6ed64c9519b009693747b39e49fd7e912928b8b7"
+              },
+              "observedSequence": [
+                "60 complete final panel",
+                "VIDEO adv_dive01_out",
+                "TITLE CLEAR",
+                "own END"
+              ],
+              "nativeOriginalScenarioIdRecovered": false,
+              "rootConfirmed": false
+            },
+            {
+              "kind": "independent-complete-native-window-and-own-terminal-source-review",
+              "independentSourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-continuity-independent-peer-rootfalse-20261129-v1/review.rootfalse.json",
+                "bytes": 22801,
+                "sha256": "6804fa0ea6ac2978438796c61d3e1ad5c5e986f4d1239d8d018571f3d742233d"
+              },
+              "primarySourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/review.rootfalse.json",
+                "bytes": 24630,
+                "sha256": "5b3fc18a147354ce4d7ec171995d173fff86bb3753debbbd85c198f6b529e334"
+              },
+              "complete300FrameIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-material-rootfalse-20261129-v1/p35/index.rootfalse.json",
+                "bytes": 232413,
+                "sha256": "8eff8a1b7e7ae6318cc0e0e57e8f92543b476a6e2639aa1e5f3ef58401778156"
+              },
+              "rootMediaClosure": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-source-rootfalse-20261129-v1/media-after.root-closure.json",
+                "bytes": 1647,
+                "sha256": "3d92c8f42ba633571a693e1d43391ff17217f594fbffec2b946bad59631f60ae"
+              },
+              "selectedWitnessManifest": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/retained-witnesses.rootfalse.json",
+                "bytes": 6141,
+                "sha256": "adab64a19cc7ed34c3f74df55bff7a8d8dd0f30288c6540a721971b2b20c636c"
+              },
+              "sourceJudgmentsAreDelegated": true,
+              "rootConfirmed": false,
+              "bodyFaceTimingAudioAndWholeSceneAccepted": false
+            }
+          ]
+        }
+      ],
+      "repairEvidence": {
+        "ending": {
+          "packet": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-complete-ending-normal-root-preparation-20261129-v1/ending-sequence.root-approved.json",
+          "evidence": [
+            {
+              "kind": "same-recording-complete-native-ending-window-and-positive-own-END",
+              "sourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/review.rootfalse.json",
+                "bytes": 24630,
+                "sha256": "5b3fc18a147354ce4d7ec171995d173fff86bb3753debbbd85c198f6b529e334"
+              },
+              "sourceIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-material-rootfalse-20261129-v1/p35/index.rootfalse.json",
+                "bytes": 232413,
+                "sha256": "8eff8a1b7e7ae6318cc0e0e57e8f92543b476a6e2639aa1e5f3ef58401778156"
+              },
+              "sourceVideo": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/35-remote-qn32.mp4",
+                "bytes": 87647836,
+                "sha256": "8463711d05c8f20bc21711c6459591f417590d34057fd6bd64a08e49ea2c2f61"
+              },
+              "ownEndFullFrame": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/35/root-review/frames/8463711d05c8-022560.jpg",
+                "bytes": 116894,
+                "sha256": "8edac0bd7a4b937b79fd9bff1b9de39bc3dafa5cbfbbe7892aa1ec0050384293"
+              },
+              "rewardFullFrame": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/35/root-review/frames/8463711d05c8-022590.jpg",
+                "bytes": 98274,
+                "sha256": "71dac12ac7506e73b76da02d6ed64c9519b009693747b39e49fd7e912928b8b7"
+              },
+              "observedSequence": [
+                "60 complete final panel",
+                "VIDEO adv_dive01_out",
+                "TITLE CLEAR",
+                "own END"
+              ],
+              "nativeOriginalScenarioIdRecovered": false,
+              "rootConfirmed": false
+            },
+            {
+              "kind": "independent-complete-native-window-and-own-terminal-source-review",
+              "independentSourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-continuity-independent-peer-rootfalse-20261129-v1/review.rootfalse.json",
+                "bytes": 22801,
+                "sha256": "6804fa0ea6ac2978438796c61d3e1ad5c5e986f4d1239d8d018571f3d742233d"
+              },
+              "primarySourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/review.rootfalse.json",
+                "bytes": 24630,
+                "sha256": "5b3fc18a147354ce4d7ec171995d173fff86bb3753debbbd85c198f6b529e334"
+              },
+              "complete300FrameIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-material-rootfalse-20261129-v1/p35/index.rootfalse.json",
+                "bytes": 232413,
+                "sha256": "8eff8a1b7e7ae6318cc0e0e57e8f92543b476a6e2639aa1e5f3ef58401778156"
+              },
+              "rootMediaClosure": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-source-rootfalse-20261129-v1/media-after.root-closure.json",
+                "bytes": 1647,
+                "sha256": "3d92c8f42ba633571a693e1d43391ff17217f594fbffec2b946bad59631f60ae"
+              },
+              "selectedWitnessManifest": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/retained-witnesses.rootfalse.json",
+                "bytes": 6141,
+                "sha256": "adab64a19cc7ed34c3f74df55bff7a8d8dd0f30288c6540a721971b2b20c636c"
+              },
+              "sourceJudgmentsAreDelegated": true,
+              "rootConfirmed": false,
+              "bodyFaceTimingAudioAndWholeSceneAccepted": false
+            }
+          ],
+          "originalScenarioIdRecovered": false
+        }
+      }
+    },
+    "62": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10040023-p35-ending-clear",
+      "sourceText": "CLEAR",
+      "translation": "通关",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "kind": "same-recording-complete-native-ending-window-and-positive-own-END",
+          "sourceReview": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/review.rootfalse.json",
+            "bytes": 24630,
+            "sha256": "5b3fc18a147354ce4d7ec171995d173fff86bb3753debbbd85c198f6b529e334"
+          },
+          "sourceIndex": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-material-rootfalse-20261129-v1/p35/index.rootfalse.json",
+            "bytes": 232413,
+            "sha256": "8eff8a1b7e7ae6318cc0e0e57e8f92543b476a6e2639aa1e5f3ef58401778156"
+          },
+          "sourceVideo": {
+            "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/35-remote-qn32.mp4",
+            "bytes": 87647836,
+            "sha256": "8463711d05c8f20bc21711c6459591f417590d34057fd6bd64a08e49ea2c2f61"
+          },
+          "ownEndFullFrame": {
+            "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/35/root-review/frames/8463711d05c8-022560.jpg",
+            "bytes": 116894,
+            "sha256": "8edac0bd7a4b937b79fd9bff1b9de39bc3dafa5cbfbbe7892aa1ec0050384293"
+          },
+          "rewardFullFrame": {
+            "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/35/root-review/frames/8463711d05c8-022590.jpg",
+            "bytes": 98274,
+            "sha256": "71dac12ac7506e73b76da02d6ed64c9519b009693747b39e49fd7e912928b8b7"
+          },
+          "observedSequence": [
+            "60 complete final panel",
+            "VIDEO adv_dive01_out",
+            "TITLE CLEAR",
+            "own END"
+          ],
+          "nativeOriginalScenarioIdRecovered": false,
+          "rootConfirmed": false
+        },
+        {
+          "kind": "independent-complete-native-window-and-own-terminal-source-review",
+          "independentSourceReview": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-continuity-independent-peer-rootfalse-20261129-v1/review.rootfalse.json",
+            "bytes": 22801,
+            "sha256": "6804fa0ea6ac2978438796c61d3e1ad5c5e986f4d1239d8d018571f3d742233d"
+          },
+          "primarySourceReview": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/review.rootfalse.json",
+            "bytes": 24630,
+            "sha256": "5b3fc18a147354ce4d7ec171995d173fff86bb3753debbbd85c198f6b529e334"
+          },
+          "complete300FrameIndex": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-material-rootfalse-20261129-v1/p35/index.rootfalse.json",
+            "bytes": 232413,
+            "sha256": "8eff8a1b7e7ae6318cc0e0e57e8f92543b476a6e2639aa1e5f3ef58401778156"
+          },
+          "rootMediaClosure": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-source-rootfalse-20261129-v1/media-after.root-closure.json",
+            "bytes": 1647,
+            "sha256": "3d92c8f42ba633571a693e1d43391ff17217f594fbffec2b946bad59631f60ae"
+          },
+          "selectedWitnessManifest": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/retained-witnesses.rootfalse.json",
+            "bytes": 6141,
+            "sha256": "adab64a19cc7ed34c3f74df55bff7a8d8dd0f30288c6540a721971b2b20c636c"
+          },
+          "sourceJudgmentsAreDelegated": true,
+          "rootConfirmed": false,
+          "bodyFaceTimingAudioAndWholeSceneAccepted": false
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [],
+      "branches": [
+        {
+          "branchId": 621,
+          "stableKey": "s10040023-p35-ending-clear-next",
+          "nativeIdOrigin": "authored",
+          "gainPointsRecovered": false,
+          "state": "confirmed",
+          "verification": "observed",
+          "evidence": [
+            {
+              "kind": "same-recording-complete-native-ending-window-and-positive-own-END",
+              "sourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/review.rootfalse.json",
+                "bytes": 24630,
+                "sha256": "5b3fc18a147354ce4d7ec171995d173fff86bb3753debbbd85c198f6b529e334"
+              },
+              "sourceIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-material-rootfalse-20261129-v1/p35/index.rootfalse.json",
+                "bytes": 232413,
+                "sha256": "8eff8a1b7e7ae6318cc0e0e57e8f92543b476a6e2639aa1e5f3ef58401778156"
+              },
+              "sourceVideo": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/35-remote-qn32.mp4",
+                "bytes": 87647836,
+                "sha256": "8463711d05c8f20bc21711c6459591f417590d34057fd6bd64a08e49ea2c2f61"
+              },
+              "ownEndFullFrame": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/35/root-review/frames/8463711d05c8-022560.jpg",
+                "bytes": 116894,
+                "sha256": "8edac0bd7a4b937b79fd9bff1b9de39bc3dafa5cbfbbe7892aa1ec0050384293"
+              },
+              "rewardFullFrame": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/35/root-review/frames/8463711d05c8-022590.jpg",
+                "bytes": 98274,
+                "sha256": "71dac12ac7506e73b76da02d6ed64c9519b009693747b39e49fd7e912928b8b7"
+              },
+              "observedSequence": [
+                "60 complete final panel",
+                "VIDEO adv_dive01_out",
+                "TITLE CLEAR",
+                "own END"
+              ],
+              "nativeOriginalScenarioIdRecovered": false,
+              "rootConfirmed": false
+            },
+            {
+              "kind": "independent-complete-native-window-and-own-terminal-source-review",
+              "independentSourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-continuity-independent-peer-rootfalse-20261129-v1/review.rootfalse.json",
+                "bytes": 22801,
+                "sha256": "6804fa0ea6ac2978438796c61d3e1ad5c5e986f4d1239d8d018571f3d742233d"
+              },
+              "primarySourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/review.rootfalse.json",
+                "bytes": 24630,
+                "sha256": "5b3fc18a147354ce4d7ec171995d173fff86bb3753debbbd85c198f6b529e334"
+              },
+              "complete300FrameIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-material-rootfalse-20261129-v1/p35/index.rootfalse.json",
+                "bytes": 232413,
+                "sha256": "8eff8a1b7e7ae6318cc0e0e57e8f92543b476a6e2639aa1e5f3ef58401778156"
+              },
+              "rootMediaClosure": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-source-rootfalse-20261129-v1/media-after.root-closure.json",
+                "bytes": 1647,
+                "sha256": "3d92c8f42ba633571a693e1d43391ff17217f594fbffec2b946bad59631f60ae"
+              },
+              "selectedWitnessManifest": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/retained-witnesses.rootfalse.json",
+                "bytes": 6141,
+                "sha256": "adab64a19cc7ed34c3f74df55bff7a8d8dd0f30288c6540a721971b2b20c636c"
+              },
+              "sourceJudgmentsAreDelegated": true,
+              "rootConfirmed": false,
+              "bodyFaceTimingAudioAndWholeSceneAccepted": false
+            }
+          ],
+          "nativeTransitionOrigin": "authored",
+          "originalPayloadRecovered": false,
+          "terminal": {
+            "kind": "finish-without-successor",
+            "nativeRepresentation": "omitted-destination-fields",
+            "rootConfirmed": true,
+            "originalPayloadRecovered": false,
+            "evidence": [
+              {
+                "kind": "same-recording-complete-native-ending-window-and-positive-own-END",
+                "sourceReview": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/review.rootfalse.json",
+                  "bytes": 24630,
+                  "sha256": "5b3fc18a147354ce4d7ec171995d173fff86bb3753debbbd85c198f6b529e334"
+                },
+                "sourceIndex": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-material-rootfalse-20261129-v1/p35/index.rootfalse.json",
+                  "bytes": 232413,
+                  "sha256": "8eff8a1b7e7ae6318cc0e0e57e8f92543b476a6e2639aa1e5f3ef58401778156"
+                },
+                "sourceVideo": {
+                  "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/35-remote-qn32.mp4",
+                  "bytes": 87647836,
+                  "sha256": "8463711d05c8f20bc21711c6459591f417590d34057fd6bd64a08e49ea2c2f61"
+                },
+                "ownEndFullFrame": {
+                  "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/35/root-review/frames/8463711d05c8-022560.jpg",
+                  "bytes": 116894,
+                  "sha256": "8edac0bd7a4b937b79fd9bff1b9de39bc3dafa5cbfbbe7892aa1ec0050384293"
+                },
+                "rewardFullFrame": {
+                  "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/35/root-review/frames/8463711d05c8-022590.jpg",
+                  "bytes": 98274,
+                  "sha256": "71dac12ac7506e73b76da02d6ed64c9519b009693747b39e49fd7e912928b8b7"
+                },
+                "observedSequence": [
+                  "60 complete final panel",
+                  "VIDEO adv_dive01_out",
+                  "TITLE CLEAR",
+                  "own END"
+                ],
+                "nativeOriginalScenarioIdRecovered": false,
+                "rootConfirmed": false
+              },
+              {
+                "kind": "independent-complete-native-window-and-own-terminal-source-review",
+                "independentSourceReview": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-continuity-independent-peer-rootfalse-20261129-v1/review.rootfalse.json",
+                  "bytes": 22801,
+                  "sha256": "6804fa0ea6ac2978438796c61d3e1ad5c5e986f4d1239d8d018571f3d742233d"
+                },
+                "primarySourceReview": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/review.rootfalse.json",
+                  "bytes": 24630,
+                  "sha256": "5b3fc18a147354ce4d7ec171995d173fff86bb3753debbbd85c198f6b529e334"
+                },
+                "complete300FrameIndex": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-material-rootfalse-20261129-v1/p35/index.rootfalse.json",
+                  "bytes": 232413,
+                  "sha256": "8eff8a1b7e7ae6318cc0e0e57e8f92543b476a6e2639aa1e5f3ef58401778156"
+                },
+                "rootMediaClosure": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-source-rootfalse-20261129-v1/media-after.root-closure.json",
+                  "bytes": 1647,
+                  "sha256": "3d92c8f42ba633571a693e1d43391ff17217f594fbffec2b946bad59631f60ae"
+                },
+                "selectedWitnessManifest": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/retained-witnesses.rootfalse.json",
+                  "bytes": 6141,
+                  "sha256": "adab64a19cc7ed34c3f74df55bff7a8d8dd0f30288c6540a721971b2b20c636c"
+                },
+                "sourceJudgmentsAreDelegated": true,
+                "rootConfirmed": false,
+                "bodyFaceTimingAudioAndWholeSceneAccepted": false
+              }
+            ]
+          }
+        }
+      ],
+      "repairEvidence": {
+        "ending": {
+          "packet": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-complete-ending-normal-root-preparation-20261129-v1/ending-sequence.root-approved.json",
+          "evidence": [
+            {
+              "kind": "same-recording-complete-native-ending-window-and-positive-own-END",
+              "sourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/review.rootfalse.json",
+                "bytes": 24630,
+                "sha256": "5b3fc18a147354ce4d7ec171995d173fff86bb3753debbbd85c198f6b529e334"
+              },
+              "sourceIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-material-rootfalse-20261129-v1/p35/index.rootfalse.json",
+                "bytes": 232413,
+                "sha256": "8eff8a1b7e7ae6318cc0e0e57e8f92543b476a6e2639aa1e5f3ef58401778156"
+              },
+              "sourceVideo": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/35-remote-qn32.mp4",
+                "bytes": 87647836,
+                "sha256": "8463711d05c8f20bc21711c6459591f417590d34057fd6bd64a08e49ea2c2f61"
+              },
+              "ownEndFullFrame": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/35/root-review/frames/8463711d05c8-022560.jpg",
+                "bytes": 116894,
+                "sha256": "8edac0bd7a4b937b79fd9bff1b9de39bc3dafa5cbfbbe7892aa1ec0050384293"
+              },
+              "rewardFullFrame": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/35/root-review/frames/8463711d05c8-022590.jpg",
+                "bytes": 98274,
+                "sha256": "71dac12ac7506e73b76da02d6ed64c9519b009693747b39e49fd7e912928b8b7"
+              },
+              "observedSequence": [
+                "60 complete final panel",
+                "VIDEO adv_dive01_out",
+                "TITLE CLEAR",
+                "own END"
+              ],
+              "nativeOriginalScenarioIdRecovered": false,
+              "rootConfirmed": false
+            },
+            {
+              "kind": "independent-complete-native-window-and-own-terminal-source-review",
+              "independentSourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-continuity-independent-peer-rootfalse-20261129-v1/review.rootfalse.json",
+                "bytes": 22801,
+                "sha256": "6804fa0ea6ac2978438796c61d3e1ad5c5e986f4d1239d8d018571f3d742233d"
+              },
+              "primarySourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/review.rootfalse.json",
+                "bytes": 24630,
+                "sha256": "5b3fc18a147354ce4d7ec171995d173fff86bb3753debbbd85c198f6b529e334"
+              },
+              "complete300FrameIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-material-rootfalse-20261129-v1/p35/index.rootfalse.json",
+                "bytes": 232413,
+                "sha256": "8eff8a1b7e7ae6318cc0e0e57e8f92543b476a6e2639aa1e5f3ef58401778156"
+              },
+              "rootMediaClosure": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-source-rootfalse-20261129-v1/media-after.root-closure.json",
+                "bytes": 1647,
+                "sha256": "3d92c8f42ba633571a693e1d43391ff17217f594fbffec2b946bad59631f60ae"
+              },
+              "selectedWitnessManifest": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/retained-witnesses.rootfalse.json",
+                "bytes": 6141,
+                "sha256": "adab64a19cc7ed34c3f74df55bff7a8d8dd0f30288c6540a721971b2b20c636c"
+              },
+              "sourceJudgmentsAreDelegated": true,
+              "rootConfirmed": false,
+              "bodyFaceTimingAudioAndWholeSceneAccepted": false
+            }
+          ],
+          "originalScenarioIdRecovered": false
         }
       }
     }
@@ -8202,7 +8913,6 @@
       "fields": [
         "bg_music",
         "bg_picture",
-        "character",
         "character_image",
         "command",
         "motion",
@@ -8223,7 +8933,6 @@
       "fields": [
         "bg_music",
         "bg_picture",
-        "character",
         "character_image",
         "command",
         "motion",
@@ -8235,30 +8944,9 @@
         "video",
         "voice"
       ]
-    },
-    {
-      "code": "missing_transition",
-      "severity": "warning",
-      "message": "Final story738.498 then CLEAR748.998 and flowmap751.998 observed; original native ending identity unknown.",
-      "scenarioId": 60,
-      "branchId": 601
-    },
-    {
-      "code": "transition_review_pending",
-      "severity": "warning",
-      "message": "This explicit route still needs evidence review.",
-      "scenarioId": 60,
-      "branchId": 601
     }
   ],
-  "unresolvedBranches": [
-    {
-      "scenarioId": 60,
-      "branchId": 601,
-      "stableKey": "s10040023-p35-at0738p5-next",
-      "reason": "Final story738.498 then CLEAR748.998 and flowmap751.998 observed; original native ending identity unknown."
-    }
-  ],
+  "unresolvedBranches": [],
   "restorationStatus": "rough",
   "structuralValidation": "passed",
   "playbackValidation": "not-run",
@@ -8562,6 +9250,16 @@
       "stableKey": "s10040023-p35-at0738p5",
       "scenarioId": 60,
       "order": 7484.9800000000005
+    },
+    {
+      "stableKey": "s10040023-p35-ending-video",
+      "scenarioId": 61,
+      "order": 7485.9800000000005
+    },
+    {
+      "stableKey": "s10040023-p35-ending-clear",
+      "scenarioId": 62,
+      "order": 7486.9800000000005
     }
   ],
   "sceneSegments": [
@@ -8819,5 +9517,88 @@
       "recordingId": "bili-capital-35"
     }
   ],
-  "transitionEvidence": []
+  "transitionEvidence": [],
+  "repairEvidence": {
+    "terminalEndings": [
+      {
+        "packet": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-complete-ending-normal-root-preparation-20261129-v1/ending-sequence.root-approved.json",
+        "terminal": {
+          "kind": "finish-without-successor",
+          "nativeRepresentation": "omitted-destination-fields",
+          "rootConfirmed": true,
+          "originalPayloadRecovered": false,
+          "evidence": [
+            {
+              "kind": "same-recording-complete-native-ending-window-and-positive-own-END",
+              "sourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/review.rootfalse.json",
+                "bytes": 24630,
+                "sha256": "5b3fc18a147354ce4d7ec171995d173fff86bb3753debbbd85c198f6b529e334"
+              },
+              "sourceIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-material-rootfalse-20261129-v1/p35/index.rootfalse.json",
+                "bytes": 232413,
+                "sha256": "8eff8a1b7e7ae6318cc0e0e57e8f92543b476a6e2639aa1e5f3ef58401778156"
+              },
+              "sourceVideo": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/35-remote-qn32.mp4",
+                "bytes": 87647836,
+                "sha256": "8463711d05c8f20bc21711c6459591f417590d34057fd6bd64a08e49ea2c2f61"
+              },
+              "ownEndFullFrame": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/35/root-review/frames/8463711d05c8-022560.jpg",
+                "bytes": 116894,
+                "sha256": "8edac0bd7a4b937b79fd9bff1b9de39bc3dafa5cbfbbe7892aa1ec0050384293"
+              },
+              "rewardFullFrame": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/35/root-review/frames/8463711d05c8-022590.jpg",
+                "bytes": 98274,
+                "sha256": "71dac12ac7506e73b76da02d6ed64c9519b009693747b39e49fd7e912928b8b7"
+              },
+              "observedSequence": [
+                "60 complete final panel",
+                "VIDEO adv_dive01_out",
+                "TITLE CLEAR",
+                "own END"
+              ],
+              "nativeOriginalScenarioIdRecovered": false,
+              "rootConfirmed": false
+            },
+            {
+              "kind": "independent-complete-native-window-and-own-terminal-source-review",
+              "independentSourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-continuity-independent-peer-rootfalse-20261129-v1/review.rootfalse.json",
+                "bytes": 22801,
+                "sha256": "6804fa0ea6ac2978438796c61d3e1ad5c5e986f4d1239d8d018571f3d742233d"
+              },
+              "primarySourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/review.rootfalse.json",
+                "bytes": 24630,
+                "sha256": "5b3fc18a147354ce4d7ec171995d173fff86bb3753debbbd85c198f6b529e334"
+              },
+              "complete300FrameIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-material-rootfalse-20261129-v1/p35/index.rootfalse.json",
+                "bytes": 232413,
+                "sha256": "8eff8a1b7e7ae6318cc0e0e57e8f92543b476a6e2639aa1e5f3ef58401778156"
+              },
+              "rootMediaClosure": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-p37-ending-nativepts-single-worker-source-rootfalse-20261129-v1/media-after.root-closure.json",
+                "bytes": 1647,
+                "sha256": "3d92c8f42ba633571a693e1d43391ff17217f594fbffec2b946bad59631f60ae"
+              },
+              "selectedWitnessManifest": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p35-ending-native-source-review-and-candidate-rootfalse-20261129-v1/retained-witnesses.rootfalse.json",
+                "bytes": 6141,
+                "sha256": "adab64a19cc7ed34c3f74df55bff7a8d8dd0f30288c6540a721971b2b20c636c"
+              },
+              "sourceJudgmentsAreDelegated": true,
+              "rootConfirmed": false,
+              "bodyFaceTimingAudioAndWholeSceneAccepted": false
+            }
+          ]
+        },
+        "originalPayloadRecovered": false
+      }
+    ]
+  }
 }

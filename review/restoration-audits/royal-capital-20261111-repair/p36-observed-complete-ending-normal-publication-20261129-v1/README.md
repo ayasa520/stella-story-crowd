@@ -1,0 +1,5 @@
+# P36 observed ending suffix
+
+Scene10480028 preserves all42 old rows and attaches the empty42/421 branch to authored43 VIDEO adv_dive01_out, authored44 TITLE CLEAR/通关, and a destination-free FINISH. Two independent delegated reviews of42 retained images support the separate Ram CLEAR and same-route episode10 reward after the complete closing movie. The END card wording is hidden by the reward and is not claimed visible. Directory flags only corroborate; no unobserved successor or external target is fabricated.
+
+Source samples are2Hz overview evidence. Original numerical IDs, original commands/BGM, exact phase/rate/timing and full performance remain unknown; three empty command phases are authored execution defaults. The unchanged normal business stage/audit/apply and independent generic whole-document stage/saved reader passed, preserving285 global and22 protected guards and the exact five-file install. Current metadata was rebound after P34; source review payloads retained their exact historical SHA. No movie/image copies are made. Continuous saved playback remains pending and the complete restoration goal stays active.

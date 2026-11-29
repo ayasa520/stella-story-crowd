@@ -1,0 +1,5 @@
+# P34 observed ending suffix
+
+Scene10460040 retains all63 existing rows and attaches its previously empty63/631 branch to authored64 VIDEO adv_dive01_out, authored65 TITLE source CLEAR / Chinese 通关, and a destination-free FINISH. Two independent delegated source reviews of38 existing images establish the closing movie, separate CLEAR, own-route END and same-route chapter10 reward. New numeric IDs and empty execution phases are authored defaults, not recovered original CSV IDs or commands. BGM, original phases, exact entry/rate/timing, full acting and saved continuous playback remain unknown or pending.
+
+The unchanged normal repair/install transaction added exactly two rows. The separately source-reviewed generic reader compared whole native/review expected documents and inverse, all285 global guards, all22 protected files, complete manifest/ownership and the exact five saved files, stage proof and actual audit/apply. No map edge or successor scene was invented. Original images and movies remain at their referenced paths; no media copies are added here. This is bounded script restoration, not whole-scene or whole-goal acceptance.

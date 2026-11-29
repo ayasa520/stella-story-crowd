@@ -1,0 +1,7 @@
+# Saved ending playback exposes remaining source differences
+
+Two ordinary saved full programs naturally reached their own END after the real door movies and route-specific clear titles. Source/actual reviewers covered all1071 captured frames and found both final cards missing Subaru. IF title-entry brightness/layer order and end-chart presentation remain incomplete; these endings are not accepted as full restoration. Partial starts did not traverse upstream scene links, so no unplayed history is fabricated.
+
+The original runtime succeeded; the separate strict raw-console physical-order assertion failed and remains failed. All240 raw objects are present, and existing trace sequences recover the eight permuted rows. Both original recorder255 exits, two hitches and first CLI argument-hash rejection are retained. Corrected explicit media CLI completed with all full-frame PTS/JPEG/pipe checks and independent OS closure.
+
+One lossless full inventory is archived. Whole actual HTTP programs bind identical prepared bytes; duplicate prepared/raw HTTP representations and both locally retained small MKVs are omitted. Exact committed old picture witnesses are reused by SHA; selected new witnesses and all44 actual contacts are stored once. Source/decode code, original failures, typed reports and min-witness mappings are included. Captured D=c3b34db7/C=5af807b2; future fixes require new saved playback.

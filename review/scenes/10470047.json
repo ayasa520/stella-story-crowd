@@ -8383,7 +8383,6 @@
         "bg_music",
         "bg_picture",
         "character",
-        "character_image",
         "command",
         "motion",
         "native_array_order",
@@ -8404,7 +8403,6 @@
             "bg_music",
             "bg_picture",
             "character",
-            "character_image",
             "command",
             "motion",
             "native_array_order",
@@ -8415,20 +8413,6 @@
             "video",
             "voice"
           ]
-        },
-        {
-          "code": "missing_transition",
-          "severity": "warning",
-          "message": "Final narrative panel at922s and separate CLEAR at926s are observed. Original ending identity remains unrecovered.",
-          "scenarioId": 74,
-          "branchId": 741
-        },
-        {
-          "code": "transition_review_pending",
-          "severity": "warning",
-          "message": "This explicit route still needs evidence review.",
-          "scenarioId": 74,
-          "branchId": 741
         }
       ],
       "branches": [
@@ -8436,38 +8420,92 @@
           "branchId": 741,
           "stableKey": "s10470047-p32-at0922-next",
           "nativeIdOrigin": "authored",
-          "verification": "pending",
-          "state": "missing",
+          "verification": "observed",
+          "state": "confirmed",
           "evidence": [
             {
-              "segmentId": "p32-s10470047",
-              "start": 922.0,
-              "end": 922.5,
-              "sourceAnchorSeconds": 922,
-              "ocrReviewed": true,
-              "frame": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/32/coarse-1hz/crops/027660-dialogue.png",
-              "ocrEventId": "merged-0243",
-              "sourceSha256": "9a64e803dfc47845e8518379a972ed73cdf76aa4fd9443058197dcf967462375",
-              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/32 10本篇Ver蜜蜜 「二对一」.mp4",
-              "originalOCRText": "ーおわりー",
-              "ocrConfidence": 0.79252,
-              "ocrReviewReasons": [
-                "low_confidence"
-              ],
-              "visualReviewer": "root",
-              "rootDecision": {
-                "interval": [
-                  922,
-                  922.5
-                ],
-                "canonicalAnchorSeconds": 922,
-                "speaker": "",
-                "text": "―おわり―",
-                "scenarioType": 1,
-                "witnessTime": 921.998
+              "kind": "same-recording-continuous-observed-ending-order-with-authored-new-identities",
+              "recordingId": "bili-capital-32",
+              "sourceVideo": {
+                "path": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/32 10本篇Ver蜜蜜 「二对一」.mp4",
+                "bytes": 108330297,
+                "sha256": "9a64e803dfc47845e8518379a972ed73cdf76aa4fd9443058197dcf967462375"
               },
-              "rootReviewWitnessTime": 921.998,
-              "recordingId": "bili-capital-32"
+              "sourceIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-source918-934-material-rootfalse-20261127-v1/index.rootfalse.json",
+                "bytes": 244017,
+                "sha256": "30d3e568e095d0ed010b964d0663be5ac0eb087c1818cd36ae2a55acdf9e8e8a"
+              },
+              "primaryCompleteSourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-nativefps-independent-review-rootfalse-20261127-v1/review.rootfalse.json",
+                "bytes": 30933,
+                "sha256": "803bd157fe53c865d1394623d5a8127a59dbe667df29974474e0e97d2962fff7"
+              },
+              "independentCompleteSourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-source918-934-independent-image-peer-rootfalse-20261127-v1/report.rootfalse.json",
+                "bytes": 9326,
+                "sha256": "f0031f7fcdc9d4a90834c0b6abd6d2d152ed448a5aa0bba8e4ae36c56ddd5792"
+              },
+              "observedSequence": [
+                {
+                  "currentScenario": 74,
+                  "nativeOriginalScenarioIdRecovered": false,
+                  "text": "―おわり―",
+                  "lastVisibleFrame": 142,
+                  "lastVisiblePTS": 14764080
+                },
+                {
+                  "proposedAuthoredScenario": 75,
+                  "type": "VIDEO",
+                  "firstDoorFrame": 143,
+                  "firstDoorPTS": 14764608,
+                  "lastPreTitleFrame": 203,
+                  "nextBackgroundFrame": 204,
+                  "nextBackgroundPTS": 14797136
+                },
+                {
+                  "proposedAuthoredScenario": 76,
+                  "type": "TITLE",
+                  "text": "CLEAR",
+                  "routeText": "本編：ミミVer.",
+                  "firstReadableTitleFrame": 220,
+                  "firstReadableTitlePTS": 14805680
+                },
+                {
+                  "type": "OWN_END_CHART",
+                  "frame": 333,
+                  "nativeSceneName": "銀髪の少女、到着",
+                  "route": "本編：ミミVer.",
+                  "successor": "END"
+                },
+                {
+                  "type": "ROUTE_CLEAR_REWARD",
+                  "frame": 370,
+                  "text": "本編：ミミVer. 第10話",
+                  "amount": 50
+                }
+              ],
+              "observedHUD": {
+                "atFrames": [
+                  0,
+                  75,
+                  111,
+                  142
+                ],
+                "auto": "enabled pink AUTO indicator",
+                "speedLabel": "SPEED ×5.0",
+                "meaning": "Visible UI state only. It does not recover actual movie playback rate."
+              },
+              "authorshipScope": "Recover observed scenario types, order, concrete registered movie identity and terminal completion; do not claim frame-aligned entry, original CSV, original IDs, original command phases or saved continuous playback.",
+              "rootConfirmed": false
+            },
+            {
+              "kind": "independent-complete-source-and-resource-review",
+              "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-full-observed-order-independent-peer-20261129-v1/review.rootfalse.json",
+              "bytes": 15912,
+              "sha256": "f31475cc895fd0c764fb88ec0f4c2c97d73cac976f6b21b2e6ca441dad7edbfd",
+              "rootConfirmed": true,
+              "acceptedScope": "Observed74→door movie→CLEAR→own END, existing movie identity and authored no-successor completion; original numeric IDs/command phases/frame alignment remain unknown."
             }
           ],
           "gainPointsRecovered": false
@@ -8478,6 +8516,781 @@
           "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-high/10470047.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
+        },
+        "performance": [
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-node74-cg004-root-preparation-e572f6da-20261127-v1/node-fields.root-approved.json",
+            "fields": [
+              "character_image"
+            ],
+            "evidence": {
+              "kind": "independently-reviewed-static-original-CG-resource-identity-with-fresh-target-snapshot",
+              "recordingId": "bili-capital-32",
+              "sourceSHA256": "9a64e803dfc47845e8518379a972ed73cdf76aa4fd9443058197dcf967462375",
+              "sourcePanelNominalSeconds": 921.998,
+              "sourceFrame": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/audio/waveform-graphs/endings/p32-ending-1/source-frames/frame-017.jpg",
+                "bytes": 43931,
+                "sha256": "a91443c1dc9cb9173b58e1dec3212f979ac40b36f43cbbf44260a72e7d59c605"
+              },
+              "sourceOverviewIndex": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/audio/waveform-graphs/endings/review-sheets-index.json",
+                "bytes": 78679,
+                "sha256": "b7fde26e0e84613596a105badf55b0c5e7f075846a6dd21f41ca80deadfc7964"
+              },
+              "sourceOverviewIndexScope": "P32 row only; 2Hz overview, nominal±0.25s, not original exact30fps PTS",
+              "primaryPublishedComparison": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/data-checkout/review/restoration-audits/royal-capital-20261111-repair/p32-published-route-and-closing-comparison-20261121.json",
+                "sha256": "9112c26ab233b3b550d8b591f392d398a69b235786f4987a3626bd4d4043c191",
+                "pointer": "/closingComparison"
+              },
+              "sourceRootTextDecision": {
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/root-review/32-decisions.json",
+                "bytes": 16034,
+                "sha256": "65686ae7c46b6b20725cf4daa8c135f0dfb2baf5076d892b7d968f086d6d2c6b"
+              },
+              "primaryImageResource": "ADV_still_004",
+              "primaryPreviewGitBlob": "cbe319fb8a0d9bf58b9abd0a3e428a648d7d496f",
+              "originalPNG": {
+                "path": "/home/rikka/Projects/stella/data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/images/adv_still/ADV_still_004.png",
+                "bytes": 1404098,
+                "sha256": "f3ce1748b1f899a312094ce05db53908767c6672287bc74bb61812c15dcbe079"
+              },
+              "existingTrackedPreview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/data-checkout/assets/preview/pictures/ADV_still_004.webp",
+                "bytes": 158848,
+                "sha256": "ccca72b7ee3aed37cbf09451c242d991661a4713ff927390c34c60883a333201"
+              },
+              "independentStaticResourceIdentityAccepted": true,
+              "identityOnly": true,
+              "wipeCropPhaseTimingDoorEndingAccepted": false,
+              "authoredPlacementLimit": "Only the observed final narration card receives the CG resource token; no earlier wipe/onset or native original CSV phase is reconstructed.",
+              "independentArtworkPeer": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-node74-cg004-independent-identity-rootfalse-20261127-v1/review.rootfalse.json",
+                "bytes": 12733,
+                "sha256": "999bc262ecf8a6d2f7977daf1abba87d9fdb9ac4d1cdd9aeca5736b7ace47de7"
+              },
+              "freshTargetAndResourceGuards": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-node74-cg004-v7-input-e572f6da-20261127-v1/fresh-target-resource-guards.rootfalse.json",
+                "bytes": 16898,
+                "sha256": "682c0ac5e69191c2cdadd5e685d5642c2f0d056fa46f6e66ac2bce84d8ff2da1"
+              },
+              "normalResourceInstallReceipt": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-cg004-assets-root-preparation-c90086d9-20261127-v1/install-receipt.json",
+                "bytes": 724,
+                "sha256": "6a0724fa8d25c9a2bc376ef86174f76a1ba1bbc73ceb57640f6dafd3eb2ea339"
+              },
+              "normalResourcePostProof": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-cg004-assets-root-preparation-c90086d9-20261127-v1/installed-data-independent-node-proof.json",
+                "bytes": 1260,
+                "sha256": "abe35dc8c67016100e8fa3552e0411d0313629df9b867578d3ddbd489bfd70e6"
+              },
+              "resourceExactRemoteACK": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-cg004-assets-root-preparation-c90086d9-20261127-v1/remote-ack.json",
+                "bytes": 198,
+                "sha256": "48807f3a37d480567a9d17245f2ace17e06d82eb17c73031ac9717154c233860"
+              },
+              "metadataEvidenceBase": "e572f6da527f4e3fe3e6c61fbcadf98a4a21bec5",
+              "resourceEvidenceBase": "e572f6da527f4e3fe3e6c61fbcadf98a4a21bec5",
+              "primaryDocumentHistoricalBase": "c90086d9b1a63caac72e829b295188914a4c4e54",
+              "sourceCandidatePath": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-cg004-source-candidate-c90086d9-20261127-v1/node-fields.source-only.rootfalse.json",
+              "sourceCandidateSHA256": "5cdff87b71c42658a5675a58b0756036eaa567ba08370ec4d77d79a0ab850b84",
+              "registeredOriginalPNG": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/data-checkout/assets/pictures/ADV_still_004.png",
+                "bytes": 1404098,
+                "sha256": "f3ce1748b1f899a312094ce05db53908767c6672287bc74bb61812c15dcbe079"
+              },
+              "currentCatalogPictureEntry": {
+                "label": "ADV_still_004",
+                "url": "preview/pictures/ADV_still_004.webp",
+                "thumbnail_url": "preview/pictures/ADV_still_004.webp",
+                "member": "LIMEOS/assets/downloadassets/assetbundle/images/adv_still/ADV_still_004.png"
+              },
+              "freshNativeRowBindingAcceptedByRoot": false,
+              "normalResourcePlanPath": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-cg004-assets-root-preparation-c90086d9-20261127-v1/integration-plan.root-approved.json",
+              "normalResourcePlanSHA256": "fc4f0e4aaaf9db7665cacf04bc0123e014b687d62ac57a7feec6100a6d72ba25"
+            }
+          }
+        ]
+      }
+    },
+    "75": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10470047-p32-ending-video",
+      "sourceText": "",
+      "translation": "",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "kind": "same-recording-continuous-observed-ending-order-with-authored-new-identities",
+          "recordingId": "bili-capital-32",
+          "sourceVideo": {
+            "path": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/32 10本篇Ver蜜蜜 「二对一」.mp4",
+            "bytes": 108330297,
+            "sha256": "9a64e803dfc47845e8518379a972ed73cdf76aa4fd9443058197dcf967462375"
+          },
+          "sourceIndex": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-source918-934-material-rootfalse-20261127-v1/index.rootfalse.json",
+            "bytes": 244017,
+            "sha256": "30d3e568e095d0ed010b964d0663be5ac0eb087c1818cd36ae2a55acdf9e8e8a"
+          },
+          "primaryCompleteSourceReview": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-nativefps-independent-review-rootfalse-20261127-v1/review.rootfalse.json",
+            "bytes": 30933,
+            "sha256": "803bd157fe53c865d1394623d5a8127a59dbe667df29974474e0e97d2962fff7"
+          },
+          "independentCompleteSourceReview": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-source918-934-independent-image-peer-rootfalse-20261127-v1/report.rootfalse.json",
+            "bytes": 9326,
+            "sha256": "f0031f7fcdc9d4a90834c0b6abd6d2d152ed448a5aa0bba8e4ae36c56ddd5792"
+          },
+          "observedSequence": [
+            {
+              "currentScenario": 74,
+              "nativeOriginalScenarioIdRecovered": false,
+              "text": "―おわり―",
+              "lastVisibleFrame": 142,
+              "lastVisiblePTS": 14764080
+            },
+            {
+              "proposedAuthoredScenario": 75,
+              "type": "VIDEO",
+              "firstDoorFrame": 143,
+              "firstDoorPTS": 14764608,
+              "lastPreTitleFrame": 203,
+              "nextBackgroundFrame": 204,
+              "nextBackgroundPTS": 14797136
+            },
+            {
+              "proposedAuthoredScenario": 76,
+              "type": "TITLE",
+              "text": "CLEAR",
+              "routeText": "本編：ミミVer.",
+              "firstReadableTitleFrame": 220,
+              "firstReadableTitlePTS": 14805680
+            },
+            {
+              "type": "OWN_END_CHART",
+              "frame": 333,
+              "nativeSceneName": "銀髪の少女、到着",
+              "route": "本編：ミミVer.",
+              "successor": "END"
+            },
+            {
+              "type": "ROUTE_CLEAR_REWARD",
+              "frame": 370,
+              "text": "本編：ミミVer. 第10話",
+              "amount": 50
+            }
+          ],
+          "observedHUD": {
+            "atFrames": [
+              0,
+              75,
+              111,
+              142
+            ],
+            "auto": "enabled pink AUTO indicator",
+            "speedLabel": "SPEED ×5.0",
+            "meaning": "Visible UI state only. It does not recover actual movie playback rate."
+          },
+          "authorshipScope": "Recover observed scenario types, order, concrete registered movie identity and terminal completion; do not claim frame-aligned entry, original CSV, original IDs, original command phases or saved continuous playback.",
+          "rootConfirmed": false
+        },
+        {
+          "kind": "registered-original-movie-supported-by-distinctive-door-geometry-and-darkening-order",
+          "asset": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/data-checkout/assets/movies/adv_dive01_out.mp4",
+            "bytes": 1199214,
+            "sha256": "b32614c0929effd463d14950b900f8eb370f780056e753581cb31410b1a53c5c"
+          },
+          "primaryCompleteResourceReview": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-nativefps-independent-review-rootfalse-20261127-v1/review.rootfalse.json",
+            "bytes": 30933,
+            "sha256": "803bd157fe53c865d1394623d5a8127a59dbe667df29974474e0e97d2962fff7"
+          },
+          "independentCompleteResourceReview": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-source918-934-independent-image-peer-rootfalse-20261127-v1/report.rootfalse.json",
+            "bytes": 9326,
+            "sha256": "f0031f7fcdc9d4a90834c0b6abd6d2d152ed448a5aa0bba8e4ae36c56ddd5792"
+          },
+          "wholeUnitIntervalDiagnostics": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-door-observational-comparison-rootfalse-20261129-v1/measurements.rootfalse.json",
+            "bytes": 631813,
+            "sha256": "a05789bc0cc8b70deca24d1010d5e38dcf237d9450d7e9e42d38665dca91fc31"
+          },
+          "explicitPostEndHypothesisDiagnostics": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-door-observational-comparison-rootfalse-20261129-v1/explicit-post-end-models.rootfalse.json",
+            "bytes": 44706,
+            "sha256": "f9e015c1104370d064d91c217343b1f38c3bd2e600e911843cab87d924132b93"
+          },
+          "sourceFacts": "The final narration and its CG/HUD are present through frame142; frame143 directly replaces them with the door. The door darkens before the separate CLEAR background. There is no intervening dialogue or choice in the complete inspected sequence.",
+          "resourceMapping": "Use the existing registered original adv_dive01_out as the authored movie resource. Do not create a trimmed asset or guessed start offset. Resource and order confirmation is separate from matching the recording first painted frame.",
+          "nativeDefaultSeekZeroWitness": "UIController.PlayMovie at0x168c5e8..0x168c5f0 sets CriMana.Player.SetSeekPosition(0).",
+          "knownLimits": {
+            "originalP32VideoFieldRecovered": false,
+            "sourceFullWhitePrefixVisible": false,
+            "sourceExactMovieEntryOrEndPTSRecovered": false,
+            "exactCropOrNativeProjectionRecovered": false,
+            "playbackAccepted": false
+          },
+          "rootConfirmed": false
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "voice"
+      ],
+      "issues": [],
+      "branches": [
+        {
+          "branchId": 751,
+          "stableKey": "s10470047-p32-ending-video-next",
+          "nativeIdOrigin": "authored",
+          "gainPointsRecovered": false,
+          "state": "confirmed",
+          "verification": "observed",
+          "evidence": [
+            {
+              "kind": "same-recording-continuous-observed-ending-order-with-authored-new-identities",
+              "recordingId": "bili-capital-32",
+              "sourceVideo": {
+                "path": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/32 10本篇Ver蜜蜜 「二对一」.mp4",
+                "bytes": 108330297,
+                "sha256": "9a64e803dfc47845e8518379a972ed73cdf76aa4fd9443058197dcf967462375"
+              },
+              "sourceIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-source918-934-material-rootfalse-20261127-v1/index.rootfalse.json",
+                "bytes": 244017,
+                "sha256": "30d3e568e095d0ed010b964d0663be5ac0eb087c1818cd36ae2a55acdf9e8e8a"
+              },
+              "primaryCompleteSourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-nativefps-independent-review-rootfalse-20261127-v1/review.rootfalse.json",
+                "bytes": 30933,
+                "sha256": "803bd157fe53c865d1394623d5a8127a59dbe667df29974474e0e97d2962fff7"
+              },
+              "independentCompleteSourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-source918-934-independent-image-peer-rootfalse-20261127-v1/report.rootfalse.json",
+                "bytes": 9326,
+                "sha256": "f0031f7fcdc9d4a90834c0b6abd6d2d152ed448a5aa0bba8e4ae36c56ddd5792"
+              },
+              "observedSequence": [
+                {
+                  "currentScenario": 74,
+                  "nativeOriginalScenarioIdRecovered": false,
+                  "text": "―おわり―",
+                  "lastVisibleFrame": 142,
+                  "lastVisiblePTS": 14764080
+                },
+                {
+                  "proposedAuthoredScenario": 75,
+                  "type": "VIDEO",
+                  "firstDoorFrame": 143,
+                  "firstDoorPTS": 14764608,
+                  "lastPreTitleFrame": 203,
+                  "nextBackgroundFrame": 204,
+                  "nextBackgroundPTS": 14797136
+                },
+                {
+                  "proposedAuthoredScenario": 76,
+                  "type": "TITLE",
+                  "text": "CLEAR",
+                  "routeText": "本編：ミミVer.",
+                  "firstReadableTitleFrame": 220,
+                  "firstReadableTitlePTS": 14805680
+                },
+                {
+                  "type": "OWN_END_CHART",
+                  "frame": 333,
+                  "nativeSceneName": "銀髪の少女、到着",
+                  "route": "本編：ミミVer.",
+                  "successor": "END"
+                },
+                {
+                  "type": "ROUTE_CLEAR_REWARD",
+                  "frame": 370,
+                  "text": "本編：ミミVer. 第10話",
+                  "amount": 50
+                }
+              ],
+              "observedHUD": {
+                "atFrames": [
+                  0,
+                  75,
+                  111,
+                  142
+                ],
+                "auto": "enabled pink AUTO indicator",
+                "speedLabel": "SPEED ×5.0",
+                "meaning": "Visible UI state only. It does not recover actual movie playback rate."
+              },
+              "authorshipScope": "Recover observed scenario types, order, concrete registered movie identity and terminal completion; do not claim frame-aligned entry, original CSV, original IDs, original command phases or saved continuous playback.",
+              "rootConfirmed": false
+            },
+            {
+              "kind": "independent-complete-source-and-resource-review",
+              "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-full-observed-order-independent-peer-20261129-v1/review.rootfalse.json",
+              "bytes": 15912,
+              "sha256": "f31475cc895fd0c764fb88ec0f4c2c97d73cac976f6b21b2e6ca441dad7edbfd",
+              "rootConfirmed": true,
+              "acceptedScope": "Observed74→door movie→CLEAR→own END, existing movie identity and authored no-successor completion; original numeric IDs/command phases/frame alignment remain unknown."
+            }
+          ]
+        }
+      ],
+      "repairEvidence": {
+        "ending": {
+          "packet": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-complete-ending-root-preparation-20261129-v1/ending-sequence.root-approved.json",
+          "evidence": [
+            {
+              "kind": "same-recording-continuous-observed-ending-order-with-authored-new-identities",
+              "recordingId": "bili-capital-32",
+              "sourceVideo": {
+                "path": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/32 10本篇Ver蜜蜜 「二对一」.mp4",
+                "bytes": 108330297,
+                "sha256": "9a64e803dfc47845e8518379a972ed73cdf76aa4fd9443058197dcf967462375"
+              },
+              "sourceIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-source918-934-material-rootfalse-20261127-v1/index.rootfalse.json",
+                "bytes": 244017,
+                "sha256": "30d3e568e095d0ed010b964d0663be5ac0eb087c1818cd36ae2a55acdf9e8e8a"
+              },
+              "primaryCompleteSourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-nativefps-independent-review-rootfalse-20261127-v1/review.rootfalse.json",
+                "bytes": 30933,
+                "sha256": "803bd157fe53c865d1394623d5a8127a59dbe667df29974474e0e97d2962fff7"
+              },
+              "independentCompleteSourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-source918-934-independent-image-peer-rootfalse-20261127-v1/report.rootfalse.json",
+                "bytes": 9326,
+                "sha256": "f0031f7fcdc9d4a90834c0b6abd6d2d152ed448a5aa0bba8e4ae36c56ddd5792"
+              },
+              "observedSequence": [
+                {
+                  "currentScenario": 74,
+                  "nativeOriginalScenarioIdRecovered": false,
+                  "text": "―おわり―",
+                  "lastVisibleFrame": 142,
+                  "lastVisiblePTS": 14764080
+                },
+                {
+                  "proposedAuthoredScenario": 75,
+                  "type": "VIDEO",
+                  "firstDoorFrame": 143,
+                  "firstDoorPTS": 14764608,
+                  "lastPreTitleFrame": 203,
+                  "nextBackgroundFrame": 204,
+                  "nextBackgroundPTS": 14797136
+                },
+                {
+                  "proposedAuthoredScenario": 76,
+                  "type": "TITLE",
+                  "text": "CLEAR",
+                  "routeText": "本編：ミミVer.",
+                  "firstReadableTitleFrame": 220,
+                  "firstReadableTitlePTS": 14805680
+                },
+                {
+                  "type": "OWN_END_CHART",
+                  "frame": 333,
+                  "nativeSceneName": "銀髪の少女、到着",
+                  "route": "本編：ミミVer.",
+                  "successor": "END"
+                },
+                {
+                  "type": "ROUTE_CLEAR_REWARD",
+                  "frame": 370,
+                  "text": "本編：ミミVer. 第10話",
+                  "amount": 50
+                }
+              ],
+              "observedHUD": {
+                "atFrames": [
+                  0,
+                  75,
+                  111,
+                  142
+                ],
+                "auto": "enabled pink AUTO indicator",
+                "speedLabel": "SPEED ×5.0",
+                "meaning": "Visible UI state only. It does not recover actual movie playback rate."
+              },
+              "authorshipScope": "Recover observed scenario types, order, concrete registered movie identity and terminal completion; do not claim frame-aligned entry, original CSV, original IDs, original command phases or saved continuous playback.",
+              "rootConfirmed": false
+            },
+            {
+              "kind": "independent-complete-source-and-resource-review",
+              "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-full-observed-order-independent-peer-20261129-v1/review.rootfalse.json",
+              "bytes": 15912,
+              "sha256": "f31475cc895fd0c764fb88ec0f4c2c97d73cac976f6b21b2e6ca441dad7edbfd",
+              "rootConfirmed": true,
+              "acceptedScope": "Observed74→door movie→CLEAR→own END, existing movie identity and authored no-successor completion; original numeric IDs/command phases/frame alignment remain unknown."
+            }
+          ],
+          "originalScenarioIdRecovered": false
+        }
+      }
+    },
+    "76": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10470047-p32-ending-clear",
+      "sourceText": "CLEAR",
+      "translation": "通关",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "kind": "same-recording-continuous-observed-ending-order-with-authored-new-identities",
+          "recordingId": "bili-capital-32",
+          "sourceVideo": {
+            "path": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/32 10本篇Ver蜜蜜 「二对一」.mp4",
+            "bytes": 108330297,
+            "sha256": "9a64e803dfc47845e8518379a972ed73cdf76aa4fd9443058197dcf967462375"
+          },
+          "sourceIndex": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-source918-934-material-rootfalse-20261127-v1/index.rootfalse.json",
+            "bytes": 244017,
+            "sha256": "30d3e568e095d0ed010b964d0663be5ac0eb087c1818cd36ae2a55acdf9e8e8a"
+          },
+          "primaryCompleteSourceReview": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-nativefps-independent-review-rootfalse-20261127-v1/review.rootfalse.json",
+            "bytes": 30933,
+            "sha256": "803bd157fe53c865d1394623d5a8127a59dbe667df29974474e0e97d2962fff7"
+          },
+          "independentCompleteSourceReview": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-source918-934-independent-image-peer-rootfalse-20261127-v1/report.rootfalse.json",
+            "bytes": 9326,
+            "sha256": "f0031f7fcdc9d4a90834c0b6abd6d2d152ed448a5aa0bba8e4ae36c56ddd5792"
+          },
+          "observedSequence": [
+            {
+              "currentScenario": 74,
+              "nativeOriginalScenarioIdRecovered": false,
+              "text": "―おわり―",
+              "lastVisibleFrame": 142,
+              "lastVisiblePTS": 14764080
+            },
+            {
+              "proposedAuthoredScenario": 75,
+              "type": "VIDEO",
+              "firstDoorFrame": 143,
+              "firstDoorPTS": 14764608,
+              "lastPreTitleFrame": 203,
+              "nextBackgroundFrame": 204,
+              "nextBackgroundPTS": 14797136
+            },
+            {
+              "proposedAuthoredScenario": 76,
+              "type": "TITLE",
+              "text": "CLEAR",
+              "routeText": "本編：ミミVer.",
+              "firstReadableTitleFrame": 220,
+              "firstReadableTitlePTS": 14805680
+            },
+            {
+              "type": "OWN_END_CHART",
+              "frame": 333,
+              "nativeSceneName": "銀髪の少女、到着",
+              "route": "本編：ミミVer.",
+              "successor": "END"
+            },
+            {
+              "type": "ROUTE_CLEAR_REWARD",
+              "frame": 370,
+              "text": "本編：ミミVer. 第10話",
+              "amount": 50
+            }
+          ],
+          "observedHUD": {
+            "atFrames": [
+              0,
+              75,
+              111,
+              142
+            ],
+            "auto": "enabled pink AUTO indicator",
+            "speedLabel": "SPEED ×5.0",
+            "meaning": "Visible UI state only. It does not recover actual movie playback rate."
+          },
+          "authorshipScope": "Recover observed scenario types, order, concrete registered movie identity and terminal completion; do not claim frame-aligned entry, original CSV, original IDs, original command phases or saved continuous playback.",
+          "rootConfirmed": false
+        },
+        {
+          "kind": "same-recording-own-CLEAR-END-chart-reward-and-original-directory-end",
+          "sourceEvidence": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-observed-ending-order-and-native-lifecycle-rootfalse-20261129-v1/observed-order-evidence.rootfalse.json",
+            "bytes": 2813,
+            "sha256": "375bd966d9e20180e11bcbeef19c0e7866ae92d88696da388431cb2fd6b89345"
+          },
+          "nativeSceneId": 10470047,
+          "nativeSectionId": 1047,
+          "directoryFacts": {
+            "sceneName": "銀髪の少女、到着[♪]",
+            "routeName": "本編：ミミVer.",
+            "is_end": 1,
+            "next_scene_list": [],
+            "clear_prize_num": 50
+          },
+          "sourceFrames": [
+            240,
+            326,
+            333,
+            370
+          ],
+          "originalPayloadRecovered": false,
+          "sourceFactConfirmedByThisReviewer": true,
+          "rootConfirmed": false
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [],
+      "branches": [
+        {
+          "branchId": 761,
+          "stableKey": "s10470047-p32-ending-clear-next",
+          "nativeIdOrigin": "authored",
+          "gainPointsRecovered": false,
+          "state": "confirmed",
+          "verification": "observed",
+          "evidence": [
+            {
+              "kind": "same-recording-continuous-observed-ending-order-with-authored-new-identities",
+              "recordingId": "bili-capital-32",
+              "sourceVideo": {
+                "path": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/32 10本篇Ver蜜蜜 「二对一」.mp4",
+                "bytes": 108330297,
+                "sha256": "9a64e803dfc47845e8518379a972ed73cdf76aa4fd9443058197dcf967462375"
+              },
+              "sourceIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-source918-934-material-rootfalse-20261127-v1/index.rootfalse.json",
+                "bytes": 244017,
+                "sha256": "30d3e568e095d0ed010b964d0663be5ac0eb087c1818cd36ae2a55acdf9e8e8a"
+              },
+              "primaryCompleteSourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-nativefps-independent-review-rootfalse-20261127-v1/review.rootfalse.json",
+                "bytes": 30933,
+                "sha256": "803bd157fe53c865d1394623d5a8127a59dbe667df29974474e0e97d2962fff7"
+              },
+              "independentCompleteSourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-source918-934-independent-image-peer-rootfalse-20261127-v1/report.rootfalse.json",
+                "bytes": 9326,
+                "sha256": "f0031f7fcdc9d4a90834c0b6abd6d2d152ed448a5aa0bba8e4ae36c56ddd5792"
+              },
+              "observedSequence": [
+                {
+                  "currentScenario": 74,
+                  "nativeOriginalScenarioIdRecovered": false,
+                  "text": "―おわり―",
+                  "lastVisibleFrame": 142,
+                  "lastVisiblePTS": 14764080
+                },
+                {
+                  "proposedAuthoredScenario": 75,
+                  "type": "VIDEO",
+                  "firstDoorFrame": 143,
+                  "firstDoorPTS": 14764608,
+                  "lastPreTitleFrame": 203,
+                  "nextBackgroundFrame": 204,
+                  "nextBackgroundPTS": 14797136
+                },
+                {
+                  "proposedAuthoredScenario": 76,
+                  "type": "TITLE",
+                  "text": "CLEAR",
+                  "routeText": "本編：ミミVer.",
+                  "firstReadableTitleFrame": 220,
+                  "firstReadableTitlePTS": 14805680
+                },
+                {
+                  "type": "OWN_END_CHART",
+                  "frame": 333,
+                  "nativeSceneName": "銀髪の少女、到着",
+                  "route": "本編：ミミVer.",
+                  "successor": "END"
+                },
+                {
+                  "type": "ROUTE_CLEAR_REWARD",
+                  "frame": 370,
+                  "text": "本編：ミミVer. 第10話",
+                  "amount": 50
+                }
+              ],
+              "observedHUD": {
+                "atFrames": [
+                  0,
+                  75,
+                  111,
+                  142
+                ],
+                "auto": "enabled pink AUTO indicator",
+                "speedLabel": "SPEED ×5.0",
+                "meaning": "Visible UI state only. It does not recover actual movie playback rate."
+              },
+              "authorshipScope": "Recover observed scenario types, order, concrete registered movie identity and terminal completion; do not claim frame-aligned entry, original CSV, original IDs, original command phases or saved continuous playback.",
+              "rootConfirmed": false
+            },
+            {
+              "kind": "independent-complete-source-and-resource-review",
+              "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-full-observed-order-independent-peer-20261129-v1/review.rootfalse.json",
+              "bytes": 15912,
+              "sha256": "f31475cc895fd0c764fb88ec0f4c2c97d73cac976f6b21b2e6ca441dad7edbfd",
+              "rootConfirmed": true,
+              "acceptedScope": "Observed74→door movie→CLEAR→own END, existing movie identity and authored no-successor completion; original numeric IDs/command phases/frame alignment remain unknown."
+            }
+          ],
+          "nativeTransitionOrigin": "authored",
+          "originalPayloadRecovered": false,
+          "terminal": {
+            "kind": "finish-without-successor",
+            "nativeRepresentation": "omitted-destination-fields",
+            "rootConfirmed": true,
+            "originalPayloadRecovered": false,
+            "evidence": [
+              {
+                "kind": "same-recording-own-CLEAR-END-chart-reward-and-original-directory-end",
+                "sourceEvidence": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-observed-ending-order-and-native-lifecycle-rootfalse-20261129-v1/observed-order-evidence.rootfalse.json",
+                  "bytes": 2813,
+                  "sha256": "375bd966d9e20180e11bcbeef19c0e7866ae92d88696da388431cb2fd6b89345"
+                },
+                "nativeSceneId": 10470047,
+                "nativeSectionId": 1047,
+                "directoryFacts": {
+                  "sceneName": "銀髪の少女、到着[♪]",
+                  "routeName": "本編：ミミVer.",
+                  "is_end": 1,
+                  "next_scene_list": [],
+                  "clear_prize_num": 50
+                },
+                "sourceFrames": [
+                  240,
+                  326,
+                  333,
+                  370
+                ],
+                "originalPayloadRecovered": false,
+                "sourceFactConfirmedByThisReviewer": true,
+                "rootConfirmed": false
+              }
+            ]
+          }
+        }
+      ],
+      "repairEvidence": {
+        "ending": {
+          "packet": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-complete-ending-root-preparation-20261129-v1/ending-sequence.root-approved.json",
+          "evidence": [
+            {
+              "kind": "same-recording-continuous-observed-ending-order-with-authored-new-identities",
+              "recordingId": "bili-capital-32",
+              "sourceVideo": {
+                "path": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/32 10本篇Ver蜜蜜 「二对一」.mp4",
+                "bytes": 108330297,
+                "sha256": "9a64e803dfc47845e8518379a972ed73cdf76aa4fd9443058197dcf967462375"
+              },
+              "sourceIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-source918-934-material-rootfalse-20261127-v1/index.rootfalse.json",
+                "bytes": 244017,
+                "sha256": "30d3e568e095d0ed010b964d0663be5ac0eb087c1818cd36ae2a55acdf9e8e8a"
+              },
+              "primaryCompleteSourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-nativefps-independent-review-rootfalse-20261127-v1/review.rootfalse.json",
+                "bytes": 30933,
+                "sha256": "803bd157fe53c865d1394623d5a8127a59dbe667df29974474e0e97d2962fff7"
+              },
+              "independentCompleteSourceReview": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-source918-934-independent-image-peer-rootfalse-20261127-v1/report.rootfalse.json",
+                "bytes": 9326,
+                "sha256": "f0031f7fcdc9d4a90834c0b6abd6d2d152ed448a5aa0bba8e4ae36c56ddd5792"
+              },
+              "observedSequence": [
+                {
+                  "currentScenario": 74,
+                  "nativeOriginalScenarioIdRecovered": false,
+                  "text": "―おわり―",
+                  "lastVisibleFrame": 142,
+                  "lastVisiblePTS": 14764080
+                },
+                {
+                  "proposedAuthoredScenario": 75,
+                  "type": "VIDEO",
+                  "firstDoorFrame": 143,
+                  "firstDoorPTS": 14764608,
+                  "lastPreTitleFrame": 203,
+                  "nextBackgroundFrame": 204,
+                  "nextBackgroundPTS": 14797136
+                },
+                {
+                  "proposedAuthoredScenario": 76,
+                  "type": "TITLE",
+                  "text": "CLEAR",
+                  "routeText": "本編：ミミVer.",
+                  "firstReadableTitleFrame": 220,
+                  "firstReadableTitlePTS": 14805680
+                },
+                {
+                  "type": "OWN_END_CHART",
+                  "frame": 333,
+                  "nativeSceneName": "銀髪の少女、到着",
+                  "route": "本編：ミミVer.",
+                  "successor": "END"
+                },
+                {
+                  "type": "ROUTE_CLEAR_REWARD",
+                  "frame": 370,
+                  "text": "本編：ミミVer. 第10話",
+                  "amount": 50
+                }
+              ],
+              "observedHUD": {
+                "atFrames": [
+                  0,
+                  75,
+                  111,
+                  142
+                ],
+                "auto": "enabled pink AUTO indicator",
+                "speedLabel": "SPEED ×5.0",
+                "meaning": "Visible UI state only. It does not recover actual movie playback rate."
+              },
+              "authorshipScope": "Recover observed scenario types, order, concrete registered movie identity and terminal completion; do not claim frame-aligned entry, original CSV, original IDs, original command phases or saved continuous playback.",
+              "rootConfirmed": false
+            },
+            {
+              "kind": "independent-complete-source-and-resource-review",
+              "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-ending-full-observed-order-independent-peer-20261129-v1/review.rootfalse.json",
+              "bytes": 15912,
+              "sha256": "f31475cc895fd0c764fb88ec0f4c2c97d73cac976f6b21b2e6ca441dad7edbfd",
+              "rootConfirmed": true,
+              "acceptedScope": "Observed74→door movie→CLEAR→own END, existing movie identity and authored no-successor completion; original numeric IDs/command phases/frame alignment remain unknown."
+            }
+          ],
+          "originalScenarioIdRecovered": false
         }
       }
     }
@@ -10299,7 +11112,6 @@
         "bg_music",
         "bg_picture",
         "character",
-        "character_image",
         "command",
         "motion",
         "native_array_order",
@@ -10310,20 +11122,6 @@
         "video",
         "voice"
       ]
-    },
-    {
-      "code": "missing_transition",
-      "severity": "warning",
-      "message": "Final narrative panel at922s and separate CLEAR at926s are observed. Original ending identity remains unrecovered.",
-      "scenarioId": 74,
-      "branchId": 741
-    },
-    {
-      "code": "transition_review_pending",
-      "severity": "warning",
-      "message": "This explicit route still needs evidence review.",
-      "scenarioId": 74,
-      "branchId": 741
     }
   ],
   "unresolvedBranches": [
@@ -10332,12 +11130,6 @@
       "branchId": 352,
       "stableKey": "s10470047-p32-at0761p5-left",
       "reason": "This side is not recorded here; reconcile its explicitly identified sibling recording before filling the destination."
-    },
-    {
-      "scenarioId": 74,
-      "branchId": 741,
-      "stableKey": "s10470047-p32-at0922-next",
-      "reason": "Final narrative panel at922s and separate CLEAR at926s are observed. Original ending identity remains unrecovered."
     }
   ],
   "restorationStatus": "rough",
@@ -10713,6 +11505,16 @@
       "stableKey": "s10470047-p32-at0922",
       "scenarioId": 74,
       "order": 9320.0
+    },
+    {
+      "stableKey": "s10470047-p32-ending-video",
+      "scenarioId": 75,
+      "order": 9321.0
+    },
+    {
+      "stableKey": "s10470047-p32-ending-clear",
+      "scenarioId": 76,
+      "order": 9322.0
     }
   ],
   "sceneSegments": [
@@ -10967,5 +11769,47 @@
       "recordingId": "bili-capital-32"
     }
   ],
-  "transitionEvidence": []
+  "transitionEvidence": [],
+  "repairEvidence": {
+    "terminalEndings": [
+      {
+        "packet": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-complete-ending-root-preparation-20261129-v1/ending-sequence.root-approved.json",
+        "terminal": {
+          "kind": "finish-without-successor",
+          "nativeRepresentation": "omitted-destination-fields",
+          "rootConfirmed": true,
+          "originalPayloadRecovered": false,
+          "evidence": [
+            {
+              "kind": "same-recording-own-CLEAR-END-chart-reward-and-original-directory-end",
+              "sourceEvidence": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p32-observed-ending-order-and-native-lifecycle-rootfalse-20261129-v1/observed-order-evidence.rootfalse.json",
+                "bytes": 2813,
+                "sha256": "375bd966d9e20180e11bcbeef19c0e7866ae92d88696da388431cb2fd6b89345"
+              },
+              "nativeSceneId": 10470047,
+              "nativeSectionId": 1047,
+              "directoryFacts": {
+                "sceneName": "銀髪の少女、到着[♪]",
+                "routeName": "本編：ミミVer.",
+                "is_end": 1,
+                "next_scene_list": [],
+                "clear_prize_num": 50
+              },
+              "sourceFrames": [
+                240,
+                326,
+                333,
+                370
+              ],
+              "originalPayloadRecovered": false,
+              "sourceFactConfirmedByThisReviewer": true,
+              "rootConfirmed": false
+            }
+          ]
+        },
+        "originalPayloadRecovered": false
+      }
+    ]
+  }
 }

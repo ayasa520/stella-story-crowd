@@ -1,0 +1,5 @@
+# P29: change to the warehouse interior at the observed location
+
+Node10040052:25 is the original location narration 盗品蔵・昼, visibly changing from exterior to the neutral warehouse room. Two independent full-image reviews match the original/current bg031a resource and exclude warm/night variants. Only this explicit bg_picture provider changes;26/27 remain sparse and inherit it normally. This fixes the concrete exterior/interior mismatch observed in the prior ordinary26→27→28 playback.
+
+The single saved leaf passed whole native undo, full sidecar/stage equality, manifest/ownership/batch verification,281 other guards and22 protected files. Full mixed historical reviewer reports are retained losslessly as opaque gzip; every actual selected frame, recording and positive/negative resource is separately live-hash guarded. An unavailable unrelated Subaru historical index is not misrepresented as restored. Transition timing, BGM, original command phase, other exterior changes and whole-scene fidelity remain unaccepted; follow-up ordinary playback is pending.
