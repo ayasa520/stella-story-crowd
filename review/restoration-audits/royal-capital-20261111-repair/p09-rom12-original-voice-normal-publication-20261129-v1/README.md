@@ -1,0 +1,7 @@
+# P09 scene10020003/node12: original Rom voice
+
+The saved voice leaf changed from empty to vo_adv_rom,advg_rom_subaru using the normal native_repair/native_install flow. Two independent pure-array implementations agree on the complete original cue match (signed NCC0.997281), full containment, independent halves/quarters and negative/rival controls. Two independent original-native-frame reviewers covered all210 frames/9contact sheets and located the Rom node12 card after the prior Subaru card/interstitial. Eight critical native witnesses and the complete continuous contact sequence are retained here.
+
+The normal stage, independent whole-document undo/review, normal audit and apply all completed successfully. Saved native/review bytes match the reviewed stage; the complete manifest and ownership ledger have only the expected target summary/hash changes and one batch append. All281 other formal guards,22 protected baseline files and35 source-evidence guards remain exact. Other scalars, branches, IDs, Japanese/Chinese and row order are preserved. No resources were imported.
+
+This accepts only an original voice resource identity and visible-card attribution. Original CSV/trigger phase/exact source audioPTS or offset, subjective listening, motion/face/body and whole performance remain unaccepted. Saved continuous gameplay will be checked separately. The complete restoration goal remains active.
