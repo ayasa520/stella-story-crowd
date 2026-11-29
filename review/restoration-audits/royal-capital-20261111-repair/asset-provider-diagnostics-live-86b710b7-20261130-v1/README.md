@@ -1,0 +1,7 @@
+# Live bounded asset-provider diagnostics
+
+Canonical bc32113 was built and deployed to the existing stella-preview Worker version86b710b7. The two-file incremental source, original build, static peer and first commit failure are already preserved in data commit7a5b5; they are not copied again here. Existing DB, secrets, routes and project identity were retained.
+
+Exactly two own anonymous GETs were made without retry under one unique header filter. A Git-confirmed absent direct-resource member returned404. Its actual Worker diagnostic retained the original provider404,14-byte body and safe GitHub request headers. Provider metadata redacted the query as revision=REDACTED; correlation therefore uses the exact own tag, method, origin/path and the Worker diagnostic actual revision, without rewriting original logs. The previously failed Subaru resource then returned200 with6747 bytes exactly matching the committed Opus. This proves current request availability and the diagnostic path, not a global quota-policy recovery or continuous gameplay. The prior N8 exit1 remains failed.
+
+Raw tail request headers, cookies, CF/client IP metadata and full private HTTP records are excluded. Only validated safe projections, byte digests and OS closure are published. The actual tail owner and CLI exited0, no timeout; all owned PIDs and PGID were independently absent. No browser or decoder was used. New full-episode acceptances:0; full restoration remains active.
