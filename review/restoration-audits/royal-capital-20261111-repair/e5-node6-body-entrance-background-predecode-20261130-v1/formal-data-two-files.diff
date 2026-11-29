@@ -1,0 +1,351 @@
+diff --git a/native/scenes/10090013.json b/native/scenes/10090013.json
+index 62ac00ef..51c4637d 100644
+--- a/native/scenes/10090013.json
++++ b/native/scenes/10090013.json
+@@ -244,7 +244,7 @@
+       "voice": "vo_adv_subaru,advk_subaru_aratamete",
+       "bg_picture": "",
+       "bg_music": "",
+-      "motion": "",
++      "motion": "act_kyodatsu",
+       "branch_list": [
+         {
+           "transition_list": [
+diff --git a/review/scenes/10090013.json b/review/scenes/10090013.json
+index ce1a380e..d5e3fb59 100644
+--- a/review/scenes/10090013.json
++++ b/review/scenes/10090013.json
+@@ -1220,9 +1220,332 @@
+               },
+               "visualPeerRefMayBeAddedOnlyToSeparateRootApprovedCopy": true
+             }
++          },
++          {
++            "packet": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-prewarm-root-preparation-20261130-v3/node-fields.root-approved.json",
++            "packetSha256": "d5733dcd9d3339e0e2464ee23012cc4956efd7e5bcce8f16fc17a8add0664514",
++            "baseSha": "80e1cdc40d9c2e01139766b81650545bac4fb27c",
++            "rootConfirmed": true,
++            "sceneId": 10090013,
++            "scenarioId": 6,
++            "fields": [
++              "motion"
++            ],
++            "evidence": {
++              "sourceAcceptance": true,
++              "bodySourceAcceptance": true,
++              "fullEntryDualVisualReviewPending": false,
++              "primaryVisualReceipt": {
++                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-kyodatsu-full-source-primary-rootfalse-20261130-v1/receipt.rootfalse.json",
++                "bytes": 11553,
++                "sha256": "fe01fbfc1cabea624b665b8141ebc1d5aeff7705a0f507007a99d3d77aef6d5b"
++              },
++              "independentVisualReceipt": {
++                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-source-body-peer-rootfalse-20261130-v1/review.rootfalse.json",
++                "bytes": 47879,
++                "sha256": "faba1849848563f5530d7ce178767228c895d652bb8b27bad1b612c764801d06"
++              },
++              "candidateNativeProofIsNotVideoAcceptance": true,
++              "bodyClipContainsEyeMouthParametersButNoSeparateFaceTokenAccepted": true,
++              "faceExtrasNativePhaseGeometryTimingOrSavedPlaybackAccepted": false,
++              "noNativeWaitDelayCommandOrFaceFieldProposed": true,
++              "nativeMethodIdentityFreshMetadataRebinding": false,
++              "historicalMissingNativeMetadataPath": "logs/metadata-decrypted.dat",
++              "candidateOnly": false,
++              "nativeProofReferences": {
++                "nativeMotionShortlist": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-native-motion-candidates-rootfalse-20261130-v1/shortlist.rootfalse.json",
++                  "bytes": 26380,
++                  "sha256": "66cc789ddb873db858cfce8821ac41d502f037759e02e3679179a4a0471a3a95"
++                },
++                "nativeControllerCurveProof": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-native-motion-candidates-rootfalse-20261130-v1/native-controller-curve-proof.rootfalse.json",
++                  "bytes": 108442,
++                  "sha256": "af6735ae6107b6478aa878e69a0b39d6ff5fff6eba589bcafa0de4bfcc7d7fa6"
++                },
++                "shortlistOriginalMetadataError": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-native-motion-candidates-rootfalse-20261130-v1/initial-metadata-error.json",
++                  "bytes": 405,
++                  "sha256": "83a3923d1a750f2422078e6a265c6a1293f79de0805ee23cb3261267f4ca53f0"
++                },
++                "shortlistReceipt": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-native-motion-candidates-rootfalse-20261130-v1/receipt.rootfalse.json",
++                  "bytes": 2359,
++                  "sha256": "132e16b891cfe7221494341b37ae8a333c85512f90766f1d8d162e37c41438d8"
++                }
++              },
++              "shortlistCasePointer": "/cases/0/candidates/0",
++              "controllerCurveProofPointer": "/models/subaru01/candidates/0",
++              "candidateBodyToken": "act_kyodatsu",
++              "proposedMotionComponents": [
++                "body"
++              ],
++              "verifiedMotionComponentsRemainEmptyUntilActualDualVisualAcceptance": false,
++              "currentVoicePreserved": "vo_adv_subaru,advk_subaru_aratamete",
++              "fullJapanese": "空気と雰囲気と、あとたぶん住んでる人間の性格も悪そう。本当にこんなとこにいるのか？",
++              "actualPlayerEntryHoldExitComparisonPending": false,
++              "originalCommandPhaseRecovered": false,
++              "sourceCandidateSupported": true,
++              "sourceExactNativeTokenRecovered": false,
++              "actualComparisonPending": false,
++              "fullOriginalSourceDualVisualReviewComplete": true,
++              "primaryOpenedLedger": {
++                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-kyodatsu-full-source-primary-rootfalse-20261130-v1/opened-witness-ledger.rootfalse.json",
++                "bytes": 26011,
++                "sha256": "e6c882bb712885ca7bd0ce7c1a6167dfd647e452de8e6b36eb051c3fc1a44933"
++              },
++              "sourceDecision": "Both completed original-source reviews support only a separately authorized act_kyodatsu body-only actual comparison. Neither recovers the exact original native token or accepts installation.",
++              "emptyMotionActualBaselineReferences": {
++                "emptyMotionActualPrimary": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-k6-node6-actual-baseline-primary-rootfalse-20261130-v1/receipt.rootfalse.json",
++                  "bytes": 12143,
++                  "sha256": "e45882caf2d3832bb95d050aed1ebc63aa655fe91e57b9ed11d2adae46c6eb83"
++                },
++                "emptyMotionActualPrimaryOpenedLedger": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-k6-node6-actual-baseline-primary-rootfalse-20261130-v1/opened-witness-ledger.rootfalse.json",
++                  "bytes": 33310,
++                  "sha256": "d00b9ba498b118a45f1a3179635fb5c341177855fe16d0e2dcce0b0b4227fd3b"
++                },
++                "emptyMotionActualIndependentPeer": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-actual-baseline-peer-rootfalse-20261130-v1/review.rootfalse.json",
++                  "bytes": 14004,
++                  "sha256": "37ea3f2bbe69e1a6639aad30a4ceacb0a16842cc9c8a55bb70abcee3d7d933cd"
++                },
++                "emptyMotionActualPeerOpenedLedger": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-actual-baseline-peer-rootfalse-20261130-v1/opened-index.rootfalse.json",
++                  "bytes": 30572,
++                  "sha256": "9cc57e786d76d3cb542ffd10ce7a83e48268fa0977adf98bc32b4126b55d5127"
++                },
++                "emptyMotionTimingDomainReadOnly": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-baseline-timing-readonly-rootfalse-20261130-v1/receipt.rootfalse.json",
++                  "bytes": 9013,
++                  "sha256": "430fb387f1404d1e2f1b3b383e0bfd66d50d527ee7a18b5d5f570e25c11f210c"
++                }
++              },
++              "emptyMotionBaselineMismatchDiagnosed": true,
++              "candidateRenderedInThoseBaselineRuns": false,
++              "baselineTimeDomainsAndDifferentVisibleSpanDefinitionsPreserved": true,
++              "matchedCandidatePrimaryReceipt": {
++                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-candidate-s3-actual-primary-rootfalse-20261130-v1/receipt.rootfalse.json",
++                "bytes": 14333,
++                "sha256": "ebaae6e766801ab716a4bb832ea8157d60d894f47fde636de3fe56b366c2c700"
++              },
++              "matchedCandidateIndependentReceipt": {
++                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-candidate-actual-independent-peer-rootfalse-20261130-v3/receipt.rootfalse.json",
++                "bytes": 22956,
++                "sha256": "41cf76897b72ccd82d50cc5dd775863a54ba565d71b5f0be84a4a35d7c9753f0"
++              },
++              "candidateActualEntryHoldExitAccepted": true,
++              "actualComparisonResultsPending": false,
++              "actualAcceptance": true,
++              "currentSourceHead": "5b64d3932733d59688361b6ed0b009fa13c366eb",
++              "currentSourceCheckpoint": {
++                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-prewarm-root-preparation-20261130-v3/source-commit.root-receipt.json",
++                "bytes": 2604,
++                "sha256": "88be407f0b3b83f4cd1375320685ebda8e2914334ef9e587958f7bf404eae473"
++              },
++              "currentStaticWholeInventory": {
++                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-prewarm-root-preparation-20261130-v3/full-current-inventory.json",
++                "bytes": 8468250,
++                "sha256": "4365a3d6a832f835f402ef3623ab944c166a3091aa26e2c87b7c3b92f450506c"
++              },
++              "s3ActualRuntimeReceipt": {
++                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-prewarm-root-preparation-20261130-v3/actual-runtime.independent-root-closure.json",
++                "bytes": 1535,
++                "sha256": "028f643eeeabe215e27db20e1000c46078fe3bf8fdb84a427920760d71569303"
++              },
++              "s3MatchedPrimaryReceipt": {
++                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-candidate-s3-actual-primary-rootfalse-20261130-v1/receipt.rootfalse.json",
++                "bytes": 14333,
++                "sha256": "ebaae6e766801ab716a4bb832ea8157d60d894f47fde636de3fe56b366c2c700"
++              },
++              "s3MatchedIndependentReceipt": {
++                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-candidate-actual-independent-peer-rootfalse-20261130-v3/receipt.rootfalse.json",
++                "bytes": 22956,
++                "sha256": "41cf76897b72ccd82d50cc5dd775863a54ba565d71b5f0be84a4a35d7c9753f0"
++              },
++              "currentS3CandidateAcceptancePending": false,
++              "historicalK6BaselineIsNotCurrentS3CandidateComparison": true,
++              "actualDualVisualConditionNowSatisfiedForBody": true,
++              "actualComparisonResult": "Current C5b64 S3 complete qualitative body entry/hold/post is accepted by both final visual receipts and root for normal stage only. Existing original-source candidate decision below retains its historical, narrower meaning; exact rendering, face/extras, phase/native token, voice hearing and saved regression remain unsigned.",
++              "bodyAcceptanceScope": {
++                "sceneId": 10090013,
++                "scenarioId": 6,
++                "uniqueId": 1009001300006,
++                "studioNodeId": "node_ba4805f58765",
++                "nativeField": "motion",
++                "nativeValueBefore": "",
++                "nativeValueAfter": "act_kyodatsu",
++                "verifiedMotionComponents": [
++                  "body"
++                ],
++                "meaning": "Complete qualitative body component entry, hold and successor handoff only; original source candidate selection plus current C5b64 S3 actual dual visual match.",
++                "faceAccepted": false,
++                "extraAccepted": false,
++                "geometryOrAmplitudeAccepted": false,
++                "nativePhaseOrTimingAccepted": false,
++                "exactOriginalNativeTokenRecovered": false,
++                "fullCharacterOrPerformanceAccepted": false,
++                "savedRegressionAccepted": false,
++                "voiceHearingAccepted": false,
++                "voiceFullLifecycle": "NOT_CAPTURED",
++                "predecessor5ActuallyPlayed": false,
++                "wholeEpisodeAccepted": false
++              },
++              "s3ActualReferences": {
++                "s3ActualPrimary": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-candidate-s3-actual-primary-rootfalse-20261130-v1/receipt.rootfalse.json",
++                  "bytes": 14333,
++                  "sha256": "ebaae6e766801ab716a4bb832ea8157d60d894f47fde636de3fe56b366c2c700"
++                },
++                "s3ActualPrimaryOpenedLedger": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-candidate-s3-actual-primary-rootfalse-20261130-v1/opened-witness-ledger.rootfalse.json",
++                  "bytes": 143830,
++                  "sha256": "2666d14ee425922c76f08b400330108197aaff004816cb068060bef20b38eff5"
++                },
++                "s3ActualIndependent": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-candidate-actual-independent-peer-rootfalse-20261130-v3/receipt.rootfalse.json",
++                  "bytes": 22956,
++                  "sha256": "41cf76897b72ccd82d50cc5dd775863a54ba565d71b5f0be84a4a35d7c9753f0"
++                },
++                "s3ActualIndependentOpenedLedger": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-candidate-actual-independent-peer-rootfalse-20261130-v3/opened-index.rootfalse.json",
++                  "bytes": 60825,
++                  "sha256": "c3f3ab68ab138e6dd8b6be5e91f0dadf0411f2db4e607347e8396b76e29a2968"
++                },
++                "s3MechanicalTransportTimingPeer": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-prewarm-s3-actual-mechanical-transport-timing-independent-peer-rootfalse-20261130-v1/receipt.rootfalse.json",
++                  "bytes": 15313,
++                  "sha256": "deb8d107a5a4d3705f5f994f9f07e0f26826e045b8b73a22f51fdb5ae8de8184"
++                },
++                "s3RuntimeRootClosure": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-prewarm-root-preparation-20261130-v3/actual-runtime.independent-root-closure.json",
++                  "bytes": 1535,
++                  "sha256": "028f643eeeabe215e27db20e1000c46078fe3bf8fdb84a427920760d71569303"
++                },
++                "s3RuntimeOSRootClosure": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-prewarm-root-preparation-20261130-v3/actual-runtime.independent-root-os-closure.json",
++                  "bytes": 1659,
++                  "sha256": "00281db6f54b1eee3a1c28bc279797d704d27c46bba311fa8fcad80094b28b02"
++                },
++                "s3MediaRootClosure": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-prewarm-root-preparation-20261130-v3/fullrecording-media.independent-root-closure.json",
++                  "bytes": 1755,
++                  "sha256": "51f6985ffb8c6e4b2d113c7e0059559b1805ee5bb3c422affa268d89b3a33c52"
++                },
++                "liveWorkerPublication": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-prewarm-root-preparation-20261130-v3/final-worker-publication.root-receipt.json",
++                  "bytes": 2085,
++                  "sha256": "2e10541c1c171eec9e43cd933f4bffb7b70083b45ce56a4db5a06733797d9b6b"
++                },
++                "s3MaterialIndex": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-candidate-fullrecording-material-rootfalse-20261130-v3/candidate-e5-node6-body-6-to8/index.rootfalse.json",
++                  "bytes": 538451,
++                  "sha256": "a8cab3509626aa2ef8b147facc3d885817ca83606e2e4b9e9fcad64516bf3520"
++                },
++                "s3RuntimeBinding": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-candidate-background-predecode-source-rootfalse-20261130-v3/frozen/binding.json",
++                  "bytes": 54133,
++                  "sha256": "acc09556a3ccefd7ecf5ef2d6a2dc500add72216925f01011a124aada60dc65f"
++                },
++                "s3ClosedBodyAudit": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-candidate-background-predecode-source-rootfalse-20261130-v3/attempt-1/closed-body-case-audit.json",
++                  "bytes": 77208,
++                  "sha256": "11bc6055135e827f9fcca1be6d25cec6aa7e78a62cfaea6fb4a1af9dc64c7466"
++                },
++                "s3ClosedCaseResult": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-candidate-background-predecode-source-rootfalse-20261130-v3/attempt-1/candidate-e5-node6-body-6-to8.result.json.gz",
++                  "bytes": 5670,
++                  "sha256": "eb3b537c5e79ff95f03ad0539b8823c19bf6888352f5187c349b1763207828b7"
++                },
++                "s3RuntimeTerminal": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-candidate-background-predecode-source-rootfalse-20261130-v3/attempt-1/terminal-acceptance.json",
++                  "bytes": 9892,
++                  "sha256": "32ea3ea8b36e2e8e8ccbad2a29895164a5f4e7de66e8884f414bb760a03cd2f2"
++                },
++                "s3RuntimeRelease": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-prewarm-root-preparation-20261130-v3/runtime-release.root-approved.json",
++                  "bytes": 42503,
++                  "sha256": "229d1b9877fc545ed57636714eea60d004d07abd6246e197a4dadca4c0341770"
++                },
++                "s3OriginalProcessExit": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-candidate-background-predecode-source-rootfalse-20261130-v3/attempt-1/process-exit.json",
++                  "bytes": 3070,
++                  "sha256": "74ffac290dc04c47ba3c2842b09af7bf2815ace55e97c1d0a55161345e99939e"
++                },
++                "s3RuntimeInputReadback": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-prewarm-root-preparation-20261130-v3/independent-inputs-after-runtime.json",
++                  "bytes": 872,
++                  "sha256": "ea46e3e9fc3103d4fa1ef5d0a38c7b360c7d8f60b2bc6c3acc8b746d194a8d01"
++                },
++                "liveFourModuleProof": {
++                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-node6-body-prewarm-root-preparation-20261130-v3/live-source-post-deploy-proof.root.json",
++                  "bytes": 1836,
++                  "sha256": "560d6d10b8a45016eb0dfcb5d89cfe8800f688f69e690000f944a99bc319726a"
++                }
++              },
++              "retainedActualHitches": [
++                {
++                  "frame": 682,
++                  "rawDeltaSeconds": 0.4067799999999988,
++                  "deltaSeconds": 0.3333333432674408,
++                  "gameSeconds": 11.977253343267478
++                },
++                {
++                  "frame": 1530,
++                  "rawDeltaSeconds": 0.9836999999999971,
++                  "deltaSeconds": 0.3333333432674408,
++                  "gameSeconds": 31.157866686534685
++                },
++                {
++                  "frame": 1548,
++                  "rawDeltaSeconds": 1.1525,
++                  "deltaSeconds": 0.3333333432674408,
++                  "gameSeconds": 31.77926002980211
++                },
++                {
++                  "frame": 1556,
++                  "rawDeltaSeconds": 1.305260000000002,
++                  "deltaSeconds": 0.3333333432674408,
++                  "gameSeconds": 32.24813337306955
++                },
++                {
++                  "frame": 1558,
++                  "rawDeltaSeconds": 0.39038000000000467,
++                  "deltaSeconds": 0.3333333432674408,
++                  "gameSeconds": 32.59786671633699
++                }
++              ],
++              "retainedPrimaryLimits": [
++                "Run began at6; predecessor5 is preserved but unplayed. This is an unsaved candidate. Root must approve/guard normal save separately; saved3→28→4→5→6→7→8 plus bodyhold path has not been accepted here.",
++                "Acceptance is the complete qualitative body component, not exact geometry, amplitude, blink duration, native phase/token recovery, face/additive layers, lip-sync, or whole-character/whole-episode equivalence.",
++                "No hearing, acoustic identity, voice trigger offset or17-listener lifecycle acceptance. One real UI Continue is retained as a mechanical fact only; voice lifecycle remains NOT_CAPTURED.",
++                "All5actual hitches remain. No smooth, warning-free, source-rate, or native-time equivalence claim. Actor-free loading intervals and all captured frames are retained.",
++                "Source index has float seconds only; original integerPTS/TB unknown and not reconstructed. Actual video/JPEG are lossy.",
++                "No browser, media worker, decoder, DSP, network request, image copy, formal data/code edit, installation, or save performed by this reviewer."
++              ],
++              "retainedIndependentLimits": [
++                "S3 starts at6; predecessor5 did not actually play. Normal saved5→6 entry and seven-node/four-cue/body regression remain pending.",
++                "Candidate remains unsaved at bound D80e1; this is a recommendation for the normal save of one body field, not proof of saved behavior.",
++                "Visible facial/model-shape, eyebrow/eye design and mouth differences remain unaccepted. No face/add field or model selection is inferred from this body review.",
++                "No exact geometry/projection/head-angle, original timing/phase, numeric eye parameters or precise native token recovery is accepted.",
++                "Five original frame hitches remain. Native PTS is the recording timeline, not a proof of unique GL frames or exact source/browser clock alignment.",
++                "Voice first6 full lifecycle remains NOT_CAPTURED; one UIcontinue and later audio state do not grant hearing acceptance.",
++                "Node8 entry/ordinary hold are present, but its own complete exit and whole-episode behavior are outside scope."
++              ],
++              "voiceFullLifecycle": "NOT_CAPTURED",
++              "savedAcceptance": false,
++              "nativeTokenRecovered": false,
++              "originalSourceCandidateDecisionIsHistoricalNotS3Acceptance": true,
++              "historicalCollectorBodyRenderingFalseUnmodified": true
++            }
+           }
+         ]
+-      }
++      },
++      "unknownFields": [
++        "motion.extra",
++        "motion.face"
++      ]
+     },
+     "7": {
+       "status": "draft",

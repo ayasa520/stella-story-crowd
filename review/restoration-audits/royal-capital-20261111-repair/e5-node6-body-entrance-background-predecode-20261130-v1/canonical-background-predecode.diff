@@ -1,0 +1,158 @@
+diff --git a/public/player/background.js b/public/player/background.js
+index 033093f..952289b 100644
+--- a/public/player/background.js
++++ b/public/player/background.js
+@@ -18,6 +18,30 @@ export class NativeBackground {
+     this.referenceHeight=assets.resolution[1];
+     this.fit();
+   }
++  async prepare(resource){
++    if(!resource)return null;
++    if(resource===this.resource)return this.image;
++    // Decoding is resource preparation, not a display assignment. Keep one
++    // pending/decoded image per surface so random-access actor entries can
++    // finish first-use I/O before starting their non-looping body animation.
++    // The currently displayed plane and show()'s cancellation generation are
++    // untouched; an obsolete preparation must never reveal its background.
++    if(this.prepared?.resource!==resource){
++      const image=new Image();image.src='/background/'+encodeURIComponent(resource);
++      console.info('STORY_BACKGROUND_RESOURCE_PREPARE',resource);
++      const prepared={resource};
++      prepared.ready=image.decode().then(()=>{
++        console.info('STORY_BACKGROUND_RESOURCE_READY',resource);return image;
++      }).catch(error=>{
++        // Preserve the original failure, but let a later explicit replay
++        // prepare again. An older failure cannot evict a newer preparation.
++        if(this.prepared===prepared)this.prepared=null;
++        throw error;
++      });
++      this.prepared=prepared;
++    }
++    return this.prepared.ready;
++  }
+   async show(resource){
+     const generation=++this.generation;
+     // A node boundary does not remove the native background card. Retain the
+@@ -29,8 +53,7 @@ export class NativeBackground {
+       delete this.container.dataset.backgroundGeometry;return;
+     }
+     console.info('STORY_BACKGROUND_PREPARE',resource,this.resource||'');
+-    const image=new Image();image.src='/background/'+encodeURIComponent(resource);
+-    await image.decode();if(generation!==this.generation)return;
++    const image=await this.prepare(resource);if(generation!==this.generation)return;
+     this.resource=resource;
+     this.image.src=image.src;this.image.hidden=false;this.fit();
+   }
+diff --git a/public/player/player.js b/public/player/player.js
+index a04a9bc..c2ee0d0 100644
+--- a/public/player/player.js
++++ b/public/player/player.js
+@@ -333,6 +333,21 @@ class StoryPlayer {
+     console.info('STORY_SCRIPT_BACKGROUND',JSON.stringify({node:node.id,scenario:node.scenario_id,
+       authored:node.bg_picture,...background,effective:this.state.bg_picture}));
+   }
++  async prepareActorBackground(node,generation){
++    if(node.kind==='title'||node.kind==='movie'||node.character_image||(!node.model&&!node.actors.length))return;
++    // Native SendScenarioID requests SetBG (0x124d588); its completion callback
++    // reaches InitScenario/PlayMotion only afterwards (0x1251284 -> 0x1251328).
++    // A first-use browser decode after PlayMotion consumed the hidden body's
++    // entrance before CardIn. Prepare both background surfaces here without
++    // committing script state or displaying either plane. Phase 0, SetCLUT,
++    // SetScriptBackground and CardIn retain their existing execution order;
++    // authored waits still advance the running actor, with no pause/restart.
++    const resource=node.script_background.resource||this.state.bg_picture;
++    if(resource===null)throw new Error('背景仍有入线冲突，请返回编辑选择预览入线');
++    this.timing('background_resource_prepare_begin');
++    await Promise.all([this.background.prepare(resource),this.backdrop.prepare(resource)]);
++    this.check(generation);this.timing('background_resource_ready');
++  }
+   async model(id,generation){
+     if(!this.models.has(id))this.models.set(id,await this.actor.modelDetail(id));
+     this.check(generation);
+@@ -440,6 +455,7 @@ class StoryPlayer {
+     if(!node.actors.length){
+       this.cast.rows=[];this.cast.visible(false);this.cast.present=new Set();this.cast.states.clear();this.state.actors=[];
+     }
++    await this.prepareActorBackground(node,generation);this.check(generation);
+     // Native ADVPlayer.InitScenario calls UIController.SetLive2DChara before
+     // executing the command phases. Motion is not part of PanelSequence:
+     // command[1] Wait delays dialogue/voice while the actor keeps animating.
+diff --git a/public/studio/background.js b/public/studio/background.js
+index 8cd6143..ce1df41 100644
+--- a/public/studio/background.js
++++ b/public/studio/background.js
+@@ -18,6 +18,30 @@ export class NativeBackground {
+     this.referenceHeight=assets.resolution[1];
+     this.fit();
+   }
++  async prepare(resource){
++    if(!resource)return null;
++    if(resource===this.resource)return this.image;
++    // Decoding is resource preparation, not a display assignment. Keep one
++    // pending/decoded image per surface so random-access actor entries can
++    // finish first-use I/O before starting their non-looping body animation.
++    // The currently displayed plane and show()'s cancellation generation are
++    // untouched; an obsolete preparation must never reveal its background.
++    if(this.prepared?.resource!==resource){
++      const image=new Image();image.src='/background/'+encodeURIComponent(resource);
++      console.info('STORY_BACKGROUND_RESOURCE_PREPARE',resource);
++      const prepared={resource};
++      prepared.ready=image.decode().then(()=>{
++        console.info('STORY_BACKGROUND_RESOURCE_READY',resource);return image;
++      }).catch(error=>{
++        // Preserve the original failure, but let a later explicit replay
++        // prepare again. An older failure cannot evict a newer preparation.
++        if(this.prepared===prepared)this.prepared=null;
++        throw error;
++      });
++      this.prepared=prepared;
++    }
++    return this.prepared.ready;
++  }
+   async show(resource){
+     const generation=++this.generation;
+     // A node boundary does not remove the native background card. Retain the
+@@ -29,8 +53,7 @@ export class NativeBackground {
+       delete this.container.dataset.backgroundGeometry;return;
+     }
+     console.info('STORY_BACKGROUND_PREPARE',resource,this.resource||'');
+-    const image=new Image();image.src='/background/'+encodeURIComponent(resource);
+-    await image.decode();if(generation!==this.generation)return;
++    const image=await this.prepare(resource);if(generation!==this.generation)return;
+     this.resource=resource;
+     this.image.src=image.src;this.image.hidden=false;this.fit();
+   }
+diff --git a/public/studio/player.js b/public/studio/player.js
+index 1899643..82daf1a 100644
+--- a/public/studio/player.js
++++ b/public/studio/player.js
+@@ -288,6 +288,21 @@ class StoryPlayer {
+     console.info('STORY_SCRIPT_BACKGROUND',JSON.stringify({node:node.id,scenario:node.scenario_id,
+       authored:node.bg_picture,...background,effective:this.state.bg_picture}));
+   }
++  async prepareActorBackground(node,generation){
++    if(node.kind==='title'||node.kind==='movie'||node.character_image||(!node.model&&!node.actors.length))return;
++    // Native SendScenarioID requests SetBG (0x124d588); its completion callback
++    // reaches InitScenario/PlayMotion only afterwards (0x1251284 -> 0x1251328).
++    // A first-use browser decode after PlayMotion consumed the hidden body's
++    // entrance before CardIn. Prepare both background surfaces here without
++    // committing script state or displaying either plane. Phase 0, SetCLUT,
++    // SetScriptBackground and CardIn retain their existing execution order;
++    // authored waits still advance the running actor, with no pause/restart.
++    const resource=node.script_background.resource||this.state.bg_picture;
++    if(resource===null)throw new Error('背景仍有入线冲突，请返回编辑选择预览入线');
++    this.timing('background_resource_prepare_begin');
++    await Promise.all([this.background.prepare(resource),this.backdrop.prepare(resource)]);
++    this.check(generation);this.timing('background_resource_ready');
++  }
+   async model(id,generation){
+     if(!this.models.has(id))this.models.set(id,await this.actor.modelDetail(id));
+     this.check(generation);
+@@ -381,6 +396,7 @@ class StoryPlayer {
+     if(!node.actors.length){
+       this.cast.rows=[];this.cast.visible(false);this.cast.present=new Set();this.cast.states.clear();this.state.actors=[];
+     }
++    await this.prepareActorBackground(node,generation);this.check(generation);
+     // Native ADVPlayer.InitScenario calls UIController.SetLive2DChara before
+     // executing the command phases. Motion is not part of PanelSequence:
+     // command[1] Wait delays dialogue/voice while the actor keeps animating.
