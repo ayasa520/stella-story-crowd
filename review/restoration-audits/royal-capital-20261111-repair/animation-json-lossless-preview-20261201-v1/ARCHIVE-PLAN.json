@@ -1,0 +1,65 @@
+{
+  "rootConfirmed": true,
+  "archiveAuthorized": true,
+  "dataRoot": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/data-checkout",
+  "expectedHead": "80eec5ff02d7eb1017cd71947b52e99592a9a6a0",
+  "savedDataFiles": {
+    "assets/player/animation.json": "a8d4ff6b24b9a545a0d20d5a234c7f4ed59afbee815fb3fafab81e3d1c74bd40",
+    "native/scenes/10200007.json": "e75ce46309e54305d4023112b80b4d2b2a57a0a12570b1575975daff7954301e",
+    "review/scenes/10200007.json": "89b7c6794b31c481b631e16e091a729027093a602d3a55d76618a0aded21dd44"
+  },
+  "targetRelativeDirectory": "review/restoration-audits/royal-capital-20261111-repair/animation-json-lossless-preview-20261201-v1",
+  "entries": [
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/animation-json-stored-gzip-generated-root-20261201-v1/exact-byte-validation.root.json",
+      "sourceBytes": 713,
+      "sourceSHA256": "ee6450eb0c1d1056fdaf259564ab4e7e54aea74a6761c35e41161765237aca32",
+      "destination": "exact-byte-validation.root.json",
+      "encoding": "identity"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/animation-json-stored-gzip-preview-candidate-rootfalse-20261201-v1/SOURCE.diff",
+      "sourceBytes": 4195,
+      "sourceSHA256": "75b7b31a1dc20e08b5dc3b6d44d49d4afafb24bf70cf34f5a414194d37c73c8f",
+      "destination": "proposed-resource-routing.diff",
+      "encoding": "identity"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/animation-json-stored-gzip-preview-candidate-rootfalse-20261201-v1/BOUNDARIES.md",
+      "sourceBytes": 3272,
+      "sourceSHA256": "248b699f67e16ebcf613964bafbd883bf5518bad00a8b4f7eabd3b4157a2a6b8",
+      "destination": "transport-boundaries.md",
+      "encoding": "identity"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/worker-animation-and-player-prepare-readonly-paths-rootfalse-20261201-v1/report.rootfalse.md",
+      "sourceBytes": 7185,
+      "sourceSHA256": "972dfcdd316f761623a89a68fd3bcace54140d6cd8928e5251a197a200e5a8d0",
+      "destination": "original-transfer-paths.md",
+      "encoding": "identity"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/worker-animation-and-player-prepare-readonly-paths-rootfalse-20261201-v1/receipt.rootfalse.json",
+      "sourceBytes": 9418,
+      "sourceSHA256": "ec4292dfa005e3e62311b519043fe9b56d8c99fd0c9e7aaa961d6be6ec791307",
+      "destination": "original-transfer-paths.receipt.json",
+      "encoding": "identity"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-pack-body-ui-owner-wiring-source-rootfalse-20261201-v6/attempt-1/000007.transport-error.json",
+      "sourceBytes": 1398,
+      "sourceSHA256": "608e1344221ebcfc0153c86114f60a2a4770a79cd2c2ce4914f76ba855d0b4c3",
+      "destination": "s6-original-transport-error.json",
+      "encoding": "identity"
+    },
+    {
+      "source": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-pack-body-ui-owner-wiring-source-rootfalse-20261201-v6/attempt-1/000007.partial-error-body.gz",
+      "sourceBytes": 79764,
+      "sourceSHA256": "bd13ff3d04e62aefc0172cfa8263ce4a16473fb2940a09b41c7826ff3fb69091",
+      "destination": "s6-original-partial-body.gz",
+      "encoding": "identity"
+    }
+  ],
+  "originalRunStatus": "S6 initial-navigation transport failure retained; gzip roundtrip verified locally. No live routing or acting pass yet.",
+  "readme": "# Lossless animation-table preview\n\nAdds assets/preview/player/animation.json.gz (119555 bytes) as a stored representation of the unchanged 4908797-byte animation table. Decompression equals the original bytes and SHA256 exactly; JSON is never parsed or rewritten. This reduces stored transfer bytes by97.56447455455991 percent. The raw resource,304 models, scripts and protected baseline remain unchanged.\n\nS6 timed out after an exact3373664-byte prefix; its original error/prefix are retained. This proves byte-equivalent storage, not the cause of failure or character acting. The proposed canonical routing is not deployed by this data commit. Identity clients still receive decoded logical bytes; gzip-capable clients may retain stored bytes once routing is deployed.\n"
+}

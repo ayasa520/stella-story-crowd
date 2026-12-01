@@ -1,0 +1,64 @@
+--- a/lib/resources.ts
++++ b/lib/resources.ts
+@@ -80,6 +80,9 @@
+   if(/^music\/[\w-]+\.opus$/.test(path))return `preview/${path}`;
+   if(/^(?:sounds\/[\w-]+|player\/se_[\w-]+)\.wav$/.test(path))return `preview/${path.slice(0,-4)}.flac`;
+   if(/^models\/[\w-]+\/ac\/[\w.-]+\.moc3$/i.test(path))return `preview/${path}.gz`;
++  // Keep this large immutable JSON byte-identical, using the same stored-gzip
++  // transport as model previews. The original resource and404 fallback remain.
++  if(path==="player/animation.json")return `preview/${path}.gz`;
+ }
+ function acceptsGzip(header:string|null){
+   const weights=new Map<string,number>();
+@@ -97,10 +100,10 @@
+   const quality=new URL(request.url).searchParams.get("quality");
+   const usePreview=quality==="preview"||(quality!=="original"&&env.STELLA_HOSTING==="cloudflare");
+   const preview=usePreview?previewAssetMember(path):undefined;
+-  const modelPreview=preview?.endsWith(".moc3.gz")===true;
++  const gzipPreview=preview?.endsWith(".moc3.gz")===true||preview==="preview/player/animation.json.gz";
+   const clientEncoding=(request.cf?.clientAcceptEncoding as string|undefined)??request.headers.get("Accept-Encoding");
+-  const acceptsModelGzip=modelPreview&&acceptsGzip(clientEncoding);
+-  if(range&&(!modelPreview||acceptsModelGzip))headers.Range=range;
++  const acceptsPreviewGzip=gzipPreview&&acceptsGzip(clientEncoding);
++  if(range&&(!gzipPreview||acceptsPreviewGzip))headers.Range=range;
+   let member=preview??path;
+   const attempts:AssetFailureAttempt[]=[];
+   let upstream=await fetch(root+member,{headers});
+@@ -126,26 +129,28 @@
+   // tables. The unversioned compatibility route must revalidate JSON instead
+   // of advertising an hour of freshness for a mutable main-branch document.
+   const cache=revision?"public, max-age=31536000, immutable":path.endsWith(".json")?"no-cache":"public, max-age=3600";
+-  const gzippedModel=modelPreview&&preview===member;
+-  const decodeModel=gzippedModel&&!acceptsModelGzip;
+-  const mediaType=gzippedModel?"application/octet-stream":mime[member.split(".").at(-1)!];
++  const gzippedPreview=gzipPreview&&preview===member;
++  const decodePreview=gzippedPreview&&!acceptsPreviewGzip;
++  // Content type follows the logical resource, not the stored .gz suffix:
++  // JSON remains application/json; model binaries keep the octet-stream fallback.
++  const mediaType=mime[(gzippedPreview?path:member).split(".").at(-1)!];
+   const out=new Headers({"Content-Type":mediaType||"application/octet-stream","Cache-Control":cache,"X-Content-Type-Options":"nosniff","X-Stella-Asset-Revision":revision||"main"});
+-  if(gzippedModel)out.set("Vary","Accept-Encoding");
+-  if(gzippedModel&&acceptsModelGzip){
++  if(gzippedPreview)out.set("Vary","Accept-Encoding");
++  if(gzippedPreview&&acceptsPreviewGzip){
+     out.set("Content-Encoding","gzip");
+     out.set("X-Stella-Precompressed","gzip");
+   }
+   // Content-Length describes the transferred encoding. Never copy a gzip
+   // byte count onto the decoded stream delivered by Workers' fetch runtime.
+-  if(!decodeModel){
++  if(!decodePreview){
+     for(const key of ["content-range","accept-ranges","etag"])if(upstream.headers.has(key))out.set(key,upstream.headers.get(key)!);
+     if(!upstream.headers.has("content-encoding")&&upstream.headers.has("content-length"))out.set("content-length",upstream.headers.get("content-length")!);
+   }
+   // Same-origin delivery preserves canvas readback for the original SDF fonts.
+   // The fixed repository and sanitized asset-only path are not a general proxy.
+-  // Cubism consumes the exact original binary after HTTP decoding. The entry
+-  // Worker reapplies manual encoding after the framework copies the response.
+-  const body=decodeModel?upstream.body?.pipeThrough(new DecompressionStream("gzip")):upstream.body;
++  // Consumers receive the original logical bytes after HTTP decoding. The
++  // entry Worker applies manual encoding only to retained stored-gzip bytes.
++  const body=decodePreview?upstream.body?.pipeThrough(new DecompressionStream("gzip")):upstream.body;
+   return new Response(body,{status:upstream.status,headers:out});
+ }
+ function archiveMember(catalog:AssetCatalog,member:string){
