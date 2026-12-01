@@ -1,0 +1,259 @@
+{
+  "schema": "stella.p27-white-zigzag-offline-source-and-authored-phase-candidate.v1",
+  "rootConfirmed": false,
+  "reviewer": "/root/body_windows_source",
+  "date": "2026-12-01",
+  "status": "ORIGINAL_ASSET_IDENTIFIED_AUTHORED_STAGE_CANDIDATE_ONLY",
+  "result": "The existing original wipe_side_L plus fade_color_white matches the complete striated white cover and reverse reveal. Current renderer already implements this resource path; no new clip, texture, player clock or implementation is needed to stage a bounded normal-UI candidate.",
+  "scope": {
+    "sourceScene": 10200007,
+    "sourceAdjacentNodes": [
+      22,
+      23
+    ],
+    "sourceWindow": "706 through physical video EOF738.9; this reviewer reopened contiguous frames25..199 only",
+    "sourceIdentityFromSealedIndex": {
+      "name": "p27-s10200007-n23-branch231-to-eof",
+      "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/27-remote-dash-qn32.mp4",
+      "bytes": 50768717,
+      "sha256": "3111a76b1dd3b7a797f3040c40de9c7e6a087c7caff64f4ef913393458103f55",
+      "window": [
+        "706",
+        "EOF"
+      ]
+    },
+    "sourceVideoOpenedOrDecoded": false,
+    "canonicalHEAD": "5b64d3932733d59688361b6ed0b009fa13c366eb",
+    "dataHEAD": "421e963f39ab4640237a8ecc90e14621ae1edd05"
+  },
+  "visualFinding": {
+    "completeProcess": "Original forest/Crusch and old panel -> comb-like horizontal white edge entering from right and sweeping left -> fully covered white while the old panel retires -> sustained white -> same finely striated edge revealing the CG from left toward right -> fully clear CG. HUD remains over the wipe. All175 consecutive cells25..199 were read plus native40/180.",
+    "anchors": [
+      {
+        "ordinal": 31,
+        "PTS": 11312528,
+        "TB": "1/16000",
+        "secondsRational": "707033/1000"
+      },
+      {
+        "ordinal": 32,
+        "PTS": 11313072,
+        "TB": "1/16000",
+        "secondsRational": "707067/1000"
+      },
+      {
+        "ordinal": 52,
+        "PTS": 11323728,
+        "TB": "1/16000",
+        "secondsRational": "707733/1000"
+      },
+      {
+        "ordinal": 55,
+        "PTS": 11325328,
+        "TB": "1/16000",
+        "secondsRational": "707833/1000"
+      },
+      {
+        "ordinal": 56,
+        "PTS": 11325872,
+        "TB": "1/16000",
+        "secondsRational": "707867/1000"
+      },
+      {
+        "ordinal": 59,
+        "PTS": 11327472,
+        "TB": "1/16000",
+        "secondsRational": "707967/1000"
+      },
+      {
+        "ordinal": 168,
+        "PTS": 11385600,
+        "TB": "1/16000",
+        "secondsRational": "3558/5"
+      },
+      {
+        "ordinal": 169,
+        "PTS": 11386128,
+        "TB": "1/16000",
+        "secondsRational": "711633/1000"
+      },
+      {
+        "ordinal": 189,
+        "PTS": 11396800,
+        "TB": "1/16000",
+        "secondsRational": "7123/10"
+      },
+      {
+        "ordinal": 190,
+        "PTS": 11397328,
+        "TB": "1/16000",
+        "secondsRational": "712333/1000"
+      }
+    ],
+    "boundaryNuance": "Primary and independent tail reviewers differ slightly on the final faint veil at189 versus190. Both have clear CG by190; this source candidate does not require choosing that last subframe or infer a timer from it."
+  },
+  "assetAndOriginalCode": {
+    "prefab": "APK assets/bin/Data/b71f9fd196a9e3743a9435b4a0908561; GameObject wipe_side_L; Fade pathID10; FadeRawImage pathID8",
+    "texture": "Fade texture pointer(3,1) -> APK member04779e33adc437f488f2d41782242c49 object1,450x600 Alpha8. Native decoded alpha equals current D PNG alpha byte-for-byte (270000 bytes; SHA a008e15d51af28e7a0eba0811387cd1cda7b0bcb9dcecd05af818ba715ec52e3). Existing alpha preview equals those bytes too.",
+    "material": "FadeRawImage pointer(2,1) ->861a1b8806fe648428937670e44bae6d object1 UI-Fade-Texture, _Scale=5 and non-Reverse. Shader ad433b689d71d684580bd581f919c837 object1 UI/Fade Texture.",
+    "shader": "Original exported GLES fragment reads _MaskTex alpha and _MainTex RGB: alpha=clamp(Range*(a*5+2)+a-1,0,1). Current transitions.js204..240 implements the same rule and out0->1/in1->0.",
+    "directionDiscriminant": "wipe_side_L alpha is exactly0 throughout the leftmost column and255 throughout the rightmost; y-dependent intermediate rows retain the observed horizontal fine-tooth edge. Increasing Range covers the right first and finishes with complete white; decreasing it reveals the left first. Control wipe_side_R has opposite polarity/direction. This identification uses actual pixels/formula/original pointers, not the L/R names.",
+    "whiteDiscriminant": "Current fade_color_white.png is RGB32x32 with every channel min=max255. Existing manifest binds it to the original color bundle. The shader ignores the color texture alpha.",
+    "clip": "The original matching component is Fade, not FadeAnim; transitions.wipes.wipe_side_L.animations is empty. No special AnimationClip is required. The existing generic wipe_duration0.7 is retained; current command syntax has only resource/image/normalized start and introduces no duration argument. The observed process is compatible with this existing rule but does not recover the P27 native invocation or a separate hold timer.",
+    "readBounds": "17 configured prefab GameObject identities were read, with only the L/R component/material/texture links resolved (22 serialized files total). Source hashes that overlap the existing player assets manifest all match. No original assets were copied or rebaked."
+  },
+  "minimalCurrentPlayerPlacement": {
+    "node22Command": [
+      "",
+      "",
+      "WipeOut,\"wipe_side_L\",\"fade_color_white\",0"
+    ],
+    "node23Command": [
+      "",
+      "WipeIn,\"wipe_side_L\",\"fade_color_white\",0",
+      ""
+    ],
+    "phaseMeaning": "Current afterText runs phase2 at player.js672..677 while the original dialogue panel is still owned; awaiting Out closes the scene cover before the next node can change resources. The cover is a sibling outside the fading card and before dialogue overlays (transitions.js4..20), so automatic CardOut/resource awaits behind it do not erase the full white cover. Current enter runs phase0 at527 before image loading at564; In must therefore not be phase0. Picture decode/commit and ordinary CardIn finish at564..571, phase1 runs at577, and speech/text panel follows at581..593. In in phase1 reveals the installed CG before the new text panel.",
+    "sourceAuthorship": "This is an explicit authored reconstruction proposal using supported normal three-phase fields. Original CSV phase/resource invocation/start remain unrecovered. It is usable as a normal stage/preview candidate without pretending that source metadata was recovered.",
+    "noTimingPatch": "No Wait, duration override, CardOut, End, new node, changed edge, background/image substitution, clip edit, asynchronous freeze or clock change is proposed. The white hold must follow actual progression/resource ownership; recording holds are not copied into commands."
+  },
+  "nextRealUIComparison": {
+    "singleNodeOut": "Normal Studio node22: add/select WipeOut in command[2] with resource wipe_side_L, image fade_color_white, normalized start0. #play (本条素材试听), then #finishNode (执行本条结束演出) runs the existing material preview exit phase. This only checks the outgoing wipe resource, not the full route.",
+    "singleNodeReveal": "With the candidate source phases present and the correct22->23 incoming path selected, normal node23 #play restores the resolver before.wipe_covered state, loads its image through the existing editor path and executes its phase1 In. Use the ordinary command form, not PlayFX audition (which owns a different API).",
+    "continuousRequiredForBehavior": "The useful complete comparison is ordinary #openPlayer (播放剧情) starting node22, then traverse once through23. Check right->left cover, panel over white, white surviving actual image awaits, left->right reveal of ADV_still_002, and no old forest/black exposure. Compare full original source25..199; do not judge from a single frame.",
+    "assets": [
+      "/player-assets/wipe_side_L-mask.png",
+      "/player-assets/fade_color_white.png",
+      "/player-assets/transitions.json#/wipes/wipe_side_L"
+    ],
+    "notExecuted": true
+  },
+  "separateCGBeforeMovieGap": "This candidate addresses only22->23 white cover/reveal. Parent reports both runtime image reviews confirmed that current CG becomes black before the panel finishes retiring, whereas source retires panel, holds CG, then retires CG. Current changing branch player.js446..447 starts closePanel without awaiting it alongside the faster cardOut; this source relationship explains the concurrency being observed, but does not establish the original P27 dispatch owner or authorize a global await change. No extra script CardOut/Wait is proposed to hide that lifecycle difference.",
+  "notAccepted": [
+    "original CSV command phase or exact native invocation token",
+    "P27-native hold timer",
+    "pixel-exact projected geometry or complete runtime match",
+    "CG-to-movie panel/foreground ordering fix",
+    "new audio/BGM claims",
+    "whole P27 or restoration acceptance"
+  ],
+  "executionAndWrites": {
+    "browser": false,
+    "API": false,
+    "network": false,
+    "newFfmpegOrProbe": false,
+    "audioDSP": false,
+    "videoOrAudioDecode": false,
+    "newImagesGenerated": false,
+    "existingImagesOpened": 13,
+    "originalStaticTextureDecodeOnly": true,
+    "nativeTypeTreesAndShaderTextOnly": true,
+    "candidateOrProductExecuted": false,
+    "COrDWrites": false,
+    "dependencyInstall": false,
+    "ownedReadUtilityBytecodeRemoved": true,
+    "persistentWrites": "Only this new A directory. Two bytecode caches produced by the failed read-side module import were identified by exactmtime/size, removed and recorded; later offline readers disabled bytecode writes."
+  },
+  "sourceRefs": {
+    "sourceIndex": {
+      "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-source-tail-nativepts-material-20261130-v2/p27-s10200007-n23-branch231-to-eof/index.rootfalse.json",
+      "bytes": 890523,
+      "sha256": "c391f1194619dd50a70c8282796df69803045baa6cb900ff2b3eb1b210347ad1"
+    },
+    "primaryTailReceipt": {
+      "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-complete-nativepts-primary-image-rootfalse-20261201-v1/receipt.rootfalse.json",
+      "bytes": 2085,
+      "sha256": "56c880d3037ecee3889ba9afc4bcaf04ca0cab25e74422a4e80300cbf120452f"
+    },
+    "primaryTailReport": {
+      "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-complete-nativepts-primary-image-rootfalse-20261201-v1/report.rootfalse.json",
+      "bytes": 48980,
+      "sha256": "8310b37c01e6a97c28766cc9bbc46792ec34f9569dabdf712483557e8ed5724c"
+    },
+    "independentTailReceipt": {
+      "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-independent-peer-20261201-v1/receipt.rootfalse.json",
+      "bytes": 22839,
+      "sha256": "eb9147b8d4cd91bed967bbca1aaeac66a76e53149c345ffea957caa98c5b2116"
+    },
+    "nativeSceneCurrent": {
+      "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/data-checkout/native/scenes/10200007.json",
+      "bytes": 81073,
+      "sha256": "51259fe2ec90d6bf474ffc1db18de8f1a42eb804dfa1235789ac9c7cf618c88f"
+    },
+    "transitionsJSON": {
+      "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/data-checkout/assets/player/transitions.json",
+      "bytes": 11394,
+      "sha256": "69ee8651da1c9ee449410c15bc72e455e9f6c3b4bf75309674077d2b8f0017fd"
+    },
+    "playerAssetsManifest": {
+      "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/data-checkout/assets/player/manifest.json",
+      "bytes": 2478697,
+      "sha256": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1"
+    },
+    "whiteRGB": {
+      "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/data-checkout/assets/player/fade_color_white.png",
+      "bytes": 98,
+      "sha256": "c00cf2cc0bdba6ec502e7330a2c4b54e792d4d0135adf2e965d4573b57ddf234"
+    },
+    "canonicalTransitions": {
+      "path": "/home/rikka/Projects/stella/artifacts/stella-site-repair-source/.sites-checkout/public/studio/transitions.js",
+      "bytes": 15056,
+      "sha256": "6843365116be572e48a16f3eadc2f182b26af5d164e3b101058e42f6d24a17ed"
+    },
+    "canonicalPlayer": {
+      "path": "/home/rikka/Projects/stella/artifacts/stella-site-repair-source/.sites-checkout/public/player/player.js",
+      "bytes": 59556,
+      "sha256": "f2b86be9d643c75a72eda9a7842efef44360b4c5c64972ac4632bbaf9783ff45"
+    },
+    "canonicalCommands": {
+      "path": "/home/rikka/Projects/stella/artifacts/stella-site-repair-source/.sites-checkout/config/commands.json",
+      "bytes": 9315,
+      "sha256": "afd994e7a39fdcdf8f66c1f440d6ae7e8e4b9b773858aa1a5d5d5353eabcd3e9"
+    },
+    "commandParserSource": {
+      "path": "/home/rikka/Projects/stella/story_studio/commands.py",
+      "bytes": 10472,
+      "sha256": "a7fddb42ebe559cc38e0033bbbc6e611e55a5777865111b0d2fc1cde798ed25e"
+    },
+    "transitionExporterSource": {
+      "path": "/home/rikka/Projects/stella/story_studio/transitions.py",
+      "bytes": 6538,
+      "sha256": "36d518569db0f624739882f7fc1d79ee878c4e937f273db88adc5852815c8be2"
+    },
+    "originalAssetConfig": {
+      "path": "/home/rikka/Projects/stella/story_studio/config/player_assets.json",
+      "bytes": 7035,
+      "sha256": "aa864e43039fd7605508122e7488dda58327cb71dcfd78a62f9a8e5b21b95fd5"
+    },
+    "nativeBinding": {
+      "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-white-zigzag-source-and-phase-candidate-rootfalse-20261201-v1/native-binding.rootfalse.json",
+      "bytes": 14467,
+      "sha256": "b37a51327b5f2583177ff23bbf11fdfab3e0fe53e4f4b76b2a03b005a9541ae9"
+    },
+    "nativeShaderFragment": {
+      "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-white-zigzag-source-and-phase-candidate-rootfalse-20261201-v1/native-shader-fragment.rootfalse.json",
+      "bytes": 1251,
+      "sha256": "b396ab0f69a366e5f6d66110511fcd25ef07b92348c62250084cbaae5fd20781"
+    },
+    "originalAlphaMatch": {
+      "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-white-zigzag-source-and-phase-candidate-rootfalse-20261201-v1/original-texture-alpha-match.rootfalse.json",
+      "bytes": 1059,
+      "sha256": "019fa5daccbab86d16664b0f2993ac1478827d485397f4f46d22b535ed6c5d9a"
+    },
+    "ownedBytecodeCleanup": {
+      "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-white-zigzag-source-and-phase-candidate-rootfalse-20261201-v1/owned-bytecode-cleanup.rootfalse.json",
+      "bytes": 849,
+      "sha256": "224a9019bf38f11837d2a755dcb5cf0f85c91737eb15b44eb270cff7f837fcd1"
+    },
+    "parameters": {
+      "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-white-zigzag-source-and-phase-candidate-rootfalse-20261201-v1/parameters.rootfalse.json",
+      "bytes": 2304,
+      "sha256": "b2945808c770f0de9334059d2a447f0e63fc755a7d16c67ceec82b3e708c2eac"
+    },
+    "openedImages": {
+      "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-white-zigzag-source-and-phase-candidate-rootfalse-20261201-v1/opened-images.rootfalse.json",
+      "bytes": 6174,
+      "sha256": "351c427cffe7c4e026d479135bd8de5a6fddc01c928de9a8fe93f87e26ddd494"
+    }
+  }
+}
