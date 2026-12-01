@@ -6053,20 +6053,6 @@
             "video",
             "voice"
           ]
-        },
-        {
-          "code": "missing_transition",
-          "severity": "warning",
-          "message": "The CG-backed ―完― panel is followed by CLEAR at733s and a route-clear reward. Original executable ending node identity remains unknown.",
-          "scenarioId": 23,
-          "branchId": 231
-        },
-        {
-          "code": "transition_review_pending",
-          "severity": "warning",
-          "message": "This explicit route still needs evidence review.",
-          "scenarioId": 23,
-          "branchId": 231
         }
       ],
       "branches": [
@@ -6074,43 +6060,48 @@
           "branchId": 231,
           "stableKey": "s10200007-p27-at0716-next",
           "nativeIdOrigin": "authored",
-          "verification": "pending",
-          "state": "missing",
+          "verification": "observed",
+          "state": "confirmed",
           "evidence": [
             {
-              "segmentId": "p27-s10200007",
-              "start": 716.0,
-              "end": 723.0,
-              "sourceAnchorSeconds": 716,
-              "ocrReviewed": true,
-              "frame": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/27/coarse-1hz/crops/021480-dialogue.png",
-              "ocrEventId": "merged-0170",
-              "sourceSha256": "3111a76b1dd3b7a797f3040c40de9c7e6a087c7caff64f4ef913393458103f55",
-              "sourceVideo": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/27-remote-dash-qn32.mp4",
-              "originalOCRText": "—完一",
-              "ocrConfidence": 0.63725,
-              "ocrReviewReasons": [
-                "low_confidence"
-              ],
-              "visualReviewer": "root",
-              "rootDecision": {
-                "interval": [
-                  716,
-                  723
-                ],
-                "canonicalAnchorSeconds": 716,
-                "action": "merge-same-cg-narrative-panel",
-                "speaker": "",
-                "text": "―完―",
-                "scenarioType": 1,
-                "witnessTimes": [
-                  716,
-                  722.5,
-                  723
-                ]
+              "kind": "dual-independent-visual-chronology-and-resource-identity-with-separate-authored-functional-restoration-decision",
+              "attribution": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-normal-ending-source-bound-candidate-rootfalse-20261201-v2/source-attribution.rootfalse.json",
+                "bytes": 19198,
+                "sha256": "6667a5724416193a5763bc845eff44acb9eb9168a3163b70b3337230c16d641e"
               },
-              "rootReviewWitnessTime": null,
-              "recordingId": "bili-capital-27"
+              "primaryReport": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-complete-nativepts-primary-image-rootfalse-20261201-v1/report.rootfalse.json",
+                "bytes": 48980,
+                "sha256": "8310b37c01e6a97c28766cc9bbc46792ec34f9569dabdf712483557e8ed5724c"
+              },
+              "primarySeal": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-complete-nativepts-primary-image-rootfalse-20261201-v1/receipt.rootfalse.json",
+                "bytes": 2085,
+                "sha256": "56c880d3037ecee3889ba9afc4bcaf04ca0cab25e74422a4e80300cbf120452f"
+              },
+              "independentPeer": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-independent-peer-20261201-v1/receipt.rootfalse.json",
+                "bytes": 22839,
+                "sha256": "eb9147b8d4cd91bed967bbca1aaeac66a76e53149c345ffea957caa98c5b2116"
+              },
+              "sourceIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-source-tail-nativepts-material-20261130-v2/p27-s10200007-n23-branch231-to-eof/index.rootfalse.json",
+                "bytes": 890523,
+                "sha256": "c391f1194619dd50a70c8282796df69803045baa6cb900ff2b3eb1b210347ad1"
+              },
+              "rootMediaClosure": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-source-tail-root-preparation-20261130-v2/actual-media.independent-root-closure.json",
+                "bytes": 7983,
+                "sha256": "0369f7669967b530b84ecb9a14b30e14abac1cf2a4f9eb068098c27b972df3e5"
+              },
+              "visualResourceIdentitySupported": true,
+              "originalExecutableStructureRecovered": false,
+              "rootAuthoredDecision": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-ending-normal-root-preparation-20261201-v1/authored-restoration-decision.root-approved.json",
+                "bytes": 2198,
+                "sha256": "4add7a78105f318dad351a3e4c491a36e7a0b1cf0dcc52f565c98ac9d007197e"
+              }
             }
           ],
           "gainPointsRecovered": false
@@ -6158,6 +6149,358 @@
             }
           }
         ]
+      }
+    },
+    "24": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10200007-p27-ending-video",
+      "sourceText": "",
+      "translation": "",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "kind": "observed-whole-closing-resource-rendered-through-authored-VIDEO-row",
+          "attribution": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-normal-ending-source-bound-candidate-rootfalse-20261201-v2/source-attribution.rootfalse.json",
+            "bytes": 19198,
+            "sha256": "6667a5724416193a5763bc845eff44acb9eb9168a3163b70b3337230c16d641e"
+          },
+          "primaryReport": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-complete-nativepts-primary-image-rootfalse-20261201-v1/report.rootfalse.json",
+            "bytes": 48980,
+            "sha256": "8310b37c01e6a97c28766cc9bbc46792ec34f9569dabdf712483557e8ed5724c"
+          },
+          "independentPeer": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-independent-peer-20261201-v1/receipt.rootfalse.json",
+            "bytes": 22839,
+            "sha256": "eb9147b8d4cd91bed967bbca1aaeac66a76e53149c345ffea957caa98c5b2116"
+          },
+          "reference": {
+            "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/episode7-front-20261121-v1/dive01-out-resource-reference/receipt.json",
+            "bytes": 20577,
+            "sha256": "46304a0341284848a441a5d9a4b7152ac31a290befa6b1280a43891edb90b644"
+          },
+          "resource": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/data-checkout/assets/movies/adv_dive01_out.mp4",
+            "bytes": 1199214,
+            "sha256": "b32614c0929effd463d14950b900f8eb370f780056e753581cb31410b1a53c5c"
+          },
+          "originalResource": {
+            "path": "/home/rikka/Projects/stella/data/extracted_archives/limeos/LIMEOS/videos/adv_dive01_out.mp4",
+            "bytes": 1199214,
+            "sha256": "b32614c0929effd463d14950b900f8eb370f780056e753581cb31410b1a53c5c"
+          },
+          "originalScenarioIdRecovered": false,
+          "originalScenarioTypeRecovered": false,
+          "originalAttachmentRecovered": false,
+          "originalPhaseOrWaitRecovered": false,
+          "exactAssetToSourcePTSAlignmentAccepted": false
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "voice"
+      ],
+      "issues": [],
+      "branches": [
+        {
+          "branchId": 241,
+          "stableKey": "s10200007-p27-ending-video-next",
+          "nativeIdOrigin": "authored",
+          "gainPointsRecovered": false,
+          "state": "confirmed",
+          "verification": "observed",
+          "evidence": [
+            {
+              "kind": "dual-independent-visual-chronology-and-resource-identity-with-separate-authored-functional-restoration-decision",
+              "attribution": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-normal-ending-source-bound-candidate-rootfalse-20261201-v2/source-attribution.rootfalse.json",
+                "bytes": 19198,
+                "sha256": "6667a5724416193a5763bc845eff44acb9eb9168a3163b70b3337230c16d641e"
+              },
+              "primaryReport": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-complete-nativepts-primary-image-rootfalse-20261201-v1/report.rootfalse.json",
+                "bytes": 48980,
+                "sha256": "8310b37c01e6a97c28766cc9bbc46792ec34f9569dabdf712483557e8ed5724c"
+              },
+              "primarySeal": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-complete-nativepts-primary-image-rootfalse-20261201-v1/receipt.rootfalse.json",
+                "bytes": 2085,
+                "sha256": "56c880d3037ecee3889ba9afc4bcaf04ca0cab25e74422a4e80300cbf120452f"
+              },
+              "independentPeer": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-independent-peer-20261201-v1/receipt.rootfalse.json",
+                "bytes": 22839,
+                "sha256": "eb9147b8d4cd91bed967bbca1aaeac66a76e53149c345ffea957caa98c5b2116"
+              },
+              "sourceIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-source-tail-nativepts-material-20261130-v2/p27-s10200007-n23-branch231-to-eof/index.rootfalse.json",
+                "bytes": 890523,
+                "sha256": "c391f1194619dd50a70c8282796df69803045baa6cb900ff2b3eb1b210347ad1"
+              },
+              "rootMediaClosure": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-source-tail-root-preparation-20261130-v2/actual-media.independent-root-closure.json",
+                "bytes": 7983,
+                "sha256": "0369f7669967b530b84ecb9a14b30e14abac1cf2a4f9eb068098c27b972df3e5"
+              },
+              "visualResourceIdentitySupported": true,
+              "originalExecutableStructureRecovered": false,
+              "rootAuthoredDecision": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-ending-normal-root-preparation-20261201-v1/authored-restoration-decision.root-approved.json",
+                "bytes": 2198,
+                "sha256": "4add7a78105f318dad351a3e4c491a36e7a0b1cf0dcc52f565c98ac9d007197e"
+              }
+            }
+          ]
+        }
+      ],
+      "repairEvidence": {
+        "ending": {
+          "packet": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-ending-normal-root-preparation-20261201-v1/ending-sequence.root-approved.json",
+          "evidence": [
+            {
+              "kind": "dual-independent-visual-chronology-and-resource-identity-with-separate-authored-functional-restoration-decision",
+              "attribution": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-normal-ending-source-bound-candidate-rootfalse-20261201-v2/source-attribution.rootfalse.json",
+                "bytes": 19198,
+                "sha256": "6667a5724416193a5763bc845eff44acb9eb9168a3163b70b3337230c16d641e"
+              },
+              "primaryReport": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-complete-nativepts-primary-image-rootfalse-20261201-v1/report.rootfalse.json",
+                "bytes": 48980,
+                "sha256": "8310b37c01e6a97c28766cc9bbc46792ec34f9569dabdf712483557e8ed5724c"
+              },
+              "primarySeal": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-complete-nativepts-primary-image-rootfalse-20261201-v1/receipt.rootfalse.json",
+                "bytes": 2085,
+                "sha256": "56c880d3037ecee3889ba9afc4bcaf04ca0cab25e74422a4e80300cbf120452f"
+              },
+              "independentPeer": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-independent-peer-20261201-v1/receipt.rootfalse.json",
+                "bytes": 22839,
+                "sha256": "eb9147b8d4cd91bed967bbca1aaeac66a76e53149c345ffea957caa98c5b2116"
+              },
+              "sourceIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-source-tail-nativepts-material-20261130-v2/p27-s10200007-n23-branch231-to-eof/index.rootfalse.json",
+                "bytes": 890523,
+                "sha256": "c391f1194619dd50a70c8282796df69803045baa6cb900ff2b3eb1b210347ad1"
+              },
+              "rootMediaClosure": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-source-tail-root-preparation-20261130-v2/actual-media.independent-root-closure.json",
+                "bytes": 7983,
+                "sha256": "0369f7669967b530b84ecb9a14b30e14abac1cf2a4f9eb068098c27b972df3e5"
+              },
+              "visualResourceIdentitySupported": true,
+              "originalExecutableStructureRecovered": false,
+              "rootAuthoredDecision": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-ending-normal-root-preparation-20261201-v1/authored-restoration-decision.root-approved.json",
+                "bytes": 2198,
+                "sha256": "4add7a78105f318dad351a3e4c491a36e7a0b1cf0dcc52f565c98ac9d007197e"
+              }
+            }
+          ],
+          "originalScenarioIdRecovered": false
+        }
+      }
+    },
+    "25": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10200007-p27-ending-clear",
+      "sourceText": "CLEAR",
+      "translation": "通关",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "kind": "separate-observed-CLEAR-rendered-through-authored-TITLE-row",
+          "attribution": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-normal-ending-source-bound-candidate-rootfalse-20261201-v2/source-attribution.rootfalse.json",
+            "bytes": 19198,
+            "sha256": "6667a5724416193a5763bc845eff44acb9eb9168a3163b70b3337230c16d641e"
+          },
+          "primaryReport": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-complete-nativepts-primary-image-rootfalse-20261201-v1/report.rootfalse.json",
+            "bytes": 48980,
+            "sha256": "8310b37c01e6a97c28766cc9bbc46792ec34f9569dabdf712483557e8ed5724c"
+          },
+          "independentPeer": {
+            "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-independent-peer-20261201-v1/receipt.rootfalse.json",
+            "bytes": 22839,
+            "sha256": "eb9147b8d4cd91bed967bbca1aaeac66a76e53149c345ffea957caa98c5b2116"
+          },
+          "observedText": [
+            "IFルート：クルシュ",
+            "CLEAR"
+          ],
+          "translationIsAuthoredLocalization": true,
+          "originalScenarioIdRecovered": false,
+          "originalScenarioTypeRecovered": false,
+          "originalCommandPhaseRecovered": false
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [],
+      "branches": [
+        {
+          "branchId": 251,
+          "stableKey": "s10200007-p27-ending-clear-next",
+          "nativeIdOrigin": "authored",
+          "gainPointsRecovered": false,
+          "state": "confirmed",
+          "verification": "observed",
+          "evidence": [
+            {
+              "kind": "dual-independent-visual-chronology-and-resource-identity-with-separate-authored-functional-restoration-decision",
+              "attribution": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-normal-ending-source-bound-candidate-rootfalse-20261201-v2/source-attribution.rootfalse.json",
+                "bytes": 19198,
+                "sha256": "6667a5724416193a5763bc845eff44acb9eb9168a3163b70b3337230c16d641e"
+              },
+              "primaryReport": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-complete-nativepts-primary-image-rootfalse-20261201-v1/report.rootfalse.json",
+                "bytes": 48980,
+                "sha256": "8310b37c01e6a97c28766cc9bbc46792ec34f9569dabdf712483557e8ed5724c"
+              },
+              "primarySeal": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-complete-nativepts-primary-image-rootfalse-20261201-v1/receipt.rootfalse.json",
+                "bytes": 2085,
+                "sha256": "56c880d3037ecee3889ba9afc4bcaf04ca0cab25e74422a4e80300cbf120452f"
+              },
+              "independentPeer": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-independent-peer-20261201-v1/receipt.rootfalse.json",
+                "bytes": 22839,
+                "sha256": "eb9147b8d4cd91bed967bbca1aaeac66a76e53149c345ffea957caa98c5b2116"
+              },
+              "sourceIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-source-tail-nativepts-material-20261130-v2/p27-s10200007-n23-branch231-to-eof/index.rootfalse.json",
+                "bytes": 890523,
+                "sha256": "c391f1194619dd50a70c8282796df69803045baa6cb900ff2b3eb1b210347ad1"
+              },
+              "rootMediaClosure": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-source-tail-root-preparation-20261130-v2/actual-media.independent-root-closure.json",
+                "bytes": 7983,
+                "sha256": "0369f7669967b530b84ecb9a14b30e14abac1cf2a4f9eb068098c27b972df3e5"
+              },
+              "visualResourceIdentitySupported": true,
+              "originalExecutableStructureRecovered": false,
+              "rootAuthoredDecision": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-ending-normal-root-preparation-20261201-v1/authored-restoration-decision.root-approved.json",
+                "bytes": 2198,
+                "sha256": "4add7a78105f318dad351a3e4c491a36e7a0b1cf0dcc52f565c98ac9d007197e"
+              }
+            }
+          ],
+          "nativeTransitionOrigin": "authored",
+          "originalPayloadRecovered": false,
+          "terminal": {
+            "kind": "finish-without-successor",
+            "nativeRepresentation": "omitted-destination-fields",
+            "rootConfirmed": true,
+            "originalPayloadRecovered": false,
+            "evidence": [
+              {
+                "kind": "explicit-authored-no-successor-completion-to-reproduce-observed-return-to-own-chart",
+                "attribution": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-normal-ending-source-bound-candidate-rootfalse-20261201-v2/source-attribution.rootfalse.json",
+                  "bytes": 19198,
+                  "sha256": "6667a5724416193a5763bc845eff44acb9eb9168a3163b70b3337230c16d641e"
+                },
+                "primaryReport": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-complete-nativepts-primary-image-rootfalse-20261201-v1/report.rootfalse.json",
+                  "bytes": 48980,
+                  "sha256": "8310b37c01e6a97c28766cc9bbc46792ec34f9569dabdf712483557e8ed5724c"
+                },
+                "independentPeer": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-independent-peer-20261201-v1/receipt.rootfalse.json",
+                  "bytes": 22839,
+                  "sha256": "eb9147b8d4cd91bed967bbca1aaeac66a76e53149c345ffea957caa98c5b2116"
+                },
+                "originalFINISHPayloadRecovered": false,
+                "observedENDDisplayDoesNotProveNativePayload": true,
+                "rootAuthoredDecision": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-ending-normal-root-preparation-20261201-v1/authored-restoration-decision.root-approved.json",
+                  "bytes": 2198,
+                  "sha256": "4add7a78105f318dad351a3e4c491a36e7a0b1cf0dcc52f565c98ac9d007197e"
+                },
+                "noSuccessorProposed": true,
+                "rewardUIExcluded": true
+              }
+            ]
+          }
+        }
+      ],
+      "repairEvidence": {
+        "ending": {
+          "packet": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-ending-normal-root-preparation-20261201-v1/ending-sequence.root-approved.json",
+          "evidence": [
+            {
+              "kind": "dual-independent-visual-chronology-and-resource-identity-with-separate-authored-functional-restoration-decision",
+              "attribution": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-normal-ending-source-bound-candidate-rootfalse-20261201-v2/source-attribution.rootfalse.json",
+                "bytes": 19198,
+                "sha256": "6667a5724416193a5763bc845eff44acb9eb9168a3163b70b3337230c16d641e"
+              },
+              "primaryReport": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-complete-nativepts-primary-image-rootfalse-20261201-v1/report.rootfalse.json",
+                "bytes": 48980,
+                "sha256": "8310b37c01e6a97c28766cc9bbc46792ec34f9569dabdf712483557e8ed5724c"
+              },
+              "primarySeal": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-complete-nativepts-primary-image-rootfalse-20261201-v1/receipt.rootfalse.json",
+                "bytes": 2085,
+                "sha256": "56c880d3037ecee3889ba9afc4bcaf04ca0cab25e74422a4e80300cbf120452f"
+              },
+              "independentPeer": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-independent-peer-20261201-v1/receipt.rootfalse.json",
+                "bytes": 22839,
+                "sha256": "eb9147b8d4cd91bed967bbca1aaeac66a76e53149c345ffea957caa98c5b2116"
+              },
+              "sourceIndex": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-source-tail-nativepts-material-20261130-v2/p27-s10200007-n23-branch231-to-eof/index.rootfalse.json",
+                "bytes": 890523,
+                "sha256": "c391f1194619dd50a70c8282796df69803045baa6cb900ff2b3eb1b210347ad1"
+              },
+              "rootMediaClosure": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-source-tail-root-preparation-20261130-v2/actual-media.independent-root-closure.json",
+                "bytes": 7983,
+                "sha256": "0369f7669967b530b84ecb9a14b30e14abac1cf2a4f9eb068098c27b972df3e5"
+              },
+              "visualResourceIdentitySupported": true,
+              "originalExecutableStructureRecovered": false,
+              "rootAuthoredDecision": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-ending-normal-root-preparation-20261201-v1/authored-restoration-decision.root-approved.json",
+                "bytes": 2198,
+                "sha256": "4add7a78105f318dad351a3e4c491a36e7a0b1cf0dcc52f565c98ac9d007197e"
+              }
+            }
+          ],
+          "originalScenarioIdRecovered": false
+        }
       }
     }
   },
@@ -6723,30 +7066,9 @@
         "video",
         "voice"
       ]
-    },
-    {
-      "code": "missing_transition",
-      "severity": "warning",
-      "message": "The CG-backed ―完― panel is followed by CLEAR at733s and a route-clear reward. Original executable ending node identity remains unknown.",
-      "scenarioId": 23,
-      "branchId": 231
-    },
-    {
-      "code": "transition_review_pending",
-      "severity": "warning",
-      "message": "This explicit route still needs evidence review.",
-      "scenarioId": 23,
-      "branchId": 231
     }
   ],
-  "unresolvedBranches": [
-    {
-      "scenarioId": 23,
-      "branchId": 231,
-      "stableKey": "s10200007-p27-at0716-next",
-      "reason": "The CG-backed ―完― panel is followed by CLEAR at733s and a route-clear reward. Original executable ending node identity remains unknown."
-    }
-  ],
+  "unresolvedBranches": [],
   "restorationStatus": "rough",
   "structuralValidation": "passed",
   "playbackValidation": "not-run",
@@ -6865,6 +7187,16 @@
       "stableKey": "s10200007-p27-at0716",
       "scenarioId": 23,
       "order": 7260.0
+    },
+    {
+      "stableKey": "s10200007-p27-ending-video",
+      "scenarioId": 24,
+      "order": 7261.0
+    },
+    {
+      "stableKey": "s10200007-p27-ending-clear",
+      "scenarioId": 25,
+      "order": 7262.0
     }
   ],
   "sceneSegments": [
@@ -7135,5 +7467,48 @@
       "commandsInferred": false,
       "observation": "A complete four-character illustration shows Subaru with flowers, Crusch, Wilhelm and Ferris. The blue narrative panel displays ―完―; by723s the same image/panel begins fading. Original resource and command phase are unknown."
     }
-  ]
+  ],
+  "repairEvidence": {
+    "terminalEndings": [
+      {
+        "packet": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-ending-normal-root-preparation-20261201-v1/ending-sequence.root-approved.json",
+        "terminal": {
+          "kind": "finish-without-successor",
+          "nativeRepresentation": "omitted-destination-fields",
+          "rootConfirmed": true,
+          "originalPayloadRecovered": false,
+          "evidence": [
+            {
+              "kind": "explicit-authored-no-successor-completion-to-reproduce-observed-return-to-own-chart",
+              "attribution": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-normal-ending-source-bound-candidate-rootfalse-20261201-v2/source-attribution.rootfalse.json",
+                "bytes": 19198,
+                "sha256": "6667a5724416193a5763bc845eff44acb9eb9168a3163b70b3337230c16d641e"
+              },
+              "primaryReport": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-complete-nativepts-primary-image-rootfalse-20261201-v1/report.rootfalse.json",
+                "bytes": 48980,
+                "sha256": "8310b37c01e6a97c28766cc9bbc46792ec34f9569dabdf712483557e8ed5724c"
+              },
+              "independentPeer": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-tail-independent-peer-20261201-v1/receipt.rootfalse.json",
+                "bytes": 22839,
+                "sha256": "eb9147b8d4cd91bed967bbca1aaeac66a76e53149c345ffea957caa98c5b2116"
+              },
+              "originalFINISHPayloadRecovered": false,
+              "observedENDDisplayDoesNotProveNativePayload": true,
+              "rootAuthoredDecision": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-ending-normal-root-preparation-20261201-v1/authored-restoration-decision.root-approved.json",
+                "bytes": 2198,
+                "sha256": "4add7a78105f318dad351a3e4c491a36e7a0b1cf0dcc52f565c98ac9d007197e"
+              },
+              "noSuccessorProposed": true,
+              "rewardUIExcluded": true
+            }
+          ]
+        },
+        "originalPayloadRecovered": false
+      }
+    ]
+  }
 }
