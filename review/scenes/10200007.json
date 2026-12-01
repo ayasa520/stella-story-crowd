@@ -5651,7 +5651,10 @@
         "se",
         "talk_chara",
         "video",
-        "voice"
+        "voice",
+        "motion.body",
+        "motion.face",
+        "motion.extra"
       ],
       "issues": [
         {
@@ -6000,6 +6003,431 @@
               "noFittedWaitDurationOrAdditionalCardOut": true,
               "scope": "Only white cover at22 phase2 and white reveal after decoded CG installation at23 phase1. Original CSV phases remain unknown. CG-to-movie retirement and epilogue text presentation are separate unresolved gaps."
             }
+          }
+        ],
+        "offlineEditor": [
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-crusch22-normal-script-qa-candidate-rootfalse-20261202-v1/node22.body-act_egao.candidate.rootfalse.json",
+            "packetSha256": "2ffb368fb61680ccda0b3f5d163b6f21b23fae4e13cf2082f151eea42b5486c5",
+            "baseSha": "756ad5a2d9aacb623139d1d8e9130732d9f5a727",
+            "rootConfirmed": false,
+            "sceneId": 10200007,
+            "scenarioId": 22,
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "classification": "candidate/provisional body-only normal-script QA input; no actual-render visual acceptance",
+              "candidate": true,
+              "provisional": true,
+              "qaIntent": true,
+              "actualVisualAccepted": false,
+              "formalMotionAccepted": false,
+              "mainPublicationAuthorized": false,
+              "wholeSceneAccepted": false,
+              "originalCsvRecovered": false,
+              "originalTokenRecovered": false,
+              "exactTimingValidated": false,
+              "faceAccepted": false,
+              "extraLayersAccepted": false,
+              "bodyToken": "act_egao",
+              "bodyTokenIsCandidate": true,
+              "verifiedMotionComponents": [],
+              "identity": {
+                "stableKey": "s10200007-p27-at0706",
+                "uniqueId": 1020000700022,
+                "normalStudioNodeId": "node:10200007:1020000700022",
+                "effectiveStudioIdSuffix": "1020000700022",
+                "basis": "Existing canonical stableNode uses review.studioNodeId || native uniq_id. Current review has no studioNodeId property.",
+                "reviewStudioNodeIdPresent": false,
+                "reviewStudioNodeId": null,
+                "ownedOrStudioIdFactCreated": false,
+                "canonicalImplementation": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-site-repair-source/.sites-checkout/lib/studio-native.ts",
+                  "bytes": 32082,
+                  "sha256": "5cad757a5b8c9ba1444ec466a9e44b9cbeadd0be24280d1189d1d9cfa814e396"
+                }
+              },
+              "sourceSource": {
+                "name": "p27-ending-existing-704-full-entry",
+                "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/27-remote-dash-qn32.mp4",
+                "bytes": 50768717,
+                "sha256": "3111a76b1dd3b7a797f3040c40de9c7e6a087c7caff64f4ef913393458103f55",
+                "window": [
+                  "704.000",
+                  "738.900"
+                ],
+                "windowMeaning": "First/last indexed source frame, not a recovered native duration; sourceWindow declares704..739.6.",
+                "wholeVideoGuardInheritedFromExistingEvidenceNotFreshlyRead": true
+              },
+              "completeEntryReferences": {
+                "sourceIndex": {
+                  "path": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/episode13-scene-identities-20261121-v1/p27-ending/frame-index.json",
+                  "bytes": 400887,
+                  "sha256": "366e2bf31188aa81f56eedf7d87178e9a4a2eeb81f1f54fc11795995ceb985c8"
+                },
+                "primaryReceipt": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-crusch22-full-entry-independent-visual-rootfalse-20261201-v1/receipt.rootfalse.json",
+                  "bytes": 17002,
+                  "sha256": "9838fc6766ca7b2b5ab10861911ccfb1ddf96286eb0fc17baa18c0cdb919e17c"
+                },
+                "primaryReport": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-crusch22-full-entry-independent-visual-rootfalse-20261201-v1/REPORT.md",
+                  "bytes": 2111,
+                  "sha256": "96fe42bbe96e6818dbec31657baa01c03f69db5864a69a9f742883dabc118d0f"
+                },
+                "primaryLedger": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-crusch22-full-entry-independent-visual-rootfalse-20261201-v1/opened-ledger.rootfalse.json",
+                  "bytes": 41706,
+                  "sha256": "b2e91e9411fa5f9b6c388763c5fec84dabe4bef1993f5915c231ac6f97bb08f6"
+                },
+                "independentReviewReference": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-crusch22-existing-704-entry-vs-s3-visible-motion-review-rootfalse-20261201-v1/refs.json",
+                  "bytes": 13383,
+                  "sha256": "3620609380af78db3a2eda8a8ea7079ed50cf35bc9974a5ed36c8b3473bdedd9"
+                },
+                "independentReport": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-crusch22-existing-704-entry-vs-s3-visible-motion-review-rootfalse-20261201-v1/REPORT.md",
+                  "bytes": 2832,
+                  "sha256": "ff710edaa56e881557324145d55fc3567e10cc97476da2f25f387cddcc532231"
+                },
+                "controllerCurveProof": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-crusch22-real-ui-acting-candidate-rootfalse-20261201-v1/curve-and-controller-evidence.rootfalse.json",
+                  "bytes": 43568,
+                  "sha256": "3e0204a21c4024c8cdf28102cdac9587e69bf6ae07624fdfe3a42a823c001a9e"
+                },
+                "candidateShortlist": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/p27-crusch22-real-ui-acting-candidate-rootfalse-20261201-v1/parameters.rootfalse.json",
+                  "bytes": 6662,
+                  "sha256": "62e722f2c8785d2d542b1ca67bedef783b83989380209bdd9e6f7f587eada549"
+                }
+              },
+              "completeEntryLocators": {
+                "declaredSourceWindow": [
+                  704,
+                  739.6
+                ],
+                "indexedSourceSeconds": [
+                  704,
+                  738.9
+                ],
+                "nativeFramesIndexed": 1048,
+                "sourceTimeBase": "1/16000",
+                "sourceFrameNumbering": "1-based",
+                "entryFrames": [
+                  24,
+                  28
+                ],
+                "actionFrames": [
+                  29,
+                  40
+                ],
+                "heldFrames": [
+                  41,
+                  92
+                ],
+                "outgoingWhiteWipeStartsFrame": 93,
+                "sourcePTSRange": [
+                  11264000,
+                  11822400
+                ],
+                "sourcePTSIsLocatorNotNativeDuration": true,
+                "sourceSpeedLabel": "SPEED x5.0; no source/actual time calibration",
+                "primaryOriginalSizeRanges": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    16,
+                    48
+                  ],
+                  [
+                    60,
+                    60
+                  ],
+                  [
+                    80,
+                    80
+                  ],
+                  [
+                    90,
+                    93
+                  ]
+                ],
+                "primaryContactFrames": [
+                  1,
+                  120
+                ],
+                "primaryOriginalFramesOpened": 40,
+                "independentContactFrames": [
+                  1,
+                  280
+                ],
+                "independentOriginalFramesOpened": 12
+              },
+              "curveReference": {
+                "token": "crusch01:act_egao",
+                "binding": {
+                  "token": "act_egao",
+                  "kind": "body",
+                  "label": "笑容",
+                  "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_crusch01/ac/motions/AC_crusch01_act_egao.motion3.json",
+                  "state": "act_egao",
+                  "trigger": "act_egao",
+                  "loop": false,
+                  "transitions": [
+                    {
+                      "target": "act_egao_w",
+                      "duration": 0.10000000149011612,
+                      "offset": 0,
+                      "exit_time": 0.8999999761581421,
+                      "has_exit_time": true,
+                      "fixed_duration": true,
+                      "conditions": []
+                    }
+                  ]
+                },
+                "entryState": {
+                  "loop": false,
+                  "speed": 1,
+                  "offset": 0,
+                  "speed_parameter": 0,
+                  "transitions": [
+                    {
+                      "target": "act_egao_w",
+                      "duration": 0.10000000149011612,
+                      "offset": 0,
+                      "exit_time": 0.8999999761581421,
+                      "has_exit_time": true,
+                      "fixed_duration": true,
+                      "conditions": []
+                    }
+                  ],
+                  "selection": null
+                },
+                "heldState": {
+                  "loop": true,
+                  "speed": 1,
+                  "offset": 0,
+                  "speed_parameter": 0,
+                  "transitions": [],
+                  "selection": null
+                },
+                "layerDefaults": [
+                  {
+                    "name": "motion",
+                    "weight": 1,
+                    "default": "act_normal_w"
+                  },
+                  {
+                    "name": "face",
+                    "weight": 0,
+                    "default": "face_normal_w"
+                  },
+                  {
+                    "name": "add_motion",
+                    "weight": 0,
+                    "default": "Blend Tree"
+                  },
+                  {
+                    "name": "cheek",
+                    "weight": 0,
+                    "default": "face_cheek_off"
+                  },
+                  {
+                    "name": "talk",
+                    "weight": 0,
+                    "default": "face_talk_off"
+                  }
+                ],
+                "actualAnyStateTrigger": [
+                  {
+                    "target": "act_egao",
+                    "duration": 0.25,
+                    "offset": 0,
+                    "exit_time": 0.75,
+                    "has_exit_time": false,
+                    "fixed_duration": true,
+                    "conditions": [
+                      {
+                        "name": "act_egao",
+                        "mode": 1,
+                        "threshold": 0
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sourceCurveReasoning": "The previously viewed complete source entry raises the gloved hand across the torso to the chest before the eyes close into a smiling hold. Existing native/controller evidence records arm/forearm/hand changes in act_egao, both EyeOpen channels reaching0, and held constants0, with face default weight0. This supports one body-only hypothesis; names, scalar magnitudes and curve similarity do not establish rendered geometry, original token uniqueness or timing.",
+              "reviewSourceTextGuardPreserved": "ふふつ",
+              "visuallyObservedJapaneseCardReferenceOnly": "ふふっ……",
+              "sourceTextCorrectionProposed": false,
+              "nativeMotionFormat": "scalar JSON string; fields.motion contains the single body token only",
+              "formatTemplate": {
+                "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/episode5-body17-21-normal-script-qa-candidates-rootfalse-20261202-v1/node17.body-act_ikaru.candidate.rootfalse.json",
+                "bytes": 10899,
+                "sha256": "049d668df9b69e1229e6a977f26e9cf24b80c0b255f24cba9f3afd0ad379803c"
+              },
+              "normalCaseRoute": {
+                "currentNativeRouteOnly": true,
+                "executed": false,
+                "proposedNormalCaseScenarios": [
+                  21,
+                  22,
+                  23
+                ],
+                "nodes": [
+                  {
+                    "sceneId": 10200007,
+                    "scenarioId": 21,
+                    "uniqueId": 1020000700021,
+                    "stableKey": "s10200007-p27-at0703",
+                    "reviewStudioNodeIdPresent": false,
+                    "normalStudioNodeId": "node:10200007:1020000700021",
+                    "character": "live2d/AC_ferris_dress01",
+                    "character_image": "",
+                    "msg_character": "フェリス",
+                    "msg_text": "喵哈哈。",
+                    "scenario_type": 2,
+                    "command": [
+                      "",
+                      "",
+                      ""
+                    ],
+                    "branch_list": [
+                      {
+                        "transition_list": [
+                          {
+                            "uniq_id": 1020000710211,
+                            "transition_id": 21101,
+                            "next_scenario_id": 22,
+                            "next_scenario_label": ""
+                          }
+                        ],
+                        "uniq_id": 1020000710211,
+                        "branch_id": 211,
+                        "type": 1,
+                        "quote_voice": "",
+                        "gain_points": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "msg_quote": "",
+                        "msg_quote_subject": ""
+                      }
+                    ]
+                  },
+                  {
+                    "sceneId": 10200007,
+                    "scenarioId": 22,
+                    "uniqueId": 1020000700022,
+                    "stableKey": "s10200007-p27-at0706",
+                    "reviewStudioNodeIdPresent": false,
+                    "normalStudioNodeId": "node:10200007:1020000700022",
+                    "character": "live2d/AC_crusch01",
+                    "character_image": "",
+                    "msg_character": "クルシュ",
+                    "msg_text": "呵呵。",
+                    "scenario_type": 2,
+                    "command": [
+                      "",
+                      "",
+                      "WipeOut,\"wipe_side_L\",\"fade_color_white\",0"
+                    ],
+                    "branch_list": [
+                      {
+                        "transition_list": [
+                          {
+                            "uniq_id": 1020000710221,
+                            "transition_id": 22101,
+                            "next_scenario_id": 23,
+                            "next_scenario_label": ""
+                          }
+                        ],
+                        "uniq_id": 1020000710221,
+                        "branch_id": 221,
+                        "type": 1,
+                        "quote_voice": "",
+                        "gain_points": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "msg_quote": "",
+                        "msg_quote_subject": ""
+                      }
+                    ]
+                  },
+                  {
+                    "sceneId": 10200007,
+                    "scenarioId": 23,
+                    "uniqueId": 1020000700023,
+                    "stableKey": "s10200007-p27-at0716",
+                    "reviewStudioNodeIdPresent": false,
+                    "normalStudioNodeId": "node:10200007:1020000700023",
+                    "character": "",
+                    "character_image": "ADV_still_002",
+                    "msg_character": "",
+                    "msg_text": "——完——",
+                    "scenario_type": 1,
+                    "command": [
+                      "",
+                      "WipeIn,\"wipe_side_L\",\"fade_color_white\",0",
+                      ""
+                    ],
+                    "branch_list": [
+                      {
+                        "transition_list": [
+                          {
+                            "uniq_id": 1020000710231,
+                            "transition_id": 23101,
+                            "next_scenario_id": 24,
+                            "next_scenario_label": ""
+                          }
+                        ],
+                        "uniq_id": 1020000710231,
+                        "branch_id": 231,
+                        "type": 1,
+                        "quote_voice": "",
+                        "gain_points": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "msg_quote": "",
+                        "msg_quote_subject": ""
+                      }
+                    ]
+                  }
+                ],
+                "note": "21 branch211/transition21101 ->22;22 branch221/transition22101 ->23. This is the existing saved route, not new links or a claim that the normal case ran.23 continues through branch231/transition23101 ->24, outside the proposed prev/current/next component."
+              },
+              "currentQaEditorV1Compatibility": {
+                "usable": false,
+                "reason": "bindNode still requires a stored review.studioNodeId string equal to change.studioNodeId. This review has none; normalStudioNodeId above is the genuine native-UID fallback, not a stored-review guard.",
+                "source": {
+                  "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/normal-script-qa-candidate-editor-source-rootfalse-20261202-v1/offline-editor.mjs",
+                  "bytes": 45908,
+                  "sha256": "dbb8d3f176081741d039926cee958e352f510554e78bd3907778018792e7caff"
+                },
+                "sourceLines": [
+                  224,
+                  240
+                ]
+              },
+              "scope": "Only native.motion is proposed for isolated QA. No face/extras, voice, command, text, resource, branch, ownership or Studio ID is supplied as a change. Empty verifiedMotionComponents and all false visual/formal flags intentionally preserve provisional semantics. The old UI selection kit is not used."
+            },
+            "qaIntent": true,
+            "provisional": true,
+            "candidateOnly": true,
+            "actualVisualAccepted": false,
+            "verifiedMotionComponents": [],
+            "qaBranch": "qa/p27-crusch22-20261202"
           }
         ]
       }
