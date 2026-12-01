@@ -1,0 +1,59 @@
+{
+  "schema": "stella.p27-white-zigzag-normal-authoring-candidate.v1",
+  "rootConfirmed": false,
+  "sourceOnly": true,
+  "candidateApplied": false,
+  "runtimeAccepted": false,
+  "canStageAsAuthoredCandidate": true,
+  "originalCSVPhaseKnown": false,
+  "originalNativeInvocationTokenProven": false,
+  "sceneId": 10200007,
+  "dataHeadObserved": "421e963f39ab4640237a8ecc90e14621ae1edd05",
+  "expectedNativeInput": {
+    "path": "/home/rikka/Projects/stella/artifacts/stella-script-continuation-20261121/data-checkout/native/scenes/10200007.json",
+    "bytes": 81073,
+    "sha256": "51259fe2ec90d6bf474ffc1db18de8f1a42eb804dfa1235789ac9c7cf618c88f"
+  },
+  "resource": {
+    "wipe": "wipe_side_L",
+    "image": "fade_color_white",
+    "start": 0,
+    "durationArgument": null,
+    "specialAnimationClip": null,
+    "basis": "Actual stripe alpha, right-to-left cover/left-to-right reveal, original Fade component/material/shader; not name matching."
+  },
+  "nodes": [
+    {
+      "scenario_id": 22,
+      "uniq_id": 1020000700022,
+      "before_command": [
+        "",
+        "",
+        ""
+      ],
+      "candidate_command": [
+        "",
+        "",
+        "WipeOut,\"wipe_side_L\",\"fade_color_white\",0"
+      ]
+    },
+    {
+      "scenario_id": 23,
+      "uniq_id": 1020000700023,
+      "before_command": [
+        "",
+        "",
+        ""
+      ],
+      "candidate_command": [
+        "",
+        "WipeIn,\"wipe_side_L\",\"fade_color_white\",0",
+        ""
+      ]
+    }
+  ],
+  "scope": "Only node22 command[2] Out and node23 command[1] In. All other phases remain their current empty strings. No character/background/media/link/timing edit is proposed.",
+  "whyPhase1ForReveal": "Current player phase0 precedes image load/commit. Phase1 follows decoded picture installation and CardIn and precedes speech/text panel. Revealing in phase0 would expose the previous forest/loading plate.",
+  "authorshipBoundary": "These are explicit authored reconstruction placements for the current supported three-phase player. They are not recovered original CSV command slots. Do not turn the observed white/CG holds into Wait commands.",
+  "separateGap": "CG-to-movie panel-first/CG-hold/CG-exit ownership remains unresolved by this candidate. Node23 phase2 remains empty; no extra CardOut/Wait is proposed."
+}

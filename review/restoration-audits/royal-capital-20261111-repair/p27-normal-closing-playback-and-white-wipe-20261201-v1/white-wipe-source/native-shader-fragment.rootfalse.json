@@ -1,0 +1,25 @@
+{
+  "rootConfirmed": false,
+  "originalAPK": "/home/rikka/Projects/stella/re-zero-lost-in-memories-1-19-7.apk",
+  "member": "assets/bin/Data/ad433b689d71d684580bd581f919c837",
+  "memberBytes": 14704,
+  "memberSHA256": "c2dcfae255a24d611c510460b3a30666ff37a664a2ed51d0d0def2f64cc0eeca",
+  "shader": "UI/Fade Texture",
+  "exportMethod": "Existing UnityPy Shader.export; diagnostic text only, no shader compile or rendering",
+  "exportedTextSHA256": "9378078bb176d540932f70d7ddc3c2a9a22ad6244ff79a203862ed33e1831ad8",
+  "oneBasedLines": {
+    "80": "void main()",
+    "81": "{",
+    "82": "    u_xlat10_0 = texture2D(_MaskTex, vs_TEXCOORD0.xy).w;",
+    "83": "    u_xlat16_1 = u_xlat10_0 + -1.0;",
+    "84": "    u_xlat0.x = u_xlat10_0 * _Scale + 2.0;",
+    "85": "    u_xlat0.w = _Range * u_xlat0.x + u_xlat16_1;",
+    "86": "    u_xlat0.w = clamp(u_xlat0.w, 0.0, 1.0);",
+    "87": "    u_xlat10_2.xyz = texture2D(_MainTex, vs_TEXCOORD0.xy).xyz;",
+    "88": "    u_xlat2.xyz = u_xlat10_2.xyz + _TextureSampleAdd.xyz;",
+    "89": "    u_xlat0.xyz = u_xlat2.xyz * vs_COLOR0.xyz;",
+    "90": "    SV_Target0 = u_xlat0;",
+    "91": "    return;"
+  },
+  "equation": "alpha=clamp(Range*(maskAlpha*Scale+2)+maskAlpha-1,0,1); MainTex supplies RGB, not alpha"
+}
