@@ -1,0 +1,5 @@
+# Chapter 1 scene-map source audit (episodes4–13)
+
+This static audit accounts for119 explicit source/target pairs across31 episode/route sections (144 cards,129 imported native bodies). Root independently checked all120 executable endpoint pointers, owning chart targets, effective saved overrides, input hashes and15 original directory members. It found no source-backed scene-link patch to apply. First-three files remain unchanged.
+
+This is NOT current SVG or continuous-playback acceptance. Node-graph totals do not prove scene-map rendering. E5 has2 internal links and1 portal; E10 has6 imported routes with21 internal links and1 portal.15 Felt IF cards still lack imported native bodies and bound dialogue/OCR/recording evidence in this bounded audit; their card order does not justify links. The directory master proves identities/layout only. See the per-card ledger for the next source entrances. No script/native/review/manifest/asset was changed by this archive. Full restoration remains active.
