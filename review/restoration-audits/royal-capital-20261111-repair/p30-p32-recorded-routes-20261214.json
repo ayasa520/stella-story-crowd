@@ -1,0 +1,167 @@
+{
+  "scope": "P32 recorded route and P30 companion route checks. Automated stepping skips text. This verifies route execution and resource resolution only.",
+  "baseline": "0e432c6474a72fc39b8b59da14dc3916c73b8639",
+  "dataHead": "3b61b59a2adc98ac96742b52b455606d9a6be9ec",
+  "assetsTree": "08e5e8bb481af847937a46e0e0919adce30a093c",
+  "sources": [
+    {
+      "recording": "30 10本篇Ver尤里乌斯 「『最优』的义务」.mp4",
+      "sha256": "d7d29c63dc09f0e4942aa6c89e7ee2f9badc5d6f53757e587993ce46d301c3ee"
+    },
+    {
+      "recording": "32 10本篇Ver蜜蜜 「二对一」.mp4",
+      "sha256": "9a64e803dfc47845e8518379a972ed73cdf76aa4fd9443058197dcf967462375"
+    }
+  ],
+  "integrity": {
+    "verifiedRestorationFiles": 242,
+    "unchangedProtectedFiles": 38,
+    "unchangedStudioProject": true
+  },
+  "native": {
+    "recordedPaths": [
+      {
+        "part": 30,
+        "scenes": [
+          10450054,
+          10450055,
+          10450056,
+          10450057,
+          10450058
+        ],
+        "nodes": 180,
+        "choices": "LLRRLR",
+        "last": "10450058:37"
+      },
+      {
+        "part": 32,
+        "scenes": [
+          10470044,
+          10470045,
+          10470046,
+          10470047
+        ],
+        "nodes": 214,
+        "choices": "R",
+        "last": "10470047:76"
+      }
+    ],
+    "method": "Compile nine native scripts with the studio preview compiler. Follow available edges up to each section boundary. All nodes visited. Native validation findings identical to the baseline.",
+    "unresolvedTransitions": [
+      "10450054:22:223",
+      "10450056:22:223",
+      "10450057:7:72",
+      "10450057:17:172",
+      "10450058:21:213",
+      "10450058:26:262",
+      "10470047:35:352"
+    ],
+    "p32": {
+      "visibleModelBindings": 182,
+      "interjectionUses": 119,
+      "distinctInterjections": 72,
+      "musicStartsIncludingRestart": 7,
+      "musicStops": 4,
+      "motionBindings": 4,
+      "duelIllustrationCards": 11,
+      "eveningBackground": "10470046:2",
+      "silentReaction": "10470046:16 -> 54 -> 17",
+      "itemSoundAndEffect": "10470047:21"
+    },
+    "p30Motion": {
+      "10450056:34": "act_hohoemu,face_egao"
+    }
+  },
+  "browser": {
+    "studio": "https://stella-preview.jaoushingan.com/studio/",
+    "driverSha256": "6fd23e7c247578807190e1d96e484c72f30f3371ee9303c939262e6b02358c60",
+    "live": {
+      "revision": "0b985fd8183c06f45610cb0987f513ff0d9391c9",
+      "playerResult": {
+        "node": "node:10470047:1047004700039",
+        "phase": "stopped",
+        "status": "语音加载超时：advk_subaru_kirare",
+        "chosen": "R",
+        "language": "zh"
+      },
+      "matchingTransitions": 176,
+      "expectedTransitions": 214,
+      "sceneOrder": [
+        10470044,
+        10470045,
+        10470046,
+        10470047
+      ],
+      "recordedChoice": "10470047:35:353",
+      "observedCdnPaths": 216,
+      "reportedHttpErrors": [],
+      "legacyEndpoints": [],
+      "abortedRequests": 40,
+      "distinctAbortedPaths": 39,
+      "abortedPathsWithoutObservedResponse": [
+        "/cdn/08e5e8bb481af847937a46e0e0919adce30a093c/voices/vo_adv_subaru/advk_subaru_kirare.opus"
+      ],
+      "traceSha256": "b5ed452bc82926ba7aeb2ffaa5533af7ab413d6320564636a05c73a4ddad66ac"
+    },
+    "localAssets": {
+      "revision": "3b61b59a2adc98ac96742b52b455606d9a6be9ec",
+      "playerResult": {
+        "node": "node:10470047:1047004700076",
+        "phase": "complete",
+        "status": "本话已结束。",
+        "chosen": "R",
+        "language": "zh"
+      },
+      "matchingTransitions": 214,
+      "expectedTransitions": 214,
+      "sceneOrder": [
+        10470044,
+        10470045,
+        10470046,
+        10470047
+      ],
+      "recordedChoice": "10470047:35:353",
+      "observedCdnPaths": 231,
+      "reportedHttpErrors": [],
+      "legacyEndpoints": [],
+      "abortedRequests": 0,
+      "distinctAbortedPaths": 0,
+      "abortedPathsWithoutObservedResponse": [],
+      "traceSha256": "5041a19d03c98edeb0187182dba0874d225ce9460ef6db59da924fdbc3daa0fb"
+    },
+    "localMethod": "Serve only the matching CDN paths from a freshly built local preview package. The studio, player and script data still load from the deployed site. One Chrome session at a time.",
+    "difference": "The first run stopped on the voice timeout after the recorded right choice. The second uses the same assets tree. All compiled edges match across revisions. Only the two listed voice pairs differ in compiled nodes.",
+    "changedVoicePairs": {
+      "10470045:13": [
+        "vo_adv_elsa",
+        "advg_elza_warai"
+      ],
+      "10470045:20": [
+        "vo_adv_subaru",
+        "advk_subaru_ikigire"
+      ]
+    },
+    "cdnGetComparedWithRepository": {
+      "voices/vo_adv_elsa/advg_elza_warai.opus": {
+        "httpStatus": 200,
+        "sha256": "b811ff1f3ebf530a5b3a07cb0b3508d4fc938f93c351797927d7ac146c92cd30"
+      },
+      "voices/vo_adv_subaru/advk_subaru_ikigire.opus": {
+        "httpStatus": 200,
+        "sha256": "d757173465ded2dbf6c5860f187b6a54f6b799bd350aca52215a8f43687a7d41"
+      },
+      "voices/vo_adv_subaru/advk_subaru_kirare.opus": {
+        "httpStatus": 200,
+        "sha256": "0ffe43297985369774fbb577d3cafc0c6e3f8904089439748a2fffdaa187e641"
+      }
+    }
+  },
+  "gaps": [
+    "A full run with all resources loaded over the network remains unconfirmed. The timed-out URL returned matching bytes on a separate request.",
+    "Seven choices have no verified destination. The recorded paths leave these options untouched.",
+    "Other motion and face layers, exact fade and effect timing, and original command parameters still require review."
+  ],
+  "originalCsvRecovered": false,
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}
