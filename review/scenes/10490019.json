@@ -4102,20 +4102,6 @@
             "video",
             "voice"
           ]
-        },
-        {
-          "code": "missing_transition",
-          "severity": "warning",
-          "message": "Last actual Reinhard card862.998through866.498 followed by CLEAR874.998and route-clear rewards; native ending scenario identity remains unrecovered.",
-          "scenarioId": 37,
-          "branchId": 371
-        },
-        {
-          "code": "transition_review_pending",
-          "severity": "warning",
-          "message": "This explicit route still needs evidence review.",
-          "scenarioId": 37,
-          "branchId": 371
         }
       ],
       "branches": [
@@ -4123,35 +4109,30 @@
           "branchId": 371,
           "stableKey": "s10490019-p43-at0863-next",
           "nativeIdOrigin": "authored",
-          "verification": "pending",
-          "state": "missing",
+          "verification": "observed",
+          "state": "confirmed",
           "evidence": [
             {
-              "segmentId": "p43-s10490019",
-              "start": 862.998,
-              "end": 866.498,
-              "sourceAnchorSeconds": 862.998,
-              "ocrReviewed": true,
-              "frame": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/43/dialogue-completion-2hz/crops/025995-dialogue.png",
-              "ocrEventId": "merged-0197",
-              "sourceSha256": "4298a77de3b84ce064e38eb121583579d472112fcdfb6c0fe3e36c7b44441b79",
-              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/43 13本篇「从零开始的异世界生活」.mp4",
-              "originalOCRText": "落ち着いて月を見れるのは、今日が最後かもしれないな-",
-              "ocrConfidence": 0.99116,
-              "ocrReviewReasons": [],
-              "visualReviewer": "root",
-              "rootDecision": {
-                "interval": [
-                  862.998,
-                  866.498
-                ],
-                "canonicalAnchorSeconds": 862.998,
-                "speaker": "ラインハルト",
-                "text": "落ち着いて月を見れるのは、\n今日が最後かもしれないな――",
-                "witnessTime": 866.498
+              "recordingId": "bili-capital-43",
+              "sourceAnchorSeconds": 874.998,
+              "ledger": "data/native_recovery/royal-capital-20261110/root-review/43-decisions.json",
+              "ledgerSha256": "31fd77df0024fad1c3288b15b347cc23bae6bf8a15746e78aaf85852545a6736",
+              "decision": {
+                "time": 874.998,
+                "action": "ending-title",
+                "title": "CLEAR",
+                "route": "本編",
+                "verification": "reviewed"
               },
-              "rootReviewWitnessTime": 866.498,
-              "recordingId": "bili-capital-43"
+              "priorGap": {
+                "scenarioId": 37,
+                "branchId": 371,
+                "stableKey": "s10490019-p43-at0863-next",
+                "reason": "Last actual Reinhard card862.998through866.498 followed by CLEAR874.998and route-clear rewards; native ending scenario identity remains unrecovered."
+              },
+              "sectionId": 1049,
+              "successorSections": [],
+              "scope": "Authored preview navigation only. Intervening effects, timing, audio and original node identities remain unknown."
             }
           ],
           "gainPointsRecovered": false
@@ -4162,6 +4143,151 @@
           "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-high/10490019.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
+        }
+      }
+    },
+    "38": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10490019-p43-ending-clear",
+      "sourceText": "CLEAR",
+      "translation": "通关",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "recordingId": "bili-capital-43",
+          "sourceAnchorSeconds": 874.998,
+          "ledger": "data/native_recovery/royal-capital-20261110/root-review/43-decisions.json",
+          "ledgerSha256": "31fd77df0024fad1c3288b15b347cc23bae6bf8a15746e78aaf85852545a6736",
+          "decision": {
+            "time": 874.998,
+            "action": "ending-title",
+            "title": "CLEAR",
+            "route": "本編",
+            "verification": "reviewed"
+          },
+          "priorGap": {
+            "scenarioId": 37,
+            "branchId": 371,
+            "stableKey": "s10490019-p43-at0863-next",
+            "reason": "Last actual Reinhard card862.998through866.498 followed by CLEAR874.998and route-clear rewards; native ending scenario identity remains unrecovered."
+          },
+          "sectionId": 1049,
+          "successorSections": [],
+          "scope": "Authored preview navigation only. Intervening effects, timing, audio and original node identities remain unknown."
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [],
+      "branches": [
+        {
+          "branchId": 381,
+          "stableKey": "s10490019-p43-ending-clear-next",
+          "nativeIdOrigin": "authored",
+          "gainPointsRecovered": false,
+          "state": "confirmed",
+          "verification": "observed",
+          "evidence": [
+            {
+              "recordingId": "bili-capital-43",
+              "sourceAnchorSeconds": 874.998,
+              "ledger": "data/native_recovery/royal-capital-20261110/root-review/43-decisions.json",
+              "ledgerSha256": "31fd77df0024fad1c3288b15b347cc23bae6bf8a15746e78aaf85852545a6736",
+              "decision": {
+                "time": 874.998,
+                "action": "ending-title",
+                "title": "CLEAR",
+                "route": "本編",
+                "verification": "reviewed"
+              },
+              "priorGap": {
+                "scenarioId": 37,
+                "branchId": 371,
+                "stableKey": "s10490019-p43-at0863-next",
+                "reason": "Last actual Reinhard card862.998through866.498 followed by CLEAR874.998and route-clear rewards; native ending scenario identity remains unrecovered."
+              },
+              "sectionId": 1049,
+              "successorSections": [],
+              "scope": "Authored preview navigation only. Intervening effects, timing, audio and original node identities remain unknown."
+            }
+          ],
+          "nativeTransitionOrigin": "authored",
+          "originalPayloadRecovered": false,
+          "terminal": {
+            "kind": "finish-without-successor",
+            "nativeRepresentation": "omitted-destination-fields",
+            "rootConfirmed": true,
+            "evidence": [
+              {
+                "recordingId": "bili-capital-43",
+                "sourceAnchorSeconds": 874.998,
+                "ledger": "data/native_recovery/royal-capital-20261110/root-review/43-decisions.json",
+                "ledgerSha256": "31fd77df0024fad1c3288b15b347cc23bae6bf8a15746e78aaf85852545a6736",
+                "decision": {
+                  "time": 874.998,
+                  "action": "ending-title",
+                  "title": "CLEAR",
+                  "route": "本編",
+                  "verification": "reviewed"
+                },
+                "priorGap": {
+                  "scenarioId": 37,
+                  "branchId": 371,
+                  "stableKey": "s10490019-p43-at0863-next",
+                  "reason": "Last actual Reinhard card862.998through866.498 followed by CLEAR874.998and route-clear rewards; native ending scenario identity remains unrecovered."
+                },
+                "sectionId": 1049,
+                "successorSections": [],
+                "scope": "Authored preview navigation only. Intervening effects, timing, audio and original node identities remain unknown."
+              }
+            ],
+            "originalPayloadRecovered": false
+          }
+        }
+      ],
+      "repairEvidence": {
+        "ending": {
+          "packet": "/home/rikka/Projects/stella/artifacts/zh-dialogue-20261214/end4043/route-43.json",
+          "evidence": [
+            {
+              "recordingId": "bili-capital-43",
+              "sourceAnchorSeconds": 874.998,
+              "ledger": "data/native_recovery/royal-capital-20261110/root-review/43-decisions.json",
+              "ledgerSha256": "31fd77df0024fad1c3288b15b347cc23bae6bf8a15746e78aaf85852545a6736",
+              "decision": {
+                "time": 874.998,
+                "action": "ending-title",
+                "title": "CLEAR",
+                "route": "本編",
+                "verification": "reviewed"
+              },
+              "priorGap": {
+                "scenarioId": 37,
+                "branchId": 371,
+                "stableKey": "s10490019-p43-at0863-next",
+                "reason": "Last actual Reinhard card862.998through866.498 followed by CLEAR874.998and route-clear rewards; native ending scenario identity remains unrecovered."
+              },
+              "sectionId": 1049,
+              "successorSections": [],
+              "scope": "Authored preview navigation only. Intervening effects, timing, audio and original node identities remain unknown."
+            }
+          ],
+          "originalScenarioIdRecovered": false
         }
       }
     }
@@ -5096,30 +5222,9 @@
         "video",
         "voice"
       ]
-    },
-    {
-      "code": "missing_transition",
-      "severity": "warning",
-      "message": "Last actual Reinhard card862.998through866.498 followed by CLEAR874.998and route-clear rewards; native ending scenario identity remains unrecovered.",
-      "scenarioId": 37,
-      "branchId": 371
-    },
-    {
-      "code": "transition_review_pending",
-      "severity": "warning",
-      "message": "This explicit route still needs evidence review.",
-      "scenarioId": 37,
-      "branchId": 371
     }
   ],
-  "unresolvedBranches": [
-    {
-      "scenarioId": 37,
-      "branchId": 371,
-      "stableKey": "s10490019-p43-at0863-next",
-      "reason": "Last actual Reinhard card862.998through866.498 followed by CLEAR874.998and route-clear rewards; native ending scenario identity remains unrecovered."
-    }
-  ],
+  "unresolvedBranches": [],
   "restorationStatus": "rough",
   "structuralValidation": "passed",
   "playbackValidation": "not-run",
@@ -5308,6 +5413,11 @@
       "stableKey": "s10490019-p43-at0863",
       "scenarioId": 37,
       "order": 8729.98
+    },
+    {
+      "stableKey": "s10490019-p43-ending-clear",
+      "scenarioId": 38,
+      "order": 8730.98
     }
   ],
   "sceneSegments": [
@@ -5562,5 +5672,43 @@
       "recordingId": "bili-capital-43"
     }
   ],
-  "transitionEvidence": []
+  "transitionEvidence": [],
+  "repairEvidence": {
+    "terminalEndings": [
+      {
+        "packet": "/home/rikka/Projects/stella/artifacts/zh-dialogue-20261214/end4043/route-43.json",
+        "terminal": {
+          "kind": "finish-without-successor",
+          "nativeRepresentation": "omitted-destination-fields",
+          "rootConfirmed": true,
+          "evidence": [
+            {
+              "recordingId": "bili-capital-43",
+              "sourceAnchorSeconds": 874.998,
+              "ledger": "data/native_recovery/royal-capital-20261110/root-review/43-decisions.json",
+              "ledgerSha256": "31fd77df0024fad1c3288b15b347cc23bae6bf8a15746e78aaf85852545a6736",
+              "decision": {
+                "time": 874.998,
+                "action": "ending-title",
+                "title": "CLEAR",
+                "route": "本編",
+                "verification": "reviewed"
+              },
+              "priorGap": {
+                "scenarioId": 37,
+                "branchId": 371,
+                "stableKey": "s10490019-p43-at0863-next",
+                "reason": "Last actual Reinhard card862.998through866.498 followed by CLEAR874.998and route-clear rewards; native ending scenario identity remains unrecovered."
+              },
+              "sectionId": 1049,
+              "successorSections": [],
+              "scope": "Authored preview navigation only. Intervening effects, timing, audio and original node identities remain unknown."
+            }
+          ],
+          "originalPayloadRecovered": false
+        },
+        "originalPayloadRecovered": false
+      }
+    ]
+  }
 }

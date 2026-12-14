@@ -6793,20 +6793,6 @@
             "video",
             "voice"
           ]
-        },
-        {
-          "code": "missing_transition",
-          "severity": "warning",
-          "message": "Final1453.997blue―完―andseparateCLEAR1461.997areobserved; originalnativeendingidentityunknown.",
-          "scenarioId": 61,
-          "branchId": 611
-        },
-        {
-          "code": "transition_review_pending",
-          "severity": "warning",
-          "message": "This explicit route still needs evidence review.",
-          "scenarioId": 61,
-          "branchId": 611
         }
       ],
       "branches": [
@@ -6814,38 +6800,30 @@
           "branchId": 611,
           "stableKey": "s10130005-p40-at1454-next",
           "nativeIdOrigin": "authored",
-          "verification": "pending",
-          "state": "missing",
+          "verification": "observed",
+          "state": "confirmed",
           "evidence": [
             {
-              "segmentId": "p40-s10130005",
-              "start": 1453.997,
-              "end": 1454.497,
-              "sourceAnchorSeconds": 1453.997,
-              "ocrReviewed": true,
-              "frame": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/40/coarse-1hz/crops/043620-dialogue.png",
-              "ocrEventId": "merged-0404",
-              "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
-              "sourceVideo": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/40-remote-qn32.mp4",
-              "originalOCRText": "山一完一",
-              "ocrConfidence": 0.81278,
-              "ocrReviewReasons": [
-                "low_confidence"
-              ],
-              "visualReviewer": "root",
-              "rootDecision": {
-                "interval": [
-                  1453.997,
-                  1454.497
-                ],
-                "canonicalAnchorSeconds": 1453.997,
-                "speaker": "",
-                "scenarioType": 1,
-                "text": "―完―",
-                "witnessTime": 1453.997
+              "recordingId": "bili-capital-40",
+              "sourceAnchorSeconds": 1461.997,
+              "ledger": "data/native_recovery/royal-capital-20261110/root-review/40-decisions.json",
+              "ledgerSha256": "366ea463312e328f1f00dd2d49f7c4d9d23316bd2216a6b1c387f904e74dcf82",
+              "decision": {
+                "time": 1461.997,
+                "action": "ending-title",
+                "title": "CLEAR",
+                "route": "IFルート：オットー",
+                "verification": "reviewed"
               },
-              "rootReviewWitnessTime": 1453.997,
-              "recordingId": "bili-capital-40"
+              "priorGap": {
+                "scenarioId": 61,
+                "branchId": 611,
+                "stableKey": "s10130005-p40-at1454-next",
+                "reason": "Final1453.997blue―完―andseparateCLEAR1461.997areobserved; originalnativeendingidentityunknown."
+              },
+              "sectionId": 1013,
+              "successorSections": [],
+              "scope": "Authored preview navigation only. Intervening effects, timing, audio and original node identities remain unknown."
             }
           ],
           "gainPointsRecovered": false
@@ -6856,6 +6834,151 @@
           "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-high/10130005.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
+        }
+      }
+    },
+    "62": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10130005-p40-ending-clear",
+      "sourceText": "CLEAR",
+      "translation": "通关",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "recordingId": "bili-capital-40",
+          "sourceAnchorSeconds": 1461.997,
+          "ledger": "data/native_recovery/royal-capital-20261110/root-review/40-decisions.json",
+          "ledgerSha256": "366ea463312e328f1f00dd2d49f7c4d9d23316bd2216a6b1c387f904e74dcf82",
+          "decision": {
+            "time": 1461.997,
+            "action": "ending-title",
+            "title": "CLEAR",
+            "route": "IFルート：オットー",
+            "verification": "reviewed"
+          },
+          "priorGap": {
+            "scenarioId": 61,
+            "branchId": 611,
+            "stableKey": "s10130005-p40-at1454-next",
+            "reason": "Final1453.997blue―完―andseparateCLEAR1461.997areobserved; originalnativeendingidentityunknown."
+          },
+          "sectionId": 1013,
+          "successorSections": [],
+          "scope": "Authored preview navigation only. Intervening effects, timing, audio and original node identities remain unknown."
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [],
+      "branches": [
+        {
+          "branchId": 621,
+          "stableKey": "s10130005-p40-ending-clear-next",
+          "nativeIdOrigin": "authored",
+          "gainPointsRecovered": false,
+          "state": "confirmed",
+          "verification": "observed",
+          "evidence": [
+            {
+              "recordingId": "bili-capital-40",
+              "sourceAnchorSeconds": 1461.997,
+              "ledger": "data/native_recovery/royal-capital-20261110/root-review/40-decisions.json",
+              "ledgerSha256": "366ea463312e328f1f00dd2d49f7c4d9d23316bd2216a6b1c387f904e74dcf82",
+              "decision": {
+                "time": 1461.997,
+                "action": "ending-title",
+                "title": "CLEAR",
+                "route": "IFルート：オットー",
+                "verification": "reviewed"
+              },
+              "priorGap": {
+                "scenarioId": 61,
+                "branchId": 611,
+                "stableKey": "s10130005-p40-at1454-next",
+                "reason": "Final1453.997blue―完―andseparateCLEAR1461.997areobserved; originalnativeendingidentityunknown."
+              },
+              "sectionId": 1013,
+              "successorSections": [],
+              "scope": "Authored preview navigation only. Intervening effects, timing, audio and original node identities remain unknown."
+            }
+          ],
+          "nativeTransitionOrigin": "authored",
+          "originalPayloadRecovered": false,
+          "terminal": {
+            "kind": "finish-without-successor",
+            "nativeRepresentation": "omitted-destination-fields",
+            "rootConfirmed": true,
+            "evidence": [
+              {
+                "recordingId": "bili-capital-40",
+                "sourceAnchorSeconds": 1461.997,
+                "ledger": "data/native_recovery/royal-capital-20261110/root-review/40-decisions.json",
+                "ledgerSha256": "366ea463312e328f1f00dd2d49f7c4d9d23316bd2216a6b1c387f904e74dcf82",
+                "decision": {
+                  "time": 1461.997,
+                  "action": "ending-title",
+                  "title": "CLEAR",
+                  "route": "IFルート：オットー",
+                  "verification": "reviewed"
+                },
+                "priorGap": {
+                  "scenarioId": 61,
+                  "branchId": 611,
+                  "stableKey": "s10130005-p40-at1454-next",
+                  "reason": "Final1453.997blue―完―andseparateCLEAR1461.997areobserved; originalnativeendingidentityunknown."
+                },
+                "sectionId": 1013,
+                "successorSections": [],
+                "scope": "Authored preview navigation only. Intervening effects, timing, audio and original node identities remain unknown."
+              }
+            ],
+            "originalPayloadRecovered": false
+          }
+        }
+      ],
+      "repairEvidence": {
+        "ending": {
+          "packet": "/home/rikka/Projects/stella/artifacts/zh-dialogue-20261214/end4043/route-40.json",
+          "evidence": [
+            {
+              "recordingId": "bili-capital-40",
+              "sourceAnchorSeconds": 1461.997,
+              "ledger": "data/native_recovery/royal-capital-20261110/root-review/40-decisions.json",
+              "ledgerSha256": "366ea463312e328f1f00dd2d49f7c4d9d23316bd2216a6b1c387f904e74dcf82",
+              "decision": {
+                "time": 1461.997,
+                "action": "ending-title",
+                "title": "CLEAR",
+                "route": "IFルート：オットー",
+                "verification": "reviewed"
+              },
+              "priorGap": {
+                "scenarioId": 61,
+                "branchId": 611,
+                "stableKey": "s10130005-p40-at1454-next",
+                "reason": "Final1453.997blue―完―andseparateCLEAR1461.997areobserved; originalnativeendingidentityunknown."
+              },
+              "sectionId": 1013,
+              "successorSections": [],
+              "scope": "Authored preview navigation only. Intervening effects, timing, audio and original node identities remain unknown."
+            }
+          ],
+          "originalScenarioIdRecovered": false
         }
       }
     }
@@ -8408,30 +8531,9 @@
         "video",
         "voice"
       ]
-    },
-    {
-      "code": "missing_transition",
-      "severity": "warning",
-      "message": "Final1453.997blue―完―andseparateCLEAR1461.997areobserved; originalnativeendingidentityunknown.",
-      "scenarioId": 61,
-      "branchId": 611
-    },
-    {
-      "code": "transition_review_pending",
-      "severity": "warning",
-      "message": "This explicit route still needs evidence review.",
-      "scenarioId": 61,
-      "branchId": 611
     }
   ],
-  "unresolvedBranches": [
-    {
-      "scenarioId": 61,
-      "branchId": 611,
-      "stableKey": "s10130005-p40-at1454-next",
-      "reason": "Final1453.997blue―完―andseparateCLEAR1461.997areobserved; originalnativeendingidentityunknown."
-    }
-  ],
+  "unresolvedBranches": [],
   "restorationStatus": "rough",
   "structuralValidation": "passed",
   "playbackValidation": "not-run",
@@ -8740,6 +8842,11 @@
       "stableKey": "s10130005-p40-at1454",
       "scenarioId": 61,
       "order": 14639.970000000001
+    },
+    {
+      "stableKey": "s10130005-p40-ending-clear",
+      "scenarioId": 62,
+      "order": 14640.970000000001
     }
   ],
   "sceneSegments": [
@@ -9003,5 +9110,43 @@
       "recordingId": "bili-capital-40"
     }
   ],
-  "transitionEvidence": []
+  "transitionEvidence": [],
+  "repairEvidence": {
+    "terminalEndings": [
+      {
+        "packet": "/home/rikka/Projects/stella/artifacts/zh-dialogue-20261214/end4043/route-40.json",
+        "terminal": {
+          "kind": "finish-without-successor",
+          "nativeRepresentation": "omitted-destination-fields",
+          "rootConfirmed": true,
+          "evidence": [
+            {
+              "recordingId": "bili-capital-40",
+              "sourceAnchorSeconds": 1461.997,
+              "ledger": "data/native_recovery/royal-capital-20261110/root-review/40-decisions.json",
+              "ledgerSha256": "366ea463312e328f1f00dd2d49f7c4d9d23316bd2216a6b1c387f904e74dcf82",
+              "decision": {
+                "time": 1461.997,
+                "action": "ending-title",
+                "title": "CLEAR",
+                "route": "IFルート：オットー",
+                "verification": "reviewed"
+              },
+              "priorGap": {
+                "scenarioId": 61,
+                "branchId": 611,
+                "stableKey": "s10130005-p40-at1454-next",
+                "reason": "Final1453.997blue―完―andseparateCLEAR1461.997areobserved; originalnativeendingidentityunknown."
+              },
+              "sectionId": 1013,
+              "successorSections": [],
+              "scope": "Authored preview navigation only. Intervening effects, timing, audio and original node identities remain unknown."
+            }
+          ],
+          "originalPayloadRecovered": false
+        },
+        "originalPayloadRecovered": false
+      }
+    ]
+  }
 }
