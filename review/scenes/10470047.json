@@ -4696,9 +4696,9 @@
       "status": "draft",
       "nativeIdOrigin": "authored",
       "stableKey": "s10470047-p32-at0776",
-      "sourceText": "エミリア",
+      "sourceText": "――エミリア",
       "sourceSpeaker": "銀髪の少女",
-      "translation": "爱蜜莉娅。",
+      "translation": "——爱蜜莉娅。",
       "recordings": [
         {
           "segmentId": "p32-s10470047",
@@ -4789,7 +4789,7 @@
       ],
       "repairEvidence": {
         "translation": {
-          "packet": "/home/rikka/Projects/stella/artifacts/zh-dialogue-20261214/names/packet-10470047.json",
+          "packet": "/home/rikka/Projects/stella/artifacts/restore-20261214/p32-10470047-name-20261214/translation.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
         },
@@ -4803,6 +4803,69 @@
               "recordingId": "bili-capital-32",
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p32-10470047-reunion-20261214.json",
               "node": 38
+            }
+          }
+        ],
+        "sourceCorrections": [
+          {
+            "previousSourceText": "エミリア",
+            "correctedSourceText": "――エミリア",
+            "evidence": {
+              "reviewer": "/root/native_motion",
+              "observation": {
+                "sceneId": 10470047,
+                "scenarioId": 38,
+                "speaker": "銀髪の少女",
+                "textJa": "――エミリア",
+                "frames": [
+                  "pts/11-001.jpg through pts/11-050.jpg",
+                  "frames/01218.jpg",
+                  "frames/01219.jpg",
+                  "pts/12-001.jpg through pts/12-026.jpg"
+                ],
+                "dashRevealPtsAndInkX": [
+                  [
+                    775.721,
+                    62,
+                    80
+                  ],
+                  [
+                    775.821,
+                    63,
+                    97
+                  ]
+                ],
+                "kanaRevealPtsAndInkX": [
+                  [
+                    "エ",
+                    775.921,
+                    99,
+                    114
+                  ],
+                  [
+                    "ミ",
+                    776.021,
+                    118,
+                    131
+                  ],
+                  [
+                    "リ",
+                    776.121,
+                    137,
+                    148
+                  ],
+                  [
+                    "ア",
+                    776.221,
+                    153,
+                    168
+                  ]
+                ],
+                "interpretation": "Two distinct dash reveals precede the four kana. No final punctuation appears through the held card and fade. The nameplate continues to read 銀髪の少女."
+              },
+              "recording": "bili-capital-32",
+              "sourceSha256": "9a64e803dfc47845e8518379a972ed73cdf76aa4fd9443058197dcf967462375",
+              "method": "Visually reviewed cards and transitions in visual32-later, then measured individual character reveals in the source MP4 at 480 by 856 using FFmpeg copyts, showinfo and gray output. Inclusive x ranges use column minima below 145 in y=133..149, x=60..179. Times are observed recording PTS in seconds. The rendering confirms bar counts. U+2015 follows the Japanese script transcription convention, since pixels cannot identify the encoded character."
             }
           }
         ]
