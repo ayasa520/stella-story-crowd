@@ -10610,20 +10610,6 @@
           "severity": "warning",
           "message": "Some text evidence still needs visual review.",
           "scenarioId": 36
-        },
-        {
-          "code": "missing_transition",
-          "severity": "warning",
-          "message": "CLEAR/map is recorded; no following section entry is established.",
-          "scenarioId": 36,
-          "branchId": 361
-        },
-        {
-          "code": "transition_review_pending",
-          "severity": "warning",
-          "message": "This explicit route still needs evidence review.",
-          "scenarioId": 36,
-          "branchId": 361
         }
       ],
       "branches": [
@@ -10631,23 +10617,30 @@
           "branchId": 361,
           "stableKey": "s10020023-p15-at0656-next",
           "nativeIdOrigin": "authored",
-          "verification": "pending",
-          "state": "missing",
+          "verification": "observed",
+          "state": "confirmed",
           "evidence": [
             {
-              "segmentId": "p15-s10020023",
-              "start": 655.999,
-              "end": 660.999,
-              "sourceAnchorSeconds": 655.999,
-              "ocrReviewed": false,
-              "frame": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/15/coarse-1hz/crops/019830-dialogue.png",
-              "ocrEventId": "merged-0145",
-              "sourceSha256": "7aec9d0064529fd6201facc2a4c9d8b34e6df10b9e16714f343a4c4c3c9857be",
-              "sourceVideo": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/15-remote-qn32.mp4",
-              "originalOCRText": "ケチなこと言うでないわい。口直しの礼じゃ、話ぐらいなら聞いてやらんこともないぞ",
-              "ocrConfidence": 0.99518,
-              "ocrReviewReasons": [],
-              "recordingId": "bili-capital-15"
+              "recordingId": "bili-capital-15",
+              "sourceAnchorSeconds": 668.999,
+              "ledger": "data/native_recovery/royal-capital-20261110/root-review/15-decisions.json",
+              "ledgerSha256": "1c37a40a04454ede707a3fae37474d8468800f82c31ce470fcb1810afacfd81d",
+              "decision": {
+                "time": 668.999,
+                "action": "ending-title",
+                "title": "CLEAR",
+                "route": "本編：ヴィルヘルムVer.",
+                "verification": "reviewed"
+              },
+              "priorGap": {
+                "scenarioId": 36,
+                "branchId": 361,
+                "stableKey": "s10020023-p15-at0656-next",
+                "reason": "CLEAR/map is recorded; no following section entry is established."
+              },
+              "sectionId": 1002,
+              "crossSectionDestinationConfirmed": false,
+              "scope": "Authored stop at the reviewed completion label for this preview only. Next section, original IDs, effects, audio and transition timing remain unknown."
             }
           ],
           "gainPointsRecovered": false
@@ -10890,6 +10883,151 @@
             }
           }
         ]
+      }
+    },
+    "37": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10020023-p15-ending-clear",
+      "sourceText": "CLEAR",
+      "translation": "通关",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "recordingId": "bili-capital-15",
+          "sourceAnchorSeconds": 668.999,
+          "ledger": "data/native_recovery/royal-capital-20261110/root-review/15-decisions.json",
+          "ledgerSha256": "1c37a40a04454ede707a3fae37474d8468800f82c31ce470fcb1810afacfd81d",
+          "decision": {
+            "time": 668.999,
+            "action": "ending-title",
+            "title": "CLEAR",
+            "route": "本編：ヴィルヘルムVer.",
+            "verification": "reviewed"
+          },
+          "priorGap": {
+            "scenarioId": 36,
+            "branchId": 361,
+            "stableKey": "s10020023-p15-at0656-next",
+            "reason": "CLEAR/map is recorded; no following section entry is established."
+          },
+          "sectionId": 1002,
+          "crossSectionDestinationConfirmed": false,
+          "scope": "Authored stop at the reviewed completion label for this preview only. Next section, original IDs, effects, audio and transition timing remain unknown."
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [],
+      "branches": [
+        {
+          "branchId": 371,
+          "stableKey": "s10020023-p15-ending-clear-next",
+          "nativeIdOrigin": "authored",
+          "gainPointsRecovered": false,
+          "state": "confirmed",
+          "verification": "observed",
+          "evidence": [
+            {
+              "recordingId": "bili-capital-15",
+              "sourceAnchorSeconds": 668.999,
+              "ledger": "data/native_recovery/royal-capital-20261110/root-review/15-decisions.json",
+              "ledgerSha256": "1c37a40a04454ede707a3fae37474d8468800f82c31ce470fcb1810afacfd81d",
+              "decision": {
+                "time": 668.999,
+                "action": "ending-title",
+                "title": "CLEAR",
+                "route": "本編：ヴィルヘルムVer.",
+                "verification": "reviewed"
+              },
+              "priorGap": {
+                "scenarioId": 36,
+                "branchId": 361,
+                "stableKey": "s10020023-p15-at0656-next",
+                "reason": "CLEAR/map is recorded; no following section entry is established."
+              },
+              "sectionId": 1002,
+              "crossSectionDestinationConfirmed": false,
+              "scope": "Authored stop at the reviewed completion label for this preview only. Next section, original IDs, effects, audio and transition timing remain unknown."
+            }
+          ],
+          "nativeTransitionOrigin": "authored",
+          "originalPayloadRecovered": false,
+          "terminal": {
+            "kind": "finish-without-successor",
+            "nativeRepresentation": "omitted-destination-fields",
+            "rootConfirmed": true,
+            "evidence": [
+              {
+                "recordingId": "bili-capital-15",
+                "sourceAnchorSeconds": 668.999,
+                "ledger": "data/native_recovery/royal-capital-20261110/root-review/15-decisions.json",
+                "ledgerSha256": "1c37a40a04454ede707a3fae37474d8468800f82c31ce470fcb1810afacfd81d",
+                "decision": {
+                  "time": 668.999,
+                  "action": "ending-title",
+                  "title": "CLEAR",
+                  "route": "本編：ヴィルヘルムVer.",
+                  "verification": "reviewed"
+                },
+                "priorGap": {
+                  "scenarioId": 36,
+                  "branchId": 361,
+                  "stableKey": "s10020023-p15-at0656-next",
+                  "reason": "CLEAR/map is recorded; no following section entry is established."
+                },
+                "sectionId": 1002,
+                "crossSectionDestinationConfirmed": false,
+                "scope": "Authored stop at the reviewed completion label for this preview only. Next section, original IDs, effects, audio and transition timing remain unknown."
+              }
+            ],
+            "originalPayloadRecovered": false
+          }
+        }
+      ],
+      "repairEvidence": {
+        "ending": {
+          "packet": "/home/rikka/Projects/stella/artifacts/zh-dialogue-20261214/end7/route-15.json",
+          "evidence": [
+            {
+              "recordingId": "bili-capital-15",
+              "sourceAnchorSeconds": 668.999,
+              "ledger": "data/native_recovery/royal-capital-20261110/root-review/15-decisions.json",
+              "ledgerSha256": "1c37a40a04454ede707a3fae37474d8468800f82c31ce470fcb1810afacfd81d",
+              "decision": {
+                "time": 668.999,
+                "action": "ending-title",
+                "title": "CLEAR",
+                "route": "本編：ヴィルヘルムVer.",
+                "verification": "reviewed"
+              },
+              "priorGap": {
+                "scenarioId": 36,
+                "branchId": 361,
+                "stableKey": "s10020023-p15-at0656-next",
+                "reason": "CLEAR/map is recorded; no following section entry is established."
+              },
+              "sectionId": 1002,
+              "crossSectionDestinationConfirmed": false,
+              "scope": "Authored stop at the reviewed completion label for this preview only. Next section, original IDs, effects, audio and transition timing remain unknown."
+            }
+          ],
+          "originalScenarioIdRecovered": false
+        }
       }
     }
   },
@@ -11822,20 +11960,6 @@
       "severity": "warning",
       "message": "Some text evidence still needs visual review.",
       "scenarioId": 36
-    },
-    {
-      "code": "missing_transition",
-      "severity": "warning",
-      "message": "CLEAR/map is recorded; no following section entry is established.",
-      "scenarioId": 36,
-      "branchId": 361
-    },
-    {
-      "code": "transition_review_pending",
-      "severity": "warning",
-      "message": "This explicit route still needs evidence review.",
-      "scenarioId": 36,
-      "branchId": 361
     }
   ],
   "unresolvedBranches": [
@@ -11850,12 +11974,6 @@
       "branchId": 353,
       "stableKey": "s10020023-p15-at0617-right",
       "reason": "This side is not recorded here; reconcile its explicitly identified sibling recording before filling the destination."
-    },
-    {
-      "scenarioId": 36,
-      "branchId": 361,
-      "stableKey": "s10020023-p15-at0656-next",
-      "reason": "CLEAR/map is recorded; no following section entry is established."
     }
   ],
   "restorationStatus": "rough",
@@ -12041,6 +12159,11 @@
       "stableKey": "s10020023-p15-at0656",
       "scenarioId": 36,
       "order": 6659.99
+    },
+    {
+      "stableKey": "s10020023-p15-ending-clear",
+      "scenarioId": 37,
+      "order": 6660.99
     }
   ],
   "sceneSegments": [
@@ -12286,5 +12409,43 @@
       "exactNativeTimingRecovered": false
     }
   ],
-  "transitionEvidence": []
+  "transitionEvidence": [],
+  "repairEvidence": {
+    "terminalEndings": [
+      {
+        "packet": "/home/rikka/Projects/stella/artifacts/zh-dialogue-20261214/end7/route-15.json",
+        "terminal": {
+          "kind": "finish-without-successor",
+          "nativeRepresentation": "omitted-destination-fields",
+          "rootConfirmed": true,
+          "evidence": [
+            {
+              "recordingId": "bili-capital-15",
+              "sourceAnchorSeconds": 668.999,
+              "ledger": "data/native_recovery/royal-capital-20261110/root-review/15-decisions.json",
+              "ledgerSha256": "1c37a40a04454ede707a3fae37474d8468800f82c31ce470fcb1810afacfd81d",
+              "decision": {
+                "time": 668.999,
+                "action": "ending-title",
+                "title": "CLEAR",
+                "route": "本編：ヴィルヘルムVer.",
+                "verification": "reviewed"
+              },
+              "priorGap": {
+                "scenarioId": 36,
+                "branchId": 361,
+                "stableKey": "s10020023-p15-at0656-next",
+                "reason": "CLEAR/map is recorded; no following section entry is established."
+              },
+              "sectionId": 1002,
+              "crossSectionDestinationConfirmed": false,
+              "scope": "Authored stop at the reviewed completion label for this preview only. Next section, original IDs, effects, audio and transition timing remain unknown."
+            }
+          ],
+          "originalPayloadRecovered": false
+        },
+        "originalPayloadRecovered": false
+      }
+    ]
+  }
 }

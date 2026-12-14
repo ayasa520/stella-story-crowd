@@ -5382,20 +5382,6 @@
           "severity": "warning",
           "message": "Some text evidence still needs visual review.",
           "scenarioId": 19
-        },
-        {
-          "code": "missing_transition",
-          "severity": "warning",
-          "message": "CLEAR and the completed map are visible; no following section entry is evidenced.",
-          "scenarioId": 19,
-          "branchId": 191
-        },
-        {
-          "code": "transition_review_pending",
-          "severity": "warning",
-          "message": "This explicit route still needs evidence review.",
-          "scenarioId": 19,
-          "branchId": 191
         }
       ],
       "branches": [
@@ -5403,23 +5389,30 @@
           "branchId": 191,
           "stableKey": "s10020038-p12-at0856-next",
           "nativeIdOrigin": "authored",
-          "verification": "pending",
-          "state": "missing",
+          "verification": "observed",
+          "state": "confirmed",
           "evidence": [
             {
-              "segmentId": "p12-s10020038",
-              "start": 855.999,
-              "end": 858.499,
-              "sourceAnchorSeconds": 855.999,
-              "ocrReviewed": false,
-              "frame": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/12/coarse-1hz/crops/025740-dialogue.png",
-              "ocrEventId": "merged-0191",
-              "sourceSha256": "4f1cfc79da7623d634642d83ea7574ef4ded5cddc7798f87c4eacee334b42c13",
-              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/12 6本篇「不可理解的再会」Ver蜜蜜.mp4",
-              "originalOCRText": "待たんかい、ミミ！一人で突っ走んなや！！",
-              "ocrConfidence": 0.9683,
-              "ocrReviewReasons": [],
-              "recordingId": "bili-capital-12"
+              "recordingId": "bili-capital-12",
+              "sourceAnchorSeconds": 867,
+              "ledger": "data/native_recovery/royal-capital-20261110/root-review/12-decisions.json",
+              "ledgerSha256": "6bbdf48b6ec0c5f673c73c61a2a08df788e7c20b5e44c206f5bcf63eb23ca0e6",
+              "decision": {
+                "time": 867,
+                "action": "ending-title",
+                "title": "CLEAR",
+                "route": "本編：ミミVer.",
+                "verification": "reviewed"
+              },
+              "priorGap": {
+                "scenarioId": 19,
+                "branchId": 191,
+                "stableKey": "s10020038-p12-at0856-next",
+                "reason": "CLEAR and the completed map are visible; no following section entry is evidenced."
+              },
+              "sectionId": 1002,
+              "crossSectionDestinationConfirmed": false,
+              "scope": "Authored stop at the reviewed completion label for this preview only. Next section, original IDs, effects, audio and transition timing remain unknown."
             }
           ],
           "gainPointsRecovered": false
@@ -5623,6 +5616,151 @@
             }
           }
         ]
+      }
+    },
+    "20": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10020038-p12-ending-clear",
+      "sourceText": "CLEAR",
+      "translation": "通关",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "recordingId": "bili-capital-12",
+          "sourceAnchorSeconds": 867,
+          "ledger": "data/native_recovery/royal-capital-20261110/root-review/12-decisions.json",
+          "ledgerSha256": "6bbdf48b6ec0c5f673c73c61a2a08df788e7c20b5e44c206f5bcf63eb23ca0e6",
+          "decision": {
+            "time": 867,
+            "action": "ending-title",
+            "title": "CLEAR",
+            "route": "本編：ミミVer.",
+            "verification": "reviewed"
+          },
+          "priorGap": {
+            "scenarioId": 19,
+            "branchId": 191,
+            "stableKey": "s10020038-p12-at0856-next",
+            "reason": "CLEAR and the completed map are visible; no following section entry is evidenced."
+          },
+          "sectionId": 1002,
+          "crossSectionDestinationConfirmed": false,
+          "scope": "Authored stop at the reviewed completion label for this preview only. Next section, original IDs, effects, audio and transition timing remain unknown."
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [],
+      "branches": [
+        {
+          "branchId": 201,
+          "stableKey": "s10020038-p12-ending-clear-next",
+          "nativeIdOrigin": "authored",
+          "gainPointsRecovered": false,
+          "state": "confirmed",
+          "verification": "observed",
+          "evidence": [
+            {
+              "recordingId": "bili-capital-12",
+              "sourceAnchorSeconds": 867,
+              "ledger": "data/native_recovery/royal-capital-20261110/root-review/12-decisions.json",
+              "ledgerSha256": "6bbdf48b6ec0c5f673c73c61a2a08df788e7c20b5e44c206f5bcf63eb23ca0e6",
+              "decision": {
+                "time": 867,
+                "action": "ending-title",
+                "title": "CLEAR",
+                "route": "本編：ミミVer.",
+                "verification": "reviewed"
+              },
+              "priorGap": {
+                "scenarioId": 19,
+                "branchId": 191,
+                "stableKey": "s10020038-p12-at0856-next",
+                "reason": "CLEAR and the completed map are visible; no following section entry is evidenced."
+              },
+              "sectionId": 1002,
+              "crossSectionDestinationConfirmed": false,
+              "scope": "Authored stop at the reviewed completion label for this preview only. Next section, original IDs, effects, audio and transition timing remain unknown."
+            }
+          ],
+          "nativeTransitionOrigin": "authored",
+          "originalPayloadRecovered": false,
+          "terminal": {
+            "kind": "finish-without-successor",
+            "nativeRepresentation": "omitted-destination-fields",
+            "rootConfirmed": true,
+            "evidence": [
+              {
+                "recordingId": "bili-capital-12",
+                "sourceAnchorSeconds": 867,
+                "ledger": "data/native_recovery/royal-capital-20261110/root-review/12-decisions.json",
+                "ledgerSha256": "6bbdf48b6ec0c5f673c73c61a2a08df788e7c20b5e44c206f5bcf63eb23ca0e6",
+                "decision": {
+                  "time": 867,
+                  "action": "ending-title",
+                  "title": "CLEAR",
+                  "route": "本編：ミミVer.",
+                  "verification": "reviewed"
+                },
+                "priorGap": {
+                  "scenarioId": 19,
+                  "branchId": 191,
+                  "stableKey": "s10020038-p12-at0856-next",
+                  "reason": "CLEAR and the completed map are visible; no following section entry is evidenced."
+                },
+                "sectionId": 1002,
+                "crossSectionDestinationConfirmed": false,
+                "scope": "Authored stop at the reviewed completion label for this preview only. Next section, original IDs, effects, audio and transition timing remain unknown."
+              }
+            ],
+            "originalPayloadRecovered": false
+          }
+        }
+      ],
+      "repairEvidence": {
+        "ending": {
+          "packet": "/home/rikka/Projects/stella/artifacts/zh-dialogue-20261214/end7/route-12.json",
+          "evidence": [
+            {
+              "recordingId": "bili-capital-12",
+              "sourceAnchorSeconds": 867,
+              "ledger": "data/native_recovery/royal-capital-20261110/root-review/12-decisions.json",
+              "ledgerSha256": "6bbdf48b6ec0c5f673c73c61a2a08df788e7c20b5e44c206f5bcf63eb23ca0e6",
+              "decision": {
+                "time": 867,
+                "action": "ending-title",
+                "title": "CLEAR",
+                "route": "本編：ミミVer.",
+                "verification": "reviewed"
+              },
+              "priorGap": {
+                "scenarioId": 19,
+                "branchId": 191,
+                "stableKey": "s10020038-p12-at0856-next",
+                "reason": "CLEAR and the completed map are visible; no following section entry is evidenced."
+              },
+              "sectionId": 1002,
+              "crossSectionDestinationConfirmed": false,
+              "scope": "Authored stop at the reviewed completion label for this preview only. Next section, original IDs, effects, audio and transition timing remain unknown."
+            }
+          ],
+          "originalScenarioIdRecovered": false
+        }
       }
     }
   },
@@ -6066,30 +6204,9 @@
       "severity": "warning",
       "message": "Some text evidence still needs visual review.",
       "scenarioId": 19
-    },
-    {
-      "code": "missing_transition",
-      "severity": "warning",
-      "message": "CLEAR and the completed map are visible; no following section entry is evidenced.",
-      "scenarioId": 19,
-      "branchId": 191
-    },
-    {
-      "code": "transition_review_pending",
-      "severity": "warning",
-      "message": "This explicit route still needs evidence review.",
-      "scenarioId": 19,
-      "branchId": 191
     }
   ],
-  "unresolvedBranches": [
-    {
-      "scenarioId": 19,
-      "branchId": 191,
-      "stableKey": "s10020038-p12-at0856-next",
-      "reason": "CLEAR and the completed map are visible; no following section entry is evidenced."
-    }
-  ],
+  "unresolvedBranches": [],
   "restorationStatus": "rough",
   "structuralValidation": "passed",
   "playbackValidation": "not-run",
@@ -6188,6 +6305,11 @@
       "stableKey": "s10020038-p12-at0856",
       "scenarioId": 19,
       "order": 8659.99
+    },
+    {
+      "stableKey": "s10020038-p12-ending-clear",
+      "scenarioId": 20,
+      "order": 8660.99
     }
   ],
   "sceneSegments": [
@@ -6427,5 +6549,43 @@
       "limitation": "Additional continuous transition decoding deferred under the user's low-CPU instruction; reviewed title/map frames remain in sceneSegments."
     }
   ],
-  "transitionEvidence": []
+  "transitionEvidence": [],
+  "repairEvidence": {
+    "terminalEndings": [
+      {
+        "packet": "/home/rikka/Projects/stella/artifacts/zh-dialogue-20261214/end7/route-12.json",
+        "terminal": {
+          "kind": "finish-without-successor",
+          "nativeRepresentation": "omitted-destination-fields",
+          "rootConfirmed": true,
+          "evidence": [
+            {
+              "recordingId": "bili-capital-12",
+              "sourceAnchorSeconds": 867,
+              "ledger": "data/native_recovery/royal-capital-20261110/root-review/12-decisions.json",
+              "ledgerSha256": "6bbdf48b6ec0c5f673c73c61a2a08df788e7c20b5e44c206f5bcf63eb23ca0e6",
+              "decision": {
+                "time": 867,
+                "action": "ending-title",
+                "title": "CLEAR",
+                "route": "本編：ミミVer.",
+                "verification": "reviewed"
+              },
+              "priorGap": {
+                "scenarioId": 19,
+                "branchId": 191,
+                "stableKey": "s10020038-p12-at0856-next",
+                "reason": "CLEAR and the completed map are visible; no following section entry is evidenced."
+              },
+              "sectionId": 1002,
+              "crossSectionDestinationConfirmed": false,
+              "scope": "Authored stop at the reviewed completion label for this preview only. Next section, original IDs, effects, audio and transition timing remain unknown."
+            }
+          ],
+          "originalPayloadRecovered": false
+        },
+        "originalPayloadRecovered": false
+      }
+    ]
+  }
 }
