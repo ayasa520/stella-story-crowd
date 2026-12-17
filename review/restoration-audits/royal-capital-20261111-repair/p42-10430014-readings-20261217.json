@@ -1,0 +1,176 @@
+{
+  "recordingId": "bili-capital-42",
+  "sourceFile": "42 12本篇「盗窃品仓库的攻防」.mp4",
+  "sourceSha256": "64fd227452e9d9733df3012a6cd8795c171b805a79dae741470885a9ab58558f",
+  "findings": {
+    "31": {
+      "previous": "羽虫がそろそろ目障りになってきたわ。落とし所かしら",
+      "corrected": "羽虫がそろそろ目障りになってきたわ。\n――落とし所かしら",
+      "previousTranslation": "这只小飞虫越来越碍眼了。也该收场了吧。",
+      "translation": "这只小飞虫越来越碍眼了。——也该收场了吧。"
+    },
+    "38": {
+      "previous": "そこまでだ",
+      "corrected": "――そこまでだ",
+      "previousTranslation": "到此为止。",
+      "translation": "——到此为止。"
+    }
+  },
+  "observations": [
+    {
+      "sha256": "64fd227452e9d9733df3012a6cd8795c171b805a79dae741470885a9ab58558f",
+      "reviewer": "/root/visual_main",
+      "observations": [
+        "ここにいる理由 at 440.022. Empty intact blue room at 441.022 before the first narration. Elsa has exposed shoulders, without cloak or pink flower. Emilia has uncovered hair and the white rosette.",
+        "n7 left reply from 477.022 accepted by 484.022 (72). n23 right response by 581.022 accepted at 586.022 (233).",
+        "n31 branch correction. 624.022 shows left 陽動する and right 挑発する. 627.022–634.022 left colored portrait over SWIPE. Only the gray right portrait retains the label 挑発する. Lower speech balloon with tail on left reads おうおう、こっちだ、よく狙えよ？. Green left acceptance at 636.022 (312).",
+        "n9 cyan glow and pulsing ring over Emilia before the bubble at 492.022 through 495.022. No actors or new balloon during shattering ice and smoke over the empty room at 496.022–497.022.",
+        "n22 battle between 549.022 loading and 573.022 black. WAVE 1/1 at 552.022, chibi Elsa opponent, victory 568.022–571.022, then n23 Elsa back in intact blue room at 574.022. No numerical stage ID inferred.",
+        "n26→27 purple slash at 602.522 before the cyan glow over Emilia at 604.022–605.522. Subaru appears 606.022, four shields 606.522–607.522 over the start of his next balloon. Clear at 608.022.",
+        "n36→37 missing silent card, square picture ADV_pic_103005. All original consecutive frames retained in knife. Black 658.622. Curved knife with a star glint in a raised hand in blue night light 659.922–661.288. The game HUD stays throughout the image and no speech bubble appears. Black at 661.322, room returns by 662.422, Subaru visible by 662.688 before n37.",
+        "n38 is a white ??? balloon over solid black. At 666.455 the original reads ――そこまでだ including both leading dash cells. No character, no store. Reinhard does not appear as a Live2D model in this card.",
+        "n39 square movie adv_movie_10305 from 668.522, dark interior seen past the silver hair, debris, dust, raised knife, figure in smoke and red-haired swordsman by 689.022. Captions inside video, no game HUD. Black 694.022. n40 white at 695.522 and closing doors at 696.522. Black 700.522. Title returns at 701.522 and CLEAR n41 702.022–703.522 before connecting at 704.022."
+      ],
+      "samples": [
+        {
+          "scenarioId": 31,
+          "pts": 622.022,
+          "frame": "frames/01245.jpg",
+          "character": "live2d/AC_elsa_nomantle01",
+          "choice": {
+            "left": "陽動する",
+            "right": "挑発する",
+            "selectedSide": "left",
+            "observedBranchId": 312,
+            "reply": "おうおう、こっちだ、よく狙えよ？",
+            "proof": [
+              "subaruchoice/0007.jpg",
+              "subaruchoice/0097.jpg",
+              "subaruchoice/0367.jpg"
+            ],
+            "nativeConflict": "Reply and transition currently at 313. The recorded choice is left."
+          }
+        },
+        {
+          "scenarioId": 38,
+          "pts": 666.522,
+          "frame": "frames/01334.jpg",
+          "character": "",
+          "backgroundObserved": "Solid black under speaker balloon",
+          "sourceTextObserved": "――そこまでだ",
+          "sourceFrame": "unknown/0038.jpg",
+          "sourceFramePts": 666.455
+        }
+      ]
+    },
+    {
+      "sha256": "64fd227452e9d9733df3012a6cd8795c171b805a79dae741470885a9ab58558f",
+      "reviewer": "/root/visual_ram",
+      "review": {
+        "speaker": "エルザ",
+        "character": "live2d/AC_elsa_nomantle01",
+        "prompt": "羽虫がそろそろ目障りになってきたわ。\n――落とし所かしら",
+        "subjectLeft": "陽動する",
+        "subjectRight": "挑発する",
+        "firstChoiceUI": 622.288,
+        "bothLabelsVisible": 622.422,
+        "centerFlash": 624.955,
+        "selectedSide": "left",
+        "firstReadableQuote": 625.355,
+        "leftPortraitColored": 625.388,
+        "confirmationFlash": 635.122,
+        "confirmationGreenAt": 635.355,
+        "quote": "おうおう、こっちだ、よく狙えよ？",
+        "evidence": "The diamond slides to the left. The left portrait becomes colored. The right Subaru portrait stays pale with 挑発する above it while the left quote remains. The selected balloon flashes white and gets a green border. No right quote or transition is observed.",
+        "following": {
+          "speaker": "エルザ",
+          "character": "live2d/AC_elsa_nomantle01",
+          "firstGlyph": 640.155,
+          "fullBy": 642.055,
+          "text": "女の子を庇うつもりかしら。\n仲良しなのね"
+        },
+        "witnesses": [
+          {
+            "pts": 622.422,
+            "frame": "peer42/choice2/072.jpg",
+            "sha256": "f64c2ede9c7fbd8a71299f635bf0432f6a5e929dd8823a47bfe6e3b1470892f9"
+          },
+          {
+            "pts": 624.422,
+            "frame": "peer42/choice2/132.jpg",
+            "sha256": "3502555017abbc42f2a5a5e1337107b8751854b66c6d6b89a02c998c27b4b15d"
+          },
+          {
+            "pts": 624.955,
+            "frame": "peer42/choice2/148.jpg",
+            "sha256": "a8ffa085b4b80860eda3d9c4bbd68ffe3d62115397fab5d5f84cfbe58e0784d3"
+          },
+          {
+            "pts": 625.188,
+            "frame": "peer42/choice2/155.jpg",
+            "sha256": "251403d548a3d142c40f1494d478e6b6e8ec003ddc366984ec69b502ac21342f"
+          },
+          {
+            "pts": 625.355,
+            "frame": "peer42/choice2/160.jpg",
+            "sha256": "1e42ad513694d05770116684525fb16e22fe3cecd93a8e23655270fc2e715505"
+          },
+          {
+            "pts": 625.388,
+            "frame": "peer42/choice2/161.jpg",
+            "sha256": "3f3c83f52d523fce28762657a67c5991a3264c1a737e583d0db7116ff5f6358a"
+          },
+          {
+            "pts": 626.022,
+            "frame": "peer42/choice2/180.jpg",
+            "sha256": "e73d11de7d9465521c403e753a9c4da12f63f63cbf841e17a11d7f0308244cf3"
+          },
+          {
+            "pts": 634.622,
+            "frame": "peer42/choice2/438.jpg",
+            "sha256": "bf1b8a12717df6270f40feb1d4729d1bdd47cdada60ad9ad87bbab2ad34e3d72"
+          },
+          {
+            "pts": 635.122,
+            "frame": "peer42/choice2/453.jpg",
+            "sha256": "f6d3fa3748706e2d0b245c7ba0dbdf6c37b40ba9fe52db713a070ef6c8bb6fdf"
+          },
+          {
+            "pts": 635.355,
+            "frame": "peer42/choice2/460.jpg",
+            "sha256": "7d7f294248665add97ccdd41af835488ae1ff4a582d949988cbb45fe07d588bb"
+          },
+          {
+            "pts": 640.155,
+            "frame": "peer42/choice2/604.jpg",
+            "sha256": "dc3ea25fa9db123b9b8849521649f254a8db871a7f6c69298da8168012682290"
+          },
+          {
+            "pts": 642.622,
+            "frame": "peer42/choice2/678.jpg",
+            "sha256": "f9fbba92a24f4b4b0e8e841bef11c7f9b9a3b4b69b71dce88b7c66dcbe38c18c"
+          }
+        ],
+        "sheets": [
+          "peer42/choice2/overview.jpg",
+          "peer42/choice2/all-swipe.jpg",
+          "peer42/choice2/k139.jpg",
+          "peer42/choice2/k427.jpg",
+          "peer42/choice2/details.jpg"
+        ]
+      }
+    }
+  ],
+  "sceneId": 10430014,
+  "dataHead": "4b75907afd011539be6e4a55a5d11da17954a250",
+  "batchId": "ab3bc9833b108e32c1e0",
+  "summary": {
+    "corrected": [
+      31,
+      38
+    ]
+  },
+  "originalCsvRecovered": false,
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}
