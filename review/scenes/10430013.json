@@ -1767,9 +1767,10 @@
                 "witnessTime": 319.5
               },
               "rootReviewWitnessTime": 319.5,
-              "nextStableKey": "s10430013-p42-at0330",
-              "basis": "Consecutive fixed recording anchors inside one manually identified scene.",
-              "recordingId": "bili-capital-42"
+              "nextStableKey": "s10430013-42-after-14-source-panel",
+              "basis": "The independent ANIME clip spans this gap. The next speaker returns after it clears.",
+              "recordingId": "bili-capital-42",
+              "visualProof": "review/restoration-audits/royal-capital-20261111-repair/p42-10430013-after-14-20261217.json"
             }
           ],
           "gainPointsRecovered": false
@@ -4936,6 +4937,92 @@
           "originalSourcePreserved": true
         }
       }
+    },
+    "42": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10430013-42-after-14-source-panel",
+      "sourceText": "",
+      "translation": "",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "segmentId": "p42-s10430013",
+          "recordingId": "bili-capital-42",
+          "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/42 12本篇「盗窃品仓库的攻防」.mp4",
+          "sourceSha256": "64fd227452e9d9733df3012a6cd8795c171b805a79dae741470885a9ab58558f",
+          "start": 321.523,
+          "end": 326.889,
+          "sourceAnchorSeconds": 322.689,
+          "visualTime": 322.689,
+          "visualReviewer": "Independent source reviews",
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p42-10430013-after-14-20261217.json"
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "voice"
+      ],
+      "issues": [
+        {
+          "code": "performance_unrecovered",
+          "severity": "warning",
+          "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+          "scenarioId": 42,
+          "fields": [
+            "bg_music",
+            "bg_picture",
+            "character",
+            "character_image",
+            "command",
+            "motion",
+            "native_array_order",
+            "original_command_phase",
+            "original_scenario_id",
+            "position",
+            "se",
+            "talk_chara",
+            "voice"
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "branchId": 421,
+          "stableKey": "s10430013-42-after-14-source-panel-next",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "gainPointsRecovered": false,
+          "evidence": [
+            {
+              "segmentId": "p42-s10430013",
+              "recordingId": "bili-capital-42",
+              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/42 12本篇「盗窃品仓库的攻防」.mp4",
+              "sourceSha256": "64fd227452e9d9733df3012a6cd8795c171b805a79dae741470885a9ab58558f",
+              "start": 321.523,
+              "end": 326.889,
+              "sourceAnchorSeconds": 322.689,
+              "visualTime": 322.689,
+              "visualReviewer": "Independent source reviews",
+              "evidence": "review/restoration-audits/royal-capital-20261111-repair/p42-10430013-after-14-20261217.json",
+              "nextStableKey": "s10430013-p42-at0330",
+              "basis": "The independent ANIME clip spans this gap. The next speaker returns after it clears."
+            }
+          ]
+        }
+      ]
     }
   },
   "issues": [
@@ -5283,6 +5370,27 @@
         "se",
         "talk_chara",
         "video",
+        "voice"
+      ]
+    },
+    {
+      "code": "performance_unrecovered",
+      "severity": "warning",
+      "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+      "scenarioId": 42,
+      "fields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
         "voice"
       ]
     },
@@ -6019,6 +6127,11 @@
       "stableKey": "s10430013-p42-at0316",
       "scenarioId": 14,
       "order": 3260.0
+    },
+    {
+      "stableKey": "s10430013-42-after-14-source-panel",
+      "scenarioId": 42,
+      "order": 3330.0
     },
     {
       "stableKey": "s10430013-p42-at0330",
