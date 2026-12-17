@@ -1,0 +1,393 @@
+{
+  "recordingId": "bili-capital-36",
+  "sourceFile": "36-remote-qn32.mp4",
+  "sourceSha256": "a768567c946aea2c46c9b09479dc9b06261d1e76cfbf3ef6d23f7361a1b4d237",
+  "findings": {},
+  "sourceBasis": "Verified alternate encoding for the same recording, matching the imported dialogue timeline.",
+  "translationCorrection": {
+    "scenarioId": 16,
+    "before": "——。",
+    "after": "————。",
+    "reason": "Keep one bar per recorded glyph reveal before the full stop."
+  },
+  "sceneId": 10480025,
+  "dataHead": "fb2bd6d249aa3b0af35f30da7250de2a8acddfb3",
+  "sourceEvidence": {
+    "primary": {
+      "sceneId": 10480025,
+      "video": "36-remote-qn32.mp4",
+      "recordingId": "bili-capital-36",
+      "sha256": "a768567c946aea2c46c9b09479dc9b06261d1e76cfbf3ef6d23f7361a1b4d237",
+      "sourcePath": "data/native_recovery/royal-capital-20261110/source-quality/36-remote-qn32.mp4",
+      "reviewer": "/root/visual_ram",
+      "dataHead": "dd16528dc5689fe35266a4a38784d6ee63298b0c",
+      "method": "Decoded 225 consecutive source frames with FFmpeg copyts and showinfo, spanning 328.356 to 335.823 s at 480x856. Compared the whole stage with every panel boundary and each body-text reveal. The four horizontal strokes grow by approximately 18 px at a time before the stop. Absolute PTS values are evidence, not waits.",
+      "previous": {
+        "scenarioId": 15,
+        "text": "これって、どういう状況なの？",
+        "lastClear": 328.589,
+        "lastDiscerniblePanel": 328.723,
+        "panelGoneBy": 328.789
+      },
+      "glyphNote": "Four consecutive horizontal strokes followed by the Japanese stop on all three panels. Transcribed as four horizontal bars, exact Unicode in lost Japanese source cannot be inferred from pixels. Follow established Chinese normalization for translation.",
+      "records": [
+        {
+          "speaker": "スバル",
+          "transcribed": "――――。",
+          "character": "live2d/AC_subaru01",
+          "identity": "missing-after-15",
+          "before": 329.623,
+          "firstVisiblePanel": 329.656,
+          "glyphPTS": [
+            329.723,
+            329.823,
+            329.923,
+            330.056,
+            330.156
+          ],
+          "fullyRevealed": 330.156,
+          "lastClear": 330.689,
+          "lastDiscerniblePanel": 330.856,
+          "fullyAbsentBy": 330.923,
+          "witness": "silent25/054.jpg",
+          "witnessSha256": "660914ed4ed62675bcbc33b0e3c52506941191dd8628ed87187b817391c10c06"
+        },
+        {
+          "speaker": "フェルト",
+          "transcribed": "――――。",
+          "character": "live2d/AC_felt01",
+          "identity": "missing-before-16",
+          "before": 331.756,
+          "firstVisiblePanel": 331.789,
+          "glyphPTS": [
+            331.889,
+            331.956,
+            332.056,
+            332.156,
+            332.256
+          ],
+          "fullyRevealed": 332.256,
+          "lastClear": 332.856,
+          "lastDiscerniblePanel": 332.989,
+          "fullyAbsentBy": 333.023,
+          "witness": "silent25/117.jpg",
+          "witnessSha256": "0b955e5d59e659113037cf58575afad1f374443a41d258ee8f4474a775b986d1"
+        },
+        {
+          "speaker": "エルザ",
+          "transcribed": "――――。",
+          "character": "live2d/AC_elsa01",
+          "identity": "existing-16",
+          "before": 334.323,
+          "firstVisiblePanel": 334.356,
+          "glyphPTS": [
+            334.456,
+            334.556,
+            334.656,
+            334.756,
+            334.856
+          ],
+          "fullyRevealed": 334.856,
+          "lastClear": 335.423,
+          "lastDiscerniblePanel": 335.556,
+          "fullyAbsentBy": 335.589,
+          "witness": "silent25/195.jpg",
+          "witnessSha256": "7c1758732689cc0f9b07fb6c42858f2bbb2ed69de83177f0bdaba611769c4889"
+        }
+      ],
+      "sheets": [
+        "silent25/witness.jpg",
+        "silent25/d0.jpg",
+        "silent25/d1.jpg",
+        "silent25/d2.jpg",
+        "silent25/overview.jpg"
+      ]
+    },
+    "independent": {
+      "sceneId": 10480025,
+      "recordingId": "bili-capital-36",
+      "sourceFile": "data/native_recovery/royal-capital-20261110/source-quality/36-remote-qn32.mp4",
+      "sourceSha256": "a768567c946aea2c46c9b09479dc9b06261d1e76cfbf3ef6d23f7361a1b4d237",
+      "nativeFileSha256": "980d57dc07b4a5fe65810acdce63014ca404c56544f58e339d153cac2fdeb974",
+      "reviewer": "/root/visual_wilhelm",
+      "method": "Independent visual review of the original P36 qn32 video and current native script. 480 native frames from 324.023 through 339.989, FFmpeg copyts plus showinfo, 1-based local frame indices. Checked each speaker panel and each actor entry through departure in the gap between n15 and n17. The horizontal line grows in four separate steps, approximately 18, 36, 54, 72 pixels, before a distinct Japanese full stop. Samples come from the game text panel. No timings are prescribed.",
+      "localEvidence": [
+        "p36/range.log",
+        "p36/overview.jpg",
+        "p36/metrics.txt",
+        "p36/boundary.jpg",
+        "p36/panels-{0,60,120,180}.jpg",
+        "p36/actors-{0,60,120,180}.jpg"
+      ],
+      "lastKnownBefore": {
+        "scenarioId": 15,
+        "who": "銀髪の少女",
+        "text": "これって、どういう状況なの？",
+        "pts": 328.523,
+        "panelGoneBy": 328.756
+      },
+      "events": [
+        {
+          "status": "missing",
+          "msg_character": "スバル",
+          "character": "live2d/AC_subaru01",
+          "appearance": "Orange collar and two-tone zipped tracksuit with the N patch.",
+          "actorVisibleFrom": {
+            "frame": 145,
+            "pts": 328.823
+          },
+          "actorGoneBy": {
+            "frame": 204,
+            "pts": 330.789
+          },
+          "panelVisibleFrom": {
+            "frame": 170,
+            "pts": 329.656
+          },
+          "nameVisibleAt": {
+            "frame": 171,
+            "pts": 329.689
+          },
+          "typewriter": [
+            {
+              "frame": 172,
+              "pts": 329.723,
+              "text": "—"
+            },
+            {
+              "frame": 175,
+              "pts": 329.823,
+              "text": "——"
+            },
+            {
+              "frame": 178,
+              "pts": 329.923,
+              "text": "———"
+            },
+            {
+              "frame": 182,
+              "pts": 330.056,
+              "text": "————"
+            },
+            {
+              "frame": 185,
+              "pts": 330.156,
+              "text": "————。"
+            }
+          ],
+          "panelGoneBy": {
+            "frame": 207,
+            "pts": 330.889
+          },
+          "completeFrame": {
+            "frame": 196,
+            "pts": 330.523
+          },
+          "frameSha256": "d172d1dc9c712fe98766a64a412db3cdf4603d6264bccbf613f7c46f1f488a2f",
+          "msg_text": "————。"
+        },
+        {
+          "status": "missing",
+          "msg_character": "フェルト",
+          "character": "live2d/AC_felt01",
+          "appearance": "Red scarf, cropped black shirt, blonde hair and dark bow.",
+          "actorVisibleFrom": {
+            "frame": 210,
+            "pts": 330.989
+          },
+          "actorGoneBy": {
+            "frame": 267,
+            "pts": 332.889
+          },
+          "panelVisibleFrom": {
+            "frame": 234,
+            "pts": 331.789
+          },
+          "nameVisibleAt": {
+            "frame": 234,
+            "pts": 331.789
+          },
+          "typewriter": [
+            {
+              "frame": 237,
+              "pts": 331.889,
+              "text": "—"
+            },
+            {
+              "frame": 239,
+              "pts": 331.956,
+              "text": "——"
+            },
+            {
+              "frame": 242,
+              "pts": 332.056,
+              "text": "———"
+            },
+            {
+              "frame": 245,
+              "pts": 332.156,
+              "text": "————"
+            },
+            {
+              "frame": 248,
+              "pts": 332.256,
+              "text": "————。"
+            }
+          ],
+          "panelGoneBy": {
+            "frame": 271,
+            "pts": 333.023
+          },
+          "completeFrame": {
+            "frame": 256,
+            "pts": 332.523
+          },
+          "frameSha256": "b0c11d67431f09e39dd1b5da84e7d45ebf551abea6cfae8be0105006eb5bd399",
+          "msg_text": "————。"
+        },
+        {
+          "status": "current n16 has two dashes, observed four",
+          "msg_character": "エルザ",
+          "character": "live2d/AC_elsa01",
+          "appearance": "Flower, feathers, round gold cape clasp and long braid.",
+          "actorVisibleFrom": {
+            "frame": 271,
+            "pts": 333.023
+          },
+          "actorGoneBy": {
+            "frame": 345,
+            "pts": 335.489
+          },
+          "panelVisibleFrom": {
+            "frame": 311,
+            "pts": 334.356
+          },
+          "nameVisibleAt": {
+            "frame": 312,
+            "pts": 334.389
+          },
+          "typewriter": [
+            {
+              "frame": 314,
+              "pts": 334.456,
+              "text": "—"
+            },
+            {
+              "frame": 317,
+              "pts": 334.556,
+              "text": "——"
+            },
+            {
+              "frame": 320,
+              "pts": 334.656,
+              "text": "———"
+            },
+            {
+              "frame": 323,
+              "pts": 334.756,
+              "text": "————"
+            },
+            {
+              "frame": 326,
+              "pts": 334.856,
+              "text": "————。"
+            }
+          ],
+          "panelGoneBy": {
+            "frame": 348,
+            "pts": 335.589
+          },
+          "completeFrame": {
+            "frame": 331,
+            "pts": 335.023
+          },
+          "frameSha256": "dc79adfc413bf381377dde0174189d15b3d637a060036b613a4bdb578774ff95",
+          "msg_text": "————。"
+        }
+      ],
+      "firstKnownAfter": {
+        "scenarioId": 17,
+        "who": "銀髪の少女",
+        "starts": "知ってる子と知らない子と",
+        "firstGlyphAt": 336.056
+      },
+      "conclusion": "Two independent omitted text cards, Subaru and then Felt, before Elsa. All three have four dash glyphs followed by a full stop. Keep the existing Elsa card and restore its two missing dash glyphs. Each bubble starts empty and leaves before the next one. The background remains the outdoor sunset. No body, face, voice or command is assigned by this check."
+    }
+  },
+  "definitions": [
+    {
+      "key": "s10480025-p36-at0330",
+      "order": 3400,
+      "segment": "p36-s10480025",
+      "start": 329.656,
+      "end": 330.689,
+      "anchor": 330.156,
+      "text": "――――。",
+      "fields": {
+        "character": "live2d/AC_subaru01",
+        "msg_character": "スバル",
+        "msg_text": "————。"
+      },
+      "basis": "A separate nameplate and empty bubble precede four strokes and the stop, then the panel clears."
+    },
+    {
+      "key": "s10480025-p36-at0332",
+      "order": 3420,
+      "segment": "p36-s10480025",
+      "start": 331.789,
+      "end": 332.856,
+      "anchor": 332.256,
+      "text": "――――。",
+      "fields": {
+        "character": "live2d/AC_felt01",
+        "msg_character": "フェルト",
+        "msg_text": "————。"
+      },
+      "basis": "A separate nameplate and empty bubble precede four strokes and the stop, then the panel clears."
+    }
+  ],
+  "ledgerSha256": "4b36705b73b1a2f40da361a42883282c43bfe25c760e0324229ec249424218a4",
+  "newPath": [
+    15,
+    72,
+    73,
+    16
+  ],
+  "nativeIdOrigin": "authored",
+  "oldDefaultBranch": 151,
+  "allocations": [
+    {
+      "row": {
+        "sceneId": 10480025,
+        "scenarioId": 72,
+        "nativeIdOrigin": "authored"
+      },
+      "branch": {
+        "sceneId": 10480025,
+        "scenarioId": 72,
+        "branchId": 721,
+        "branchType": 1,
+        "nativeIdOrigin": "authored"
+      }
+    },
+    {
+      "row": {
+        "sceneId": 10480025,
+        "scenarioId": 73,
+        "nativeIdOrigin": "authored"
+      },
+      "branch": {
+        "sceneId": 10480025,
+        "scenarioId": 73,
+        "branchId": 731,
+        "branchType": 1,
+        "nativeIdOrigin": "authored"
+      }
+    }
+  ],
+  "retainedDocumentVerifiedByRemoval": true,
+  "originalCsvRecovered": false,
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false,
+  "batchId": "b730ed4bbf8eb37c1c71"
+}
