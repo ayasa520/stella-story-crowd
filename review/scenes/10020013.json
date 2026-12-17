@@ -22511,7 +22511,10 @@
               },
               "sectionId": 1002,
               "crossSectionDestinationConfirmed": false,
-              "scope": "Authored stop at the reviewed completion label for this preview only. Next section, original IDs, effects, audio and transition timing remain unknown."
+              "scope": "Authored stop at the reviewed completion label for this preview only. Next section, original IDs, effects, audio and transition timing remain unknown.",
+              "nextStableKey": "s10020013-p10-ending-movie-before-73",
+              "basis": "The preceding panel clears, the complete double-door movie plays, then the title appears. No extra dialogue or route change.",
+              "visualProof": "review/restoration-audits/royal-capital-20261111-repair/p10-10020013-ending-movie-20261217.json"
             }
           ],
           "gainPointsRecovered": false
@@ -22876,6 +22879,92 @@
           "originalScenarioIdRecovered": false
         }
       }
+    },
+    "74": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10020013-p10-ending-movie-before-73",
+      "sourceText": "",
+      "translation": "",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "segmentId": "p10-s10020013",
+          "recordingId": "bili-capital-10",
+          "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/10 6本编「不可理解的再会」Ver拉姆.mp4",
+          "sourceSha256": "96a3db9d785b238488c9bc5776542fde797673af94aa5a431b0f75e743c9f7f8",
+          "start": 679.09,
+          "end": 684.023,
+          "sourceAnchorSeconds": 680.59,
+          "visualTime": 680.59,
+          "visualReviewer": "Independent source reviews",
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p10-10020013-ending-movie-20261217.json"
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "voice"
+      ],
+      "issues": [
+        {
+          "code": "performance_unrecovered",
+          "severity": "warning",
+          "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+          "scenarioId": 74,
+          "fields": [
+            "bg_music",
+            "bg_picture",
+            "character",
+            "character_image",
+            "command",
+            "motion",
+            "native_array_order",
+            "original_command_phase",
+            "original_scenario_id",
+            "position",
+            "se",
+            "talk_chara",
+            "voice"
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "branchId": 741,
+          "stableKey": "s10020013-p10-ending-movie-before-73-next",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "gainPointsRecovered": false,
+          "evidence": [
+            {
+              "segmentId": "p10-s10020013",
+              "recordingId": "bili-capital-10",
+              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/10 6本编「不可理解的再会」Ver拉姆.mp4",
+              "sourceSha256": "96a3db9d785b238488c9bc5776542fde797673af94aa5a431b0f75e743c9f7f8",
+              "start": 679.09,
+              "end": 684.023,
+              "sourceAnchorSeconds": 680.59,
+              "visualTime": 680.59,
+              "visualReviewer": "Independent source reviews",
+              "evidence": "review/restoration-audits/royal-capital-20261111-repair/p10-10020013-ending-movie-20261217.json",
+              "nextStableKey": "s10020013-p10-ending-clear",
+              "basis": "The preceding panel clears, the complete double-door movie plays, then the title appears. No extra dialogue or route change."
+            }
+          ]
+        }
+      ]
     }
   },
   "issues": [
@@ -24557,6 +24646,27 @@
       "severity": "warning",
       "message": "Some text evidence still needs visual review.",
       "scenarioId": 72
+    },
+    {
+      "code": "performance_unrecovered",
+      "severity": "warning",
+      "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+      "scenarioId": 74,
+      "fields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "voice"
+      ]
     }
   ],
   "unresolvedBranches": [
@@ -24930,6 +25040,11 @@
       "stableKey": "s10020013-p10-at0677",
       "scenarioId": 72,
       "order": 6870.0
+    },
+    {
+      "stableKey": "s10020013-p10-ending-movie-before-73",
+      "scenarioId": 74,
+      "order": 6870.5
     },
     {
       "stableKey": "s10020013-p10-ending-clear",
