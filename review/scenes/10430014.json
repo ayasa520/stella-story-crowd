@@ -3574,55 +3574,13 @@
           "severity": "warning",
           "message": "This side is not recorded here; reconcile its explicitly identified sibling recording before filling the destination.",
           "scenarioId": 31,
-          "branchId": 312
+          "branchId": 313
         }
       ],
       "branches": [
         {
           "branchId": 312,
           "stableKey": "s10430014-p42-at0620-left",
-          "nativeIdOrigin": "authored",
-          "verification": "observed",
-          "state": "missing",
-          "evidence": [
-            {
-              "segmentId": "p42-s10430014",
-              "start": 619.999,
-              "end": 635.999,
-              "sourceAnchorSeconds": 619.999,
-              "ocrReviewed": true,
-              "frame": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/42/coarse-1hz/crops/018720-dialogue.png",
-              "visualReviewer": "root",
-              "rootDecision": {
-                "action": "root-reviewed-choice",
-                "promptInterval": [
-                  619.999,
-                  635.999
-                ],
-                "canonicalAnchorSeconds": 619.999,
-                "left": "陽動する",
-                "right": "挑発する",
-                "selected": "right",
-                "quote": "おうおう、こっちだ、よく狙えよ？",
-                "junction": false,
-                "witnessTimes": [
-                  622.999,
-                  628.999,
-                  635.999
-                ]
-              },
-              "rootReviewWitnessTime": null,
-              "selected": false,
-              "recordingId": "bili-capital-42"
-            }
-          ],
-          "gainPointsRecovered": false,
-          "sourceQuote": "",
-          "sourceLabel": "陽動する"
-        },
-        {
-          "branchId": 313,
-          "stableKey": "s10430014-p42-at0620-right",
           "nativeIdOrigin": "authored",
           "verification": "observed",
           "state": "confirmed",
@@ -3634,7 +3592,7 @@
               "sourceAnchorSeconds": 619.999,
               "ocrReviewed": true,
               "frame": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/42/coarse-1hz/crops/018720-dialogue.png",
-              "visualReviewer": "root",
+              "visualReviewer": "Independent source reviews",
               "rootDecision": {
                 "action": "root-reviewed-choice",
                 "promptInterval": [
@@ -3644,22 +3602,68 @@
                 "canonicalAnchorSeconds": 619.999,
                 "left": "陽動する",
                 "right": "挑発する",
-                "selected": "right",
+                "selected": "left",
                 "quote": "おうおう、こっちだ、よく狙えよ？",
                 "junction": false,
                 "witnessTimes": [
-                  622.999,
-                  628.999,
-                  635.999
-                ]
+                  622.422,
+                  625.388,
+                  635.355
+                ],
+                "audit": "review/restoration-audits/royal-capital-20261111-repair/p42-10430014-left-choice-20261217.json"
               },
               "rootReviewWitnessTime": null,
               "selected": true,
-              "recordingId": "bili-capital-42"
+              "recordingId": "bili-capital-42",
+              "sourceSha256": "64fd227452e9d9733df3012a6cd8795c171b805a79dae741470885a9ab58558f"
             }
           ],
           "gainPointsRecovered": false,
           "sourceQuote": "おうおう、こっちだ、よく狙えよ？",
+          "sourceLabel": "陽動する"
+        },
+        {
+          "branchId": 313,
+          "stableKey": "s10430014-p42-at0620-right",
+          "nativeIdOrigin": "authored",
+          "verification": "observed",
+          "state": "missing",
+          "evidence": [
+            {
+              "segmentId": "p42-s10430014",
+              "start": 619.999,
+              "end": 635.999,
+              "sourceAnchorSeconds": 619.999,
+              "ocrReviewed": true,
+              "frame": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/42/coarse-1hz/crops/018720-dialogue.png",
+              "visualReviewer": "Independent source reviews",
+              "rootDecision": {
+                "action": "root-reviewed-choice",
+                "promptInterval": [
+                  619.999,
+                  635.999
+                ],
+                "canonicalAnchorSeconds": 619.999,
+                "left": "陽動する",
+                "right": "挑発する",
+                "selected": "left",
+                "quote": "おうおう、こっちだ、よく狙えよ？",
+                "junction": false,
+                "witnessTimes": [
+                  622.422,
+                  625.388,
+                  635.355
+                ],
+                "audit": "review/restoration-audits/royal-capital-20261111-repair/p42-10430014-left-choice-20261217.json"
+              },
+              "rootReviewWitnessTime": null,
+              "selected": false,
+              "recordingId": "bili-capital-42",
+              "sourceSha256": "64fd227452e9d9733df3012a6cd8795c171b805a79dae741470885a9ab58558f"
+            }
+          ],
+          "gainPointsRecovered": false,
+          "sourceQuote": "",
           "sourceLabel": "挑発する"
         }
       ],
@@ -6720,7 +6724,7 @@
       "severity": "warning",
       "message": "This side is not recorded here; reconcile its explicitly identified sibling recording before filling the destination.",
       "scenarioId": 31,
-      "branchId": 312
+      "branchId": 313
     },
     {
       "code": "performance_unrecovered",
@@ -6903,8 +6907,8 @@
     },
     {
       "scenarioId": 31,
-      "branchId": 312,
-      "stableKey": "s10430014-p42-at0620-left",
+      "branchId": 313,
+      "stableKey": "s10430014-p42-at0620-right",
       "reason": "This side is not recorded here; reconcile its explicitly identified sibling recording before filling the destination."
     }
   ],
