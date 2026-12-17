@@ -591,55 +591,13 @@
           "severity": "warning",
           "message": "This side is not recorded here; reconcile its explicitly identified sibling recording before filling the destination.",
           "scenarioId": 5,
-          "branchId": 52
+          "branchId": 53
         }
       ],
       "branches": [
         {
           "branchId": 52,
           "stableKey": "s10430013-p42-at0248-left",
-          "nativeIdOrigin": "authored",
-          "verification": "observed",
-          "state": "missing",
-          "evidence": [
-            {
-              "segmentId": "p42-s10430013",
-              "start": 248.0,
-              "end": 261.5,
-              "sourceAnchorSeconds": 248,
-              "ocrReviewed": true,
-              "frame": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/42/coarse-1hz/crops/007830-dialogue.png",
-              "visualReviewer": "root",
-              "rootDecision": {
-                "action": "root-reviewed-choice",
-                "promptInterval": [
-                  248,
-                  261.5
-                ],
-                "canonicalAnchorSeconds": 248,
-                "left": "助言する",
-                "right": "警告する",
-                "selected": "right",
-                "quote": "ロム爺、油断すんなよ！\nそいつは手強い！",
-                "junction": false,
-                "witnessTimes": [
-                  250,
-                  251,
-                  258
-                ]
-              },
-              "rootReviewWitnessTime": null,
-              "selected": false,
-              "recordingId": "bili-capital-42"
-            }
-          ],
-          "gainPointsRecovered": false,
-          "sourceQuote": "",
-          "sourceLabel": "助言する"
-        },
-        {
-          "branchId": 53,
-          "stableKey": "s10430013-p42-at0248-right",
           "nativeIdOrigin": "authored",
           "verification": "observed",
           "state": "confirmed",
@@ -651,7 +609,7 @@
               "sourceAnchorSeconds": 248,
               "ocrReviewed": true,
               "frame": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/42/coarse-1hz/crops/007830-dialogue.png",
-              "visualReviewer": "root",
+              "visualReviewer": "Independent source reviews",
               "rootDecision": {
                 "action": "root-reviewed-choice",
                 "promptInterval": [
@@ -661,22 +619,68 @@
                 "canonicalAnchorSeconds": 248,
                 "left": "助言する",
                 "right": "警告する",
-                "selected": "right",
+                "selected": "left",
                 "quote": "ロム爺、油断すんなよ！\nそいつは手強い！",
                 "junction": false,
                 "witnessTimes": [
-                  250,
-                  251,
-                  258
-                ]
+                  250.023,
+                  253.423,
+                  260.723
+                ],
+                "audit": "review/restoration-audits/royal-capital-20261111-repair/p42-10430013-left-choice-20261217.json"
               },
               "rootReviewWitnessTime": null,
               "selected": true,
-              "recordingId": "bili-capital-42"
+              "recordingId": "bili-capital-42",
+              "sourceSha256": "64fd227452e9d9733df3012a6cd8795c171b805a79dae741470885a9ab58558f"
             }
           ],
           "gainPointsRecovered": false,
           "sourceQuote": "ロム爺、油断すんなよ！\nそいつは手強い！",
+          "sourceLabel": "助言する"
+        },
+        {
+          "branchId": 53,
+          "stableKey": "s10430013-p42-at0248-right",
+          "nativeIdOrigin": "authored",
+          "verification": "observed",
+          "state": "missing",
+          "evidence": [
+            {
+              "segmentId": "p42-s10430013",
+              "start": 248.0,
+              "end": 261.5,
+              "sourceAnchorSeconds": 248,
+              "ocrReviewed": true,
+              "frame": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/42/coarse-1hz/crops/007830-dialogue.png",
+              "visualReviewer": "Independent source reviews",
+              "rootDecision": {
+                "action": "root-reviewed-choice",
+                "promptInterval": [
+                  248,
+                  261.5
+                ],
+                "canonicalAnchorSeconds": 248,
+                "left": "助言する",
+                "right": "警告する",
+                "selected": "left",
+                "quote": "ロム爺、油断すんなよ！\nそいつは手強い！",
+                "junction": false,
+                "witnessTimes": [
+                  250.023,
+                  253.423,
+                  260.723
+                ],
+                "audit": "review/restoration-audits/royal-capital-20261111-repair/p42-10430013-left-choice-20261217.json"
+              },
+              "rootReviewWitnessTime": null,
+              "selected": false,
+              "recordingId": "bili-capital-42",
+              "sourceSha256": "64fd227452e9d9733df3012a6cd8795c171b805a79dae741470885a9ab58558f"
+            }
+          ],
+          "gainPointsRecovered": false,
+          "sourceQuote": "",
           "sourceLabel": "警告する"
         }
       ],
@@ -5054,7 +5058,7 @@
       "severity": "warning",
       "message": "This side is not recorded here; reconcile its explicitly identified sibling recording before filling the destination.",
       "scenarioId": 5,
-      "branchId": 52
+      "branchId": 53
     },
     {
       "code": "performance_unrecovered",
@@ -5931,8 +5935,8 @@
   "unresolvedBranches": [
     {
       "scenarioId": 5,
-      "branchId": 52,
-      "stableKey": "s10430013-p42-at0248-left",
+      "branchId": 53,
+      "stableKey": "s10430013-p42-at0248-right",
       "reason": "This side is not recorded here; reconcile its explicitly identified sibling recording before filling the destination."
     },
     {
