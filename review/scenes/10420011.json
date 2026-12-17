@@ -754,9 +754,10 @@
                 "witnessTime": 645.499
               },
               "rootReviewWitnessTime": 645.499,
-              "nextStableKey": "s10420011-p41-at0652",
-              "basis": "Consecutive fixed recording anchors inside one manually identified scene.",
-              "recordingId": "bili-capital-41"
+              "nextStableKey": "s10420011-41-after-6-source-panel",
+              "basis": "A standalone still without a dialogue panel separates the two observed lines.",
+              "recordingId": "bili-capital-41",
+              "visualProof": "review/restoration-audits/royal-capital-20261111-repair/p41-10420011-after-6-20261217.json"
             }
           ],
           "gainPointsRecovered": false
@@ -6266,6 +6267,92 @@
           "originalScenarioIdRecovered": false
         }
       }
+    },
+    "40": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10420011-41-after-6-source-panel",
+      "sourceText": "",
+      "translation": "",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "segmentId": "p41-s10420011",
+          "recordingId": "bili-capital-41",
+          "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/41 11本篇「第二次的交涉」.mp4",
+          "sourceSha256": "485adda29fe8df7f819048705ab9ddc10d919a596fd2ee35802c034c1ef469a4",
+          "start": 646.855,
+          "end": 648.789,
+          "sourceAnchorSeconds": 647.022,
+          "visualTime": 647.022,
+          "visualReviewer": "Independent source reviews",
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p41-10420011-after-6-20261217.json"
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [
+        {
+          "code": "performance_unrecovered",
+          "severity": "warning",
+          "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+          "scenarioId": 40,
+          "fields": [
+            "bg_music",
+            "bg_picture",
+            "character",
+            "command",
+            "motion",
+            "native_array_order",
+            "original_command_phase",
+            "original_scenario_id",
+            "position",
+            "se",
+            "talk_chara",
+            "video",
+            "voice"
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "branchId": 401,
+          "stableKey": "s10420011-41-after-6-source-panel-next",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "gainPointsRecovered": false,
+          "evidence": [
+            {
+              "segmentId": "p41-s10420011",
+              "recordingId": "bili-capital-41",
+              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/41 11本篇「第二次的交涉」.mp4",
+              "sourceSha256": "485adda29fe8df7f819048705ab9ddc10d919a596fd2ee35802c034c1ef469a4",
+              "start": 646.855,
+              "end": 648.789,
+              "sourceAnchorSeconds": 647.022,
+              "visualTime": 647.022,
+              "visualReviewer": "Independent source reviews",
+              "evidence": "review/restoration-audits/royal-capital-20261111-repair/p41-10420011-after-6-20261217.json",
+              "nextStableKey": "s10420011-p41-at0652",
+              "basis": "A standalone still without a dialogue panel separates the two observed lines."
+            }
+          ]
+        }
+      ]
     }
   },
   "issues": [
@@ -6408,6 +6495,27 @@
         "se",
         "talk_chara",
         "video"
+      ]
+    },
+    {
+      "code": "performance_unrecovered",
+      "severity": "warning",
+      "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+      "scenarioId": 40,
+      "fields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
       ]
     },
     {
@@ -7178,6 +7286,11 @@
       "stableKey": "s10420011-p41-at0643",
       "scenarioId": 6,
       "order": 6529.99
+    },
+    {
+      "stableKey": "s10420011-41-after-6-source-panel",
+      "scenarioId": 40,
+      "order": 6574.99
     },
     {
       "stableKey": "s10420011-p41-at0652",
