@@ -4856,7 +4856,10 @@
               },
               "sectionId": 1002,
               "crossSectionDestinationConfirmed": false,
-              "scope": "Authored stop at the reviewed completion label for this preview only. Next section, original IDs, effects, audio and transition timing remain unknown."
+              "scope": "Authored stop at the reviewed completion label for this preview only. Next section, original IDs, effects, audio and transition timing remain unknown.",
+              "nextStableKey": "s10020004-p09-ending-movie-before-20",
+              "basis": "The preceding panel clears, the complete double-door movie plays, then the title appears. No extra dialogue or route change.",
+              "visualProof": "review/restoration-audits/royal-capital-20261111-repair/p09-10020004-ending-movie-20261217.json"
             }
           ],
           "gainPointsRecovered": false
@@ -5176,6 +5179,92 @@
           "originalScenarioIdRecovered": false
         }
       }
+    },
+    "21": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10020004-p09-ending-movie-before-20",
+      "sourceText": "",
+      "translation": "",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "segmentId": "p09-s10020004",
+          "recordingId": "bili-capital-09",
+          "sourceVideo": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/09-remote-qn32.mp4",
+          "sourceSha256": "5c983351b6eea1cc89344669b3db2984908e9ac38b516a906bedfeff4519163f",
+          "start": 691.488,
+          "end": 696.422,
+          "sourceAnchorSeconds": 692.988,
+          "visualTime": 692.988,
+          "visualReviewer": "Independent source reviews",
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p09-10020004-ending-movie-20261217.json"
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "voice"
+      ],
+      "issues": [
+        {
+          "code": "performance_unrecovered",
+          "severity": "warning",
+          "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+          "scenarioId": 21,
+          "fields": [
+            "bg_music",
+            "bg_picture",
+            "character",
+            "character_image",
+            "command",
+            "motion",
+            "native_array_order",
+            "original_command_phase",
+            "original_scenario_id",
+            "position",
+            "se",
+            "talk_chara",
+            "voice"
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "branchId": 211,
+          "stableKey": "s10020004-p09-ending-movie-before-20-next",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "gainPointsRecovered": false,
+          "evidence": [
+            {
+              "segmentId": "p09-s10020004",
+              "recordingId": "bili-capital-09",
+              "sourceVideo": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/09-remote-qn32.mp4",
+              "sourceSha256": "5c983351b6eea1cc89344669b3db2984908e9ac38b516a906bedfeff4519163f",
+              "start": 691.488,
+              "end": 696.422,
+              "sourceAnchorSeconds": 692.988,
+              "visualTime": 692.988,
+              "visualReviewer": "Independent source reviews",
+              "evidence": "review/restoration-audits/royal-capital-20261111-repair/p09-10020004-ending-movie-20261217.json",
+              "nextStableKey": "s10020004-p9-ending-clear",
+              "basis": "The preceding panel clears, the complete double-door movie plays, then the title appears. No extra dialogue or route change."
+            }
+          ]
+        }
+      ]
     }
   },
   "issues": [
@@ -5621,6 +5710,27 @@
         "video",
         "voice"
       ]
+    },
+    {
+      "code": "performance_unrecovered",
+      "severity": "warning",
+      "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+      "scenarioId": 21,
+      "fields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "voice"
+      ]
     }
   ],
   "unresolvedBranches": [
@@ -5741,6 +5851,11 @@
       "stableKey": "s10020004-p09-at0685",
       "scenarioId": 19,
       "order": 6950.0
+    },
+    {
+      "stableKey": "s10020004-p09-ending-movie-before-20",
+      "scenarioId": 21,
+      "order": 6950.5
     },
     {
       "stableKey": "s10020004-p9-ending-clear",
