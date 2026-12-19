@@ -1,0 +1,290 @@
+{
+  "recordingId": "bili-capital-39",
+  "sourceFile": "39 12-IF奥托「新的出路，新的伙伴」.mp4",
+  "sourceSha256": "d524e1899de95060e61ede105a8bdcb5bb905b55e18ee015b87fadfeb26ce261",
+  "findings": {
+    "12": {
+      "command": {
+        "fromScenario": 12,
+        "toScenario": 13,
+        "method": "The outgoing image is visibly covered in the measured direction while the old speech panel remains, as at the source control.",
+        "originalCommandPhaseRecovered": false
+      }
+    },
+    "13": {
+      "command": {
+        "fromScenario": 12,
+        "toScenario": 13,
+        "method": "Reveal the next card. Reuse the cover only when both directions agree.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "reviewer": "/root/other_visual",
+  "phaseReference": {
+    "member": "data/localization/ja-originals/main/rezelos-2020-scene-10010001.json",
+    "sha256": "8d99af5d45b7470765e8a6f8d5d40e3a43c52c1a1aab9bcda8636e1ee45a557d",
+    "control": [
+      10010001,
+      21,
+      22
+    ],
+    "out": "Tap\nWipeOut,\"wipe_side_L\",\"\",0\nCardOut\nWait,500",
+    "incoming": "WipeIn",
+    "note": "Use the phase convention only. The control wait is specific to the original panel and has not been copied into the observed transitions."
+  },
+  "masks": {
+    "side_L": {
+      "id": "wipe_side_L",
+      "metadata": {
+        "file": "wipe_side_L-mask.png",
+        "scale": 5,
+        "size": [
+          450,
+          600
+        ],
+        "reverse": false,
+        "animations": {}
+      },
+      "image": "bf1c17d23d1a004fce8a0b2835961ae6ff26b07c5c5bcbee0efac9995a6c77a4",
+      "preview": "preview/player/wipe_side_L-mask.webp",
+      "previewSha256": "ef5fda2999de0aff09d6d902952da79241ae155904048880dc1de323c5b54bae",
+      "duration": 0.7
+    }
+  },
+  "scope": "Directed black wipes matched to both visible panels. A black interval includes native card transitions and loading. Its duration is not evidence of Wait, extra dialogue, custom easing or an authored pause.",
+  "recordedEdges": [
+    {
+      "hash": "d524e1899de95060e61ede105a8bdcb5bb905b55e18ee015b87fadfeb26ce261",
+      "reviewer": "/root/other_visual",
+      "before": {
+        "sceneId": 10120002,
+        "scenarioId": 12,
+        "stableKey": "s10120002-p39-at0338",
+        "start": 338.0,
+        "end": 340.0,
+        "speaker": "オットー",
+        "sourceText": "はい!"
+      },
+      "after": {
+        "sceneId": 10120002,
+        "scenarioId": 13,
+        "stableKey": "s10120002-p39-at0345",
+        "start": 345.0,
+        "end": 349.0,
+        "speaker": "スバル",
+        "sourceText": "あー、腕痛え……この量を二人だけで作るのは、さすがに無理があるな"
+      },
+      "start": 340.256,
+      "end": 343.589,
+      "samples": [
+        {
+          "phase": "out",
+          "reference": {
+            "pts": 339.123,
+            "frame": "contracts-39/clip-after/00001.jpg",
+            "sha256": "73c7d64e7488e58ebccb00b885f45d33a37ebe380f3b58db4f4ba9bce4e6a56d"
+          },
+          "sample": {
+            "pts": 339.789,
+            "frame": "contracts-39/clip-after/00021.jpg",
+            "sha256": "9c4de825b7e83391bb94c64b8d0f54ec40b81afe81a07b22a1e5cb21d53ace5b"
+          },
+          "horizontalPercent": [
+            99.8,
+            88.75,
+            34.33,
+            0.17,
+            0.0
+          ],
+          "ranking": [
+            {
+              "mask": "side_L",
+              "inverted": false,
+              "parameter": 0.35678,
+              "rmse": 0.05718,
+              "detailNcc": 0.41974
+            },
+            {
+              "mask": "side_R",
+              "inverted": true,
+              "parameter": 0.19475,
+              "rmse": 0.09388,
+              "detailNcc": -0.21188
+            },
+            {
+              "mask": "shutter_H",
+              "inverted": true,
+              "parameter": 0.11872,
+              "rmse": 0.55242,
+              "detailNcc": -0.00617
+            }
+          ]
+        },
+        {
+          "phase": "in",
+          "reference": {
+            "pts": 344.956,
+            "frame": "contracts-39/clip-after/00176.jpg",
+            "sha256": "c6b353ae74bd7910fd3b90ff63941fcbbf6301f06deb103b28d2d64de50b7b59"
+          },
+          "sample": {
+            "pts": 344.056,
+            "frame": "contracts-39/clip-after/00149.jpg",
+            "sha256": "bc179d792851e52e7532732a3d57b9bd8008cb19037006fb7d532d804182a937"
+          },
+          "horizontalPercent": [
+            98.73,
+            88.02,
+            34.71,
+            0.15,
+            0.0
+          ],
+          "ranking": [
+            {
+              "mask": "side_L",
+              "inverted": false,
+              "parameter": 0.35782,
+              "rmse": 0.07859,
+              "detailNcc": 0.42633
+            },
+            {
+              "mask": "side_R",
+              "inverted": true,
+              "parameter": 0.19725,
+              "rmse": 0.10714,
+              "detailNcc": -0.21325
+            },
+            {
+              "mask": "shutter_H",
+              "inverted": true,
+              "parameter": 0.12279,
+              "rmse": 0.55329,
+              "detailNcc": -0.00038
+            }
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "pts": 339.123,
+          "frame": "contracts-39/clip-after/00001.jpg",
+          "sha256": "73c7d64e7488e58ebccb00b885f45d33a37ebe380f3b58db4f4ba9bce4e6a56d"
+        },
+        {
+          "pts": 340.156,
+          "frame": "contracts-39/clip-after/00032.jpg",
+          "sha256": "c6ec671d34d3cc059ec1d362596ffa0953b83b7da9a0a6092888565b33e22508"
+        },
+        {
+          "pts": 340.256,
+          "frame": "contracts-39/clip-after/00035.jpg",
+          "sha256": "c437059627779b655a5ef41a4c911b017e494923bb51b660eb8b13d76404d12b"
+        },
+        {
+          "pts": 341.923,
+          "frame": "contracts-39/clip-after/00085.jpg",
+          "sha256": "460e6336688037c44f3b3ba07f6882a5aeffd7f165edf8af9379e173291a83c9"
+        },
+        {
+          "pts": 343.589,
+          "frame": "contracts-39/clip-after/00135.jpg",
+          "sha256": "9eb62df5b96633e157a21646cc9a6206582ef73ef42a888ea7b3a1d091826d24"
+        },
+        {
+          "pts": 343.689,
+          "frame": "contracts-39/clip-after/00138.jpg",
+          "sha256": "42ddf1ae29bab69989a3ac4639a417007f14daa4580c3fdd04c2988379ce82c8"
+        },
+        {
+          "pts": 344.956,
+          "frame": "contracts-39/clip-after/00176.jpg",
+          "sha256": "c6b353ae74bd7910fd3b90ff63941fcbbf6301f06deb103b28d2d64de50b7b59"
+        }
+      ],
+      "shapes": {
+        "out": "side_L",
+        "in": "side_L"
+      },
+      "original": {
+        "key": "after",
+        "visual": "同一竜車内景，暗下和恢复两侧均可见水平遮罩。"
+      },
+      "msgSend": [],
+      "scanIntervalSeconds": [
+        338.90599999999995,
+        340.95599999999996
+      ],
+      "interactionCue": {
+        "cue": 24,
+        "wave": {
+          "id": 65,
+          "sample_rate": 32000,
+          "samples": 27733,
+          "loop": false,
+          "loop_start": 0,
+          "loop_end": 0
+        },
+        "sequence": [
+          {
+            "opcode": 65,
+            "data": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "opcode": 87,
+            "data": [
+              0,
+              75
+            ]
+          },
+          {
+            "opcode": 5,
+            "data": [
+              1,
+              244
+            ]
+          },
+          {
+            "opcode": 111,
+            "data": [
+              0,
+              0,
+              39,
+              16
+            ]
+          },
+          {
+            "opcode": 111,
+            "data": [
+              0,
+              1,
+              9,
+              196
+            ]
+          }
+        ],
+        "volume": 0.75,
+        "cents": 500,
+        "bank": "se_sys",
+        "bankSha256": "a3485b01727f83420ae3f6d86dcc3d83fcafa018185d477e0edc0109a0ae9045",
+        "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54",
+        "file": "se_sys/msg_send; select.wav"
+      }
+    }
+  ],
+  "originalCommandPhaseRecovered": false,
+  "sceneId": 10120002,
+  "dataHead": "55a53926d5ff25aff0db0e535954f2c38f7d8282",
+  "batchId": "144d6dc77f50e84a36e1",
+  "fieldCounts": {
+    "command": 2
+  },
+  "originalCsvRecovered": false,
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}
