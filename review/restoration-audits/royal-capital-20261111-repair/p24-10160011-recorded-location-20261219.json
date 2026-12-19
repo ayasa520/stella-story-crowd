@@ -1,0 +1,57 @@
+{
+  "recordingId": "bili-capital-24",
+  "sourceFile": "24 10-IF库珥修「噩梦的继续」.mp4",
+  "sourceSha256": "f2d737a8b4f4f144ecead5bc8cb1f9f63f1306f881273268dc78e12755ab0186",
+  "findings": {
+    "27": {
+      "bg_picture": {
+        "visible": {
+          "part": 24,
+          "sceneId": 10160011,
+          "scenarioId": 27,
+          "stableKey": "s10160011-p24-at1072",
+          "sourceText": "森の中の道・昼",
+          "visibleSourceText": "――森の中の道・昼",
+          "priorPicture": "bg/bg103a_forest",
+          "pictureAtReview": "",
+          "displayedPicture": "bg/bg118a_arlamvillage",
+          "reference": {
+            "pts": 1073.021,
+            "frame": "score-review/24/location-10160011-27/00004.jpg",
+            "sha256": "614dfcd898a96b76b5dafd03db0fd0d6b851a0be99c95b54e8131e32e2a3fb0c"
+          },
+          "details": {
+            "previewStem": "ADV_bg118a_arlamvillage",
+            "ncc": 0.9875,
+            "rgbMAE": 4.827,
+            "rgbRunnerUp": [
+              31.278,
+              "ADV_bg158a_prison"
+            ]
+          },
+          "needsPicture": true,
+          "needsSourceText": true,
+          "visual": "本节点背景原为空。此处与上一张显式背景不同。"
+        },
+        "asset": {
+          "member": "LIMEOS/assets/downloadassets/assetbundle/images/adv_bg/ADV_bg118a_arlamvillage.png",
+          "memberSha256": "a5e4203759161086ff7f89dbd77bff76473b07321a97f003a4626bf7407b05e3",
+          "preview": "preview/backgrounds/ADV_bg118a_arlamvillage.webp",
+          "previewSha256": "23296b1be49a52710789edd250db2b3646c88c625236e8e4b2b318a8a9c5e629"
+        }
+      }
+    }
+  },
+  "reviewer": "/root/other_visual",
+  "method": "地点条正中原始帧逐张核字，对照场景中现有 sourceText。图片匹配使用中央舞台灰度相关与 RGB 误差。黑底单独检查 x8:472 y285:731，不能将过场黑底直接指定为新资产。详细各帧见 captions.json。",
+  "scope": "Assign the visible background on its first observed location card. Do not duplicate the inherited location on later dialogue or infer a command from a dark interval.",
+  "sceneId": 10160011,
+  "dataHead": "dfc9eef7740dcdb2ea528625df8264a2406f2d01",
+  "batchId": "11eb9b9dd25620c83250",
+  "fieldCounts": {
+    "bg_picture": 1
+  },
+  "originalCsvRecovered": false,
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}
