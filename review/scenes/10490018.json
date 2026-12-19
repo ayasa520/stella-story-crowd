@@ -1853,9 +1853,9 @@
         {
           "code": "missing_transition",
           "severity": "warning",
-          "message": "This side is not recorded here; reconcile its explicitly identified sibling recording before filling the destination.",
+          "message": "The left reply was previewed only. Its continuation was not observed.",
           "scenarioId": 15,
-          "branchId": 153
+          "branchId": 152
         }
       ],
       "branches": [
@@ -1863,8 +1863,8 @@
           "branchId": 152,
           "stableKey": "s10490018-p43-at0590p5-left",
           "nativeIdOrigin": "authored",
-          "verification": "observed",
-          "state": "confirmed",
+          "verification": "reviewed",
+          "state": "missing",
           "evidence": [
             {
               "segmentId": "p43-s10490018",
@@ -1873,7 +1873,7 @@
               "sourceAnchorSeconds": 590.499,
               "ocrReviewed": true,
               "frame": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/43/coarse-1hz/crops/017850-dialogue.png",
-              "visualReviewer": "root",
+              "visualReviewer": "Independent source reviews",
               "rootDecision": {
                 "action": "root-reviewed-choice",
                 "promptInterval": [
@@ -1883,19 +1883,32 @@
                 "canonicalAnchorSeconds": 590.499,
                 "left": "君の名前は？",
                 "right": "君の名前は？",
-                "selected": "left",
+                "selected": "right",
                 "quote": "――君の名前を教えてほしい",
                 "junction": false,
                 "witnessTimes": [
-                  591.999,
-                  593.999,
-                  594.999
+                  593.289,
+                  594.889,
+                  595.889,
+                  596.322,
+                  597.189,
+                  598.289,
+                  598.889,
+                  599.255,
+                  599.889,
+                  600.489
                 ],
-                "note": "Both retained subjects literally have the same label. The observed full Subaru bubble isLEFT; unobservedRIGHTquote and target remain unknown."
+                "note": "Both quotes were visible. Only the right swipe reaches the next observed sequence. The destination of the left preview remains unrecorded.",
+                "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490018-right-confirmation-20261219.json",
+                "previewQuotes": [
+                  "――君の名前を教えてほしい",
+                  "――君の名前を教えてほしい"
+                ]
               },
               "rootReviewWitnessTime": null,
-              "selected": true,
-              "recordingId": "bili-capital-43"
+              "selected": false,
+              "recordingId": "bili-capital-43",
+              "sourceSha256": "4298a77de3b84ce064e38eb121583579d472112fcdfb6c0fe3e36c7b44441b79"
             }
           ],
           "gainPointsRecovered": false,
@@ -1906,8 +1919,8 @@
           "branchId": 153,
           "stableKey": "s10490018-p43-at0590p5-right",
           "nativeIdOrigin": "authored",
-          "verification": "observed",
-          "state": "missing",
+          "verification": "reviewed",
+          "state": "confirmed",
           "evidence": [
             {
               "segmentId": "p43-s10490018",
@@ -1916,7 +1929,7 @@
               "sourceAnchorSeconds": 590.499,
               "ocrReviewed": true,
               "frame": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/43/coarse-1hz/crops/017850-dialogue.png",
-              "visualReviewer": "root",
+              "visualReviewer": "Independent source reviews",
               "rootDecision": {
                 "action": "root-reviewed-choice",
                 "promptInterval": [
@@ -1926,23 +1939,36 @@
                 "canonicalAnchorSeconds": 590.499,
                 "left": "君の名前は？",
                 "right": "君の名前は？",
-                "selected": "left",
+                "selected": "right",
                 "quote": "――君の名前を教えてほしい",
                 "junction": false,
                 "witnessTimes": [
-                  591.999,
-                  593.999,
-                  594.999
+                  593.289,
+                  594.889,
+                  595.889,
+                  596.322,
+                  597.189,
+                  598.289,
+                  598.889,
+                  599.255,
+                  599.889,
+                  600.489
                 ],
-                "note": "Both retained subjects literally have the same label. The observed full Subaru bubble isLEFT; unobservedRIGHTquote and target remain unknown."
+                "note": "Both quotes were visible. Only the right swipe reaches the next observed sequence. The destination of the left preview remains unrecorded.",
+                "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490018-right-confirmation-20261219.json",
+                "previewQuotes": [
+                  "――君の名前を教えてほしい",
+                  "――君の名前を教えてほしい"
+                ]
               },
               "rootReviewWitnessTime": null,
-              "selected": false,
-              "recordingId": "bili-capital-43"
+              "selected": true,
+              "recordingId": "bili-capital-43",
+              "sourceSha256": "4298a77de3b84ce064e38eb121583579d472112fcdfb6c0fe3e36c7b44441b79"
             }
           ],
           "gainPointsRecovered": false,
-          "sourceQuote": "",
+          "sourceQuote": "――君の名前を教えてほしい",
           "sourceLabel": "君の名前は？"
         }
       ],
@@ -4613,9 +4639,9 @@
     {
       "code": "missing_transition",
       "severity": "warning",
-      "message": "This side is not recorded here; reconcile its explicitly identified sibling recording before filling the destination.",
+      "message": "The left reply was previewed only. Its continuation was not observed.",
       "scenarioId": 15,
-      "branchId": 153
+      "branchId": 152
     },
     {
       "code": "performance_unrecovered",
@@ -5035,9 +5061,9 @@
   "unresolvedBranches": [
     {
       "scenarioId": 15,
-      "branchId": 153,
-      "stableKey": "s10490018-p43-at0590p5-right",
-      "reason": "This side is not recorded here; reconcile its explicitly identified sibling recording before filling the destination."
+      "branchId": 152,
+      "stableKey": "s10490018-p43-at0590p5-left",
+      "reason": "The left reply was previewed only. Its continuation was not observed."
     }
   ],
   "restorationStatus": "rough",
