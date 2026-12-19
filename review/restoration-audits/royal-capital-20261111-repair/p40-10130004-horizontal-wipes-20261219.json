@@ -1,0 +1,291 @@
+{
+  "recordingId": "bili-capital-40",
+  "sourceFile": "40-remote-qn32.mp4",
+  "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+  "findings": {
+    "40": {
+      "command": {
+        "fromScenario": 40,
+        "toScenario": 41,
+        "method": "The outgoing image is visibly covered in the measured direction while the old speech panel remains, as at the source control.",
+        "originalCommandPhaseRecovered": false
+      }
+    },
+    "41": {
+      "command": {
+        "fromScenario": 40,
+        "toScenario": 41,
+        "method": "Reveal the next card. Reuse the cover only when both directions agree.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "sourceBasis": "Verified alternate encoding for the same recording, matching the imported dialogue timeline.",
+  "reviewer": "/root/other_visual",
+  "phaseReference": {
+    "member": "data/localization/ja-originals/main/rezelos-2020-scene-10010001.json",
+    "sha256": "8d99af5d45b7470765e8a6f8d5d40e3a43c52c1a1aab9bcda8636e1ee45a557d",
+    "control": [
+      10010001,
+      21,
+      22
+    ],
+    "out": "Tap\nWipeOut,\"wipe_side_L\",\"\",0\nCardOut\nWait,500",
+    "incoming": "WipeIn",
+    "note": "Use the phase convention only. The control wait is specific to the original panel and has not been copied into the observed transitions."
+  },
+  "masks": {
+    "side_L": {
+      "id": "wipe_side_L",
+      "metadata": {
+        "file": "wipe_side_L-mask.png",
+        "scale": 5,
+        "size": [
+          450,
+          600
+        ],
+        "reverse": false,
+        "animations": {}
+      },
+      "image": "bf1c17d23d1a004fce8a0b2835961ae6ff26b07c5c5bcbee0efac9995a6c77a4",
+      "preview": "preview/player/wipe_side_L-mask.webp",
+      "previewSha256": "ef5fda2999de0aff09d6d902952da79241ae155904048880dc1de323c5b54bae",
+      "duration": 0.7
+    }
+  },
+  "scope": "Directed black wipes matched to both visible panels. A black interval includes native card transitions and loading. Its duration is not evidence of Wait, extra dialogue, custom easing or an authored pause.",
+  "recordedEdges": [
+    {
+      "hash": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+      "reviewer": "/root/other_visual",
+      "before": {
+        "sceneId": 10130004,
+        "scenarioId": 40,
+        "stableKey": "s10130004-p40-at1076",
+        "start": 1075.998,
+        "end": 1077.498,
+        "speaker": "スバル",
+        "sourceText": "は?"
+      },
+      "after": {
+        "sceneId": 10130004,
+        "scenarioId": 41,
+        "stableKey": "s10130004-p40-at1082",
+        "start": 1081.998,
+        "end": 1083.998,
+        "speaker": "",
+        "sourceText": "――貧民街の外れ・昼"
+      },
+      "start": 1077.621,
+      "end": 1080.854,
+      "samples": [
+        {
+          "phase": "out",
+          "reference": {
+            "pts": 1076.521,
+            "frame": "contracts-40/clip-slum/00001.jpg",
+            "sha256": "0654238ff413e93570d35cc598c80957d7320a8425d864769b87b45ecc00380c"
+          },
+          "sample": {
+            "pts": 1077.188,
+            "frame": "contracts-40/clip-slum/00021.jpg",
+            "sha256": "15e48b77cea783a9937eccc551143cc1250d6f10612e97042122542586851204"
+          },
+          "horizontalPercent": [
+            100.2,
+            83.49,
+            25.96,
+            0.0,
+            0.0
+          ],
+          "ranking": [
+            {
+              "mask": "side_L",
+              "inverted": false,
+              "parameter": 0.38635,
+              "rmse": 0.05607,
+              "detailNcc": 0.42726
+            },
+            {
+              "mask": "side_R",
+              "inverted": true,
+              "parameter": 0.21342,
+              "rmse": 0.09306,
+              "detailNcc": -0.2048
+            },
+            {
+              "mask": "shutter_H",
+              "inverted": true,
+              "parameter": 0.11817,
+              "rmse": 0.54358,
+              "detailNcc": -0.0085
+            }
+          ]
+        },
+        {
+          "phase": "in",
+          "reference": {
+            "pts": 1082.054,
+            "frame": "contracts-40/clip-slum/00167.jpg",
+            "sha256": "7793e7511d463db3b58a51ba16d805574bb4d2c47c3a43915381b942e7f75c4e"
+          },
+          "sample": {
+            "pts": 1081.254,
+            "frame": "contracts-40/clip-slum/00143.jpg",
+            "sha256": "c3365685f8ac100080cae6cefb78c160dfcc37fda94734ba804f8fdd838efbdf"
+          },
+          "horizontalPercent": [
+            99.03,
+            68.01,
+            9.14,
+            0.0,
+            0.0
+          ],
+          "ranking": [
+            {
+              "mask": "side_L",
+              "inverted": false,
+              "parameter": 0.46354,
+              "rmse": 0.03593,
+              "detailNcc": 0.61935
+            },
+            {
+              "mask": "side_R",
+              "inverted": true,
+              "parameter": 0.2771,
+              "rmse": 0.08451,
+              "detailNcc": -0.28204
+            },
+            {
+              "mask": "shutter_H",
+              "inverted": true,
+              "parameter": 0.11547,
+              "rmse": 0.56219,
+              "detailNcc": 0.00144
+            }
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "pts": 1076.521,
+          "frame": "contracts-40/clip-slum/00001.jpg",
+          "sha256": "0654238ff413e93570d35cc598c80957d7320a8425d864769b87b45ecc00380c"
+        },
+        {
+          "pts": 1077.521,
+          "frame": "contracts-40/clip-slum/00031.jpg",
+          "sha256": "fe67a45022434b3748cacb9e38252eb3a9bfad739e64552092e70874332c6089"
+        },
+        {
+          "pts": 1077.621,
+          "frame": "contracts-40/clip-slum/00034.jpg",
+          "sha256": "d6051a935bb3f94c0b2d9c1cbb635f6ca211c4b20871ac7753247eca18eae269"
+        },
+        {
+          "pts": 1079.254,
+          "frame": "contracts-40/clip-slum/00083.jpg",
+          "sha256": "44421030af8a891166f75a2b64ec4ceefb8afc6c802b0b1156766ba2f7856c3a"
+        },
+        {
+          "pts": 1080.854,
+          "frame": "contracts-40/clip-slum/00131.jpg",
+          "sha256": "17a7ec0ccb4cb5ae3662aaf2ff941166bd78a864531b35c51cca6754a0a65fee"
+        },
+        {
+          "pts": 1080.954,
+          "frame": "contracts-40/clip-slum/00134.jpg",
+          "sha256": "c88191e8746cde6bb8ebc22339392cf22d565728b8398aa7f7bb7bcf4073b2b9"
+        },
+        {
+          "pts": 1082.054,
+          "frame": "contracts-40/clip-slum/00167.jpg",
+          "sha256": "7793e7511d463db3b58a51ba16d805574bb4d2c47c3a43915381b942e7f75c4e"
+        }
+      ],
+      "shapes": {
+        "out": "side_L",
+        "in": "side_L"
+      },
+      "original": {
+        "key": "slum",
+        "visual": "喫茶店转到貧民街の外れ・昼。"
+      },
+      "msgSend": [],
+      "scanIntervalSeconds": [
+        1076.2710000000002,
+        1078.3210000000001
+      ],
+      "interactionCue": {
+        "cue": 24,
+        "wave": {
+          "id": 65,
+          "sample_rate": 32000,
+          "samples": 27733,
+          "loop": false,
+          "loop_start": 0,
+          "loop_end": 0
+        },
+        "sequence": [
+          {
+            "opcode": 65,
+            "data": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "opcode": 87,
+            "data": [
+              0,
+              75
+            ]
+          },
+          {
+            "opcode": 5,
+            "data": [
+              1,
+              244
+            ]
+          },
+          {
+            "opcode": 111,
+            "data": [
+              0,
+              0,
+              39,
+              16
+            ]
+          },
+          {
+            "opcode": 111,
+            "data": [
+              0,
+              1,
+              9,
+              196
+            ]
+          }
+        ],
+        "volume": 0.75,
+        "cents": 500,
+        "bank": "se_sys",
+        "bankSha256": "a3485b01727f83420ae3f6d86dcc3d83fcafa018185d477e0edc0109a0ae9045",
+        "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54",
+        "file": "se_sys/msg_send; select.wav"
+      }
+    }
+  ],
+  "originalCommandPhaseRecovered": false,
+  "sceneId": 10130004,
+  "dataHead": "f58c69075ced49b81afe1862c1cebb4d27e69510",
+  "batchId": "e6638bbe3805da663d0e",
+  "fieldCounts": {
+    "command": 2
+  },
+  "originalCsvRecovered": false,
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}
