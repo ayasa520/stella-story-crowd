@@ -1604,9 +1604,10 @@
                 "witnessTime": 208
               },
               "rootReviewWitnessTime": 208,
-              "nextStableKey": "s10490016-p43-at0221",
-              "basis": "Consecutive fixed recording anchors inside one manually identified scene.",
-              "recordingId": "bili-capital-43"
+              "nextStableKey": "s10490016-p43-after-11-recorded-card",
+              "basis": "Separate square movie, with no dialogue card, in the recorded interval.",
+              "recordingId": "bili-capital-43",
+              "visualProof": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-after-11-20261219.json"
             }
           ],
           "gainPointsRecovered": false
@@ -5504,6 +5505,92 @@
           }
         ]
       }
+    },
+    "37": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10490016-p43-after-11-recorded-card",
+      "sourceText": "",
+      "translation": "",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "segmentId": "p43-s10490016",
+          "recordingId": "bili-capital-43",
+          "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/43 13本篇「从零开始的异世界生活」.mp4",
+          "sourceSha256": "4298a77de3b84ce064e38eb121583579d472112fcdfb6c0fe3e36c7b44441b79",
+          "start": 210.889,
+          "end": 218.289,
+          "sourceAnchorSeconds": 212.056,
+          "visualTime": 212.056,
+          "visualReviewer": "Independent source reviews",
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-after-11-20261219.json"
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "voice"
+      ],
+      "issues": [
+        {
+          "code": "performance_unrecovered",
+          "severity": "warning",
+          "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+          "scenarioId": 37,
+          "fields": [
+            "bg_music",
+            "bg_picture",
+            "character",
+            "character_image",
+            "command",
+            "motion",
+            "native_array_order",
+            "original_command_phase",
+            "original_scenario_id",
+            "position",
+            "se",
+            "talk_chara",
+            "voice"
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "branchId": 371,
+          "stableKey": "s10490016-p43-after-11-recorded-card-next",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "gainPointsRecovered": false,
+          "evidence": [
+            {
+              "segmentId": "p43-s10490016",
+              "recordingId": "bili-capital-43",
+              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/43 13本篇「从零开始的异世界生活」.mp4",
+              "sourceSha256": "4298a77de3b84ce064e38eb121583579d472112fcdfb6c0fe3e36c7b44441b79",
+              "start": 210.889,
+              "end": 218.289,
+              "sourceAnchorSeconds": 212.056,
+              "visualTime": 212.056,
+              "visualReviewer": "Independent source reviews",
+              "evidence": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-after-11-20261219.json",
+              "nextStableKey": "s10490016-p43-at0221",
+              "basis": "Separate square movie, with no dialogue card, in the recorded interval."
+            }
+          ]
+        }
+      ]
     }
   },
   "issues": [
@@ -5754,6 +5841,27 @@
         "se",
         "talk_chara",
         "video",
+        "voice"
+      ]
+    },
+    {
+      "code": "performance_unrecovered",
+      "severity": "warning",
+      "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+      "scenarioId": 37,
+      "fields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
         "voice"
       ]
     },
@@ -6464,6 +6572,11 @@
       "stableKey": "s10490016-p43-at0208",
       "scenarioId": 11,
       "order": 2180.0
+    },
+    {
+      "stableKey": "s10490016-p43-after-11-recorded-card",
+      "scenarioId": 37,
+      "order": 2245.0
     },
     {
       "stableKey": "s10490016-p43-at0221",
