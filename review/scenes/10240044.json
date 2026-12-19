@@ -1275,9 +1275,10 @@
                 "witnessTime": 162
               },
               "rootReviewWitnessTime": 162,
-              "nextStableKey": "s10240044-p14-at0168",
-              "basis": "Consecutive fixed recording anchors inside one manually identified scene.",
-              "recordingId": "bili-capital-14"
+              "nextStableKey": "s10240044-p14-after-6-recorded-card",
+              "basis": "Complete intervening Subaru speech panel confirmed by source frames and a matching short voice, with its own entry between the two original cards.",
+              "recordingId": "bili-capital-14",
+              "visualProof": "review/restoration-audits/royal-capital-20261111-repair/p14-10240044-after-6-20261219.json"
             }
           ],
           "gainPointsRecovered": false
@@ -11908,6 +11909,92 @@
           }
         ]
       }
+    },
+    "35": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10240044-p14-after-6-recorded-card",
+      "sourceText": "ごふっ！",
+      "translation": "咳啊！",
+      "sourceSpeaker": "スバル",
+      "recordings": [
+        {
+          "segmentId": "p14-s10240044",
+          "recordingId": "bili-capital-14",
+          "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/14 7本篇Ver蜜蜜·后篇「蜜蜜的报恩」.mp4",
+          "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1",
+          "start": 165.533,
+          "end": 167.533,
+          "sourceAnchorSeconds": 166.267,
+          "visualTime": 166.267,
+          "visualReviewer": "Independent source reviews",
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p14-10240044-after-6-20261219.json",
+          "ocrReviewed": true
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video"
+      ],
+      "issues": [
+        {
+          "code": "performance_unrecovered",
+          "severity": "warning",
+          "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+          "scenarioId": 35,
+          "fields": [
+            "bg_music",
+            "bg_picture",
+            "character_image",
+            "command",
+            "motion",
+            "native_array_order",
+            "original_command_phase",
+            "original_scenario_id",
+            "position",
+            "se",
+            "talk_chara",
+            "video"
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "branchId": 351,
+          "stableKey": "s10240044-p14-after-6-recorded-card-next",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "gainPointsRecovered": false,
+          "evidence": [
+            {
+              "segmentId": "p14-s10240044",
+              "recordingId": "bili-capital-14",
+              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/14 7本篇Ver蜜蜜·后篇「蜜蜜的报恩」.mp4",
+              "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1",
+              "start": 165.533,
+              "end": 167.533,
+              "sourceAnchorSeconds": 166.267,
+              "visualTime": 166.267,
+              "visualReviewer": "Independent source reviews",
+              "evidence": "review/restoration-audits/royal-capital-20261111-repair/p14-10240044-after-6-20261219.json",
+              "ocrReviewed": true,
+              "nextStableKey": "s10240044-p14-at0168",
+              "basis": "Complete intervening Subaru speech panel confirmed by source frames and a matching short voice, with its own entry between the two original cards."
+            }
+          ]
+        }
+      ]
     }
   },
   "issues": [
@@ -12052,6 +12139,26 @@
         "talk_chara",
         "video",
         "voice"
+      ]
+    },
+    {
+      "code": "performance_unrecovered",
+      "severity": "warning",
+      "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+      "scenarioId": 35,
+      "fields": [
+        "bg_music",
+        "bg_picture",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video"
       ]
     },
     {
@@ -12715,6 +12822,11 @@
       "stableKey": "s10240044-p14-at0161p5",
       "scenarioId": 6,
       "order": 1715.0
+    },
+    {
+      "stableKey": "s10240044-p14-after-6-recorded-card",
+      "scenarioId": 35,
+      "order": 1747.5
     },
     {
       "stableKey": "s10240044-p14-at0168",
