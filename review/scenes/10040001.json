@@ -19246,9 +19246,9 @@
         {
           "code": "missing_transition",
           "severity": "warning",
-          "message": "This side is not recorded here; reconcile its explicitly identified sibling recording before filling the destination.",
+          "message": "The left reply was previewed only. Its continuation was not observed.",
           "scenarioId": 7,
-          "branchId": 73
+          "branchId": 72
         }
       ],
       "branches": [
@@ -19256,51 +19256,7 @@
           "branchId": 72,
           "stableKey": "s10040001-p28-at0038p5-left",
           "nativeIdOrigin": "authored",
-          "verification": "observed",
-          "state": "confirmed",
-          "evidence": [
-            {
-              "segmentId": "p28-s10040001",
-              "start": 38.5,
-              "end": 64.0,
-              "sourceAnchorSeconds": 38.5,
-              "ocrReviewed": true,
-              "frame": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/28/coarse-1hz/crops/001590-dialogue.png",
-              "visualReviewer": "root",
-              "rootDecision": {
-                "action": "root-reviewed-choice",
-                "promptInterval": [
-                  38.5,
-                  64
-                ],
-                "canonicalAnchorSeconds": 38.5,
-                "left": "あの子への恩義",
-                "right": "徽章の盗難",
-                "selected": "left",
-                "quote": "せめて、フェルトが徽章を盗む前、\n阻止できるとこまで戻れたらな……",
-                "junction": false,
-                "witnessTimes": [
-                  48,
-                  52,
-                  60,
-                  64
-                ],
-                "note": "52/53 show the right-card preview;60/64 switch to and confirm the left card. The discarded preview is not the chosen continuation."
-              },
-              "rootReviewWitnessTime": null,
-              "selected": true,
-              "recordingId": "bili-capital-28"
-            }
-          ],
-          "gainPointsRecovered": false,
-          "sourceQuote": "せめて、フェルトが徽章を盗む前、\n阻止できるとこまで戻れたらな……",
-          "sourceLabel": "あの子への恩義"
-        },
-        {
-          "branchId": 73,
-          "stableKey": "s10040001-p28-at0038p5-right",
-          "nativeIdOrigin": "authored",
-          "verification": "observed",
+          "verification": "reviewed",
           "state": "missing",
           "evidence": [
             {
@@ -19310,7 +19266,7 @@
               "sourceAnchorSeconds": 38.5,
               "ocrReviewed": true,
               "frame": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/28/coarse-1hz/crops/001590-dialogue.png",
-              "visualReviewer": "root",
+              "visualReviewer": "Independent source reviews",
               "rootDecision": {
                 "action": "root-reviewed-choice",
                 "promptInterval": [
@@ -19320,24 +19276,80 @@
                 "canonicalAnchorSeconds": 38.5,
                 "left": "あの子への恩義",
                 "right": "徽章の盗難",
-                "selected": "left",
+                "selected": "right",
                 "quote": "せめて、フェルトが徽章を盗む前、\n阻止できるとこまで戻れたらな……",
                 "junction": false,
                 "witnessTimes": [
-                  48,
-                  52,
-                  60,
-                  64
+                  43.189,
+                  48.623,
+                  55.723,
+                  63.323
                 ],
-                "note": "52/53 show the right-card preview;60/64 switch to and confirm the left card. The discarded preview is not the chosen continuation."
+                "note": "Both quotes were visible. Only the right swipe reaches the next observed sequence. The destination of the left preview remains unrecorded.",
+                "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040001-right-confirmation-20261219.json",
+                "previewQuotes": [
+                  "ま、時間を遡ったってことは、\nあの子に助けられた時間も消えた。つまり、\n返すべき恩もなくなっちまったわけだ",
+                  "せめて、フェルトが徽章を盗む前、\n阻止できるとこまで戻れたらな……"
+                ]
               },
               "rootReviewWitnessTime": null,
               "selected": false,
-              "recordingId": "bili-capital-28"
+              "recordingId": "bili-capital-28",
+              "sourceSha256": "94a15269228ae1ee3197eaee1fbd8690203c190e3061e4a6f8d8bf5e09e141f1"
             }
           ],
           "gainPointsRecovered": false,
-          "sourceQuote": "",
+          "sourceQuote": "ま、時間を遡ったってことは、\nあの子に助けられた時間も消えた。つまり、\n返すべき恩もなくなっちまったわけだ",
+          "sourceLabel": "あの子への恩義"
+        },
+        {
+          "branchId": 73,
+          "stableKey": "s10040001-p28-at0038p5-right",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "evidence": [
+            {
+              "segmentId": "p28-s10040001",
+              "start": 38.5,
+              "end": 64.0,
+              "sourceAnchorSeconds": 38.5,
+              "ocrReviewed": true,
+              "frame": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/ocr/28/coarse-1hz/crops/001590-dialogue.png",
+              "visualReviewer": "Independent source reviews",
+              "rootDecision": {
+                "action": "root-reviewed-choice",
+                "promptInterval": [
+                  38.5,
+                  64
+                ],
+                "canonicalAnchorSeconds": 38.5,
+                "left": "あの子への恩義",
+                "right": "徽章の盗難",
+                "selected": "right",
+                "quote": "せめて、フェルトが徽章を盗む前、\n阻止できるとこまで戻れたらな……",
+                "junction": false,
+                "witnessTimes": [
+                  43.189,
+                  48.623,
+                  55.723,
+                  63.323
+                ],
+                "note": "Both quotes were visible. Only the right swipe reaches the next observed sequence. The destination of the left preview remains unrecorded.",
+                "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040001-right-confirmation-20261219.json",
+                "previewQuotes": [
+                  "ま、時間を遡ったってことは、\nあの子に助けられた時間も消えた。つまり、\n返すべき恩もなくなっちまったわけだ",
+                  "せめて、フェルトが徽章を盗む前、\n阻止できるとこまで戻れたらな……"
+                ]
+              },
+              "rootReviewWitnessTime": null,
+              "selected": true,
+              "recordingId": "bili-capital-28",
+              "sourceSha256": "94a15269228ae1ee3197eaee1fbd8690203c190e3061e4a6f8d8bf5e09e141f1"
+            }
+          ],
+          "gainPointsRecovered": false,
+          "sourceQuote": "せめて、フェルトが徽章を盗む前、\n阻止できるとこまで戻れたらな……",
           "sourceLabel": "徽章の盗難"
         }
       ],
@@ -79234,9 +79246,9 @@
     {
       "code": "missing_transition",
       "severity": "warning",
-      "message": "This side is not recorded here; reconcile its explicitly identified sibling recording before filling the destination.",
+      "message": "The left reply was previewed only. Its continuation was not observed.",
       "scenarioId": 7,
-      "branchId": 73
+      "branchId": 72
     },
     {
       "code": "performance_unrecovered",
@@ -79790,9 +79802,9 @@
   "unresolvedBranches": [
     {
       "scenarioId": 7,
-      "branchId": 73,
-      "stableKey": "s10040001-p28-at0038p5-right",
-      "reason": "This side is not recorded here; reconcile its explicitly identified sibling recording before filling the destination."
+      "branchId": 72,
+      "stableKey": "s10040001-p28-at0038p5-left",
+      "reason": "The left reply was previewed only. Its continuation was not observed."
     },
     {
       "scenarioId": 17,
