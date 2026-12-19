@@ -1,0 +1,57 @@
+{
+  "recordingId": "bili-capital-25",
+  "sourceFile": "25 11-IF库珥修「高洁之物」.mp4",
+  "sourceSha256": "0981f7f936a5a7f7864165568eee7857fe763c07a61914ee649dca31c8b75d8c",
+  "findings": {
+    "3": {
+      "bg_picture": {
+        "visible": {
+          "part": 25,
+          "sceneId": 10170001,
+          "scenarioId": 3,
+          "stableKey": "s10170001-p25-at0025",
+          "sourceText": "廃墟の間の花畑・昼",
+          "visibleSourceText": "――廃墟の間の花畑・昼",
+          "priorPicture": "bg/bg001_black",
+          "pictureAtReview": "",
+          "displayedPicture": "bg/bg024a_slum",
+          "reference": {
+            "pts": 25.756,
+            "frame": "score-review/25/location-10170001-3/00004.jpg",
+            "sha256": "e8001968ff6cf6b9cddd00ea40161fa6012a3b56f45d2662463f578a340ecdb6"
+          },
+          "details": {
+            "previewStem": "ADV_bg024a_slum",
+            "ncc": 0.98946,
+            "rgbMAE": 1.884,
+            "rgbRunnerUp": [
+              17.223,
+              "ADV_bg024b_slum"
+            ]
+          },
+          "needsPicture": true,
+          "needsSourceText": true,
+          "visual": "本节点背景原为空。此处与上一张显式背景不同。"
+        },
+        "asset": {
+          "member": "LIMEOS/assets/downloadassets/assetbundle/images/adv_bg/ADV_bg024a_slum.png",
+          "memberSha256": "24bb6a14c06a107abcfb7be1ca43b319a9ebb0c92925f4ad3059d3b66c365029",
+          "preview": "preview/backgrounds/ADV_bg024a_slum.webp",
+          "previewSha256": "3f611df46b0aa10d331cae39b4d18140ad7996c85308b57f809e66ebcf0e7cbf"
+        }
+      }
+    }
+  },
+  "reviewer": "/root/other_visual",
+  "method": "地点条正中原始帧逐张核字，对照场景中现有 sourceText。图片匹配使用中央舞台灰度相关与 RGB 误差。黑底单独检查 x8:472 y285:731，不能将过场黑底直接指定为新资产。详细各帧见 captions.json。",
+  "scope": "Assign the visible background on its first observed location card. Do not duplicate the inherited location on later dialogue or infer a command from a dark interval.",
+  "sceneId": 10170001,
+  "dataHead": "437f67d9da82b1b8e442740778ba8722cc7b6e0c",
+  "batchId": "dc97b0d963f739619299",
+  "fieldCounts": {
+    "bg_picture": 1
+  },
+  "originalCsvRecovered": false,
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}
