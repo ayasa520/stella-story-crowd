@@ -1220,7 +1220,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "SE,\"explosion_s01\"",
         ""
       ],
       "branch_list": [
@@ -1229,12 +1229,108 @@
             {
               "uniq_id": 1016001110261,
               "transition_id": 26101,
-              "next_scenario_id": 27,
+              "next_scenario_id": 80,
               "next_scenario_label": ""
             }
           ],
           "uniq_id": 1016001110261,
           "branch_id": 261,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
+      "bg_picture": "bg/bg001_black",
+      "character": "",
+      "character_image": "",
+      "motion": "",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 80,
+      "uniq_id": 1016001100080,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "",
+        "PlayFX,\"adv_ef_smoke01\"\nSE,\"explosion_l01\"",
+        "Wait,1200\nWipeOut,\"wipe_eyeblink\",\"\",1\nCardOut"
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1016001110801,
+              "transition_id": 80101,
+              "next_scenario_id": 81,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1016001110801,
+          "branch_id": 801,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
+      "bg_picture": "bg/bg118a_arlamvillage",
+      "character": "",
+      "character_image": "",
+      "motion": "",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 81,
+      "uniq_id": 1016001100081,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "",
+        "WipeIn,\"wipe_eyeblink\",\"\",0",
+        "CardOut"
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1016001110811,
+              "transition_id": 81101,
+              "next_scenario_id": 27,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1016001110811,
+          "branch_id": 811,
           "type": 1,
           "quote_voice": "",
           "gain_points": [
