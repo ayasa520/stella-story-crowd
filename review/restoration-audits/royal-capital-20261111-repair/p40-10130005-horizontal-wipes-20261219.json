@@ -1,0 +1,437 @@
+{
+  "recordingId": "bili-capital-40",
+  "sourceFile": "40-remote-qn32.mp4",
+  "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+  "findings": {
+    "23": {
+      "command": {
+        "fromScenario": 22,
+        "toScenario": 23,
+        "method": "Fast darkening, ordinary msg_send and a horizontal reveal only. The incoming card starts fully covered to avoid exposing it before the reveal. This represents the observed black plate without animating an unobserved outward sweep or adding an input wait.",
+        "originalCommandPhaseRecovered": false
+      }
+    },
+    "45": {
+      "command": {
+        "fromScenario": 44,
+        "toScenario": 45,
+        "method": "Fast darkening, ordinary msg_send and a horizontal reveal only. The incoming card starts fully covered to avoid exposing it before the reveal. This represents the observed black plate without animating an unobserved outward sweep or adding an input wait.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "sourceBasis": "Verified alternate encoding for the same recording, matching the imported dialogue timeline.",
+  "reviewer": "/root/other_visual",
+  "phaseReference": {
+    "member": "data/localization/ja-originals/main/rezelos-2020-scene-10010001.json",
+    "sha256": "8d99af5d45b7470765e8a6f8d5d40e3a43c52c1a1aab9bcda8636e1ee45a557d",
+    "control": [
+      10010001,
+      21,
+      22
+    ],
+    "out": "Tap\nWipeOut,\"wipe_side_L\",\"\",0\nCardOut\nWait,500",
+    "incoming": "WipeIn",
+    "note": "Use the phase convention only. The control wait is specific to the original panel and has not been copied into the observed transitions."
+  },
+  "masks": {
+    "side_L": {
+      "id": "wipe_side_L",
+      "metadata": {
+        "file": "wipe_side_L-mask.png",
+        "scale": 5,
+        "size": [
+          450,
+          600
+        ],
+        "reverse": false,
+        "animations": {}
+      },
+      "image": "bf1c17d23d1a004fce8a0b2835961ae6ff26b07c5c5bcbee0efac9995a6c77a4",
+      "preview": "preview/player/wipe_side_L-mask.webp",
+      "previewSha256": "ef5fda2999de0aff09d6d902952da79241ae155904048880dc1de323c5b54bae",
+      "duration": 0.7
+    }
+  },
+  "scope": "Directed black wipes matched to both visible panels. A black interval includes native card transitions and loading. Its duration is not evidence of Wait, extra dialogue, custom easing or an authored pause.",
+  "recordedEdges": [
+    {
+      "hash": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+      "reviewer": "/root/other_visual",
+      "before": {
+        "sceneId": 10130005,
+        "scenarioId": 22,
+        "stableKey": "s10130005-p40-at1278",
+        "start": 1277.998,
+        "end": 1280.998,
+        "speaker": "スバル",
+        "sourceText": "ちっげえよ！\n一種の見解の相違ってやつだよ！"
+      },
+      "after": {
+        "sceneId": 10130005,
+        "scenarioId": 23,
+        "stableKey": "s10130005-p40-at1284",
+        "start": 1283.998,
+        "end": 1287.998,
+        "speaker": "銀髪の少女",
+        "sourceText": "ふふ、改心してちゃんとしたお仕事を始めたのね。偉い偉い"
+      },
+      "start": 1281.187,
+      "end": 1283.087,
+      "samples": [
+        {
+          "phase": "in",
+          "reference": {
+            "pts": 1284.187,
+            "frame": "contracts-40/clip-still/00102.jpg",
+            "sha256": "e46726d18f7e87a68404c08174b1f28aeec22fa25548d22e63a9d80a4f989d57"
+          },
+          "sample": {
+            "pts": 1283.521,
+            "frame": "contracts-40/clip-still/00082.jpg",
+            "sha256": "614231df2c8802ef0861148751ee758a34787c921b830efaa1df2bf36a724d78"
+          },
+          "horizontalPercent": [
+            99.99,
+            85.72,
+            25.9,
+            0.01,
+            0.0
+          ],
+          "ranking": [
+            {
+              "mask": "side_L",
+              "inverted": false,
+              "parameter": 0.37729,
+              "rmse": 0.03386,
+              "detailNcc": 0.61944
+            },
+            {
+              "mask": "side_R",
+              "inverted": true,
+              "parameter": 0.20733,
+              "rmse": 0.0811,
+              "detailNcc": -0.3008
+            },
+            {
+              "mask": "shutter_H",
+              "inverted": true,
+              "parameter": 0.11811,
+              "rmse": 0.55328,
+              "detailNcc": -0.00399
+            }
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "pts": 1280.821,
+          "frame": "contracts-40/clip-still/00001.jpg",
+          "sha256": "6dc39145607cb304157bdc95a9cf51614d0f9d5de4cb0a0036d78a9b5991634a"
+        },
+        {
+          "pts": 1281.087,
+          "frame": "contracts-40/clip-still/00009.jpg",
+          "sha256": "acc4900cc2a1bf9ae0d4998ad971d0515919a6457e8e247127a63046c73a349c"
+        },
+        {
+          "pts": 1281.187,
+          "frame": "contracts-40/clip-still/00012.jpg",
+          "sha256": "ecf5b80c37706e9a640f5ef0e7525db8f646d8421cecc5844760cc0670bcb225"
+        },
+        {
+          "pts": 1282.121,
+          "frame": "contracts-40/clip-still/00040.jpg",
+          "sha256": "e820d8b9eabbeee0ad7c791c64fb1991969b47ce8b971c89b655946b4eb0772b"
+        },
+        {
+          "pts": 1283.087,
+          "frame": "contracts-40/clip-still/00069.jpg",
+          "sha256": "fc7a56224b6eeb92fbd36d09be87943102ca720c02b06eb9b01c1cbfea0314f2"
+        },
+        {
+          "pts": 1283.187,
+          "frame": "contracts-40/clip-still/00072.jpg",
+          "sha256": "b7ffb7423c26b57c5a00aef973f5a16d6f1a532748a2e42faaebf936331a11fa"
+        },
+        {
+          "pts": 1284.187,
+          "frame": "contracts-40/clip-still/00102.jpg",
+          "sha256": "e46726d18f7e87a68404c08174b1f28aeec22fa25548d22e63a9d80a4f989d57"
+        }
+      ],
+      "shapes": {
+        "in": "side_L"
+      },
+      "original": {
+        "key": "still",
+        "visual": "整体快速暗下，未见出场侧向边缘。由左向右显现摊位插图。"
+      },
+      "msgSend": [
+        [
+          1281.4985625,
+          0.5938,
+          0.14654
+        ]
+      ],
+      "scanIntervalSeconds": [
+        1279.837,
+        1281.887
+      ],
+      "interactionCue": {
+        "cue": 24,
+        "wave": {
+          "id": 65,
+          "sample_rate": 32000,
+          "samples": 27733,
+          "loop": false,
+          "loop_start": 0,
+          "loop_end": 0
+        },
+        "sequence": [
+          {
+            "opcode": 65,
+            "data": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "opcode": 87,
+            "data": [
+              0,
+              75
+            ]
+          },
+          {
+            "opcode": 5,
+            "data": [
+              1,
+              244
+            ]
+          },
+          {
+            "opcode": 111,
+            "data": [
+              0,
+              0,
+              39,
+              16
+            ]
+          },
+          {
+            "opcode": 111,
+            "data": [
+              0,
+              1,
+              9,
+              196
+            ]
+          }
+        ],
+        "volume": 0.75,
+        "cents": 500,
+        "bank": "se_sys",
+        "bankSha256": "a3485b01727f83420ae3f6d86dcc3d83fcafa018185d477e0edc0109a0ae9045",
+        "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54",
+        "file": "se_sys/msg_send; select.wav"
+      }
+    },
+    {
+      "hash": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+      "reviewer": "/root/other_visual",
+      "before": {
+        "sceneId": 10130005,
+        "scenarioId": 44,
+        "stableKey": "s10130005-p40-at1374",
+        "start": 1373.998,
+        "end": 1377.498,
+        "speaker": "銀髪の少女",
+        "sourceText": "それじゃ、また。このまま、ちゃんとお仕事頑張ってね"
+      },
+      "after": {
+        "sceneId": 10130005,
+        "scenarioId": 45,
+        "stableKey": "s10130005-p40-at1381",
+        "start": 1380.998,
+        "end": 1382.498,
+        "speaker": "スバル",
+        "sourceText": "…………"
+      },
+      "start": 1377.987,
+      "end": 1379.787,
+      "samples": [
+        {
+          "phase": "in",
+          "reference": {
+            "pts": 1380.987,
+            "frame": "contracts-40/clip-stillback/00102.jpg",
+            "sha256": "dc8747fb92ed32911cb41e67ea3f59e92c2d7ae60ed95f8d7b38ce72a1b4b45a"
+          },
+          "sample": {
+            "pts": 1380.287,
+            "frame": "contracts-40/clip-stillback/00081.jpg",
+            "sha256": "e1a2add1137d26f06a1a455e4b5a191bd6739a33532654cb04ad64a9cf0f8689"
+          },
+          "horizontalPercent": [
+            95.03,
+            96.45,
+            44.74,
+            0.59,
+            0.0
+          ],
+          "ranking": [
+            {
+              "mask": "side_L",
+              "inverted": false,
+              "parameter": 0.34226,
+              "rmse": 0.13677,
+              "detailNcc": 0.38539
+            },
+            {
+              "mask": "side_R",
+              "inverted": true,
+              "parameter": 0.19292,
+              "rmse": 0.1629,
+              "detailNcc": -0.1977
+            },
+            {
+              "mask": "shutter_H",
+              "inverted": true,
+              "parameter": 0.13448,
+              "rmse": 0.56846,
+              "detailNcc": 0.01069
+            }
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "pts": 1377.621,
+          "frame": "contracts-40/clip-stillback/00001.jpg",
+          "sha256": "140a0d8a4dd034602884c6579092c0a76f45fccfcbebfe528826ff2d9cc049c8"
+        },
+        {
+          "pts": 1377.887,
+          "frame": "contracts-40/clip-stillback/00009.jpg",
+          "sha256": "8b3aa65814d8defb6514ef1d929885e467dc27dd33392b2af72131a88f93b049"
+        },
+        {
+          "pts": 1377.987,
+          "frame": "contracts-40/clip-stillback/00012.jpg",
+          "sha256": "b7a2032b4045f68fb5385108030f24a827a21fa5cd9d002f3731a15ff97d5235"
+        },
+        {
+          "pts": 1378.887,
+          "frame": "contracts-40/clip-stillback/00039.jpg",
+          "sha256": "68a6d211c86133351d0453222f630f517c89a01936619f2993b16299a53e9910"
+        },
+        {
+          "pts": 1379.787,
+          "frame": "contracts-40/clip-stillback/00066.jpg",
+          "sha256": "6cbf349443e813b4c06f189bc2555dfa477d1e77d8179f542300e17785fd7905"
+        },
+        {
+          "pts": 1379.887,
+          "frame": "contracts-40/clip-stillback/00069.jpg",
+          "sha256": "a03d8fda3b94bf2ea21a43fdf298e7ec1689d6b4796c71434bcc54422de39b30"
+        },
+        {
+          "pts": 1380.987,
+          "frame": "contracts-40/clip-stillback/00102.jpg",
+          "sha256": "dc8747fb92ed32911cb41e67ea3f59e92c2d7ae60ed95f8d7b38ce72a1b4b45a"
+        }
+      ],
+      "shapes": {
+        "in": "side_L"
+      },
+      "original": {
+        "key": "stillback",
+        "visual": "整体快速暗下，未见出场侧向边缘。由左向右恢复到商业街。"
+      },
+      "msgSend": [
+        [
+          1378.3045,
+          0.53899,
+          0.14222
+        ]
+      ],
+      "scanIntervalSeconds": [
+        1376.6370000000002,
+        1378.6870000000001
+      ],
+      "interactionCue": {
+        "cue": 24,
+        "wave": {
+          "id": 65,
+          "sample_rate": 32000,
+          "samples": 27733,
+          "loop": false,
+          "loop_start": 0,
+          "loop_end": 0
+        },
+        "sequence": [
+          {
+            "opcode": 65,
+            "data": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "opcode": 87,
+            "data": [
+              0,
+              75
+            ]
+          },
+          {
+            "opcode": 5,
+            "data": [
+              1,
+              244
+            ]
+          },
+          {
+            "opcode": 111,
+            "data": [
+              0,
+              0,
+              39,
+              16
+            ]
+          },
+          {
+            "opcode": 111,
+            "data": [
+              0,
+              1,
+              9,
+              196
+            ]
+          }
+        ],
+        "volume": 0.75,
+        "cents": 500,
+        "bank": "se_sys",
+        "bankSha256": "a3485b01727f83420ae3f6d86dcc3d83fcafa018185d477e0edc0109a0ae9045",
+        "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54",
+        "file": "se_sys/msg_send; select.wav"
+      }
+    }
+  ],
+  "originalCommandPhaseRecovered": false,
+  "sceneId": 10130005,
+  "dataHead": "b2f6956b26f57c57288084eb03bc1de581f29a36",
+  "batchId": "0802b6f1b70bf0fd07da",
+  "fieldCounts": {
+    "command": 2
+  },
+  "originalCsvRecovered": false,
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}
