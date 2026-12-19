@@ -1,0 +1,2550 @@
+{
+  "recordingId": "bili-capital-28",
+  "sourceFile": "28 9本篇「结束与开始」.mp4",
+  "sourceSha256": "94a15269228ae1ee3197eaee1fbd8690203c190e3061e4a6f8d8bf5e09e141f1",
+  "findings": {
+    "4": {
+      "motion": {
+        "sceneId": 10040001,
+        "scenarioId": 4,
+        "uniqId": 1004000100004,
+        "stableKey": "s10040001-p28-at0025",
+        "model": "live2d/AC_subaru01",
+        "sourceText": "持ち物は全部無事。刺された傷も奇麗サッパリなくなってる",
+        "motion": "act_unazuku,face_shinken",
+        "file": "28 9本篇「结束与开始」.mp4",
+        "sha256": "94a15269228ae1ee3197eaee1fbd8690203c190e3061e4a6f8d8bf5e09e141f1",
+        "recordingId": "bili-capital-28",
+        "recordingRange": [
+          25.0,
+          28.0
+        ],
+        "reviewer": "/root/subaru_motion",
+        "source": {
+          "timeBase": [
+            1,
+            16000
+          ],
+          "extract": "p28-23-39",
+          "indexSha256": "ae91a812bf6a49e9568f0d1a4f25fa99e2dbe5e7c1bbc96948bd9a042b09171e",
+          "frames": 480,
+          "range": [
+            23.023,
+            38.989
+          ],
+          "reviewedEveryFrame": [
+            {
+              "first": 1,
+              "last": 181,
+              "fromPts": 23.023,
+              "toPts": 29.023
+            }
+          ],
+          "method": "FFmpeg -copyts, trim and showinfo, in presentation order. Every BGR24 frame included in ordered contacts. Full-resolution PNGs retain 8-bit luma per frame and RGB anchors every 15 frames. Continuous visual review including preceding panel, actor entry or change, hold and the next boundary. Inspect full-resolution details independently.",
+          "observations": [
+            "The empty market darkens and blurs during frames 14–23. Subaru first becomes visible in the center at 24, sharp by 28–31. The jacket initially sits high and a little to screen right, then drops back as the two sleeves settle at his sides.",
+            "He faces straight out with steep inward knitted brows and narrow eyes from the fade into the entire first panel. Speech opens and closes the mouth without the eyelids closing or cheeks showing sweat. Frames 31, 91 and 151 at source resolution show the same forward look.",
+            "Text clears between 160 and 165 and a new card appears at 166. He keeps the same posture and expression. Reviewed through frame 181 to cover that boundary. No separate retrigger is inferred for the next card."
+          ]
+        },
+        "rig": {
+          "bindings": {
+            "act_unazuku": {
+              "layer": "motion",
+              "trigger": "act_unazuku",
+              "state": "act_unazuku",
+              "next": "act_normal_w"
+            },
+            "face_shinken": {
+              "layer": "face",
+              "trigger": "face_shinken_w",
+              "state": "face_shinken_w",
+              "next": null
+            }
+          },
+          "controller": "AC_subaru01_ver2",
+          "controllerSha256": "adc6f77fbbe1054d5668c7057974137919fa8f2799e5f4d42a99039c6b25aec3",
+          "clipSha256": {
+            "ac_subaru01_act_normal_w.anim": "c55f7d9162c604fccc7a73f7860f4d2c3f132c6075799849f452f83b8b9f0a66",
+            "ac_subaru01_act_unazuku.anim": "0da9074c51c76fbb5d527677e3dcf0860e7b49ec17a81d6a781ca7587e58e7b3",
+            "ac_subaru01_face_shinken_w.anim": "aed586477161fac1ae1b7ec7a293f359107f9ac7f11ac86e8408707045b4b9d5"
+          },
+          "validatedInputCount": 476,
+          "mocSha256": "f128efaef72bc832c0dcaf4ebab64a11b31d67fefe018653fab2581809cbc149",
+          "textureSha256": "65ffbc12f0a0d855ec4843a1c2efe9d057334b5bad3814375a72642b2d5c5f7c",
+          "detailSha256": "939c179a9fdd092c6216177238eb95195d523211e2c44010131b6f95d530722a",
+          "manifestSha256": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+          "nativeTracksSha256": "1862903364cf9e5c7549c0b4cf7ac4547116d65a924dcb06c862060a9d314bed",
+          "rigModel": "Installed Cubism Core 5.1.0 and original projection. Controller blend approximated linearly; no extra lip, look, physics or fade synthesized."
+        },
+        "measurements": {
+          "timeAlignment": "For each candidate maximize its mean over a common onset offset of -5 to +5 recording frames. Alignment shifts are measurement nuisance variables, never script waits.",
+          "bodyMethod": "30 supported body tokens, original Unity curves with controller entry and loop transitions, interpolated from 22 Cubism Core projections. Zero-mean normalized texture correlation on ArtMesh76. Bind opaque UV samples by triangle barycentric coordinates. Report the N badge, zipper and stripe as separate probes.",
+          "bodyFrameRange": [
+            28,
+            138
+          ],
+          "badgeFirst18": {
+            "act_uru_kuzu": 0.7629,
+            "act_unazuku": 0.7629,
+            "act_unazuku02": 0.6424
+          },
+          "badge": {
+            "act_uru_kuzu": 0.7558,
+            "act_unazuku": 0.7558,
+            "act_zuboshi": 0.6119
+          },
+          "zip": {
+            "act_uru_kuzu": 0.6656,
+            "act_unazuku": 0.6656,
+            "act_normal": 0.574
+          },
+          "stripeRight": {
+            "act_uru_kuzu": 0.9202,
+            "act_unazuku": 0.9202,
+            "act_zuboshi": 0.8651
+          },
+          "faceMethod": "At 30 Hz evaluate body without facial override and 46 named expressions. Probe brightness difference of 0.75 and 3.5 px Gaussian scales under projected brows, lashes, nose, iris and sclera. Eye and brow positions are assessed throughout, excluding mouth, targeting local contrast rather than a probability. Separate option switches below.",
+          "faceFrameRange": [
+            28,
+            119
+          ],
+          "faceFirst23": {
+            "face_shinken": 75.037,
+            "face_kanashimu": 30.4685,
+            "face_kuyashii": 22.2344
+          },
+          "faceFull": {
+            "face_shinken": 90.9835,
+            "face_kanashimu": 32.4165,
+            "face_kangaeru": 26.8722
+          },
+          "faceLast25": {
+            "face_shinken": 88.2657,
+            "face_kangaeru": 59.1803,
+            "face_zityou": 33.9622
+          },
+          "scoreFileSha256": {
+            "badge-24.json": "871b18120c77d5f57c61b330bafded0361631ec76d68638cca8ed0de5c7fe8da",
+            "faces-24-act_unazuku.json": "5ed0ad98724101eb5701cf68e3f01c56e045a28b43b477718f7b19a6e24fd1f5"
+          },
+          "independentProbes": {
+            "fullTrajectory": {
+              "candidateOrder": [
+                "act_unazuku",
+                "act_uru_kuzu",
+                "act_normal"
+              ],
+              "commonFace": "face_shinken",
+              "sourceFrames": [
+                28,
+                160
+              ],
+              "method": "Each candidate is evaluated over the entire visible performance after four fade frames with the same independent expression override. Maximize each probe mean over one common time offset in -5..5 ticks. Probe arrays are in candidateOrder. Body correlations and facial contrast use the methods above; collar probes specifically sample ArtMesh72. No mouth score. Compare every draw order, opacity and projected mesh vertex for the first two alternatives before comparing to the source, at 30 Hz from contact onset to the end plus the allowed 5-tick alignment margin.",
+              "first18": {
+                "badge": [
+                  0.73995,
+                  0.73995,
+                  0.4918
+                ],
+                "zip": [
+                  0.78416,
+                  0.78416,
+                  0.25236
+                ],
+                "stripeRight": [
+                  0.91169,
+                  0.91169,
+                  0.82245
+                ],
+                "collar": [
+                  0.50372,
+                  0.50372,
+                  0.33754
+                ],
+                "face": [
+                  86.11237,
+                  86.11237,
+                  78.70497
+                ]
+              },
+              "all": {
+                "badge": [
+                  0.76021,
+                  0.76021,
+                  0.62218
+                ],
+                "zip": [
+                  0.66754,
+                  0.66754,
+                  0.58198
+                ],
+                "stripeRight": [
+                  0.92247,
+                  0.92247,
+                  0.86375
+                ],
+                "collar": [
+                  0.51594,
+                  0.51721,
+                  0.37255
+                ],
+                "face": [
+                  95.97263,
+                  95.97263,
+                  56.32788
+                ]
+              },
+              "last25": {
+                "badge": [
+                  0.81498,
+                  0.81498,
+                  0.77364
+                ],
+                "zip": [
+                  0.66928,
+                  0.66928,
+                  0.62781
+                ],
+                "stripeRight": [
+                  0.94114,
+                  0.94114,
+                  0.88515
+                ],
+                "collar": [
+                  0.5935,
+                  0.59379,
+                  0.48938
+                ],
+                "face": [
+                  131.06856,
+                  131.06856,
+                  107.11535
+                ]
+              },
+              "differences": {
+                "tickRange": [
+                  0,
+                  141
+                ],
+                "fps": 30,
+                "durationSeconds": 4.7,
+                "meshCount": 135,
+                "vertexCount": 4574,
+                "maxOpacityDifference": 1.1920928955078125e-07,
+                "maxOrderDifference": 0,
+                "maxCoordinateDifferencePx": 0.644403,
+                "maxVertexDistancePx": 0.644557,
+                "peakTick": 112,
+                "meshesAbove1eMinus5px": {
+                  "ArtMesh71": 0.372371,
+                  "ArtMesh75": 0.184953,
+                  "ArtMesh72": 0.644403
+                }
+              },
+              "referenceFilesSha256": {
+                "pair-act_unazuku-face_shinken-460-poses.f32": "96cf15e8b9ab63af7516845f1bfcdabb0af5f5b9d9c4964b9807c4158bf89ae4",
+                "pair-act_unazuku-face_shinken-460-geometry.json": "6ee93a3ae8b98b28c6bb0ff0add601bc6d9222393fecc280a16ef83e9c5c0e21"
+              },
+              "perFrameEvidence": {
+                "p28-23-39/pair-24-act_unazuku-face_shinken-160.json": "92a99d26920d833fcf46d70ca421e1361e99a8dd06d6726c21d274ee7e27ea57"
+              }
+            },
+            "secondAliasFaceFits": {
+              "face_shinken": 90.9835,
+              "face_kanashimu": 32.4165,
+              "face_kangaeru": 26.8722
+            },
+            "secondAliasFaceSha256": "b3f61e83731503045c54ec97d690150a73972070a4e155a70ac2b235dd7e6586",
+            "authoringExamples": {
+              "root": "data/localization/ja-originals",
+              "model": "live2d/AC_subaru01",
+              "sameModelRows": 1116,
+              "scannedFiles": 440,
+              "skippedFiles": [],
+              "inventorySha256": "5d35b54d9f1a0302e0049576e496ad2963716937c11d7b668a1d90f385a0e134",
+              "candidates": {
+                "act_unazuku,face_shinken": {
+                  "bodyInFirstSlot": 213,
+                  "firstTwoSlots": 57,
+                  "exactCsv": 51,
+                  "examples": [
+                    {
+                      "file": "main/rezelos-2020-intro.json",
+                      "sha256": "4aaf15c9a0627b32323bbb1e26dd406e384e21a2614a24132bea6a689a921fb8",
+                      "scenarioId": 68,
+                      "uniqId": 100010076,
+                      "motion": "act_unazuku,face_shinken"
+                    },
+                    {
+                      "file": "main/rezelos-2020-intro.json",
+                      "sha256": "4aaf15c9a0627b32323bbb1e26dd406e384e21a2614a24132bea6a689a921fb8",
+                      "scenarioId": 70,
+                      "uniqId": 100010078,
+                      "motion": "act_unazuku,face_shinken"
+                    }
+                  ]
+                },
+                "act_uru_kuzu,face_shinken": {
+                  "bodyInFirstSlot": 0,
+                  "firstTwoSlots": 0,
+                  "exactCsv": 0,
+                  "examples": []
+                }
+              },
+              "role": "The original rows establish a conventional representative only after the recording independently identifies a pair of visually equivalent actions. They cannot certify which CSV was authored for this line."
+            },
+            "equivalence": "The recording identifies an action family and an independently supported expression. Use its same-model documented representative. Original CSV not uniquely determined.",
+            "priorFaceOnlyReceiptSha256": "104cfb3bebf80ad3be07a022d6aba49621b717c1d8540d74fa605f1f2a7c9aa0",
+            "continuationBoundary": "Only the fresh entrance and first card are scored. Subsequent cards 5 and 6 retain the forward expression but are not assigned any explicit retrigger."
+          }
+        },
+        "decision": "Visually equivalent reconstruction. The recording supports the act_unazuku / act_uru_kuzu movement family with face_shinken. The neutral control gives lower full-run scores. Badge, zipper, stripe and face agree throughout. Small collar and fastener motion differs at subpixel scale in the loop. The dedicated ArtMesh72 score is slightly higher on the alternative. At this scale that does not reliably discriminate the clips. Use act_unazuku as the attested representative of that family. The exact historical body token and CSV remain uncertain. No added delay or inferred timing.",
+        "originalCsvRecovered": false,
+        "clientPlaybackVerified": false,
+        "fullSceneAccepted": false
+      }
+    },
+    "11": {
+      "motion": {
+        "sceneId": 10040001,
+        "scenarioId": 11,
+        "uniqId": 1004000100011,
+        "stableKey": "s10040001-p28-at0085p5",
+        "model": "live2d/AC_subaru01",
+        "sourceText": "たとえ、あの子と俺が出会わなくても、\nフェルトは徽章を盗んで、\nそしてエルザの奴がみんなを……",
+        "motion": "act_nayamu",
+        "file": "28 9本篇「结束与开始」.mp4",
+        "sha256": "94a15269228ae1ee3197eaee1fbd8690203c190e3061e4a6f8d8bf5e09e141f1",
+        "recordingId": "bili-capital-28",
+        "recordingRange": [
+          85.5,
+          91.5
+        ],
+        "reviewer": "/root/subaru_motion",
+        "source": {
+          "timeBase": [
+            1,
+            16000
+          ],
+          "extract": "p28-84-100",
+          "indexSha256": "52f39d86c87678e6ddf13251c59c816b2ba97734470bf3f0efa889d4ed97bdcf",
+          "frames": 480,
+          "range": [
+            84.023,
+            99.989
+          ],
+          "reviewedEveryFrame": [
+            {
+              "first": 1,
+              "last": 249,
+              "fromPts": 84.023,
+              "toPts": 92.289
+            }
+          ],
+          "method": "FFmpeg -copyts, trim and showinfo, in presentation order. Every BGR24 frame included in ordered contacts. Full-resolution PNGs retain 8-bit luma per frame and RGB anchors every 15 frames. Continuous visual review including preceding panel, actor entry or change, hold and the next boundary. Inspect full-resolution details independently.",
+          "observations": [
+            "At first he is already looking to screen left, both sleeves down after the preceding line. The eyes return to center as the new speech begins in frames 40–43. He closes them and dips his head and jacket visibly by 46. The open eyes return at 55–57, the inner brows lift, he looks to screen left again and the screen-left elbow bends outward. His opposite arm stays down.",
+            "The body leans to screen left and the elbow remains bent through the hold. On the next change, frames 226–232, the arm lowers and the face turns straight out. The starting and ending gaze of this card look similar but there is an independent dip, reopen and arm change between them.",
+            "Checked the original detail at frames 31, 46, 61, 211, 231 and 241. Shoulder and chest displacement agree with the off-axis glance and raised inner brows."
+          ]
+        },
+        "rig": {
+          "bindings": {
+            "act_nayamu": {
+              "layer": "motion",
+              "trigger": "act_nayamu",
+              "state": "act_nayamu",
+              "next": "act_nayamu_w"
+            }
+          },
+          "controller": "AC_subaru01_ver2",
+          "controllerSha256": "adc6f77fbbe1054d5668c7057974137919fa8f2799e5f4d42a99039c6b25aec3",
+          "clipSha256": {
+            "ac_subaru01_act_nayamu.anim": "7c5ba2f73f8a2f3d2acb683898f6f114e5067dfa45ee9b3438b8a71d66b9614c",
+            "ac_subaru01_act_nayamu_w.anim": "2f4b7015752c05ad79b28f7061cad61c3808a9eeb55303baf939997b75d225e3"
+          },
+          "validatedInputCount": 476,
+          "mocSha256": "f128efaef72bc832c0dcaf4ebab64a11b31d67fefe018653fab2581809cbc149",
+          "textureSha256": "65ffbc12f0a0d855ec4843a1c2efe9d057334b5bad3814375a72642b2d5c5f7c",
+          "detailSha256": "939c179a9fdd092c6216177238eb95195d523211e2c44010131b6f95d530722a",
+          "manifestSha256": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+          "nativeTracksSha256": "1862903364cf9e5c7549c0b4cf7ac4547116d65a924dcb06c862060a9d314bed",
+          "rigModel": "Installed Cubism Core 5.1.0 and original projection. Controller blend approximated linearly; no extra lip, look, physics or fade synthesized."
+        },
+        "measurements": {
+          "timeAlignment": "For each candidate maximize its mean over a common onset offset of -5 to +5 recording frames. Alignment shifts are measurement nuisance variables, never script waits.",
+          "bodyMethod": "30 supported body tokens, original Unity curves with controller entry and loop transitions, interpolated from 22 Cubism Core projections. Zero-mean normalized texture correlation on ArtMesh76. Bind opaque UV samples by triangle barycentric coordinates. Report the N badge, zipper and stripe as separate probes.",
+          "bodyFrameRange": [
+            44,
+            155
+          ],
+          "badgeFirst18": {
+            "act_zityou": 0.8369,
+            "act_nayamu": 0.8369,
+            "act_punpun": 0.2456
+          },
+          "badge": {
+            "act_zityou": 0.7771,
+            "act_nayamu": 0.7771,
+            "act_egao": 0.3247
+          },
+          "zip": {
+            "act_zityou": 0.6074,
+            "act_nayamu": 0.6074,
+            "act_egao": 0.1305
+          },
+          "stripeRight": {
+            "act_nayamu": 0.9271,
+            "act_zityou": 0.9271,
+            "act_normal": 0.8486
+          },
+          "faceMethod": "At 30 Hz evaluate body without facial override and 46 named expressions. Probe brightness difference of 0.75 and 3.5 px Gaussian scales under projected brows, lashes, nose, iris and sclera. Eye and brow positions are assessed throughout, excluding mouth, targeting local contrast rather than a probability. Separate option switches below.",
+          "faceFrameRange": [
+            44,
+            135
+          ],
+          "faceFirst23": {
+            "bodyOnly": 67.6218,
+            "face_nayamu": 67.6218,
+            "face_ikaru02": 8.7152
+          },
+          "faceFull": {
+            "bodyOnly": 87.8107,
+            "face_nayamu": 87.8107,
+            "face_egao_kuzu": 21.2924
+          },
+          "faceLast25": {
+            "bodyOnly": 93.8558,
+            "face_nayamu": 93.8558,
+            "face_egao_kuzu": 35.9585
+          },
+          "scoreFileSha256": {
+            "badge-40.json": "e55735a2892538d642d520fbedede2757e35bec99506a6736359b15c0fbba149",
+            "faces-40-act_nayamu.json": "c3210a0e8713ee136d5607672d67832e887fdfd6d9386d403e00fac1d8cdb739"
+          },
+          "independentProbes": {
+            "intrinsicCompetitor": "act_zityou shares the garment and arm but its unmodified head does not give the observed reopen and look. Compare independently without a facial override.",
+            "act_zityouIntrinsicFaceScores": {
+              "first23": -2.009,
+              "full": -15.1813,
+              "last25": -19.6004
+            },
+            "act_zityouFaceCompetitors": {
+              "face_nayamu": 87.8107,
+              "face_egao_kuzu": 21.2924,
+              "face_kyodatsu": 12.9455
+            },
+            "competitorSha256": "4124ba919f96887b94051013822543789ab93e1af36293eb13c112adc10d5b97",
+            "overriddenAlias": {
+              "a": [
+                "act_nayamu"
+              ],
+              "b": [
+                "act_zityou",
+                "face_nayamu"
+              ],
+              "maxPx": 0.61788,
+              "order": {},
+              "opacity": {},
+              "vertices": {
+                "ArtMesh139": 0.61788,
+                "ArtMesh137": 0.58035,
+                "ArtMesh21": 0.49992,
+                "ArtMesh138": 0.39483,
+                "ArtMesh13": 0.35128,
+                "ArtMesh128": 0.21205,
+                "ArtMesh126": 0.20557,
+                "ArtMesh129": 0.19189
+              }
+            },
+            "aliasMethod": "At all ticks from 0 to 100/30 s evaluate each projected mesh vertex coordinate, opacity and order independently. Only subpixel differences in hair remain under the optional override."
+          }
+        },
+        "decision": "act_nayamu is the only single action matching the whole gesture. The longer act_zityou,face_nayamu and a redundant explicit face_nayamu cannot be separated by these visible clues, so use the shortest complete representation. No accessory, wait, or exact historical CSV is asserted.",
+        "originalCsvRecovered": false,
+        "clientPlaybackVerified": false,
+        "fullSceneAccepted": false
+      }
+    },
+    "12": {
+      "motion": {
+        "sceneId": 10040001,
+        "scenarioId": 12,
+        "uniqId": 1004000100012,
+        "stableKey": "s10040001-p28-at0093",
+        "model": "live2d/AC_subaru01",
+        "sourceText": "やっぱ、いっぺん知り合った奴らが殺されるってわかってて、見過ごすのは無理だ",
+        "motion": "act_unazuku,face_shinken",
+        "file": "28 9本篇「结束与开始」.mp4",
+        "sha256": "94a15269228ae1ee3197eaee1fbd8690203c190e3061e4a6f8d8bf5e09e141f1",
+        "recordingId": "bili-capital-28",
+        "recordingRange": [
+          93.0,
+          98.5
+        ],
+        "reviewer": "/root/subaru_motion",
+        "source": {
+          "timeBase": [
+            1,
+            16000
+          ],
+          "extract": "p28-84-100",
+          "indexSha256": "52f39d86c87678e6ddf13251c59c816b2ba97734470bf3f0efa889d4ed97bdcf",
+          "frames": 480,
+          "range": [
+            84.023,
+            99.989
+          ],
+          "reviewedEveryFrame": [
+            {
+              "first": 209,
+              "last": 450,
+              "fromPts": 90.956,
+              "toPts": 98.989
+            }
+          ],
+          "method": "FFmpeg -copyts, trim and showinfo, in presentation order. Every BGR24 frame included in ordered contacts. Full-resolution PNGs retain 8-bit luma per frame and RGB anchors every 15 frames. Continuous visual review including preceding panel, actor entry or change, hold and the next boundary. Inspect full-resolution details independently.",
+          "observations": [
+            "The prior screen-left elbow is bent. As the text disappears at 226–228, he pulls that elbow down, centers the shoulders and turns his head straight ahead. The inner brows angle sharply down; eyes stay open. The N badge rises slightly and returns to center, and both arms stay low.",
+            "The new expression is already visible before the next Japanese text, holds as the mouth moves, and stays to the end of speech. The stage darkens with a horizontally streaked black wipe advancing from screen right to left at 415–434, while menu controls stay visible. Observed the wipe only, no transition token proposed.",
+            "Reviewed at full resolution at 211, 231, 241, 271, 406 and 421. The Japanese line is visible at 271 and complete by 406. No cheek or forehead bead observed."
+          ]
+        },
+        "rig": {
+          "bindings": {
+            "act_unazuku": {
+              "layer": "motion",
+              "trigger": "act_unazuku",
+              "state": "act_unazuku",
+              "next": "act_normal_w"
+            },
+            "face_shinken": {
+              "layer": "face",
+              "trigger": "face_shinken_w",
+              "state": "face_shinken_w",
+              "next": null
+            }
+          },
+          "controller": "AC_subaru01_ver2",
+          "controllerSha256": "adc6f77fbbe1054d5668c7057974137919fa8f2799e5f4d42a99039c6b25aec3",
+          "clipSha256": {
+            "ac_subaru01_act_normal_w.anim": "c55f7d9162c604fccc7a73f7860f4d2c3f132c6075799849f452f83b8b9f0a66",
+            "ac_subaru01_act_unazuku.anim": "0da9074c51c76fbb5d527677e3dcf0860e7b49ec17a81d6a781ca7587e58e7b3",
+            "ac_subaru01_face_shinken_w.anim": "aed586477161fac1ae1b7ec7a293f359107f9ac7f11ac86e8408707045b4b9d5"
+          },
+          "validatedInputCount": 476,
+          "mocSha256": "f128efaef72bc832c0dcaf4ebab64a11b31d67fefe018653fab2581809cbc149",
+          "textureSha256": "65ffbc12f0a0d855ec4843a1c2efe9d057334b5bad3814375a72642b2d5c5f7c",
+          "detailSha256": "939c179a9fdd092c6216177238eb95195d523211e2c44010131b6f95d530722a",
+          "manifestSha256": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+          "nativeTracksSha256": "1862903364cf9e5c7549c0b4cf7ac4547116d65a924dcb06c862060a9d314bed",
+          "rigModel": "Installed Cubism Core 5.1.0 and original projection. Controller blend approximated linearly; no extra lip, look, physics or fade synthesized."
+        },
+        "measurements": {
+          "timeAlignment": "For each candidate maximize its mean over a common onset offset of -5 to +5 recording frames. Alignment shifts are measurement nuisance variables, never script waits.",
+          "bodyMethod": "30 supported body tokens, original Unity curves with controller entry and loop transitions, interpolated from 22 Cubism Core projections. Zero-mean normalized texture correlation on ArtMesh76. Bind opaque UV samples by triangle barycentric coordinates. Report the N badge, zipper and stripe as separate probes.",
+          "bodyFrameRange": [
+            231,
+            342
+          ],
+          "badgeFirst18": {
+            "act_uru_kuzu": 0.7666,
+            "act_unazuku": 0.7666,
+            "act_unazuku02": 0.4936
+          },
+          "badge": {
+            "act_uru_kuzu": 0.7656,
+            "act_unazuku": 0.7656,
+            "act_zuboshi": 0.628
+          },
+          "zip": {
+            "act_uru_kuzu": 0.6655,
+            "act_unazuku": 0.6655,
+            "act_normal": 0.5566
+          },
+          "stripeRight": {
+            "act_uru_kuzu": 0.9236,
+            "act_unazuku": 0.9236,
+            "act_zuboshi": 0.8743
+          },
+          "faceMethod": "At 30 Hz evaluate body without facial override and 46 named expressions. Probe brightness difference of 0.75 and 3.5 px Gaussian scales under projected brows, lashes, nose, iris and sclera. Eye and brow positions are assessed throughout, excluding mouth, targeting local contrast rather than a probability. Separate option switches below.",
+          "faceFrameRange": [
+            231,
+            322
+          ],
+          "faceFirst23": {
+            "face_shinken": 100.8615,
+            "face_kanashimu": 31.3796,
+            "face_kuyashii": 28.8925
+          },
+          "faceFull": {
+            "face_shinken": 94.708,
+            "face_kanashimu": 32.6136,
+            "face_kangaeru": 25.6179
+          },
+          "faceLast25": {
+            "face_shinken": 123.7818,
+            "face_kangaeru": 51.3016,
+            "face_kandou_kuzu": 39.8962
+          },
+          "scoreFileSha256": {
+            "badge-227.json": "a1805da779c9c6cccff858f665c057c0aec76ccf32c3a8a68de30a1bf52c7efb",
+            "faces-227-act_unazuku.json": "246a1039de62b81b565328b984cec3809235a0c603f1ba7ba16c49cd20f3f4a5"
+          },
+          "independentProbes": {
+            "fullTrajectory": {
+              "candidateOrder": [
+                "act_unazuku",
+                "act_uru_kuzu",
+                "act_normal"
+              ],
+              "commonFace": "face_shinken",
+              "sourceFrames": [
+                231,
+                414
+              ],
+              "method": "Each candidate is evaluated over the entire visible performance after four fade frames with the same independent expression override. Maximize each probe mean over one common time offset in -5..5 ticks. Probe arrays are in candidateOrder. Body correlations and facial contrast use the methods above; collar probes specifically sample ArtMesh72. No mouth score. Compare every draw order, opacity and projected mesh vertex for the first two alternatives before comparing to the source, at 30 Hz from contact onset to the end plus the allowed 5-tick alignment margin.",
+              "first18": {
+                "badge": [
+                  0.75161,
+                  0.75161,
+                  0.47078
+                ],
+                "zip": [
+                  0.7286,
+                  0.7286,
+                  0.18428
+                ],
+                "stripeRight": [
+                  0.92441,
+                  0.92441,
+                  0.81268
+                ],
+                "collar": [
+                  0.52408,
+                  0.52408,
+                  0.31048
+                ],
+                "face": [
+                  90.40292,
+                  90.40292,
+                  84.30658
+                ]
+              },
+              "all": {
+                "badge": [
+                  0.7686,
+                  0.7686,
+                  0.6559
+                ],
+                "zip": [
+                  0.66501,
+                  0.66501,
+                  0.59488
+                ],
+                "stripeRight": [
+                  0.92535,
+                  0.92535,
+                  0.87862
+                ],
+                "collar": [
+                  0.51625,
+                  0.51715,
+                  0.39871
+                ],
+                "face": [
+                  95.01304,
+                  95.01304,
+                  62.88218
+                ]
+              },
+              "last25": {
+                "badge": [
+                  0.81672,
+                  0.81672,
+                  0.76757
+                ],
+                "zip": [
+                  0.67505,
+                  0.67505,
+                  0.65844
+                ],
+                "stripeRight": [
+                  0.94513,
+                  0.94513,
+                  0.90304
+                ],
+                "collar": [
+                  0.59819,
+                  0.59819,
+                  0.5051
+                ],
+                "face": [
+                  126.56679,
+                  126.56679,
+                  102.02832
+                ]
+              },
+              "differences": {
+                "tickRange": [
+                  0,
+                  192
+                ],
+                "fps": 30,
+                "durationSeconds": 6.4,
+                "meshCount": 135,
+                "vertexCount": 4574,
+                "maxOpacityDifference": 1.1920928955078125e-07,
+                "maxOrderDifference": 0,
+                "maxCoordinateDifferencePx": 0.644403,
+                "maxVertexDistancePx": 0.644557,
+                "peakTick": 112,
+                "meshesAbove1eMinus5px": {
+                  "ArtMesh71": 0.372371,
+                  "ArtMesh75": 0.184953,
+                  "ArtMesh72": 0.644403
+                }
+              },
+              "referenceFilesSha256": {
+                "pair-act_unazuku-face_shinken-460-poses.f32": "96cf15e8b9ab63af7516845f1bfcdabb0af5f5b9d9c4964b9807c4158bf89ae4",
+                "pair-act_unazuku-face_shinken-460-geometry.json": "6ee93a3ae8b98b28c6bb0ff0add601bc6d9222393fecc280a16ef83e9c5c0e21"
+              },
+              "perFrameEvidence": {
+                "p28-84-100/pair-227-act_unazuku-face_shinken-414.json": "57a673fdca5801b0fafb418f2f0bf43c843d630bfb76cedcfe1976dd7b663c4c"
+              }
+            },
+            "secondAliasFaceFits": {
+              "face_shinken": 94.708,
+              "face_kanashimu": 32.6136,
+              "face_kangaeru": 25.6179
+            },
+            "secondAliasFaceSha256": "de26f6327a238c0b7caf03916679e4b061e599ddefb0ef2bc7233335c8a43256",
+            "authoringExamples": {
+              "root": "data/localization/ja-originals",
+              "model": "live2d/AC_subaru01",
+              "sameModelRows": 1116,
+              "scannedFiles": 440,
+              "skippedFiles": [],
+              "inventorySha256": "5d35b54d9f1a0302e0049576e496ad2963716937c11d7b668a1d90f385a0e134",
+              "candidates": {
+                "act_unazuku,face_shinken": {
+                  "bodyInFirstSlot": 213,
+                  "firstTwoSlots": 57,
+                  "exactCsv": 51,
+                  "examples": [
+                    {
+                      "file": "main/rezelos-2020-intro.json",
+                      "sha256": "4aaf15c9a0627b32323bbb1e26dd406e384e21a2614a24132bea6a689a921fb8",
+                      "scenarioId": 68,
+                      "uniqId": 100010076,
+                      "motion": "act_unazuku,face_shinken"
+                    },
+                    {
+                      "file": "main/rezelos-2020-intro.json",
+                      "sha256": "4aaf15c9a0627b32323bbb1e26dd406e384e21a2614a24132bea6a689a921fb8",
+                      "scenarioId": 70,
+                      "uniqId": 100010078,
+                      "motion": "act_unazuku,face_shinken"
+                    }
+                  ]
+                },
+                "act_uru_kuzu,face_shinken": {
+                  "bodyInFirstSlot": 0,
+                  "firstTwoSlots": 0,
+                  "exactCsv": 0,
+                  "examples": []
+                }
+              },
+              "role": "The original rows establish a conventional representative only after the recording independently identifies a pair of visually equivalent actions. They cannot certify which CSV was authored for this line."
+            },
+            "equivalence": "The recording identifies an action family and an independently supported expression. Use its same-model documented representative. Original CSV not uniquely determined.",
+            "priorFaceOnlyReceiptSha256": "2d62663805e189772ea9e9e4766c96473157f9da7206bf0334e16fe72ed2bdec",
+            "visibleReset": "This action explicitly lowers the elbow from the preceding act_nayamu. A face command alone could carry the preceding arm pose into this line."
+          }
+        },
+        "decision": "Visually equivalent reconstruction. The recording supports the act_unazuku / act_uru_kuzu movement family with face_shinken. The neutral control gives lower full-run scores. Badge, zipper, stripe and face agree throughout. Small collar and fastener motion differs at subpixel scale in the loop. The dedicated ArtMesh72 score is slightly higher on the alternative. At this scale that does not reliably discriminate the clips. Use act_unazuku as the attested representative of that family. The exact historical body token and CSV remain uncertain. No added delay or inferred timing.",
+        "originalCsvRecovered": false,
+        "clientPlaybackVerified": false,
+        "fullSceneAccepted": false
+      }
+    },
+    "14": {
+      "motion": {
+        "sceneId": 10040001,
+        "scenarioId": 14,
+        "uniqId": 1004000100014,
+        "stableKey": "s10040001-p28-at0106",
+        "model": "live2d/AC_subaru01",
+        "sourceText": "なあ、オッチャン。\nちょっと聞きたいんだけど",
+        "motion": "act_nayamu,face_shinken",
+        "file": "28 9本篇「结束与开始」.mp4",
+        "sha256": "94a15269228ae1ee3197eaee1fbd8690203c190e3061e4a6f8d8bf5e09e141f1",
+        "recordingId": "bili-capital-28",
+        "recordingRange": [
+          106.0,
+          109.0
+        ],
+        "reviewer": "/root/subaru_motion",
+        "source": {
+          "timeBase": [
+            1,
+            16000
+          ],
+          "extract": "p28-104-111",
+          "indexSha256": "6f0c0bc775ba21d9b6e7ef89944c44445f5251630895c159f4e4dd0fe8093a77",
+          "frames": 210,
+          "range": [
+            104.023,
+            110.989
+          ],
+          "reviewedEveryFrame": [
+            {
+              "first": 1,
+              "last": 179,
+              "fromPts": 104.023,
+              "toPts": 109.956
+            }
+          ],
+          "method": "FFmpeg -copyts, trim and showinfo, in presentation order. Every BGR24 frame included in ordered contacts. Full-resolution PNGs retain 8-bit luma per frame and RGB anchors every 15 frames. Continuous visual review including preceding panel, actor entry or change, hold and the next boundary. Inspect full-resolution details independently.",
+          "observations": [
+            "The empty fruit stall blurs in frames 30–37. Subaru is faint at 38 and readable by 41–42, facing forward with both sleeves still low. Head and shoulders dip to 46, then the chest sweeps screen left and the screen-left elbow bends out to the hip by 59–61. The screen-right arm stays low.",
+            "His eyes remain open with steep inward brows and forward gaze throughout the lean and speech. His face does not follow the sideways worried look supplied by the unmodified arm action. No cheek drops. The bent elbow and knitted brows stay until 155. After a fade at 156–158 Kadomon appears around 164–168.",
+            "Native details at 46, 61 and 151 identify the elbow, gaze and corresponding Japanese panel. The chest and arm match the gesture of the earlier line 11 but the entire facial performance differs."
+          ]
+        },
+        "rig": {
+          "bindings": {
+            "act_nayamu": {
+              "layer": "motion",
+              "trigger": "act_nayamu",
+              "state": "act_nayamu",
+              "next": "act_nayamu_w"
+            },
+            "face_shinken": {
+              "layer": "face",
+              "trigger": "face_shinken_w",
+              "state": "face_shinken_w",
+              "next": null
+            }
+          },
+          "controller": "AC_subaru01_ver2",
+          "controllerSha256": "adc6f77fbbe1054d5668c7057974137919fa8f2799e5f4d42a99039c6b25aec3",
+          "clipSha256": {
+            "ac_subaru01_act_nayamu.anim": "7c5ba2f73f8a2f3d2acb683898f6f114e5067dfa45ee9b3438b8a71d66b9614c",
+            "ac_subaru01_act_nayamu_w.anim": "2f4b7015752c05ad79b28f7061cad61c3808a9eeb55303baf939997b75d225e3",
+            "ac_subaru01_face_shinken_w.anim": "aed586477161fac1ae1b7ec7a293f359107f9ac7f11ac86e8408707045b4b9d5"
+          },
+          "validatedInputCount": 476,
+          "mocSha256": "f128efaef72bc832c0dcaf4ebab64a11b31d67fefe018653fab2581809cbc149",
+          "textureSha256": "65ffbc12f0a0d855ec4843a1c2efe9d057334b5bad3814375a72642b2d5c5f7c",
+          "detailSha256": "939c179a9fdd092c6216177238eb95195d523211e2c44010131b6f95d530722a",
+          "manifestSha256": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+          "nativeTracksSha256": "1862903364cf9e5c7549c0b4cf7ac4547116d65a924dcb06c862060a9d314bed",
+          "rigModel": "Installed Cubism Core 5.1.0 and original projection. Controller blend approximated linearly; no extra lip, look, physics or fade synthesized."
+        },
+        "measurements": {
+          "timeAlignment": "For each candidate maximize its mean over a common onset offset of -5 to +5 recording frames. Alignment shifts are measurement nuisance variables, never script waits.",
+          "bodyMethod": "30 supported body tokens, original Unity curves with controller entry and loop transitions, interpolated from 22 Cubism Core projections. Zero-mean normalized texture correlation on ArtMesh76. Bind opaque UV samples by triangle barycentric coordinates. Report the N badge, zipper and stripe as separate probes.",
+          "bodyFrameRange": [
+            42,
+            153
+          ],
+          "badgeFirst18": {
+            "act_zityou": 0.844,
+            "act_nayamu": 0.844,
+            "act_punpun": 0.28
+          },
+          "badge": {
+            "act_zityou": 0.7802,
+            "act_nayamu": 0.7802,
+            "act_egao": 0.3246
+          },
+          "zip": {
+            "act_zityou": 0.6153,
+            "act_nayamu": 0.6153,
+            "act_egao": 0.1309
+          },
+          "stripeRight": {
+            "act_nayamu": 0.928,
+            "act_zityou": 0.928,
+            "act_normal": 0.8501
+          },
+          "faceMethod": "At 30 Hz evaluate body without facial override and 46 named expressions. Probe brightness difference of 0.75 and 3.5 px Gaussian scales under projected brows, lashes, nose, iris and sclera. Eye and brow positions are assessed throughout, excluding mouth, targeting local contrast rather than a probability. Separate option switches below.",
+          "faceFrameRange": [
+            42,
+            133
+          ],
+          "faceFirst23": {
+            "face_shinken": 102.0817,
+            "face_kanashimu": 34.1174,
+            "face_kuyashii": 26.5061
+          },
+          "faceFull": {
+            "face_shinken": 97.0733,
+            "face_kanashimu": 33.7345,
+            "face_kangaeru": 26.628
+          },
+          "faceLast25": {
+            "face_shinken": 98.3768,
+            "face_kangaeru": 48.4187,
+            "face_kanashimu": 35.9173
+          },
+          "scoreFileSha256": {
+            "badge-38.json": "44aa45d0a97b99cd2e7cad8e2e00dd4a7c2ce6e7f3d3ef3cbb97d773db5ccb42",
+            "faces-38-act_nayamu.json": "c4405d3a0958b3048fb0cdd6f36d1c89208f6fb616cbaa8fc2bfe987fe01b11c"
+          },
+          "independentProbes": {
+            "fullTrajectory": {
+              "candidateOrder": [
+                "act_nayamu",
+                "act_zityou",
+                "act_normal"
+              ],
+              "commonFace": "face_shinken",
+              "sourceFrames": [
+                42,
+                155
+              ],
+              "method": "Each candidate is evaluated over the entire visible performance after four fade frames with the same independent expression override. Maximize each probe mean over one common time offset in -5..5 ticks. Probe arrays are in candidateOrder. Body correlations and facial contrast use the methods above; collar probes specifically sample ArtMesh72. No mouth score. Compare every draw order, opacity and projected mesh vertex for the first two alternatives before comparing to the source, at 30 Hz from contact onset to the end plus the allowed 5-tick alignment margin.",
+              "first18": {
+                "badge": [
+                  0.81679,
+                  0.81679,
+                  0.09985
+                ],
+                "zip": [
+                  0.66768,
+                  0.66768,
+                  -0.04713
+                ],
+                "stripeRight": [
+                  0.93357,
+                  0.93357,
+                  0.79835
+                ],
+                "collar": [
+                  0.59942,
+                  0.59942,
+                  0.09473
+                ],
+                "face": [
+                  110.82957,
+                  110.82957,
+                  -8.10245
+                ]
+              },
+              "all": {
+                "badge": [
+                  0.77378,
+                  0.77378,
+                  -0.01292
+                ],
+                "zip": [
+                  0.60357,
+                  0.60357,
+                  -0.14335
+                ],
+                "stripeRight": [
+                  0.92572,
+                  0.92572,
+                  0.84869
+                ],
+                "collar": [
+                  0.51503,
+                  0.51503,
+                  -0.00364
+                ],
+                "face": [
+                  96.53623,
+                  96.53623,
+                  -2.10616
+                ]
+              },
+              "last25": {
+                "badge": [
+                  0.84119,
+                  0.84119,
+                  -0.03893
+                ],
+                "zip": [
+                  0.64805,
+                  0.64805,
+                  -0.16164
+                ],
+                "stripeRight": [
+                  0.94647,
+                  0.94647,
+                  0.85751
+                ],
+                "collar": [
+                  0.6172,
+                  0.6172,
+                  -0.01458
+                ],
+                "face": [
+                  138.8512,
+                  138.8512,
+                  -1.28307
+                ]
+              },
+              "differences": {
+                "tickRange": [
+                  0,
+                  122
+                ],
+                "fps": 30,
+                "durationSeconds": 4.0667,
+                "meshCount": 135,
+                "vertexCount": 4574,
+                "maxOpacityDifference": 0.0,
+                "maxOrderDifference": 0,
+                "maxCoordinateDifferencePx": 0.0,
+                "maxVertexDistancePx": 0.0,
+                "peakTick": 0,
+                "meshesAbove1eMinus5px": {}
+              },
+              "referenceFilesSha256": {
+                "pair-act_nayamu-face_shinken-180-poses.f32": "7121959cdc2586e81c7cf0067576e923c5c7c93bd79faa6bfceb95bc8c1b94f1",
+                "pair-act_nayamu-face_shinken-180-geometry.json": "85e42f6593c32ca7b29ef756f334c44f7a3aaaf23a250ca512bc217b84bb6c77"
+              },
+              "perFrameEvidence": {
+                "p28-104-111/pair-38-act_nayamu-face_shinken-155.json": "6515347bebe2b1ae8d3f32e7fe7632e96b4b8601b4dd9c55e974cfb507956aa9"
+              }
+            },
+            "secondAliasFaceFits": {
+              "face_shinken": 97.0733,
+              "face_kanashimu": 33.7345,
+              "face_kangaeru": 26.628
+            },
+            "secondAliasFaceSha256": "8c7886a6c8705bbcd1ccdee9ca58993d64d441d241c990861613a4dc718e0ef3",
+            "authoringExamples": {
+              "root": "data/localization/ja-originals",
+              "model": "live2d/AC_subaru01",
+              "sameModelRows": 1116,
+              "scannedFiles": 440,
+              "skippedFiles": [],
+              "inventorySha256": "5d35b54d9f1a0302e0049576e496ad2963716937c11d7b668a1d90f385a0e134",
+              "candidates": {
+                "act_nayamu,face_shinken": {
+                  "bodyInFirstSlot": 154,
+                  "firstTwoSlots": 19,
+                  "exactCsv": 16,
+                  "examples": [
+                    {
+                      "file": "skits/10000/100681.json",
+                      "sha256": "cda52f61e8eede7e5def17e3b42e10c8f2ce9e7bdedec817497e438051ad1aae",
+                      "scenarioId": 23,
+                      "uniqId": 30010068110023,
+                      "motion": "act_nayamu,face_shinken"
+                    },
+                    {
+                      "file": "skits/13006/840302.json",
+                      "sha256": "0f44f7a896955c5c6d04124903e0267f8fcaa8fac5788bcf909c879568fb12ab",
+                      "scenarioId": 14,
+                      "uniqId": 840384030210014,
+                      "motion": "act_nayamu,face_shinken"
+                    }
+                  ]
+                },
+                "act_zityou,face_shinken": {
+                  "bodyInFirstSlot": 0,
+                  "firstTwoSlots": 0,
+                  "exactCsv": 0,
+                  "examples": []
+                }
+              },
+              "role": "The original rows establish a conventional representative only after the recording independently identifies a pair of visually equivalent actions. They cannot certify which CSV was authored for this line."
+            },
+            "equivalence": "The recording identifies an action family and an independently supported expression. Use its same-model documented representative. Original CSV not uniquely determined."
+          }
+        },
+        "decision": "Visually equivalent reconstruction. The recording supports the act_nayamu / act_zityou movement family with face_shinken. The neutral control gives lower full-run scores. Projected geometry, opacity and draw order coincide at every tested tick. Use act_nayamu as the attested representative of that family. The exact historical body token and CSV remain uncertain. No added delay or inferred timing.",
+        "originalCsvRecovered": false,
+        "clientPlaybackVerified": false,
+        "fullSceneAccepted": false
+      }
+    },
+    "16": {
+      "motion": {
+        "sceneId": 10040001,
+        "scenarioId": 16,
+        "uniqId": 1004000100016,
+        "stableKey": "s10040001-p28-at0116",
+        "model": "live2d/AC_subaru01",
+        "sourceText": "ちょっと前に、この辺でスリの騒ぎとかなかった？",
+        "motion": "act_unazuku,face_shinken",
+        "file": "28 9本篇「结束与开始」.mp4",
+        "sha256": "94a15269228ae1ee3197eaee1fbd8690203c190e3061e4a6f8d8bf5e09e141f1",
+        "recordingId": "bili-capital-28",
+        "recordingRange": [
+          116.0,
+          119.0
+        ],
+        "reviewer": "/root/subaru_motion",
+        "source": {
+          "timeBase": [
+            1,
+            16000
+          ],
+          "extract": "p28-114-121",
+          "indexSha256": "422b327672b315a3c6779b7ee98d320637f4d5ae2cb09176b8244655bbc1d56b",
+          "frames": 210,
+          "range": [
+            114.023,
+            120.989
+          ],
+          "reviewedEveryFrame": [
+            {
+              "first": 1,
+              "last": 178,
+              "fromPts": 114.023,
+              "toPts": 119.923
+            }
+          ],
+          "method": "FFmpeg -copyts, trim and showinfo, in presentation order. Every BGR24 frame included in ordered contacts. Full-resolution PNGs retain 8-bit luma per frame and RGB anchors every 15 frames. Continuous visual review including preceding panel, actor entry or change, hold and the next boundary. Inspect full-resolution details independently.",
+          "observations": [
+            "At the fruit stall, Kadomon fades at 22–24. After the empty blurred stage Subaru enters at 30–31 and is clear at 35. The badge and zipper initially lift toward screen right, then return lower and inward. The sleeves stay down, with no sustained outward bend of the screen-left elbow.",
+            "The forward gaze and steep knitted brows hold as he speaks, without the sideways head turn, shut eyes or beads. Speech stops before the fade at 154–156. Kadomon is visible again at 161–166.",
+            "Full source detail at 46, 91 and 151 confirms the two lowered arms and new Japanese text. In contrast with line 14, a new body is independently motivated by the entire jacket trajectory."
+          ]
+        },
+        "rig": {
+          "bindings": {
+            "act_unazuku": {
+              "layer": "motion",
+              "trigger": "act_unazuku",
+              "state": "act_unazuku",
+              "next": "act_normal_w"
+            },
+            "face_shinken": {
+              "layer": "face",
+              "trigger": "face_shinken_w",
+              "state": "face_shinken_w",
+              "next": null
+            }
+          },
+          "controller": "AC_subaru01_ver2",
+          "controllerSha256": "adc6f77fbbe1054d5668c7057974137919fa8f2799e5f4d42a99039c6b25aec3",
+          "clipSha256": {
+            "ac_subaru01_act_normal_w.anim": "c55f7d9162c604fccc7a73f7860f4d2c3f132c6075799849f452f83b8b9f0a66",
+            "ac_subaru01_act_unazuku.anim": "0da9074c51c76fbb5d527677e3dcf0860e7b49ec17a81d6a781ca7587e58e7b3",
+            "ac_subaru01_face_shinken_w.anim": "aed586477161fac1ae1b7ec7a293f359107f9ac7f11ac86e8408707045b4b9d5"
+          },
+          "validatedInputCount": 476,
+          "mocSha256": "f128efaef72bc832c0dcaf4ebab64a11b31d67fefe018653fab2581809cbc149",
+          "textureSha256": "65ffbc12f0a0d855ec4843a1c2efe9d057334b5bad3814375a72642b2d5c5f7c",
+          "detailSha256": "939c179a9fdd092c6216177238eb95195d523211e2c44010131b6f95d530722a",
+          "manifestSha256": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+          "nativeTracksSha256": "1862903364cf9e5c7549c0b4cf7ac4547116d65a924dcb06c862060a9d314bed",
+          "rigModel": "Installed Cubism Core 5.1.0 and original projection. Controller blend approximated linearly; no extra lip, look, physics or fade synthesized."
+        },
+        "measurements": {
+          "timeAlignment": "For each candidate maximize its mean over a common onset offset of -5 to +5 recording frames. Alignment shifts are measurement nuisance variables, never script waits.",
+          "bodyMethod": "30 supported body tokens, original Unity curves with controller entry and loop transitions, interpolated from 22 Cubism Core projections. Zero-mean normalized texture correlation on ArtMesh76. Bind opaque UV samples by triangle barycentric coordinates. Report the N badge, zipper and stripe as separate probes.",
+          "bodyFrameRange": [
+            34,
+            144
+          ],
+          "badgeFirst18": {
+            "act_uru_kuzu": 0.7714,
+            "act_unazuku": 0.7714,
+            "act_unazuku02": 0.6041
+          },
+          "badge": {
+            "act_uru_kuzu": 0.7641,
+            "act_unazuku": 0.7641,
+            "act_zuboshi": 0.62
+          },
+          "zip": {
+            "act_uru_kuzu": 0.6629,
+            "act_unazuku": 0.6629,
+            "act_normal": 0.5636
+          },
+          "stripeRight": {
+            "act_uru_kuzu": 0.9252,
+            "act_unazuku": 0.9252,
+            "act_zuboshi": 0.8674
+          },
+          "faceMethod": "At 30 Hz evaluate body without facial override and 46 named expressions. Probe brightness difference of 0.75 and 3.5 px Gaussian scales under projected brows, lashes, nose, iris and sclera. Eye and brow positions are assessed throughout, excluding mouth, targeting local contrast rather than a probability. Separate option switches below.",
+          "faceFrameRange": [
+            34,
+            125
+          ],
+          "faceFirst23": {
+            "face_shinken": 103.4152,
+            "face_kanashimu": 31.3224,
+            "face_kuyashii": 25.3036
+          },
+          "faceFull": {
+            "face_shinken": 94.3376,
+            "face_kanashimu": 32.427,
+            "face_kangaeru": 26.769
+          },
+          "faceLast25": {
+            "face_shinken": 101.3058,
+            "face_kangaeru": 55.8723,
+            "face_kanashimu": 32.215
+          },
+          "scoreFileSha256": {
+            "badge-30.json": "f89113df3ad535f9c81b23629aebcc8fb2d1f21c975dc56199eba9fd9db15c88",
+            "faces-30-act_unazuku.json": "a687d66527965812fb9d1427e24ec465aee4a94551a86233ad37501707905a61"
+          },
+          "independentProbes": {
+            "fullTrajectory": {
+              "candidateOrder": [
+                "act_unazuku",
+                "act_uru_kuzu",
+                "act_normal"
+              ],
+              "commonFace": "face_shinken",
+              "sourceFrames": [
+                34,
+                153
+              ],
+              "method": "Each candidate is evaluated over the entire visible performance after four fade frames with the same independent expression override. Maximize each probe mean over one common time offset in -5..5 ticks. Probe arrays are in candidateOrder. Body correlations and facial contrast use the methods above; collar probes specifically sample ArtMesh72. No mouth score. Compare every draw order, opacity and projected mesh vertex for the first two alternatives before comparing to the source, at 30 Hz from contact onset to the end plus the allowed 5-tick alignment margin.",
+              "first18": {
+                "badge": [
+                  0.75232,
+                  0.75232,
+                  0.48872
+                ],
+                "zip": [
+                  0.77318,
+                  0.77318,
+                  0.19992
+                ],
+                "stripeRight": [
+                  0.93333,
+                  0.93333,
+                  0.81939
+                ],
+                "collar": [
+                  0.51312,
+                  0.51312,
+                  0.33287
+                ],
+                "face": [
+                  95.66665,
+                  95.66665,
+                  80.07047
+                ]
+              },
+              "all": {
+                "badge": [
+                  0.76637,
+                  0.76637,
+                  0.61163
+                ],
+                "zip": [
+                  0.6651,
+                  0.6651,
+                  0.56755
+                ],
+                "stripeRight": [
+                  0.92659,
+                  0.92659,
+                  0.86335
+                ],
+                "collar": [
+                  0.52602,
+                  0.52759,
+                  0.37258
+                ],
+                "face": [
+                  96.35844,
+                  96.35844,
+                  52.16633
+                ]
+              },
+              "last25": {
+                "badge": [
+                  0.80911,
+                  0.80911,
+                  0.7302
+                ],
+                "zip": [
+                  0.66543,
+                  0.66543,
+                  0.66729
+                ],
+                "stripeRight": [
+                  0.94294,
+                  0.94294,
+                  0.89229
+                ],
+                "collar": [
+                  0.58904,
+                  0.59416,
+                  0.44611
+                ],
+                "face": [
+                  122.5483,
+                  122.5483,
+                  75.95477
+                ]
+              },
+              "differences": {
+                "tickRange": [
+                  0,
+                  128
+                ],
+                "fps": 30,
+                "durationSeconds": 4.2667,
+                "meshCount": 135,
+                "vertexCount": 4574,
+                "maxOpacityDifference": 1.1920928955078125e-07,
+                "maxOrderDifference": 0,
+                "maxCoordinateDifferencePx": 0.644403,
+                "maxVertexDistancePx": 0.644557,
+                "peakTick": 112,
+                "meshesAbove1eMinus5px": {
+                  "ArtMesh71": 0.372371,
+                  "ArtMesh75": 0.184953,
+                  "ArtMesh72": 0.644403
+                }
+              },
+              "referenceFilesSha256": {
+                "pair-act_unazuku-face_shinken-460-poses.f32": "96cf15e8b9ab63af7516845f1bfcdabb0af5f5b9d9c4964b9807c4158bf89ae4",
+                "pair-act_unazuku-face_shinken-460-geometry.json": "6ee93a3ae8b98b28c6bb0ff0add601bc6d9222393fecc280a16ef83e9c5c0e21"
+              },
+              "perFrameEvidence": {
+                "p28-114-121/pair-30-act_unazuku-face_shinken-153.json": "9040c4d0315440c46c8b78650591cc6fcc813c1bb292a1f94c7d34d9e634cfcb"
+              }
+            },
+            "secondAliasFaceFits": {
+              "face_shinken": 94.3376,
+              "face_kanashimu": 32.427,
+              "face_kangaeru": 26.769
+            },
+            "secondAliasFaceSha256": "593f5c017ab74593f62cb9c13031bcee379165087ad2879b01913d810e7b857a",
+            "authoringExamples": {
+              "root": "data/localization/ja-originals",
+              "model": "live2d/AC_subaru01",
+              "sameModelRows": 1116,
+              "scannedFiles": 440,
+              "skippedFiles": [],
+              "inventorySha256": "5d35b54d9f1a0302e0049576e496ad2963716937c11d7b668a1d90f385a0e134",
+              "candidates": {
+                "act_unazuku,face_shinken": {
+                  "bodyInFirstSlot": 213,
+                  "firstTwoSlots": 57,
+                  "exactCsv": 51,
+                  "examples": [
+                    {
+                      "file": "main/rezelos-2020-intro.json",
+                      "sha256": "4aaf15c9a0627b32323bbb1e26dd406e384e21a2614a24132bea6a689a921fb8",
+                      "scenarioId": 68,
+                      "uniqId": 100010076,
+                      "motion": "act_unazuku,face_shinken"
+                    },
+                    {
+                      "file": "main/rezelos-2020-intro.json",
+                      "sha256": "4aaf15c9a0627b32323bbb1e26dd406e384e21a2614a24132bea6a689a921fb8",
+                      "scenarioId": 70,
+                      "uniqId": 100010078,
+                      "motion": "act_unazuku,face_shinken"
+                    }
+                  ]
+                },
+                "act_uru_kuzu,face_shinken": {
+                  "bodyInFirstSlot": 0,
+                  "firstTwoSlots": 0,
+                  "exactCsv": 0,
+                  "examples": []
+                }
+              },
+              "role": "The original rows establish a conventional representative only after the recording independently identifies a pair of visually equivalent actions. They cannot certify which CSV was authored for this line."
+            },
+            "equivalence": "The recording identifies an action family and an independently supported expression. Use its same-model documented representative. Original CSV not uniquely determined."
+          }
+        },
+        "decision": "Visually equivalent reconstruction. The recording supports the act_unazuku / act_uru_kuzu movement family with face_shinken. The neutral control gives lower full-run scores. Badge, zipper, stripe and face agree throughout. Small collar and fastener motion differs at subpixel scale in the loop. The dedicated ArtMesh72 score is slightly higher on the alternative. At this scale that does not reliably discriminate the clips. Use act_unazuku as the attested representative of that family. The exact historical body token and CSV remain uncertain. No added delay or inferred timing.",
+        "originalCsvRecovered": false,
+        "clientPlaybackVerified": false,
+        "fullSceneAccepted": false
+      }
+    },
+    "20": {
+      "motion": {
+        "sceneId": 10040001,
+        "scenarioId": 20,
+        "uniqId": 1004000100020,
+        "stableKey": "s10040001-p28-at0152",
+        "model": "live2d/AC_subaru01",
+        "sourceText": "ぐ、出遅れたか……徽章を盗まれるのを阻止すれば、状況が変えられると思ったんだが",
+        "motion": "act_normal,face_shinken",
+        "file": "28 9本篇「结束与开始」.mp4",
+        "sha256": "94a15269228ae1ee3197eaee1fbd8690203c190e3061e4a6f8d8bf5e09e141f1",
+        "recordingId": "bili-capital-28",
+        "recordingRange": [
+          152.0,
+          157.0
+        ],
+        "reviewer": "/root/subaru_motion",
+        "source": {
+          "timeBase": [
+            1,
+            16000
+          ],
+          "extract": "p28-150-164",
+          "indexSha256": "7b0800ebae155e53834f2f1355df1f3b1922863b5531cb740bb5cd0a2053e558",
+          "frames": 420,
+          "range": [
+            150.023,
+            163.989
+          ],
+          "reviewedEveryFrame": [
+            {
+              "first": 1,
+              "last": 246,
+              "fromPts": 150.023,
+              "toPts": 158.189
+            }
+          ],
+          "method": "FFmpeg -copyts, trim and showinfo, in presentation order. Every BGR24 frame included in ordered contacts. Full-resolution PNGs retain 8-bit luma per frame and RGB anchors every 15 frames. Continuous visual review including preceding panel, actor entry or change, hold and the next boundary. Inspect full-resolution details independently.",
+          "observations": [
+            "Kadomon with arms apart fades out at frames 34–35. After the empty blurred stall, Subaru becomes faint at 41 and clear at 46. Both arms stay down, the zipper and N badge centered. The competing initial lift and lateral move in the previous two Subaru entrances are absent.",
+            "The eyes point ahead and stay open under sharply knitted brows throughout the speech and its pause. No cheek or forehead mark. Only the next card starts a dip, closing eyes and smile from about 222–230.",
+            "Native-resolution samples 46, 76 and 211 confirm the serious face, upright hold, and correct Japanese card. At 230 both eyes have closed in the subsequent change."
+          ]
+        },
+        "rig": {
+          "bindings": {
+            "act_normal": {
+              "layer": "motion",
+              "trigger": "act_normal_w",
+              "state": "act_normal_w",
+              "next": null
+            },
+            "face_shinken": {
+              "layer": "face",
+              "trigger": "face_shinken_w",
+              "state": "face_shinken_w",
+              "next": null
+            }
+          },
+          "controller": "AC_subaru01_ver2",
+          "controllerSha256": "adc6f77fbbe1054d5668c7057974137919fa8f2799e5f4d42a99039c6b25aec3",
+          "clipSha256": {
+            "ac_subaru01_act_normal_w.anim": "c55f7d9162c604fccc7a73f7860f4d2c3f132c6075799849f452f83b8b9f0a66",
+            "ac_subaru01_face_shinken_w.anim": "aed586477161fac1ae1b7ec7a293f359107f9ac7f11ac86e8408707045b4b9d5"
+          },
+          "validatedInputCount": 476,
+          "mocSha256": "f128efaef72bc832c0dcaf4ebab64a11b31d67fefe018653fab2581809cbc149",
+          "textureSha256": "65ffbc12f0a0d855ec4843a1c2efe9d057334b5bad3814375a72642b2d5c5f7c",
+          "detailSha256": "939c179a9fdd092c6216177238eb95195d523211e2c44010131b6f95d530722a",
+          "manifestSha256": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+          "nativeTracksSha256": "1862903364cf9e5c7549c0b4cf7ac4547116d65a924dcb06c862060a9d314bed",
+          "rigModel": "Installed Cubism Core 5.1.0 and original projection. Controller blend approximated linearly; no extra lip, look, physics or fade synthesized."
+        },
+        "measurements": {
+          "timeAlignment": "For each candidate maximize its mean over a common onset offset of -5 to +5 recording frames. Alignment shifts are measurement nuisance variables, never script waits.",
+          "bodyMethod": "30 supported body tokens, original Unity curves with controller entry and loop transitions, interpolated from 22 Cubism Core projections. Zero-mean normalized texture correlation on ArtMesh76. Bind opaque UV samples by triangle barycentric coordinates. Report the N badge, zipper and stripe as separate probes.",
+          "bodyFrameRange": [
+            45,
+            156
+          ],
+          "badgeFirst18": {
+            "act_normal": 0.8342,
+            "act_unazuku02": 0.5139,
+            "act_uru_kuzu": 0.4861
+          },
+          "badge": {
+            "act_normal": 0.7687,
+            "act_uru_kuzu": 0.6508,
+            "act_unazuku": 0.6508
+          },
+          "zip": {
+            "act_normal": 0.6611,
+            "act_uru_kuzu": 0.512,
+            "act_unazuku": 0.512
+          },
+          "stripeRight": {
+            "act_normal": 0.9242,
+            "act_uru_kuzu": 0.8907,
+            "act_unazuku": 0.8907
+          },
+          "faceMethod": "At 30 Hz evaluate body without facial override and 46 named expressions. Probe brightness difference of 0.75 and 3.5 px Gaussian scales under projected brows, lashes, nose, iris and sclera. Eye and brow positions are assessed throughout, excluding mouth, targeting local contrast rather than a probability. Separate option switches below.",
+          "faceFrameRange": [
+            45,
+            136
+          ],
+          "faceFirst23": {
+            "face_shinken": 105.4902,
+            "face_kanashimu": 32.6266,
+            "face_kuyashii": 27.7849
+          },
+          "faceFull": {
+            "face_shinken": 95.5727,
+            "face_kanashimu": 32.029,
+            "face_kuyashii": 27.7677
+          },
+          "faceLast25": {
+            "face_shinken": 123.7306,
+            "face_kangaeru": 41.8756,
+            "face_kandou_kuzu": 40.8583
+          },
+          "scoreFileSha256": {
+            "badge-41.json": "ca388fb888f5c9af7a5a0d21d72ecaba8c5902f9b9ae8f77ae064196d6f7f9c2",
+            "faces-41-act_normal.json": "18071a36ea7b19df564561c3f538a740134ad6eda9aed0a0d65bbe3a00011587"
+          },
+          "independentProbes": {
+            "fullTrajectory": {
+              "candidateOrder": [
+                "act_unazuku",
+                "act_uru_kuzu",
+                "act_normal"
+              ],
+              "commonFace": "face_shinken",
+              "sourceFrames": [
+                45,
+                221
+              ],
+              "method": "Each candidate is evaluated over the entire visible performance after four fade frames with the same independent expression override. Maximize each probe mean over one common time offset in -5..5 ticks. Probe arrays are in candidateOrder. Body correlations and facial contrast use the methods above; collar probes specifically sample ArtMesh72. No mouth score. Compare every draw order, opacity and projected mesh vertex for the first two alternatives before comparing to the source, at 30 Hz from contact onset to the end plus the allowed 5-tick alignment margin.",
+              "first18": {
+                "badge": [
+                  0.4884,
+                  0.4884,
+                  0.83431
+                ],
+                "zip": [
+                  0.27429,
+                  0.27429,
+                  0.6755
+                ],
+                "stripeRight": [
+                  0.85986,
+                  0.85986,
+                  0.95059
+                ],
+                "collar": [
+                  0.33368,
+                  0.33368,
+                  0.64919
+                ],
+                "face": [
+                  38.70562,
+                  38.70562,
+                  102.64747
+                ]
+              },
+              "all": {
+                "badge": [
+                  0.67941,
+                  0.67941,
+                  0.77008
+                ],
+                "zip": [
+                  0.56434,
+                  0.56434,
+                  0.66069
+                ],
+                "stripeRight": [
+                  0.8972,
+                  0.8972,
+                  0.92507
+                ],
+                "collar": [
+                  0.46313,
+                  0.46517,
+                  0.51956
+                ],
+                "face": [
+                  69.61775,
+                  69.61775,
+                  94.1789
+                ]
+              },
+              "last25": {
+                "badge": [
+                  0.79161,
+                  0.79161,
+                  0.79443
+                ],
+                "zip": [
+                  0.64294,
+                  0.64294,
+                  0.67134
+                ],
+                "stripeRight": [
+                  0.92674,
+                  0.92674,
+                  0.93768
+                ],
+                "collar": [
+                  0.60231,
+                  0.60231,
+                  0.56934
+                ],
+                "face": [
+                  114.82871,
+                  114.82871,
+                  111.24178
+                ]
+              },
+              "differences": {
+                "tickRange": [
+                  0,
+                  185
+                ],
+                "fps": 30,
+                "durationSeconds": 6.1667,
+                "meshCount": 135,
+                "vertexCount": 4574,
+                "maxOpacityDifference": 1.1920928955078125e-07,
+                "maxOrderDifference": 0,
+                "maxCoordinateDifferencePx": 0.644403,
+                "maxVertexDistancePx": 0.644557,
+                "peakTick": 112,
+                "meshesAbove1eMinus5px": {
+                  "ArtMesh71": 0.372371,
+                  "ArtMesh75": 0.184953,
+                  "ArtMesh72": 0.644403
+                }
+              },
+              "referenceFilesSha256": {
+                "pair-act_unazuku-face_shinken-460-poses.f32": "96cf15e8b9ab63af7516845f1bfcdabb0af5f5b9d9c4964b9807c4158bf89ae4",
+                "pair-act_unazuku-face_shinken-460-geometry.json": "6ee93a3ae8b98b28c6bb0ff0add601bc6d9222393fecc280a16ef83e9c5c0e21"
+              },
+              "perFrameEvidence": {
+                "p28-150-164/pair-41-act_unazuku-face_shinken-221.json": "e7e9254f7ac840cb8eee6932dfe4f6f732525b2cb0179a9a39ac1f5120b2afa6"
+              }
+            },
+            "neutralIndex": 2,
+            "neutralReading": "Here the third candidate is the positive reference. It wins the initial badge comparison and full badge, zipper, stripe, collar and face. In the last 25 samples the alternatives have mostly returned to neutral, so the initial and full measurements are decisive.",
+            "authoringExamples": {
+              "root": "data/localization/ja-originals",
+              "model": "live2d/AC_subaru01",
+              "sameModelRows": 1116,
+              "scannedFiles": 440,
+              "skippedFiles": [],
+              "inventorySha256": "5d35b54d9f1a0302e0049576e496ad2963716937c11d7b668a1d90f385a0e134",
+              "candidates": {
+                "act_normal,face_shinken": {
+                  "bodyInFirstSlot": 133,
+                  "firstTwoSlots": 28,
+                  "exactCsv": 25,
+                  "examples": [
+                    {
+                      "file": "skits/10000/101171.json",
+                      "sha256": "8316f4b53ec39f2f32d4a06279dd3cda8e47baca319c26d8d2d632be147594c9",
+                      "scenarioId": 16,
+                      "uniqId": 30010117110016,
+                      "motion": "act_normal,face_shinken"
+                    },
+                    {
+                      "file": "skits/10000/101691.json",
+                      "sha256": "0dfe625dc5fc2fff59e78d2f8ee47090049b2bccb453a0f7b621294843fcf7ee",
+                      "scenarioId": 5,
+                      "uniqId": 30010169110005,
+                      "motion": "act_normal,face_shinken"
+                    }
+                  ]
+                },
+                "act_unazuku,face_shinken": {
+                  "bodyInFirstSlot": 213,
+                  "firstTwoSlots": 57,
+                  "exactCsv": 51,
+                  "examples": [
+                    {
+                      "file": "main/rezelos-2020-intro.json",
+                      "sha256": "4aaf15c9a0627b32323bbb1e26dd406e384e21a2614a24132bea6a689a921fb8",
+                      "scenarioId": 68,
+                      "uniqId": 100010076,
+                      "motion": "act_unazuku,face_shinken"
+                    },
+                    {
+                      "file": "main/rezelos-2020-intro.json",
+                      "sha256": "4aaf15c9a0627b32323bbb1e26dd406e384e21a2614a24132bea6a689a921fb8",
+                      "scenarioId": 70,
+                      "uniqId": 100010078,
+                      "motion": "act_unazuku,face_shinken"
+                    }
+                  ]
+                }
+              },
+              "role": "The original rows establish a conventional representative only after the recording independently identifies a pair of visually equivalent actions. They cannot certify which CSV was authored for this line."
+            }
+          }
+        },
+        "decision": "Recover act_normal,face_shinken as the observed fresh neutral-body entrance with a non-default face. A player already neutral on entry could produce it from an empty first field. The recording cannot certify whether the original field explicitly reset this pose.",
+        "originalCsvRecovered": false,
+        "clientPlaybackVerified": false,
+        "fullSceneAccepted": false
+      }
+    },
+    "21": {
+      "motion": {
+        "sceneId": 10040001,
+        "scenarioId": 21,
+        "uniqId": 1004000100021,
+        "stableKey": "s10040001-p28-at0157p5",
+        "model": "live2d/AC_subaru01",
+        "sourceText": "よし、ありがとな、オッチャン。何も買ってないのに教えてくれてよ",
+        "motion": "act_unazuku,face_egao",
+        "file": "28 9本篇「结束与开始」.mp4",
+        "sha256": "94a15269228ae1ee3197eaee1fbd8690203c190e3061e4a6f8d8bf5e09e141f1",
+        "recordingId": "bili-capital-28",
+        "recordingRange": [
+          157.5,
+          162.0
+        ],
+        "reviewer": "/root/subaru_motion",
+        "source": {
+          "timeBase": [
+            1,
+            16000
+          ],
+          "extract": "p28-150-164",
+          "indexSha256": "7b0800ebae155e53834f2f1355df1f3b1922863b5531cb740bb5cd0a2053e558",
+          "frames": 420,
+          "range": [
+            150.023,
+            163.989
+          ],
+          "reviewedEveryFrame": [
+            {
+              "first": 204,
+              "last": 384,
+              "fromPts": 156.789,
+              "toPts": 162.789
+            }
+          ],
+          "method": "FFmpeg -copyts, trim and showinfo, in presentation order. Every BGR24 frame included in ordered contacts. Full-resolution PNGs retain 8-bit luma per frame and RGB anchors every 15 frames. Continuous visual review including preceding panel, actor entry or change, hold and the next boundary. Inspect full-resolution details independently.",
+          "observations": [
+            "The prior serious expression is still visible at frame 211. At the new card the N badge rises slightly to screen right, the zipper follows it and settles back, the sleeves remain low. He begins to smile while dipping his head and shutting both eyes at 227–230.",
+            "Lids rise around 235–240, head tips up with eyes wide at 241, then lowers with a slight opposite tilt. The inner brows stay angled, eyes open wide and smile broad even after the text is complete. The smile persists until the fade at 364–366. Kadomon reenters around 371–376.",
+            "Frames 211, 230, 241 and 346 examined at full size. The quiet hold after speech provides the strongest evidence for face_egao. No sweat option observed."
+          ]
+        },
+        "rig": {
+          "bindings": {
+            "act_unazuku": {
+              "layer": "motion",
+              "trigger": "act_unazuku",
+              "state": "act_unazuku",
+              "next": "act_normal_w"
+            },
+            "face_egao": {
+              "layer": "face",
+              "trigger": "face_egao",
+              "state": "face_egao",
+              "next": "face_egao_w"
+            }
+          },
+          "controller": "AC_subaru01_ver2",
+          "controllerSha256": "adc6f77fbbe1054d5668c7057974137919fa8f2799e5f4d42a99039c6b25aec3",
+          "clipSha256": {
+            "ac_subaru01_act_normal_w.anim": "c55f7d9162c604fccc7a73f7860f4d2c3f132c6075799849f452f83b8b9f0a66",
+            "ac_subaru01_act_unazuku.anim": "0da9074c51c76fbb5d527677e3dcf0860e7b49ec17a81d6a781ca7587e58e7b3",
+            "ac_subaru01_face_egao.anim": "7d2e045c23949243868f079e2ab20ab0b92c8af28e2b80a294fd75b35470ad34",
+            "ac_subaru01_face_egao_w.anim": "54cb800287552a425452fd91dae053f099c78cd73475baceec40d11f50a2481e"
+          },
+          "validatedInputCount": 476,
+          "mocSha256": "f128efaef72bc832c0dcaf4ebab64a11b31d67fefe018653fab2581809cbc149",
+          "textureSha256": "65ffbc12f0a0d855ec4843a1c2efe9d057334b5bad3814375a72642b2d5c5f7c",
+          "detailSha256": "939c179a9fdd092c6216177238eb95195d523211e2c44010131b6f95d530722a",
+          "manifestSha256": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+          "nativeTracksSha256": "1862903364cf9e5c7549c0b4cf7ac4547116d65a924dcb06c862060a9d314bed",
+          "rigModel": "Installed Cubism Core 5.1.0 and original projection. Controller blend approximated linearly; no extra lip, look, physics or fade synthesized."
+        },
+        "measurements": {
+          "timeAlignment": "For each candidate maximize its mean over a common onset offset of -5 to +5 recording frames. Alignment shifts are measurement nuisance variables, never script waits.",
+          "bodyMethod": "30 supported body tokens, original Unity curves with controller entry and loop transitions, interpolated from 22 Cubism Core projections. Zero-mean normalized texture correlation on ArtMesh76. Bind opaque UV samples by triangle barycentric coordinates. Report the N badge, zipper and stripe as separate probes.",
+          "bodyFrameRange": [
+            226,
+            336
+          ],
+          "badgeFirst18": {
+            "act_uru_kuzu": 0.7877,
+            "act_unazuku": 0.7877,
+            "act_normal": 0.5003
+          },
+          "badge": {
+            "act_uru_kuzu": 0.7644,
+            "act_unazuku": 0.7644,
+            "act_normal": 0.6252
+          },
+          "zip": {
+            "act_uru_kuzu": 0.6656,
+            "act_unazuku": 0.6656,
+            "act_normal": 0.5483
+          },
+          "stripeRight": {
+            "act_uru_kuzu": 0.9236,
+            "act_unazuku": 0.9236,
+            "act_normal": 0.8737
+          },
+          "faceMethod": "At 30 Hz evaluate body without facial override and 46 named expressions. Probe brightness difference of 0.75 and 3.5 px Gaussian scales under projected brows, lashes, nose, iris and sclera. Eye and brow positions are assessed throughout, excluding mouth, targeting local contrast rather than a probability. Separate option switches below.",
+          "faceFrameRange": [
+            226,
+            317
+          ],
+          "faceFirst23": {
+            "face_egao02": 70.3319,
+            "face_egao": 63.2734,
+            "face_egao_kuzu": 47.7294
+          },
+          "faceFull": {
+            "face_egao": 102.1394,
+            "face_egao02": 52.4621,
+            "face_egao_kuzu": 44.097
+          },
+          "faceLast25": {
+            "face_egao": 146.9209,
+            "face_oioi": 58.4977,
+            "face_egao_kuzu": 48.2842
+          },
+          "scoreFileSha256": {
+            "badge-222.json": "630c3dc2550ceb80b09a80d501b7291743161730f57ad9d824bf47afb2ba3335",
+            "faces-222-act_unazuku.json": "eeb6fd3f6402020054c41a841320dac49f2ca27df3448b9bd62f6f7b649fca2a"
+          },
+          "independentProbes": {
+            "fullTrajectory": {
+              "candidateOrder": [
+                "act_unazuku",
+                "act_uru_kuzu",
+                "act_normal"
+              ],
+              "commonFace": "face_egao",
+              "sourceFrames": [
+                226,
+                363
+              ],
+              "method": "Each candidate is evaluated over the entire visible performance after four fade frames with the same independent expression override. Maximize each probe mean over one common time offset in -5..5 ticks. Probe arrays are in candidateOrder. Body correlations and facial contrast use the methods above; collar probes specifically sample ArtMesh72. No mouth score. Compare every draw order, opacity and projected mesh vertex for the first two alternatives before comparing to the source, at 30 Hz from contact onset to the end plus the allowed 5-tick alignment margin.",
+              "first18": {
+                "badge": [
+                  0.78408,
+                  0.78408,
+                  0.50076
+                ],
+                "zip": [
+                  0.71139,
+                  0.71139,
+                  0.10581
+                ],
+                "stripeRight": [
+                  0.92363,
+                  0.92363,
+                  0.81964
+                ],
+                "collar": [
+                  0.53326,
+                  0.53326,
+                  0.28852
+                ],
+                "face": [
+                  63.0544,
+                  63.0544,
+                  55.55608
+                ]
+              },
+              "all": {
+                "badge": [
+                  0.76851,
+                  0.76851,
+                  0.66233
+                ],
+                "zip": [
+                  0.66597,
+                  0.66597,
+                  0.56737
+                ],
+                "stripeRight": [
+                  0.92522,
+                  0.92522,
+                  0.88331
+                ],
+                "collar": [
+                  0.52613,
+                  0.5272,
+                  0.42612
+                ],
+                "face": [
+                  105.9111,
+                  105.9111,
+                  75.46963
+                ]
+              },
+              "last25": {
+                "badge": [
+                  0.81242,
+                  0.81242,
+                  0.80954
+                ],
+                "zip": [
+                  0.67492,
+                  0.67492,
+                  0.64757
+                ],
+                "stripeRight": [
+                  0.94337,
+                  0.94337,
+                  0.91999
+                ],
+                "collar": [
+                  0.59851,
+                  0.60408,
+                  0.56163
+                ],
+                "face": [
+                  140.35797,
+                  140.35797,
+                  140.99046
+                ]
+              },
+              "differences": {
+                "tickRange": [
+                  0,
+                  146
+                ],
+                "fps": 30,
+                "durationSeconds": 4.8667,
+                "meshCount": 135,
+                "vertexCount": 4574,
+                "maxOpacityDifference": 1.1920928955078125e-07,
+                "maxOrderDifference": 0,
+                "maxCoordinateDifferencePx": 0.644403,
+                "maxVertexDistancePx": 0.644557,
+                "peakTick": 112,
+                "meshesAbove1eMinus5px": {
+                  "ArtMesh71": 0.372371,
+                  "ArtMesh75": 0.184953,
+                  "ArtMesh72": 0.644403
+                }
+              },
+              "referenceFilesSha256": {
+                "pair-act_unazuku-face_egao-300-poses.f32": "db9329f69e66841e8fc57d24c1c938875e80384dd62d69d2a6bb670d0e28da27",
+                "pair-act_unazuku-face_egao-300-geometry.json": "d97864907dbadd9072fe64a201cb6fa6b43c279afb3df18649ad2089ee0e9b15"
+              },
+              "perFrameEvidence": {
+                "p28-150-164/pair-222-act_unazuku-face_egao-363.json": "1de425ee5952620f0a930851e38efa470943c56e053e0b713c5c26e2a95f6945"
+              }
+            },
+            "secondAliasFaceFits": {
+              "face_egao": 102.1394,
+              "face_egao02": 52.4621,
+              "face_egao_kuzu": 44.097
+            },
+            "secondAliasFaceSha256": "d72f9a6ee93be99cdb4f96d1600e472e610bfc8e3af6de90241a7fa38f560854",
+            "authoringExamples": {
+              "root": "data/localization/ja-originals",
+              "model": "live2d/AC_subaru01",
+              "sameModelRows": 1116,
+              "scannedFiles": 440,
+              "skippedFiles": [],
+              "inventorySha256": "5d35b54d9f1a0302e0049576e496ad2963716937c11d7b668a1d90f385a0e134",
+              "candidates": {
+                "act_unazuku,face_egao": {
+                  "bodyInFirstSlot": 213,
+                  "firstTwoSlots": 9,
+                  "exactCsv": 9,
+                  "examples": [
+                    {
+                      "file": "main/rezelos-2020-scene-10010001.json",
+                      "sha256": "8d99af5d45b7470765e8a6f8d5d40e3a43c52c1a1aab9bcda8636e1ee45a557d",
+                      "scenarioId": 12,
+                      "uniqId": 100100010014,
+                      "motion": "act_unazuku,face_egao"
+                    },
+                    {
+                      "file": "skits/10000/101771.json",
+                      "sha256": "4362d93ae9e472058e67ab189a4a37a38b335d549ee5934cd18d2ad897d2115b",
+                      "scenarioId": 14,
+                      "uniqId": 30010177110014,
+                      "motion": "act_unazuku,face_egao"
+                    }
+                  ]
+                },
+                "act_uru_kuzu,face_egao": {
+                  "bodyInFirstSlot": 0,
+                  "firstTwoSlots": 0,
+                  "exactCsv": 0,
+                  "examples": []
+                }
+              },
+              "role": "The original rows establish a conventional representative only after the recording independently identifies a pair of visually equivalent actions. They cannot certify which CSV was authored for this line."
+            },
+            "equivalence": "The recording identifies an action family and an independently supported expression. Use its same-model documented representative. Original CSV not uniquely determined.",
+            "smileComparison": {
+              "scores": {
+                "226-235": {
+                  "face_egao": 32.14,
+                  "face_egao02": 50.665,
+                  "face_egao_kuzu": 48.742,
+                  "bodyOnly": 3.366
+                },
+                "236-243": {
+                  "face_egao": 101.697,
+                  "face_egao02": 76.987,
+                  "face_egao_kuzu": 45.039,
+                  "bodyOnly": 13.59
+                },
+                "244-252": {
+                  "face_egao": 142.476,
+                  "face_egao02": 101.383,
+                  "face_egao_kuzu": 52.629,
+                  "bodyOnly": 10.182
+                },
+                "253-260": {
+                  "face_egao": 130.168,
+                  "face_egao02": 64.797,
+                  "face_egao_kuzu": 38.475,
+                  "bodyOnly": 18.041
+                },
+                "261-277": {
+                  "face_egao": 148.445,
+                  "face_egao02": 42.056,
+                  "face_egao_kuzu": 44.961,
+                  "bodyOnly": 8.893
+                },
+                "278-317": {
+                  "face_egao": 116.955,
+                  "face_egao02": 41.054,
+                  "face_egao_kuzu": 46.28,
+                  "bodyOnly": 8.946
+                }
+              },
+              "entryCaution": "The closed-lid interval alone favors face_egao02. All three smile candidates close the eyes and share the head tilt. The reopening and sustained eye and eyebrow geometry distinguish them.",
+              "nativeWaitParameters": [
+                "ParamEyeLOpen",
+                "ParamBrowLAngle",
+                "ParamMouthOpenY"
+              ],
+              "face_egao_w": [
+                1.2,
+                -0.2,
+                0.9
+              ],
+              "face_egao02_w": [
+                1,
+                -0.9,
+                0.2
+              ],
+              "face_egao_kuzu_w": [
+                0.5,
+                0.4,
+                1
+              ],
+              "mouth": "Mouth remains wide after the speech. It is a qualitative check only, omitted from all scores."
+            }
+          }
+        },
+        "decision": "Visually equivalent reconstruction. The recording supports the act_unazuku / act_uru_kuzu movement family with face_egao. The neutral control gives lower full-run scores. Badge, zipper, stripe and face agree throughout. Small collar and fastener motion differs at subpixel scale in the loop. The dedicated ArtMesh72 score is slightly higher on the alternative. At this scale that does not reliably discriminate the clips. Use act_unazuku as the attested representative of that family. The exact historical body token and CSV remain uncertain. No added delay or inferred timing.",
+        "originalCsvRecovered": false,
+        "clientPlaybackVerified": false,
+        "fullSceneAccepted": false
+      }
+    },
+    "23": {
+      "motion": {
+        "sceneId": 10040001,
+        "scenarioId": 23,
+        "uniqId": 1004000100023,
+        "stableKey": "s10040001-p28-at0170",
+        "model": "live2d/AC_subaru01",
+        "sourceText": "それって……そうか、あの子か。何度繰り返しても、そこは変わらねえってわけだな",
+        "motion": "act_unazuku,face_normal",
+        "file": "28 9本篇「结束与开始」.mp4",
+        "sha256": "94a15269228ae1ee3197eaee1fbd8690203c190e3061e4a6f8d8bf5e09e141f1",
+        "recordingId": "bili-capital-28",
+        "recordingRange": [
+          170.0,
+          174.5
+        ],
+        "reviewer": "/root/subaru_motion",
+        "source": {
+          "timeBase": [
+            1,
+            16000
+          ],
+          "extract": "p28-168-181",
+          "indexSha256": "fb3d9c41735852ae52b2aa345a8d979dea7e74f9d6f56a22a5549a8ed74cccb1",
+          "frames": 390,
+          "range": [
+            168.023,
+            180.989
+          ],
+          "reviewedEveryFrame": [
+            {
+              "first": 1,
+              "last": 365,
+              "fromPts": 168.023,
+              "toPts": 180.156
+            }
+          ],
+          "method": "FFmpeg -copyts, trim and showinfo, in presentation order. Every BGR24 frame included in ordered contacts. Full-resolution PNGs retain 8-bit luma per frame and RGB anchors every 15 frames. Continuous visual review including preceding panel, actor entry or change, hold and the next boundary. Inspect full-resolution details independently.",
+          "observations": [
+            "Kadomon fades at frames 19–21. The empty stall briefly blurs, then Subaru appears at 27–31. The badge starts high toward screen right and moves down to the center. He keeps both arms low and his eyes open throughout, with the milder raised brows and a small closed smile between speech movements.",
+            "At 54 and 57 his gaze is still open where the unmodified body action would close both eyes. The smile returns when the first line ends, persists across the new panel at 198, and reappears when that second line ends. The upper body continues its subtle idle. He fades out at 343–345 and Kadomon returns at 350–355.",
+            "Native checks at 31, 54, 57, 61, 196, 211, 316 and 331 include the eye and smile details and both Japanese panels. No accessory seen."
+          ]
+        },
+        "rig": {
+          "bindings": {
+            "act_unazuku": {
+              "layer": "motion",
+              "trigger": "act_unazuku",
+              "state": "act_unazuku",
+              "next": "act_normal_w"
+            },
+            "face_normal": {
+              "layer": "face",
+              "trigger": "face_normal_w",
+              "state": "face_normal_w",
+              "next": null
+            }
+          },
+          "controller": "AC_subaru01_ver2",
+          "controllerSha256": "adc6f77fbbe1054d5668c7057974137919fa8f2799e5f4d42a99039c6b25aec3",
+          "clipSha256": {
+            "ac_subaru01_act_normal_w.anim": "c55f7d9162c604fccc7a73f7860f4d2c3f132c6075799849f452f83b8b9f0a66",
+            "ac_subaru01_act_unazuku.anim": "0da9074c51c76fbb5d527677e3dcf0860e7b49ec17a81d6a781ca7587e58e7b3",
+            "ac_subaru01_face_normal_w.anim": "0b18bc26aef88c18eb050979803cb2b4c60bb0fe6abd04223d66ef55476ba18a"
+          },
+          "validatedInputCount": 476,
+          "mocSha256": "f128efaef72bc832c0dcaf4ebab64a11b31d67fefe018653fab2581809cbc149",
+          "textureSha256": "65ffbc12f0a0d855ec4843a1c2efe9d057334b5bad3814375a72642b2d5c5f7c",
+          "detailSha256": "939c179a9fdd092c6216177238eb95195d523211e2c44010131b6f95d530722a",
+          "manifestSha256": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+          "nativeTracksSha256": "1862903364cf9e5c7549c0b4cf7ac4547116d65a924dcb06c862060a9d314bed",
+          "rigModel": "Installed Cubism Core 5.1.0 and original projection. Controller blend approximated linearly; no extra lip, look, physics or fade synthesized."
+        },
+        "measurements": {
+          "timeAlignment": "For each candidate maximize its mean over a common onset offset of -5 to +5 recording frames. Alignment shifts are measurement nuisance variables, never script waits.",
+          "bodyMethod": "30 supported body tokens, original Unity curves with controller entry and loop transitions, interpolated from 22 Cubism Core projections. Zero-mean normalized texture correlation on ArtMesh76. Bind opaque UV samples by triangle barycentric coordinates. Report the N badge, zipper and stripe as separate probes.",
+          "bodyFrameRange": [
+            31,
+            141
+          ],
+          "badgeFirst18": {
+            "act_uru_kuzu": 0.785,
+            "act_unazuku": 0.785,
+            "act_unazuku02": 0.5503
+          },
+          "badge": {
+            "act_uru_kuzu": 0.7701,
+            "act_unazuku": 0.7701,
+            "act_zuboshi": 0.6207
+          },
+          "zip": {
+            "act_uru_kuzu": 0.6566,
+            "act_unazuku": 0.6566,
+            "act_normal": 0.5618
+          },
+          "stripeRight": {
+            "act_uru_kuzu": 0.9268,
+            "act_unazuku": 0.9268,
+            "act_zuboshi": 0.8683
+          },
+          "faceMethod": "At 30 Hz evaluate body without facial override and 46 named expressions. Probe brightness difference of 0.75 and 3.5 px Gaussian scales under projected brows, lashes, nose, iris and sclera. Eye and brow positions are assessed throughout, excluding mouth, targeting local contrast rather than a probability. Separate option switches below.",
+          "faceFrameRange": [
+            31,
+            122
+          ],
+          "faceFirst23": {
+            "face_normal": 109.6769,
+            "face_normal03": 94.7919,
+            "face_shinken03": 45.8678
+          },
+          "faceFull": {
+            "face_normal": 103.6266,
+            "face_normal03": 90.2418,
+            "bodyOnly": 62.5381
+          },
+          "faceLast25": {
+            "bodyOnly": 114.4574,
+            "face_normal": 114.4574,
+            "face_normal03": 98.6593
+          },
+          "scoreFileSha256": {
+            "badge-27.json": "5267fde471f4b8fbc990df00b2bcfeadd8af5348ac92ed616a45071925347320",
+            "faces-27-act_unazuku.json": "acf6c3cfb01faebf1fa8a5a5dab766f108b4faf5176ec186bdabc69f263aa332"
+          },
+          "independentProbes": {
+            "fullTrajectory": {
+              "candidateOrder": [
+                "act_unazuku",
+                "act_uru_kuzu",
+                "act_normal"
+              ],
+              "commonFace": "face_normal",
+              "sourceFrames": [
+                31,
+                196
+              ],
+              "method": "Each candidate is evaluated over the entire visible performance after four fade frames with the same independent expression override. Maximize each probe mean over one common time offset in -5..5 ticks. Probe arrays are in candidateOrder. Body correlations and facial contrast use the methods above; collar probes specifically sample ArtMesh72. No mouth score. Compare every draw order, opacity and projected mesh vertex for the first two alternatives before comparing to the source, at 30 Hz from contact onset to the end plus the allowed 5-tick alignment margin.",
+              "first18": {
+                "badge": [
+                  0.76624,
+                  0.76624,
+                  0.47933
+                ],
+                "zip": [
+                  0.73677,
+                  0.73677,
+                  0.19372
+                ],
+                "stripeRight": [
+                  0.93166,
+                  0.93166,
+                  0.81674
+                ],
+                "collar": [
+                  0.52272,
+                  0.52272,
+                  0.33335
+                ],
+                "face": [
+                  99.77633,
+                  99.77633,
+                  92.39487
+                ]
+              },
+              "all": {
+                "badge": [
+                  0.77256,
+                  0.77256,
+                  0.6313
+                ],
+                "zip": [
+                  0.65835,
+                  0.65835,
+                  0.59351
+                ],
+                "stripeRight": [
+                  0.92787,
+                  0.92787,
+                  0.87113
+                ],
+                "collar": [
+                  0.52332,
+                  0.52426,
+                  0.37469
+                ],
+                "face": [
+                  101.89977,
+                  101.89977,
+                  56.54985
+                ]
+              },
+              "last25": {
+                "badge": [
+                  0.77775,
+                  0.77775,
+                  0.60366
+                ],
+                "zip": [
+                  0.67017,
+                  0.67017,
+                  0.69155
+                ],
+                "stripeRight": [
+                  0.93056,
+                  0.93056,
+                  0.8777
+                ],
+                "collar": [
+                  0.5406,
+                  0.5406,
+                  0.32035
+                ],
+                "face": [
+                  106.47427,
+                  106.47427,
+                  2.9673
+                ]
+              },
+              "differences": {
+                "tickRange": [
+                  0,
+                  174
+                ],
+                "fps": 30,
+                "durationSeconds": 5.8,
+                "meshCount": 135,
+                "vertexCount": 4574,
+                "maxOpacityDifference": 1.1920928955078125e-07,
+                "maxOrderDifference": 0,
+                "maxCoordinateDifferencePx": 0.644403,
+                "maxVertexDistancePx": 0.644557,
+                "peakTick": 112,
+                "meshesAbove1eMinus5px": {
+                  "ArtMesh71": 0.372371,
+                  "ArtMesh75": 0.184953,
+                  "ArtMesh72": 0.644403
+                }
+              },
+              "referenceFilesSha256": {
+                "pair-act_unazuku-face_normal-360-poses.f32": "b9cc94c24ac6e8086c3287d112d74b9f5194b6630c56119392f921e9472d35cd",
+                "pair-act_unazuku-face_normal-360-geometry.json": "8725bde9ecb1b455d421b8368de411fba520930d957b5b04f02acc2a7e0576db"
+              },
+              "perFrameEvidence": {
+                "p28-168-181/pair-27-act_unazuku-face_normal-196.json": "98e980e7cf98cb362ad08f23a0a19b0e351851765e5c27526745644d7c38d517"
+              }
+            },
+            "secondAliasFaceFits": {
+              "face_normal": 103.6266,
+              "face_normal03": 90.2418,
+              "face_shinken03": 33.4421
+            },
+            "secondAliasFaceSha256": "27d807f330b784664c3f580c2edd16304b9d34b1df1cebde4070859b7caa0a96",
+            "authoringExamples": {
+              "root": "data/localization/ja-originals",
+              "model": "live2d/AC_subaru01",
+              "sameModelRows": 1116,
+              "scannedFiles": 440,
+              "skippedFiles": [],
+              "inventorySha256": "5d35b54d9f1a0302e0049576e496ad2963716937c11d7b668a1d90f385a0e134",
+              "candidates": {
+                "act_unazuku,face_normal": {
+                  "bodyInFirstSlot": 213,
+                  "firstTwoSlots": 32,
+                  "exactCsv": 32,
+                  "examples": [
+                    {
+                      "file": "main/rezelos-2020-scene-10010001.json",
+                      "sha256": "8d99af5d45b7470765e8a6f8d5d40e3a43c52c1a1aab9bcda8636e1ee45a557d",
+                      "scenarioId": 6,
+                      "uniqId": 100100010008,
+                      "motion": "act_unazuku,face_normal"
+                    },
+                    {
+                      "file": "main/rezelos-2020-scene-10010001.json",
+                      "sha256": "8d99af5d45b7470765e8a6f8d5d40e3a43c52c1a1aab9bcda8636e1ee45a557d",
+                      "scenarioId": 8,
+                      "uniqId": 100100010010,
+                      "motion": "act_unazuku,face_normal"
+                    }
+                  ]
+                },
+                "act_uru_kuzu,face_normal": {
+                  "bodyInFirstSlot": 0,
+                  "firstTwoSlots": 0,
+                  "exactCsv": 0,
+                  "examples": []
+                }
+              },
+              "role": "The original rows establish a conventional representative only after the recording independently identifies a pair of visually equivalent actions. They cannot certify which CSV was authored for this line."
+            },
+            "equivalence": "The recording identifies an action family and an independently supported expression. Use its same-model documented representative. Original CSV not uniquely determined.",
+            "entranceExclusions": {
+              "interval": [
+                51,
+                59
+              ],
+              "bodyOnly": "Unmodified act_unazuku has ParamEyeLOpen at 0 from 0.967 to 1.233 s. The gaze remains open in the recording, including frame 57 about 1 s into the motion.",
+              "otherFace": "face_normal03_w changes both eye shapes by 0.4, reduces pupil scales and holds ParamMouthOpenY at 0.8. The recording returns to a small closed smile in its pauses. The brow score alone slightly favors the alternative but the open eye shapes and combined reference agree on face_normal.",
+              "columns": [
+                "face_normal",
+                "face_normal03",
+                "bodyOnly"
+              ],
+              "combined": [
+                120.54,
+                102.69,
+                12.51
+              ],
+              "lash": [
+                47.88,
+                25.97,
+                3.82
+              ],
+              "pupil": [
+                35.06,
+                31.42,
+                8.2
+              ],
+              "brows": [
+                42.06,
+                45.86,
+                12.91
+              ]
+            },
+            "extendedHold": {
+              "candidateOrder": [
+                "act_unazuku",
+                "act_uru_kuzu",
+                "act_normal"
+              ],
+              "commonFace": "face_normal",
+              "sourceFrames": [
+                31,
+                343
+              ],
+              "method": "Each candidate is evaluated over the entire visible performance after four fade frames with the same independent expression override. Maximize each probe mean over one common time offset in -5..5 ticks. Probe arrays are in candidateOrder. Body correlations and facial contrast use the methods above; collar probes specifically sample ArtMesh72. No mouth score. Compare every draw order, opacity and projected mesh vertex for the first two alternatives before comparing to the source, at 30 Hz from contact onset to the end plus the allowed 5-tick alignment margin.",
+              "first18": {
+                "badge": [
+                  0.76624,
+                  0.76624,
+                  0.47933
+                ],
+                "zip": [
+                  0.73677,
+                  0.73677,
+                  0.19372
+                ],
+                "stripeRight": [
+                  0.93166,
+                  0.93166,
+                  0.81674
+                ],
+                "collar": [
+                  0.52272,
+                  0.52272,
+                  0.33335
+                ],
+                "face": [
+                  99.77633,
+                  99.77633,
+                  92.39487
+                ]
+              },
+              "all": {
+                "badge": [
+                  0.77198,
+                  0.77198,
+                  0.6703
+                ],
+                "zip": [
+                  0.65985,
+                  0.65985,
+                  0.62197
+                ],
+                "stripeRight": [
+                  0.92676,
+                  0.92676,
+                  0.88061
+                ],
+                "collar": [
+                  0.52363,
+                  0.52463,
+                  0.39926
+                ],
+                "face": [
+                  101.53967,
+                  101.53967,
+                  66.23329
+                ]
+              },
+              "last25": {
+                "badge": [
+                  0.82134,
+                  0.82134,
+                  0.78137
+                ],
+                "zip": [
+                  0.67366,
+                  0.67366,
+                  0.63416
+                ],
+                "stripeRight": [
+                  0.94312,
+                  0.94312,
+                  0.89184
+                ],
+                "collar": [
+                  0.60251,
+                  0.60251,
+                  0.52351
+                ],
+                "face": [
+                  143.73311,
+                  143.73311,
+                  124.02085
+                ]
+              },
+              "differences": {
+                "tickRange": [
+                  0,
+                  321
+                ],
+                "fps": 30,
+                "durationSeconds": 10.7,
+                "meshCount": 135,
+                "vertexCount": 4574,
+                "maxOpacityDifference": 1.1920928955078125e-07,
+                "maxOrderDifference": 0,
+                "maxCoordinateDifferencePx": 0.644403,
+                "maxVertexDistancePx": 0.644557,
+                "peakTick": 112,
+                "meshesAbove1eMinus5px": {
+                  "ArtMesh71": 0.372371,
+                  "ArtMesh75": 0.184953,
+                  "ArtMesh72": 0.644403
+                }
+              },
+              "referenceFilesSha256": {
+                "pair-act_unazuku-face_normal-360-poses.f32": "b9cc94c24ac6e8086c3287d112d74b9f5194b6630c56119392f921e9472d35cd",
+                "pair-act_unazuku-face_normal-360-geometry.json": "8725bde9ecb1b455d421b8368de411fba520930d957b5b04f02acc2a7e0576db"
+              },
+              "perFrameEvidence": {
+                "p28-168-181/pair-27-act_unazuku-face_normal-343.json": "3f7ca09ab4bd42ed2f51d9c2b66e591c2c662e2264c69ab81d8f35b50a3190da"
+              }
+            },
+            "continuation": "Extending the same timeline from frame 27 across line 24 gives a similarly strong full score. No visible retrigger at the change of panel, so no separate assertion for line 24."
+          }
+        },
+        "decision": "Visually equivalent reconstruction. The recording supports the act_unazuku / act_uru_kuzu movement family with face_normal. The neutral control gives lower full-run scores. Badge, zipper, stripe and face agree throughout. Small collar and fastener motion differs at subpixel scale in the loop. The dedicated ArtMesh72 score is slightly higher on the alternative. At this scale that does not reliably discriminate the clips. Use act_unazuku as the attested representative of that family. The exact historical body token and CSV remain uncertain. No added delay or inferred timing. The full hold remains consistent through the second card. No additional motion token is justified for its panel change.",
+        "originalCsvRecovered": false,
+        "clientPlaybackVerified": false,
+        "fullSceneAccepted": false
+      }
+    }
+  },
+  "scope": "Verified full entry, facial hold and body movement. Where overrides make different body clips indistinguishable, the audit specifies the equivalent representation. Omitted layers and the lost command text remain open.",
+  "originalCsvRecovered": false,
+  "tracks": {
+    "act_unazuku": {
+      "layer": "motion",
+      "trigger": "act_unazuku",
+      "state": "act_unazuku",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru01/ac/motions/AC_subaru01_act_unazuku.motion3.json",
+      "sha256": "3c8f42cae8dec7bedcd63be59de12bba057d2ea7578a6454a29663d8a1adf4a6"
+    },
+    "face_shinken": {
+      "layer": "face",
+      "trigger": "face_shinken_w",
+      "state": "face_shinken_w",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru01/ac/motions/AC_subaru01_face_shinken_w.motion3.json",
+      "sha256": "737f596012c2865cd87194e227c4f07797109bea5b441408e19a05ae02f2e7e3"
+    },
+    "act_nayamu": {
+      "layer": "motion",
+      "trigger": "act_nayamu",
+      "state": "act_nayamu",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru01/ac/motions/AC_subaru01_act_nayamu.motion3.json",
+      "sha256": "29edff14a943f7f31b603808d3a6c264ee1b19d52ceac5c535825b141b70ac9a"
+    },
+    "act_normal": {
+      "layer": "motion",
+      "trigger": "act_normal_w",
+      "state": "act_normal_w",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru01/ac/motions/AC_subaru01_act_normal_w.motion3.json",
+      "sha256": "07376d34ec35ae991989ace5fcf258416949268cfd27f923414a3c66f6b289d5"
+    },
+    "face_egao": {
+      "layer": "face",
+      "trigger": "face_egao",
+      "state": "face_egao",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru01/ac/motions/AC_subaru01_face_egao.motion3.json",
+      "sha256": "897933ca0d73330ad7db56a8d813cbb28185f4ca69408fd60f68881e9cb5ecfa"
+    },
+    "face_normal": {
+      "layer": "face",
+      "trigger": "face_normal_w",
+      "state": "face_normal_w",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru01/ac/motions/AC_subaru01_face_normal_w.motion3.json",
+      "sha256": "d1a3e475678dc9f55a95fd1f7f879fd94b809652eaaf64c814842d0ef024f02a"
+    }
+  },
+  "sceneId": 10040001,
+  "dataHead": "c025bf240cdae093563eb03fda41edad8176866d",
+  "batchId": "243b43b5ade68d3158d8",
+  "fieldCounts": {
+    "motion": 8
+  },
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}
