@@ -1,0 +1,291 @@
+{
+  "recordingId": "bili-capital-40",
+  "sourceFile": "40-remote-qn32.mp4",
+  "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+  "findings": {
+    "68": {
+      "command": {
+        "fromScenario": 68,
+        "toScenario": 69,
+        "method": "The outgoing image is visibly covered in the measured direction while the old speech panel remains, as at the source control.",
+        "originalCommandPhaseRecovered": false
+      }
+    },
+    "69": {
+      "command": {
+        "fromScenario": 68,
+        "toScenario": 69,
+        "method": "Reveal the next card. Reuse the cover only when both directions agree.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "sourceBasis": "Verified alternate encoding for the same recording, matching the imported dialogue timeline.",
+  "reviewer": "/root/other_visual",
+  "phaseReference": {
+    "member": "data/localization/ja-originals/main/rezelos-2020-scene-10010001.json",
+    "sha256": "8d99af5d45b7470765e8a6f8d5d40e3a43c52c1a1aab9bcda8636e1ee45a557d",
+    "control": [
+      10010001,
+      21,
+      22
+    ],
+    "out": "Tap\nWipeOut,\"wipe_side_L\",\"\",0\nCardOut\nWait,500",
+    "incoming": "WipeIn",
+    "note": "Use the phase convention only. The control wait is specific to the original panel and has not been copied into the observed transitions."
+  },
+  "masks": {
+    "side_L": {
+      "id": "wipe_side_L",
+      "metadata": {
+        "file": "wipe_side_L-mask.png",
+        "scale": 5,
+        "size": [
+          450,
+          600
+        ],
+        "reverse": false,
+        "animations": {}
+      },
+      "image": "bf1c17d23d1a004fce8a0b2835961ae6ff26b07c5c5bcbee0efac9995a6c77a4",
+      "preview": "preview/player/wipe_side_L-mask.webp",
+      "previewSha256": "ef5fda2999de0aff09d6d902952da79241ae155904048880dc1de323c5b54bae",
+      "duration": 0.7
+    }
+  },
+  "scope": "Directed black wipes matched to both visible panels. A black interval includes native card transitions and loading. Its duration is not evidence of Wait, extra dialogue, custom easing or an authored pause.",
+  "recordedEdges": [
+    {
+      "hash": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+      "reviewer": "/root/other_visual",
+      "before": {
+        "sceneId": 10130003,
+        "scenarioId": 68,
+        "stableKey": "s10130003-p40-at0761",
+        "start": 760.998,
+        "end": 765.498,
+        "speaker": "強面の男",
+        "sourceText": "こいつ、邪魔しやがって！放せ！放しやがれええええ！！"
+      },
+      "after": {
+        "sceneId": 10130003,
+        "scenarioId": 69,
+        "stableKey": "s10130003-p40-at0769",
+        "start": 768.998,
+        "end": 770.998,
+        "speaker": "",
+        "sourceText": "――王都の街角・昼"
+      },
+      "start": 765.454,
+      "end": 767.854,
+      "samples": [
+        {
+          "phase": "out",
+          "reference": {
+            "pts": 764.421,
+            "frame": "contracts-40/clip-crossing/00001.jpg",
+            "sha256": "e4f9505ad7d55524888ee910029981b708f2fc611acc2364b31b3e61c0ba7cad"
+          },
+          "sample": {
+            "pts": 764.988,
+            "frame": "contracts-40/clip-crossing/00018.jpg",
+            "sha256": "cff6162f885cd7112922d0c84cff9fba8e0a28f8e975105b8fff60ea1b8ec9f6"
+          },
+          "horizontalPercent": [
+            99.92,
+            89.25,
+            34.01,
+            0.17,
+            0.0
+          ],
+          "ranking": [
+            {
+              "mask": "side_L",
+              "inverted": false,
+              "parameter": 0.35429,
+              "rmse": 0.05102,
+              "detailNcc": 0.50088
+            },
+            {
+              "mask": "side_R",
+              "inverted": true,
+              "parameter": 0.19298,
+              "rmse": 0.09006,
+              "detailNcc": -0.24338
+            },
+            {
+              "mask": "shutter_H",
+              "inverted": true,
+              "parameter": 0.11904,
+              "rmse": 0.55244,
+              "detailNcc": 0.00211
+            }
+          ]
+        },
+        {
+          "phase": "in",
+          "reference": {
+            "pts": 769.088,
+            "frame": "contracts-40/clip-crossing/00141.jpg",
+            "sha256": "5166cad7e970c3abfe69c37ecacdc35bbc185ad71b82c215ce9e67834806d7a0"
+          },
+          "sample": {
+            "pts": 768.288,
+            "frame": "contracts-40/clip-crossing/00117.jpg",
+            "sha256": "4a0bec05c82671a87d19c1c0cea3a69eef6e22383e2727417f10d213632e91a3"
+          },
+          "horizontalPercent": [
+            99.99,
+            85.27,
+            26.48,
+            0.0,
+            0.0
+          ],
+          "ranking": [
+            {
+              "mask": "side_L",
+              "inverted": false,
+              "parameter": 0.37701,
+              "rmse": 0.03479,
+              "detailNcc": 0.61607
+            },
+            {
+              "mask": "side_R",
+              "inverted": true,
+              "parameter": 0.20769,
+              "rmse": 0.08188,
+              "detailNcc": -0.30754
+            },
+            {
+              "mask": "shutter_H",
+              "inverted": true,
+              "parameter": 0.11857,
+              "rmse": 0.55399,
+              "detailNcc": -0.00644
+            }
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "pts": 764.421,
+          "frame": "contracts-40/clip-crossing/00001.jpg",
+          "sha256": "e4f9505ad7d55524888ee910029981b708f2fc611acc2364b31b3e61c0ba7cad"
+        },
+        {
+          "pts": 765.354,
+          "frame": "contracts-40/clip-crossing/00029.jpg",
+          "sha256": "135010232dc1e85ff84ef9bd95230080085323a6e836684182894864a40154ac"
+        },
+        {
+          "pts": 765.454,
+          "frame": "contracts-40/clip-crossing/00032.jpg",
+          "sha256": "3a5b424dd4717a99a138c62fa792d56c668432699a04f41b7f1e263b5d492890"
+        },
+        {
+          "pts": 766.654,
+          "frame": "contracts-40/clip-crossing/00068.jpg",
+          "sha256": "52e4a58e9a50f4a6294b4a157c2d44b5eba523c225fba153c2074445f4f3c9d0"
+        },
+        {
+          "pts": 767.854,
+          "frame": "contracts-40/clip-crossing/00104.jpg",
+          "sha256": "855bf22c7f401cbaeceef4fe26516be0f7458ceb86909efdce1d217d655007df"
+        },
+        {
+          "pts": 767.954,
+          "frame": "contracts-40/clip-crossing/00107.jpg",
+          "sha256": "af160a4a5d088399ccd296497f6f20016b542d37727dce0a820c1077e2dfa212"
+        },
+        {
+          "pts": 769.088,
+          "frame": "contracts-40/clip-crossing/00141.jpg",
+          "sha256": "5166cad7e970c3abfe69c37ecacdc35bbc185ad71b82c215ce9e67834806d7a0"
+        }
+      ],
+      "shapes": {
+        "out": "side_L",
+        "in": "side_L"
+      },
+      "original": {
+        "key": "crossing",
+        "visual": "横向切到王都の街角・昼地点条。"
+      },
+      "msgSend": [],
+      "scanIntervalSeconds": [
+        764.1039999999999,
+        766.154
+      ],
+      "interactionCue": {
+        "cue": 24,
+        "wave": {
+          "id": 65,
+          "sample_rate": 32000,
+          "samples": 27733,
+          "loop": false,
+          "loop_start": 0,
+          "loop_end": 0
+        },
+        "sequence": [
+          {
+            "opcode": 65,
+            "data": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "opcode": 87,
+            "data": [
+              0,
+              75
+            ]
+          },
+          {
+            "opcode": 5,
+            "data": [
+              1,
+              244
+            ]
+          },
+          {
+            "opcode": 111,
+            "data": [
+              0,
+              0,
+              39,
+              16
+            ]
+          },
+          {
+            "opcode": 111,
+            "data": [
+              0,
+              1,
+              9,
+              196
+            ]
+          }
+        ],
+        "volume": 0.75,
+        "cents": 500,
+        "bank": "se_sys",
+        "bankSha256": "a3485b01727f83420ae3f6d86dcc3d83fcafa018185d477e0edc0109a0ae9045",
+        "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54",
+        "file": "se_sys/msg_send; select.wav"
+      }
+    }
+  ],
+  "originalCommandPhaseRecovered": false,
+  "sceneId": 10130003,
+  "dataHead": "7612fd4e5bc6c2b47af25997bf8342952f2f7352",
+  "batchId": "23df1bcd233a936c77f0",
+  "fieldCounts": {
+    "command": 2
+  },
+  "originalCsvRecovered": false,
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}
