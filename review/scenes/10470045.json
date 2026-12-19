@@ -2076,9 +2076,10 @@
               "originalOCRText": "ああ、やっぱり。その反応。関係者なのね",
               "ocrConfidence": 0.99988,
               "ocrReviewReasons": [],
-              "nextStableKey": "s10470045-p32-at0236",
-              "basis": "Consecutive fixed recording anchors inside one manually identified scene.",
-              "recordingId": "bili-capital-32"
+              "nextStableKey": "s10470045-p32-stage-after-17",
+              "basis": "Both crossing purple cuts occur on the empty room between separate advances. Start the following music and Felt on the next card.",
+              "recordingId": "bili-capital-32",
+              "visualProof": "review/restoration-audits/royal-capital-20261111-repair/p32-10470045-combat-stage-20261219.json"
             }
           ],
           "gainPointsRecovered": false
@@ -2102,6 +2103,19 @@
               "recordingId": "bili-capital-32",
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p32-10470045-elsa-20261214.json",
               "node": 17
+            }
+          },
+          {
+            "packet": "review/restoration-audits/royal-capital-20261111-repair/p32-10470045-combat-stage-20261219.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p32-10470045-combat-stage-20261219.json",
+              "recordingId": "bili-capital-32",
+              "node": 17,
+              "originalCommandPhaseRecovered": false,
+              "basis": "The blade-ready cue leads the first ordinary advance. No independently identified flash asset."
             }
           }
         ]
@@ -6305,6 +6319,92 @@
           }
         ]
       }
+    },
+    "52": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10470045-p32-stage-after-17",
+      "sourceText": "",
+      "translation": "未設定",
+      "sourceSpeaker": "未設定",
+      "recordings": [
+        {
+          "segmentId": "p32-s10470045",
+          "recordingId": "bili-capital-32",
+          "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/32 10本篇Ver蜜蜜 「二对一」.mp4",
+          "sourceSha256": "9a64e803dfc47845e8518379a972ed73cdf76aa4fd9443058197dcf967462375",
+          "start": 234.023,
+          "end": 235.189,
+          "sourceAnchorSeconds": 234.223,
+          "visualTime": 234.223,
+          "visualReviewer": "Independent source reviews",
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p32-10470045-combat-stage-20261219.json"
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [
+        {
+          "code": "performance_unrecovered",
+          "severity": "warning",
+          "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+          "scenarioId": 52,
+          "fields": [
+            "bg_music",
+            "character",
+            "character_image",
+            "command",
+            "motion",
+            "native_array_order",
+            "original_command_phase",
+            "original_scenario_id",
+            "position",
+            "se",
+            "talk_chara",
+            "video",
+            "voice"
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "branchId": 521,
+          "stableKey": "s10470045-p32-stage-after-17-next",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "gainPointsRecovered": false,
+          "evidence": [
+            {
+              "segmentId": "p32-s10470045",
+              "recordingId": "bili-capital-32",
+              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/32 10本篇Ver蜜蜜 「二对一」.mp4",
+              "sourceSha256": "9a64e803dfc47845e8518379a972ed73cdf76aa4fd9443058197dcf967462375",
+              "start": 234.023,
+              "end": 235.189,
+              "sourceAnchorSeconds": 234.223,
+              "visualTime": 234.223,
+              "visualReviewer": "Independent source reviews",
+              "evidence": "review/restoration-audits/royal-capital-20261111-repair/p32-10470045-combat-stage-20261219.json",
+              "nextStableKey": "s10470045-p32-at0236",
+              "basis": "Both crossing purple cuts occur on the empty room between separate advances. Start the following music and Felt on the next card."
+            }
+          ]
+        }
+      ]
     }
   },
   "issues": [
@@ -6715,6 +6815,27 @@
       "severity": "warning",
       "message": "Some text evidence still needs visual review.",
       "scenarioId": 17
+    },
+    {
+      "code": "performance_unrecovered",
+      "severity": "warning",
+      "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+      "scenarioId": 52,
+      "fields": [
+        "bg_music",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ]
     },
     {
       "code": "performance_unrecovered",
@@ -7590,6 +7711,11 @@
       "stableKey": "s10470045-p32-at0231",
       "scenarioId": 17,
       "order": 2410.0
+    },
+    {
+      "stableKey": "s10470045-p32-stage-after-17",
+      "scenarioId": 52,
+      "order": 2435.0
     },
     {
       "stableKey": "s10470045-p32-at0236",
