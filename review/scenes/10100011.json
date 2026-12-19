@@ -2124,7 +2124,14 @@
           "notes": "录像中的相邻对白；待人工审核。",
           "origin": "video",
           "score": null,
-          "updated_at": "2026-10-15T14:58:51.038245+00:00"
+          "updated_at": "2026-10-15T14:58:51.038245+00:00",
+          "verification": "observed",
+          "recordedPath": [
+            20,
+            42,
+            21
+          ],
+          "repairAudit": "review/restoration-audits/royal-capital-20261111-repair/p07-10100011-missing-panels-20261219.json"
         }
       ]
     },
@@ -2140,12 +2147,15 @@
           "bvid": "BV1bK4y1a7Fm",
           "cid": 236036395,
           "p": 7,
-          "start": 685.9989,
+          "start": 687.155,
           "end": 687.9989,
-          "visualTime": 687.4989,
+          "visualTime": 687.155,
           "localDuration": 1239.643061,
           "timeMapping": "same-recording-seconds",
-          "sourceVideoId": "video_f429e428ccea"
+          "sourceVideoId": "video_f429e428ccea",
+          "coarseOcrStart": 685.9989,
+          "coarseVisualTime": 687.4989,
+          "panelTimingAudit": "review/restoration-audits/royal-capital-20261111-repair/p07-10100011-missing-panels-20261219.json"
         }
       ],
       "nativeIdOrigin": "authored",
@@ -4305,6 +4315,70 @@
           "updated_at": "2026-10-13T15:08:30.095158+00:00"
         }
       ]
+    },
+    "42": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10100011-p07-observed-20-42",
+      "sourceText": "――！",
+      "sourceSpeaker": "スバル",
+      "translation": "——！",
+      "recordings": [
+        {
+          "recordingId": "bili-capital-07",
+          "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/07 4本编「寻求线索」.mp4",
+          "sourceSha256": "b8b66283a88b3ce145ebc1abbbed1351d3d7f86f02182415479aad4f4f42fbf5",
+          "start": 684.855,
+          "end": 686.689,
+          "visualTime": 685.689,
+          "sourceAnchorSeconds": 685.689,
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p07-10100011-missing-panels-20261219.json",
+          "timeMapping": "Recorded presentation interval; no runtime wait or voice delay inferred."
+        }
+      ],
+      "issues": [
+        {
+          "code": "node_review_pending",
+          "severity": "blocker",
+          "scenarioId": 42,
+          "message": "原片中有独立显示的卡片，当前使用重建编号，待核验客户端连续播放。"
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "character_image",
+        "command",
+        "motion",
+        "original_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "authoredReconstruction": {
+        "sourcePacket": "review/restoration-audits/royal-capital-20261111-repair/p07-10100011-missing-panels-20261219.json",
+        "originalNodeIdKnown": false,
+        "originalCommandPhaseRecovered": false
+      },
+      "branches": [
+        {
+          "branchId": 412,
+          "nativeIdOrigin": "authored",
+          "state": "confirmed",
+          "sourceState": "confirmed",
+          "verification": "observed",
+          "gainPointsRecovered": false,
+          "recordedPath": [
+            20,
+            42,
+            21
+          ],
+          "repairAudit": "review/restoration-audits/royal-capital-20261111-repair/p07-10100011-missing-panels-20261219.json"
+        }
+      ]
     }
   },
   "unresolvedBranches": [
@@ -4468,6 +4542,12 @@
     {
       "code": "node_review_pending",
       "severity": "blocker",
+      "scenarioId": 42,
+      "message": "原片中有独立显示的卡片，当前使用重建编号，待核验客户端连续播放。"
+    },
+    {
+      "code": "node_review_pending",
+      "severity": "blocker",
       "message": "当前工作台节点仍未审核。",
       "scenarioId": 21
     },
@@ -4598,5 +4678,26 @@
       "scenarioId": 37
     }
   ],
-  "excludedStudioNodes": []
+  "excludedStudioNodes": [],
+  "authoredInsertions": [
+    {
+      "key": "p07-observed-after-20",
+      "packet": "review/restoration-audits/royal-capital-20261111-repair/p07-10100011-missing-panels-20261219.json",
+      "sceneId": 10100011,
+      "baseSha": "69f7c9b583b6dec60d65a6ac04d437274e35e6a3",
+      "authoredReconstruction": true,
+      "originalNodeIdKnown": false,
+      "originalCommandPhaseRecovered": false,
+      "source": 20,
+      "target": 21,
+      "addedIds": [
+        42
+      ],
+      "evidence": {
+        "recordingId": "bili-capital-07",
+        "recordingSha256": "b8b66283a88b3ce145ebc1abbbed1351d3d7f86f02182415479aad4f4f42fbf5",
+        "reviewer": "/root/other_visual"
+      }
+    }
+  ]
 }
