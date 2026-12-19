@@ -1,0 +1,345 @@
+{
+  "recordingId": "bili-capital-28",
+  "sourceFile": "28 9本篇「结束与开始」.mp4",
+  "sourceSha256": "94a15269228ae1ee3197eaee1fbd8690203c190e3061e4a6f8d8bf5e09e141f1",
+  "findings": {
+    "9": {
+      "motion": {
+        "sceneId": 10040001,
+        "scenarioId": 9,
+        "uniqId": 1004000100009,
+        "stableKey": "s10040001-p28-at0073p5",
+        "model": "live2d/AC_subaru01",
+        "sourceText": "……でもよ、自分が切羽詰まってても、人のこと助けちまうお人好しもいるんだよな……",
+        "motion": "act_kangaeru",
+        "file": "28 9本篇「结束与开始」.mp4",
+        "sha256": "94a15269228ae1ee3197eaee1fbd8690203c190e3061e4a6f8d8bf5e09e141f1",
+        "recordingId": "bili-capital-28",
+        "recordingRange": [
+          73.5,
+          78.5
+        ],
+        "reviewer": "/root/subaru_motion",
+        "source": {
+          "timeBase": [
+            1,
+            16000
+          ],
+          "extract": "p28-71-87",
+          "indexSha256": "cadb6470a6e5f22fc111c46cacbb7d54083c6a7c1a72293f77939a1981141bef",
+          "frames": 480,
+          "range": [
+            71.023,
+            86.989
+          ],
+          "reviewedEveryFrame": [
+            {
+              "first": 47,
+              "last": 273,
+              "fromPts": 72.556,
+              "toPts": 80.089
+            }
+          ],
+          "method": "FFmpeg -copyts, trim and showinfo, lossless source frames in presentation order. Continuous visual review including preceding panel, actor entry, hold and the next change. Inspect full-resolution details independently.",
+          "observations": [
+            "Same Subaru stays on stage. In frames 47–65 he has closed eyes and both arms down. Eyes reopen at 66–69 as the new speech starts. The screen-right elbow sweeps outward from 79, the hand appears beneath the menu around 88, slides inward by 109 and settles against the waist. The opposite arm remains down.",
+            "The head and shoulders roll towards screen right. Eyes close as the chin drops at 98–102, with angled brows and a downturned mouth. This holds through frame 235. The hand leaves the waist and the arm lowers at 236–244. The next expression looks to screen left.",
+            "Full source detail at 91, 133 and 223 confirms the active gesture and subsequent hold. Cuff and hand reviewed at larger size through 80–115. No assigned lip driver or timing."
+          ]
+        },
+        "rig": {
+          "bindings": {
+            "act_kangaeru": {
+              "layer": "motion",
+              "trigger": "act_kangaeru",
+              "state": "act_kangaeru",
+              "next": "act_kangaeru_w"
+            }
+          },
+          "controller": "AC_subaru01_ver2",
+          "controllerSha256": "adc6f77fbbe1054d5668c7057974137919fa8f2799e5f4d42a99039c6b25aec3",
+          "clipSha256": {
+            "ac_subaru01_act_kangaeru.anim": "483e4168a82aba61236787b9500bfb161112d14bb97b3a9d988cfb9247f96971",
+            "ac_subaru01_act_kangaeru_w.anim": "a25de07aeb39f3f6c1f43ee9a2ae5a15e211e617213dcd7d36d5f291d83795eb"
+          },
+          "validatedInputCount": 476,
+          "mocSha256": "f128efaef72bc832c0dcaf4ebab64a11b31d67fefe018653fab2581809cbc149",
+          "textureSha256": "65ffbc12f0a0d855ec4843a1c2efe9d057334b5bad3814375a72642b2d5c5f7c",
+          "detailSha256": "939c179a9fdd092c6216177238eb95195d523211e2c44010131b6f95d530722a",
+          "manifestSha256": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+          "nativeTracksSha256": "1862903364cf9e5c7549c0b4cf7ac4547116d65a924dcb06c862060a9d314bed",
+          "rigModel": "Installed Cubism Core 5.1.0 and original projection. Controller blend approximated linearly; no extra lip, look, physics or fade synthesized."
+        },
+        "measurements": {
+          "timeAlignment": "For each candidate maximize its mean over a common onset offset of -5 to +5 recording frames. Alignment shifts are measurement nuisance variables, never script waits.",
+          "bodyMethod": "30 supported body tokens, original Unity curves with controller entry and loop transitions, interpolated from 22 Cubism Core projections. Zero-mean normalized texture correlation on ArtMesh76. Bind opaque UV samples by triangle barycentric coordinates. Report the N badge, zipper and stripe as separate probes.",
+          "bodyFrameRange": [
+            70,
+            180
+          ],
+          "badgeFirst18": {
+            "act_kangaeru": 0.8249,
+            "act_oioi": 0.8249,
+            "act_bikkuri": 0.2539
+          },
+          "badge": {
+            "act_kangaeru": 0.7345,
+            "act_oioi": 0.7345,
+            "act_normal": 0.2243
+          },
+          "zip": {
+            "act_oioi": 0.5795,
+            "act_kangaeru": 0.5795,
+            "act_zuboshi": 0.1781
+          },
+          "stripeRight": {
+            "act_kangaeru": 0.9137,
+            "act_oioi": 0.9137,
+            "act_hohoemu": 0.8279
+          },
+          "faceMethod": "At 30 Hz evaluate body without facial override and 46 named expressions. Probe brightness difference of 0.75 and 3.5 px Gaussian scales under projected brows, lashes, nose, iris and sclera. Eye and brow positions are assessed throughout, excluding mouth, targeting local contrast rather than a probability. Separate option switches below.",
+          "faceFrameRange": [
+            70,
+            161
+          ],
+          "faceFirst23": {
+            "bodyOnly": 89.1631,
+            "face_kangaeru": 89.1631,
+            "face_kandou_kuzu": 19.9989
+          },
+          "faceFull": {
+            "bodyOnly": 75.7579,
+            "face_kangaeru": 75.7579,
+            "face_normal02": 13.2306
+          },
+          "faceLast25": {
+            "bodyOnly": 86.3878,
+            "face_kangaeru": 86.3878,
+            "face_zityou": 18.8949
+          },
+          "scoreFileSha256": {
+            "badge-66.json": "d510792652251ec5f7d227c9cf78faf08052a7575133234f75ddd44c77cf1de5",
+            "faces-66-act_kangaeru.json": "d4b81d72789c6c40f97f3d016506bfcc9aa6f859fa08e5b36ef43640912657ce"
+          },
+          "independentProbes": {
+            "forearm": "act_oioi has the same jacket deformation but uses separable wrist and hand meshes. act_kangaeru switches on the combined hand mesh ArtMesh47 and hides 85/87/88. The recorded hand moves left while act_oioi predicts the opposite.",
+            "scanMethod": "At y=850 px use the first x>245 where red minus blue exceeds 36 for skin and cuff. Compare left boundary of projected opaque hand texels at the corresponding recorded times. The menu is above this scanline.",
+            "frames": [
+              94,
+              99,
+              104,
+              109,
+              122,
+              130
+            ],
+            "observedX": [
+              362,
+              342,
+              324,
+              316,
+              318,
+              320
+            ],
+            "referenceSeconds": [
+              1,
+              1.16,
+              1.33,
+              1.5,
+              1.94,
+              2.2
+            ],
+            "act_kangaeruX": [
+              361,
+              342,
+              325,
+              313,
+              315,
+              316
+            ],
+            "act_oioiX": [
+              328,
+              337,
+              342,
+              343,
+              348,
+              348
+            ],
+            "competingBodyWithSameFace": "An explicit face_kangaeru on act_oioi projects the same face, but its arm is excluded by the opposite trajectory."
+          }
+        },
+        "decision": "act_kangaeru alone includes the measured facial performance. A redundant face_kangaeru produces identical facial scores, so do not infer an extra override. The shirt alone cannot separate act_oioi, resolved by the moving hand.",
+        "originalCsvRecovered": false,
+        "clientPlaybackVerified": false,
+        "fullSceneAccepted": false
+      }
+    },
+    "10": {
+      "motion": {
+        "sceneId": 10040001,
+        "scenarioId": 10,
+        "uniqId": 1004000100010,
+        "stableKey": "s10040001-p28-at0080",
+        "model": "live2d/AC_subaru01",
+        "sourceText": "大切なもの盗まれて、それどころじゃないのに無関係の役立たずを助けて、治療までしてやって……",
+        "motion": "act_normal,face_nayamu",
+        "file": "28 9本篇「结束与开始」.mp4",
+        "sha256": "94a15269228ae1ee3197eaee1fbd8690203c190e3061e4a6f8d8bf5e09e141f1",
+        "recordingId": "bili-capital-28",
+        "recordingRange": [
+          80.0,
+          85.0
+        ],
+        "reviewer": "/root/subaru_motion",
+        "source": {
+          "timeBase": [
+            1,
+            16000
+          ],
+          "extract": "p28-71-87",
+          "indexSha256": "cadb6470a6e5f22fc111c46cacbb7d54083c6a7c1a72293f77939a1981141bef",
+          "frames": 480,
+          "range": [
+            71.023,
+            86.989
+          ],
+          "reviewedEveryFrame": [
+            {
+              "first": 218,
+              "last": 445,
+              "fromPts": 78.256,
+              "toPts": 85.823
+            }
+          ],
+          "method": "FFmpeg -copyts, trim and showinfo, lossless source frames in presentation order. Continuous visual review including preceding panel, actor entry, hold and the next change. Inspect full-resolution details independently.",
+          "observations": [
+            "The prior hand is on the hip and eyes shut. Around frames 236–244 the elbow folds back, the hand leaves screen and the white shirt centers. The arm does not spread or return to the waist. This is an observable reset of the prior non-neutral gesture.",
+            "The eyes close in the reset, reopen at 253–257, with upward inner brows and a distinct screen-left head turn, then a slight recovery. His eyes hold the side glance through 425 with the two arms still low. At 430–437 the next reaction centers the face and closes the eyes again.",
+            "Full-size checks at 223, 286 and 425 confirm both changes with continuous frame contacts. N badge and zipper probes agree on act_normal, while the strongly off-axis gaze matches face_nayamu, not the body-only pose."
+          ]
+        },
+        "rig": {
+          "bindings": {
+            "act_normal": {
+              "layer": "motion",
+              "trigger": "act_normal_w",
+              "state": "act_normal_w",
+              "next": null
+            },
+            "face_nayamu": {
+              "layer": "face",
+              "trigger": "face_nayamu",
+              "state": "face_nayamu",
+              "next": "face_nayamu_w"
+            }
+          },
+          "controller": "AC_subaru01_ver2",
+          "controllerSha256": "adc6f77fbbe1054d5668c7057974137919fa8f2799e5f4d42a99039c6b25aec3",
+          "clipSha256": {
+            "ac_subaru01_act_normal_w.anim": "c55f7d9162c604fccc7a73f7860f4d2c3f132c6075799849f452f83b8b9f0a66",
+            "ac_subaru01_face_nayamu.anim": "0b224184f3c1952dbb22366926c5a08d31db9d49f9d9f05e2fde6fdc5eba86cd",
+            "ac_subaru01_face_nayamu_w.anim": "1e1230da90e4872c2d4c884e7b60aecb4ec135ffbed93ea034acaf4c320e9de6"
+          },
+          "validatedInputCount": 476,
+          "mocSha256": "f128efaef72bc832c0dcaf4ebab64a11b31d67fefe018653fab2581809cbc149",
+          "textureSha256": "65ffbc12f0a0d855ec4843a1c2efe9d057334b5bad3814375a72642b2d5c5f7c",
+          "detailSha256": "939c179a9fdd092c6216177238eb95195d523211e2c44010131b6f95d530722a",
+          "manifestSha256": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+          "nativeTracksSha256": "1862903364cf9e5c7549c0b4cf7ac4547116d65a924dcb06c862060a9d314bed",
+          "rigModel": "Installed Cubism Core 5.1.0 and original projection. Controller blend approximated linearly; no extra lip, look, physics or fade synthesized."
+        },
+        "measurements": {
+          "timeAlignment": "For each candidate maximize its mean over a common onset offset of -5 to +5 recording frames. Alignment shifts are measurement nuisance variables, never script waits.",
+          "bodyMethod": "30 supported body tokens, original Unity curves with controller entry and loop transitions, interpolated from 22 Cubism Core projections. Zero-mean normalized texture correlation on ArtMesh76. Bind opaque UV samples by triangle barycentric coordinates. Report the N badge, zipper and stripe as separate probes.",
+          "bodyFrameRange": [
+            243,
+            354
+          ],
+          "badgeFirst18": {
+            "act_normal": 0.8338,
+            "act_unazuku02": 0.51,
+            "act_uru_kuzu": 0.4758
+          },
+          "badge": {
+            "act_normal": 0.769,
+            "act_uru_kuzu": 0.6401,
+            "act_unazuku": 0.6401
+          },
+          "zip": {
+            "act_normal": 0.6609,
+            "act_uru_kuzu": 0.5104,
+            "act_unazuku": 0.5104
+          },
+          "stripeRight": {
+            "act_normal": 0.9228,
+            "act_uru_kuzu": 0.8838,
+            "act_unazuku": 0.8838
+          },
+          "faceMethod": "At 30 Hz evaluate body without facial override and 46 named expressions. Probe brightness difference of 0.75 and 3.5 px Gaussian scales under projected brows, lashes, nose, iris and sclera. Eye and brow positions are assessed throughout, excluding mouth, targeting local contrast rather than a probability. Separate option switches below.",
+          "faceFrameRange": [
+            243,
+            334
+          ],
+          "faceFirst23": {
+            "face_nayamu": 74.9557,
+            "face_egao": 10.0836,
+            "face_kangaeru": 7.6373
+          },
+          "faceFull": {
+            "face_nayamu": 91.5713,
+            "face_egao_kuzu": 21.5635,
+            "face_kyodatsu": 12.4663
+          },
+          "faceLast25": {
+            "face_nayamu": 130.6696,
+            "face_egao_kuzu": 36.423,
+            "face_kyodatsu": 22.7352
+          },
+          "scoreFileSha256": {
+            "badge-239.json": "b3540a8f41a05d1b61cfc2b4d6133c88a425a95d18547e7bca02dedaf868774c",
+            "faces-239-act_normal.json": "e2360bcef29d1853d7ed7e23e611fdbefcbf58ce7b3fa2156c01ffde539e17a8"
+          },
+          "independentProbes": {
+            "previousMotion": "act_kangaeru",
+            "neutralReset": "The preceding non-neutral bend would otherwise keep the hand resting on the waist. Only the new body reset and independently moving face are assigned."
+          }
+        },
+        "decision": "act_normal supplies the visible return to a lowered two-arm stance. Use face_nayamu for the off-axis expression and do not force a wait or inferred accessories.",
+        "originalCsvRecovered": false,
+        "clientPlaybackVerified": false,
+        "fullSceneAccepted": false
+      }
+    }
+  },
+  "tracks": {
+    "act_kangaeru": {
+      "layer": "motion",
+      "trigger": "act_kangaeru",
+      "state": "act_kangaeru",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru01/ac/motions/AC_subaru01_act_kangaeru.motion3.json",
+      "sha256": "ff213b96ad5e0a541033bb9cf44a296f0c6a2a66c41aea5c338640361787ed98"
+    },
+    "act_normal": {
+      "layer": "motion",
+      "trigger": "act_normal_w",
+      "state": "act_normal_w",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru01/ac/motions/AC_subaru01_act_normal_w.motion3.json",
+      "sha256": "07376d34ec35ae991989ace5fcf258416949268cfd27f923414a3c66f6b289d5"
+    },
+    "face_nayamu": {
+      "layer": "face",
+      "trigger": "face_nayamu",
+      "state": "face_nayamu",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru01/ac/motions/AC_subaru01_face_nayamu.motion3.json",
+      "sha256": "bd0c40ea06e2040fbabe9566c2dae3c49090753a0716b7dff5b4a2deb1988246"
+    }
+  },
+  "sceneId": 10040001,
+  "dataHead": "c6588b927b7bfed255fcef9aa00166548dea89ff",
+  "batchId": "6cf808f8c386a5739c47",
+  "fieldCounts": {
+    "motion": 2
+  },
+  "originalCsvRecovered": false,
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}
