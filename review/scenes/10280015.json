@@ -5575,9 +5575,10 @@
                 "witnessTime": 438.499
               },
               "rootReviewWitnessTime": 438.499,
-              "nextStableKey": "s10280015-p11-at0441",
-              "basis": "Consecutive fixed recording anchors inside one manually identified scene.",
-              "recordingId": "bili-capital-11"
+              "nextStableKey": "s10280015-p11-stage-after-37",
+              "basis": "Three blades are intrinsic to one emitter with delayed starts. Two independent wind cues in the empty room, 185.78 ms apart, remain after joint fitting. Use one 200 ms interval. Preserve the separate dismissal before Subaru reappears.",
+              "recordingId": "bili-capital-11",
+              "visualProof": "review/restoration-audits/royal-capital-20261111-repair/p11-10280015-combat-stage-20261219.json"
             }
           ],
           "gainPointsRecovered": false
@@ -5613,6 +5614,19 @@
               "fullCandidateScopeIndex": "data/native_recovery/royal-capital-20261110/repair-20261111/visual/p11-cast-native-review/index.json",
               "scopeEntryStableKey": "s10280015-p11-at0436",
               "bodyFaceStatus": "Identity-only patch. Independent body, face, and added layers remain unresolved."
+            }
+          },
+          {
+            "packet": "review/restoration-audits/royal-capital-20261111-repair/p11-10280015-combat-stage-20261219.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p11-10280015-combat-stage-20261219.json",
+              "recordingId": "bili-capital-11",
+              "node": 37,
+              "originalCommandPhaseRecovered": false,
+              "basis": "The radius trajectory identifies the small normal charge on Ram. No separate flash token has been identified."
             }
           }
         ]
@@ -6850,6 +6864,92 @@
           }
         ]
       }
+    },
+    "46": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10280015-p11-stage-after-37",
+      "sourceText": "",
+      "translation": "未設定",
+      "sourceSpeaker": "未設定",
+      "recordings": [
+        {
+          "segmentId": "p11-s10280015",
+          "recordingId": "bili-capital-11",
+          "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/11 7本篇Ver拉姆 「只属于两个人的奋斗」.mp4",
+          "sourceSha256": "bbd6cb2936a937540d679b67b8a9e4f0a40e38cda0fc8c0442ff5e49bc63f876",
+          "start": 438.656,
+          "end": 439.856,
+          "sourceAnchorSeconds": 439.056,
+          "visualTime": 439.056,
+          "visualReviewer": "Independent source reviews",
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p11-10280015-combat-stage-20261219.json"
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [
+        {
+          "code": "performance_unrecovered",
+          "severity": "warning",
+          "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+          "scenarioId": 46,
+          "fields": [
+            "bg_music",
+            "character",
+            "character_image",
+            "command",
+            "motion",
+            "native_array_order",
+            "original_command_phase",
+            "original_scenario_id",
+            "position",
+            "se",
+            "talk_chara",
+            "video",
+            "voice"
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "branchId": 461,
+          "stableKey": "s10280015-p11-stage-after-37-next",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "gainPointsRecovered": false,
+          "evidence": [
+            {
+              "segmentId": "p11-s10280015",
+              "recordingId": "bili-capital-11",
+              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/11 7本篇Ver拉姆 「只属于两个人的奋斗」.mp4",
+              "sourceSha256": "bbd6cb2936a937540d679b67b8a9e4f0a40e38cda0fc8c0442ff5e49bc63f876",
+              "start": 438.656,
+              "end": 439.856,
+              "sourceAnchorSeconds": 439.056,
+              "visualTime": 439.056,
+              "visualReviewer": "Independent source reviews",
+              "evidence": "review/restoration-audits/royal-capital-20261111-repair/p11-10280015-combat-stage-20261219.json",
+              "nextStableKey": "s10280015-p11-at0441",
+              "basis": "Three blades are intrinsic to one emitter with delayed starts. Two independent wind cues in the empty room, 185.78 ms apart, remain after joint fitting. Use one 200 ms interval. Preserve the separate dismissal before Subaru reappears."
+            }
+          ]
+        }
+      ]
     }
   },
   "issues": [
@@ -7744,6 +7844,27 @@
       "code": "performance_unrecovered",
       "severity": "warning",
       "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+      "scenarioId": 46,
+      "fields": [
+        "bg_music",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ]
+    },
+    {
+      "code": "performance_unrecovered",
+      "severity": "warning",
+      "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
       "scenarioId": 38,
       "fields": [
         "bg_picture",
@@ -8132,6 +8253,11 @@
       "stableKey": "s10280015-p11-at0436",
       "scenarioId": 37,
       "order": 4459.99
+    },
+    {
+      "stableKey": "s10280015-p11-stage-after-37",
+      "scenarioId": 46,
+      "order": 4484.99
     },
     {
       "stableKey": "s10280015-p11-at0441",
