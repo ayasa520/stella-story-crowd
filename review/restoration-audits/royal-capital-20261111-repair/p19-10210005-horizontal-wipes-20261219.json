@@ -1,0 +1,470 @@
+{
+  "recordingId": "bili-capital-19",
+  "sourceFile": "19 7本篇·前篇「交涉的王牌」.mp4",
+  "sourceSha256": "f9109786c700858ed84d70704cf35099a43b61ccb091c25f4fb1a20939758af2",
+  "findings": {
+    "20": {
+      "command": {
+        "fromScenario": 20,
+        "toScenario": 21,
+        "method": "The outgoing image is visibly covered in the measured direction while the old speech panel remains, as at the source control.",
+        "originalCommandPhaseRecovered": false
+      }
+    },
+    "21": {
+      "command": {
+        "fromScenario": 20,
+        "toScenario": 21,
+        "method": "Reveal the next card. Reuse the cover only when both directions agree.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "reviewer": "/root/other_visual",
+  "phaseReference": {
+    "member": "data/localization/ja-originals/main/rezelos-2020-scene-10010001.json",
+    "sha256": "8d99af5d45b7470765e8a6f8d5d40e3a43c52c1a1aab9bcda8636e1ee45a557d",
+    "control": [
+      10010001,
+      21,
+      22
+    ],
+    "out": "Tap\nWipeOut,\"wipe_side_L\",\"\",0\nCardOut\nWait,500",
+    "incoming": "WipeIn",
+    "note": "Use the phase convention only. The control wait is specific to the original panel and has not been copied into the observed transitions."
+  },
+  "masks": {
+    "side_L": {
+      "id": "wipe_side_L",
+      "metadata": {
+        "file": "wipe_side_L-mask.png",
+        "scale": 5,
+        "size": [
+          450,
+          600
+        ],
+        "reverse": false,
+        "animations": {}
+      },
+      "image": "bf1c17d23d1a004fce8a0b2835961ae6ff26b07c5c5bcbee0efac9995a6c77a4",
+      "preview": "preview/player/wipe_side_L-mask.webp",
+      "previewSha256": "ef5fda2999de0aff09d6d902952da79241ae155904048880dc1de323c5b54bae",
+      "duration": 0.7
+    }
+  },
+  "scope": "Directed black wipes matched to both visible panels. A black interval includes native card transitions and loading. Its duration is not evidence of Wait, extra dialogue, custom easing or an authored pause.",
+  "recordedEdges": [
+    {
+      "hash": "f9109786c700858ed84d70704cf35099a43b61ccb091c25f4fb1a20939758af2",
+      "reviewer": "/root/other_visual",
+      "before": {
+        "sceneId": 10210005,
+        "scenarioId": 20,
+        "stableKey": "s10210005-p19-at0083",
+        "recordingId": "bili-capital-19",
+        "segmentId": "p19-s10210005",
+        "start": 83.0,
+        "end": 89.0,
+        "speaker": "フェルト",
+        "sourceText": "待たせちまったな、ロム爺。意外としつこい相手でさ。撒くの手間取っちまったぜ"
+      },
+      "after": {
+        "sceneId": 10210005,
+        "scenarioId": 21,
+        "stableKey": "s10210005-p19-at0092",
+        "recordingId": "bili-capital-19",
+        "segmentId": "p19-s10210005",
+        "start": 92.0,
+        "end": 93.0,
+        "speaker": "",
+        "sourceText": "――盗品蔵・夕刻"
+      },
+      "start": 88.89,
+      "end": 90.19,
+      "original": {
+        "part": 19,
+        "sceneId": 10210005,
+        "scenarioId": 20,
+        "nextScenarioId": 21,
+        "beforeStableKey": "s10210005-p19-at0083",
+        "afterStableKey": "s10210005-p19-at0092",
+        "recordedInterval": [
+          87.756,
+          93.156,
+          163
+        ],
+        "blackStage": [
+          [
+            88.89,
+            90.19,
+            40
+          ]
+        ],
+        "referencesFile": "score-review/19/step-5-20/frames.json",
+        "outShape": "side_L",
+        "inShape": "side_L",
+        "visual": "黑色自右向左盖住原画面。由左向右恢复。",
+        "edgeComparisons": "score-review/19/step-5-20/direction-check.json"
+      },
+      "samples": [
+        {
+          "phase": "out",
+          "observed": "side_L",
+          "sample": {
+            "pts": 88.49,
+            "frame": "score-review/19/step-5-20/00023.jpg",
+            "sha256": "ab0d8f91b462c8fad19c93550f68d27fa47a0362184abf11050c5bc67754762a"
+          },
+          "reference": {
+            "pts": 88.09,
+            "frame": "score-review/19/step-5-20/00011.jpg",
+            "sha256": "d54da55f0dd06fcff44ccd4d3b84baf46e8ebcbb373ce7effb571e128d45b2bf"
+          },
+          "bands": [
+            1.0019,
+            0.8841,
+            0.3214,
+            0.0014,
+            0.0004
+          ],
+          "ranking": [
+            {
+              "mask": "side_L",
+              "inverted": false,
+              "parameter": 0.35999,
+              "rmse": 0.05721,
+              "detailNcc": 0.4321
+            },
+            {
+              "mask": "side_R",
+              "inverted": true,
+              "parameter": 0.1971,
+              "rmse": 0.09492,
+              "detailNcc": -0.22154
+            },
+            {
+              "mask": "clock",
+              "inverted": false,
+              "parameter": 0.25619,
+              "rmse": 0.20713,
+              "detailNcc": -0.01001
+            },
+            {
+              "mask": "circle",
+              "inverted": true,
+              "parameter": 0.10695,
+              "rmse": 0.53448,
+              "detailNcc": 0.00544
+            },
+            {
+              "mask": "shutter_V",
+              "inverted": true,
+              "parameter": 0.09326,
+              "rmse": 0.54368,
+              "detailNcc": 0.00365
+            },
+            {
+              "mask": "circle",
+              "inverted": false,
+              "parameter": 0.44383,
+              "rmse": 0.62085,
+              "detailNcc": -0.00042
+            },
+            {
+              "mask": "shutter_V",
+              "inverted": false,
+              "parameter": 0.54403,
+              "rmse": 0.67435,
+              "detailNcc": -0.00633
+            },
+            {
+              "mask": "clock",
+              "inverted": true,
+              "parameter": 0.15637,
+              "rmse": 0.74878,
+              "detailNcc": 0.01393
+            },
+            {
+              "mask": "side_L",
+              "inverted": true,
+              "parameter": 0.12314,
+              "rmse": 0.80485,
+              "detailNcc": -0.37766
+            },
+            {
+              "mask": "side_R",
+              "inverted": false,
+              "parameter": 0.23419,
+              "rmse": 0.88576,
+              "detailNcc": 0.21689
+            }
+          ]
+        },
+        {
+          "phase": "in",
+          "observed": "side_L",
+          "sample": {
+            "pts": 90.59,
+            "frame": "score-review/19/step-5-20/00086.jpg",
+            "sha256": "3b6d681a82f9ac97abd71e1f0d396bec0ab0247147dc91ca8eda33fd1da05393"
+          },
+          "reference": {
+            "pts": 91.39,
+            "frame": "score-review/19/step-5-20/00110.jpg",
+            "sha256": "ae122fa4ebbb2f595f9ac92ef44c7d9f95cd9de5279baa66ff4d95da53fd8941"
+          },
+          "bands": [
+            0.997,
+            0.7592,
+            0.1472,
+            0.0,
+            0.0
+          ],
+          "ranking": [
+            {
+              "mask": "side_L",
+              "inverted": false,
+              "parameter": 0.42872,
+              "rmse": 0.04016,
+              "detailNcc": 0.66134
+            },
+            {
+              "mask": "side_R",
+              "inverted": true,
+              "parameter": 0.24135,
+              "rmse": 0.09363,
+              "detailNcc": -0.4146
+            },
+            {
+              "mask": "clock",
+              "inverted": false,
+              "parameter": 0.36482,
+              "rmse": 0.29419,
+              "detailNcc": -0.02659
+            },
+            {
+              "mask": "circle",
+              "inverted": false,
+              "parameter": 0.43827,
+              "rmse": 0.54443,
+              "detailNcc": -0.00773
+            },
+            {
+              "mask": "shutter_V",
+              "inverted": true,
+              "parameter": 0.11662,
+              "rmse": 0.60677,
+              "detailNcc": -0.00738
+            },
+            {
+              "mask": "circle",
+              "inverted": true,
+              "parameter": 0.09155,
+              "rmse": 0.63076,
+              "detailNcc": 0.00807
+            },
+            {
+              "mask": "shutter_V",
+              "inverted": false,
+              "parameter": 0.34827,
+              "rmse": 0.64273,
+              "detailNcc": 0.00323
+            },
+            {
+              "mask": "clock",
+              "inverted": true,
+              "parameter": 0.10135,
+              "rmse": 0.7769,
+              "detailNcc": 0.00856
+            },
+            {
+              "mask": "side_L",
+              "inverted": true,
+              "parameter": 0.0924,
+              "rmse": 0.80211,
+              "detailNcc": -0.60228
+            },
+            {
+              "mask": "side_R",
+              "inverted": false,
+              "parameter": 0.16849,
+              "rmse": 0.87369,
+              "detailNcc": 0.38745
+            }
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "pts": 87.756,
+          "frame": "score-review/19/step-5-20/00001.jpg",
+          "sha256": "cc7e7cef09682219248a42fb18655c0979eac87df596adff924ff80668c0949d"
+        },
+        {
+          "pts": 88.09,
+          "frame": "score-review/19/step-5-20/00011.jpg",
+          "sha256": "d54da55f0dd06fcff44ccd4d3b84baf46e8ebcbb373ce7effb571e128d45b2bf"
+        },
+        {
+          "pts": 88.29,
+          "frame": "score-review/19/step-5-20/00017.jpg",
+          "sha256": "7e252ca002a1d62958670a292012244905d59cce70b5eb2db3b4da023f0df274"
+        },
+        {
+          "pts": 88.39,
+          "frame": "score-review/19/step-5-20/00020.jpg",
+          "sha256": "20995a056cd18f9eb8c367d8b6fbdcd419d22fa62ad68e5f86c68b7ab605699b"
+        },
+        {
+          "pts": 88.49,
+          "frame": "score-review/19/step-5-20/00023.jpg",
+          "sha256": "ab0d8f91b462c8fad19c93550f68d27fa47a0362184abf11050c5bc67754762a"
+        },
+        {
+          "pts": 88.556,
+          "frame": "score-review/19/step-5-20/00025.jpg",
+          "sha256": "7402fe771672ffa1b54241962b718e4a6e7ed5f4d02180d35b2e56688dc72bbf"
+        },
+        {
+          "pts": 88.723,
+          "frame": "score-review/19/step-5-20/00030.jpg",
+          "sha256": "83eb3ba08ee8f8606cda6f1157e07abbfe00f186bd35b6e402120577e2ce9a8e"
+        },
+        {
+          "pts": 88.89,
+          "frame": "score-review/19/step-5-20/00035.jpg",
+          "sha256": "bd57b8223645e927b62098e201aefb9d5e8efcd8c397665f24ad4f8f7470921b"
+        },
+        {
+          "pts": 89.09,
+          "frame": "score-review/19/step-5-20/00041.jpg",
+          "sha256": "69d768a502a9aeb4a83e4c6530bde36a22d45a4791bd0b3981d2ae935348e4d7"
+        },
+        {
+          "pts": 89.556,
+          "frame": "score-review/19/step-5-20/00055.jpg",
+          "sha256": "2b385162d52619d79c2104de8ec6d9561ec0d0b46c69caedc58f40a12a442310"
+        },
+        {
+          "pts": 90.19,
+          "frame": "score-review/19/step-5-20/00074.jpg",
+          "sha256": "f14ce631e58636b7cbb58ffee93acfe75950beaf0993b148a77250bd8a188db6"
+        },
+        {
+          "pts": 90.423,
+          "frame": "score-review/19/step-5-20/00081.jpg",
+          "sha256": "0e7913193388f98f8142cf6412ef94efb78e915e0def0b68a267edf1b10bd378"
+        },
+        {
+          "pts": 90.59,
+          "frame": "score-review/19/step-5-20/00086.jpg",
+          "sha256": "3b6d681a82f9ac97abd71e1f0d396bec0ab0247147dc91ca8eda33fd1da05393"
+        },
+        {
+          "pts": 90.656,
+          "frame": "score-review/19/step-5-20/00088.jpg",
+          "sha256": "0359e3f82962fbef283affd0217abb2f7cd646119c4264b70a8e7c1cfcf4b696"
+        },
+        {
+          "pts": 90.79,
+          "frame": "score-review/19/step-5-20/00092.jpg",
+          "sha256": "d25e96ac911ac1462ef99142c09261248dfc23f331ebd5d51bfdb6e7aa8813cf"
+        },
+        {
+          "pts": 90.923,
+          "frame": "score-review/19/step-5-20/00096.jpg",
+          "sha256": "7a49ed5781ffae31657542c4ae636c768548639ed9c167408c765007eaadaceb"
+        },
+        {
+          "pts": 91.39,
+          "frame": "score-review/19/step-5-20/00110.jpg",
+          "sha256": "ae122fa4ebbb2f595f9ac92ef44c7d9f95cd9de5279baa66ff4d95da53fd8941"
+        },
+        {
+          "pts": 93.156,
+          "frame": "score-review/19/step-5-20/00163.jpg",
+          "sha256": "a8ad475ce14c37e5e1de0255c8459076f31e2d080fefda523ee1d0a593af8587"
+        }
+      ],
+      "shapes": {
+        "out": "side_L",
+        "in": "side_L"
+      },
+      "msgSend": [],
+      "scanIntervalSeconds": [
+        87.54,
+        89.59
+      ],
+      "interactionCue": {
+        "cue": 24,
+        "wave": {
+          "id": 65,
+          "sample_rate": 32000,
+          "samples": 27733,
+          "loop": false,
+          "loop_start": 0,
+          "loop_end": 0
+        },
+        "sequence": [
+          {
+            "opcode": 65,
+            "data": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "opcode": 87,
+            "data": [
+              0,
+              75
+            ]
+          },
+          {
+            "opcode": 5,
+            "data": [
+              1,
+              244
+            ]
+          },
+          {
+            "opcode": 111,
+            "data": [
+              0,
+              0,
+              39,
+              16
+            ]
+          },
+          {
+            "opcode": 111,
+            "data": [
+              0,
+              1,
+              9,
+              196
+            ]
+          }
+        ],
+        "volume": 0.75,
+        "cents": 500,
+        "bank": "se_sys",
+        "bankSha256": "a3485b01727f83420ae3f6d86dcc3d83fcafa018185d477e0edc0109a0ae9045",
+        "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54",
+        "file": "se_sys/msg_send; select.wav"
+      }
+    }
+  ],
+  "originalCommandPhaseRecovered": false,
+  "sceneId": 10210005,
+  "dataHead": "65dbc63118391e0e9e7f5df23d78d9a603fa3147",
+  "batchId": "f801aec3e4337150f3da",
+  "fieldCounts": {
+    "command": 2
+  },
+  "originalCsvRecovered": false,
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}
