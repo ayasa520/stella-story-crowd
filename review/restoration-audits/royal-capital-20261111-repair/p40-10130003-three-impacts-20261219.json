@@ -1,0 +1,885 @@
+{
+  "recordingId": "bili-capital-40",
+  "sourceFile": "40-remote-qn32.mp4",
+  "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+  "findings": {
+    "52": {
+      "command": {
+        "visual": {
+          "sceneId": 10130003,
+          "scenarioId": 52,
+          "uniqId": 1013000300052,
+          "stableKey": "s10130003-p40-at0705",
+          "sourceText": "ぐお！",
+          "model": "live2d/AC_rowdy01",
+          "reviewer": "/root/otto_motion",
+          "recordingId": "bili-capital-40",
+          "sourceFile": "40-remote-qn32.mp4",
+          "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+          "sourceBasis": "Existing checked alternate encoding of P40. Same recording hash as the node review.",
+          "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/40-3-52",
+          "ptsSeconds": [
+            703.355,
+            707.622
+          ],
+          "frameCount": 129,
+          "observationMethod": "Consecutive source frames at native PTS, zero based. Stage timing is observational only.",
+          "timeline": [
+            {
+              "frames": [
+                0,
+                24
+              ],
+              "ptsSeconds": [
+                703.355,
+                704.155
+              ],
+              "event": "Otto finishes shouting and fades away."
+            },
+            {
+              "frames": [
+                25,
+                30
+              ],
+              "ptsSeconds": [
+                704.189,
+                704.355
+              ],
+              "event": "No actor."
+            },
+            {
+              "frames": [
+                31,
+                38
+              ],
+              "ptsSeconds": [
+                704.389,
+                704.622
+              ],
+              "event": "A bearded man appears, eyes open and shoulders high."
+            },
+            {
+              "frames": [
+                39,
+                41
+              ],
+              "ptsSeconds": [
+                704.655,
+                704.722
+              ],
+              "event": "Yellow-white cross over the face. The background and actor move together horizontally."
+            },
+            {
+              "frames": [
+                42,
+                44
+              ],
+              "ptsSeconds": [
+                704.755,
+                704.822
+              ],
+              "event": "Jagged ring appears and then dissipates."
+            },
+            {
+              "frames": [
+                45,
+                48
+              ],
+              "ptsSeconds": [
+                704.855,
+                704.955
+              ],
+              "event": "Horizontal motion finishes. The man shuts his eyes."
+            },
+            {
+              "frames": [
+                49,
+                93
+              ],
+              "ptsSeconds": [
+                704.989,
+                706.455
+              ],
+              "event": "No second burst or visible debris. He winces, opens his mouth, then holds a grimace."
+            },
+            {
+              "frames": [
+                94,
+                100
+              ],
+              "ptsSeconds": [
+                706.489,
+                706.689
+              ],
+              "event": "He fades away."
+            },
+            {
+              "frames": [
+                101,
+                128
+              ],
+              "ptsSeconds": [
+                706.722,
+                707.622
+              ],
+              "event": "The man in the headband enters and receives a separate impact."
+            }
+          ],
+          "commandCandidate": {
+            "phase": 1,
+            "visual": [
+              "PlayFX,\"adv_ef_flash01\"",
+              "Quake,\"CardQuake\""
+            ],
+            "reason": "The character is already on screen. Flash and pulse precede the visible dialogue panel by a few video frames. No sound command, explicit wait or exact relative ordering is inferred."
+          },
+          "flash": {
+            "firstVisibleFrame": 39,
+            "ringFrame": 42,
+            "lastVisibleFrame": 44,
+            "dialoguePanelFrame": 41,
+            "firstSeconds": 704.655,
+            "countsFromFrame": 38,
+            "brightPixelCounts": [
+              28,
+              45553,
+              40155,
+              30988,
+              51713,
+              48310,
+              11227,
+              29
+            ],
+            "criterion": "R and G >=238, rows 214..649, all columns.",
+            "basis": "A single pale yellow cross expands into a jagged hollow ring after about 0.1 s, then clears. The flash01 suji system starts immediately for 0.2 s. Its ef ring starts at 0.1 s with 0.15 s lifetime. Both use yellow additive tint [0.953,1,0.662]. Flash02 would cover the screen for 0.5 s. The repeated fire and sparks of attack_01 are absent.",
+            "caveat": "flash03 shares the same suji and ef settings but adds a tubu debris emitter. No distinct traveling debris is visible in the following frames. flash01 is the supported minimal match. The recording cannot rule out completely occluded tiny particles."
+          },
+          "quake": {
+            "visibleFrames": [
+              39,
+              48
+            ],
+            "ptsSeconds": [
+              704.655,
+              704.955
+            ],
+            "xPixels": [
+              -3.097,
+              -18.704,
+              -20.607,
+              33.503,
+              31.766,
+              -38.341,
+              -35.372,
+              -11.582,
+              22.187,
+              10.408
+            ],
+            "inlierCounts": [
+              11,
+              13,
+              15,
+              11,
+              13,
+              13,
+              21,
+              21,
+              21,
+              22
+            ],
+            "method": "Median X from 24 patches on the two walls, NCC >0.8 and absolute Y displacement below 1.9 px. Inlier counts within 1 px of the median. One time origin fit to each unscaled native curve across 30 frames with quiet flanks.",
+            "rms": {
+              "CardQuake:H:S": 5.6916,
+              "CardQuake:H:M": 4.69,
+              "CardQuake:H:L": 5.0426,
+              "CardQuakeMiddle:H:S": 19.1022,
+              "CardQuakeMiddle:H:M": 21.9485,
+              "CardQuakeMiddle:H:L": 25.0694
+            },
+            "reason": "The pulse lasts about 1/3 s, with the normal CardQuake order of lobes. The horizontal medium curve gives the best single-clock fit. The observed -38.3 px excursion exceeds the S maximum (35.56 px), and the final +22.2 px lobe reaches the M bound. One-clock residuals are retained."
+          },
+          "files": {
+            "index.json": "43be9396cca373f9401eca276942a1f2b6bc10315db6aadb5539e410e68d9f1e",
+            "impact.json": "a825989e26b23f80caf13ca62aaae3b58b5c62dbac4353f95b8704629c391cdc"
+          },
+          "nativeHashes": {
+            "effects.json": "5c3ffc320faaa098c48026910d1bea5dd61cc13b16518f6526184c6c2775fc22",
+            "quake_clips.json": "c7b8a7d2c0df2587204003fda085d5021c3eb97cf6ccaeb7d0691ff103258d1f",
+            "fx-texture-6509005618617200518.png": "a1f0ae851257b11d1d5b130ab776c2017dc650a4e8e51a2f6fb68dce3cc18dab"
+          },
+          "limits": {
+            "fullSceneAccepted": false,
+            "clientPlaybackVerified": false,
+            "originalCommandRecovered": false,
+            "soundProven": false,
+            "characterMotionProven": false
+          }
+        },
+        "audio": {
+          "cue": "thump01",
+          "method": "Full waveform and equal-energy thirds, independently refitted in signed 16 kHz mono against the continuous recording. Each triple is [onset, NCC, linear gain].",
+          "observations": [
+            {
+              "path": "data/extracted_archives/limeos/LIMEOS/audio/se_adv/thump01.wav",
+              "sha256": "aa3e5e8a0fcfcb6c7a9ffcaf8884b5d851089b4374ee331a130976724d27e4fd",
+              "duration": 0.8155,
+              "match": [
+                705.0805,
+                0.98716,
+                0.16689
+              ],
+              "equalEnergy": [
+                [
+                  705.0805,
+                  0.99297,
+                  0.16579
+                ],
+                [
+                  705.0805,
+                  0.99812,
+                  0.16877
+                ],
+                [
+                  705.0805,
+                  0.9708,
+                  0.16599
+                ]
+              ],
+              "edges16kHz": [
+                0,
+                1924,
+                2600,
+                13048
+              ]
+            },
+            {
+              "path": "story_crowd_data/assets/preview/sounds/thump01.flac",
+              "sha256": "9a93a1c3834af3be76a1c731716e72d2d409bfbe02405dd630776d6f632bdb7e",
+              "duration": 0.8155,
+              "match": [
+                705.0805,
+                0.98716,
+                0.16689
+              ],
+              "equalEnergy": [
+                [
+                  705.0805,
+                  0.99297,
+                  0.16579
+                ],
+                [
+                  705.0805,
+                  0.99812,
+                  0.16877
+                ],
+                [
+                  705.0805,
+                  0.9708,
+                  0.16599
+                ]
+              ],
+              "edges16kHz": [
+                0,
+                1924,
+                2600,
+                13048
+              ]
+            }
+          ]
+        },
+        "approximation": "Default horizontal CardQuake. Sound onset in the recording is later than the visible flash. A separate Wait would pause the simultaneous animation and dialogue, so no extra wait is inferred.",
+        "originalCommandPhaseRecovered": false
+      }
+    },
+    "53": {
+      "command": {
+        "visual": {
+          "sceneId": 10130003,
+          "scenarioId": 53,
+          "uniqId": 1013000300053,
+          "stableKey": "s10130003-p40-at0708",
+          "sourceText": "ぐは！",
+          "model": "live2d/AC_rowdy02",
+          "reviewer": "/root/otto_motion",
+          "recordingId": "bili-capital-40",
+          "sourceFile": "40-remote-qn32.mp4",
+          "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+          "sourceBasis": "Existing checked alternate encoding of P40. Same recording hash as the node review.",
+          "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/40-3-53",
+          "ptsSeconds": [
+            706.355,
+            709.622
+          ],
+          "frameCount": 99,
+          "observationMethod": "Consecutive source frames at native PTS, zero based. Stage timing is observational only.",
+          "timeline": [
+            {
+              "frames": [
+                0,
+                5
+              ],
+              "ptsSeconds": [
+                706.355,
+                706.522
+              ],
+              "event": "The bearded man fades away."
+            },
+            {
+              "frames": [
+                6,
+                10
+              ],
+              "ptsSeconds": [
+                706.555,
+                706.689
+              ],
+              "event": "No actor."
+            },
+            {
+              "frames": [
+                11,
+                19
+              ],
+              "ptsSeconds": [
+                706.722,
+                706.989
+              ],
+              "event": "The man in the headband enters the street."
+            },
+            {
+              "frames": [
+                20,
+                23
+              ],
+              "ptsSeconds": [
+                707.022,
+                707.122
+              ],
+              "event": "A cross-shaped yellow flash grows at face height. The first clear horizontal shift is on f21."
+            },
+            {
+              "frames": [
+                24,
+                26
+              ],
+              "ptsSeconds": [
+                707.155,
+                707.222
+              ],
+              "event": "The jagged ring expands around the face. The panel becomes visible, followed by the first glyph."
+            },
+            {
+              "frames": [
+                27,
+                30
+              ],
+              "ptsSeconds": [
+                707.255,
+                707.355
+              ],
+              "event": "No remaining light burst. The horizontal pulse finishes while the man squeezes his eyes shut."
+            },
+            {
+              "frames": [
+                31,
+                76
+              ],
+              "ptsSeconds": [
+                707.389,
+                708.889
+              ],
+              "event": "No visible flying debris. He bares his teeth, opens his eyes, and holds a glare."
+            },
+            {
+              "frames": [
+                77,
+                83
+              ],
+              "ptsSeconds": [
+                708.922,
+                709.122
+              ],
+              "event": "He fades out."
+            },
+            {
+              "frames": [
+                84,
+                98
+              ],
+              "ptsSeconds": [
+                709.155,
+                709.622
+              ],
+              "event": "The small grey beastman enters and receives a separate impact."
+            }
+          ],
+          "commandCandidate": {
+            "phase": 1,
+            "visual": [
+              "PlayFX,\"adv_ef_flash01\"",
+              "Quake,\"CardQuake\""
+            ],
+            "reason": "The character is already on screen. Flash and pulse precede the visible dialogue panel by a few video frames. No sound command, explicit wait or exact relative ordering is inferred."
+          },
+          "flash": {
+            "firstVisibleFrame": 20,
+            "ringFrame": 24,
+            "lastVisibleFrame": 26,
+            "dialoguePanelFrame": 24,
+            "firstSeconds": 707.022,
+            "countsFromFrame": 19,
+            "brightPixelCounts": [
+              39,
+              26949,
+              49773,
+              41015,
+              30776,
+              42025,
+              47431,
+              22465,
+              39
+            ],
+            "criterion": "R and G >=238, rows 214..649, all columns.",
+            "basis": "A single pale yellow cross expands into a jagged hollow ring after about 0.1 s, then clears. The flash01 suji system starts immediately for 0.2 s. Its ef ring starts at 0.1 s with 0.15 s lifetime. Both use yellow additive tint [0.953,1,0.662]. Flash02 would cover the screen for 0.5 s. The repeated fire and sparks of attack_01 are absent.",
+            "caveat": "flash03 shares the same suji and ef settings but adds a tubu debris emitter. No distinct traveling debris is visible in the following frames. flash01 is the supported minimal match. The recording cannot rule out completely occluded tiny particles."
+          },
+          "quake": {
+            "visibleFrames": [
+              21,
+              30
+            ],
+            "ptsSeconds": [
+              707.055,
+              707.355
+            ],
+            "xPixels": [
+              -3.427,
+              -18.123,
+              -21.082,
+              10.319,
+              31.679,
+              -29.329,
+              -34.299,
+              -1.295,
+              22.291,
+              11.355
+            ],
+            "inlierCounts": [
+              8,
+              13,
+              15,
+              11,
+              11,
+              13,
+              22,
+              23,
+              23,
+              23
+            ],
+            "method": "Median X from 24 patches on the two walls, NCC >0.8 and absolute Y displacement below 1.9 px. Inlier counts within 1 px of the median. One time origin fit to each unscaled native curve across 30 frames with quiet flanks.",
+            "rms": {
+              "CardQuake:H:S": 3.8991,
+              "CardQuake:H:M": 4.0009,
+              "CardQuake:H:L": 5.5471,
+              "CardQuakeMiddle:H:S": 13.0876,
+              "CardQuakeMiddle:H:M": 16.0125,
+              "CardQuakeMiddle:H:L": 19.3235
+            },
+            "reason": "The 10-frame pulse has the CardQuake order of lobes. The S fit has slightly lower single-clock RMS, but S limits the first and final lobes to 17.78 px. Both measured lobes exceed this, reaching -21.1 and +22.3 px. The M default allows 22.22 px for those lobes. No explicit magnitude token is recovered."
+          },
+          "files": {
+            "index.json": "8ee7c2b84fd01f547f81a46df4f0f081ea3c0e0faa50e78cf9ce933e6a093789",
+            "impact.json": "a09f44fc413eda3b367203c09efbeec47c5dbab0867c889909dfd77941a962d9"
+          },
+          "nativeHashes": {
+            "effects.json": "5c3ffc320faaa098c48026910d1bea5dd61cc13b16518f6526184c6c2775fc22",
+            "quake_clips.json": "c7b8a7d2c0df2587204003fda085d5021c3eb97cf6ccaeb7d0691ff103258d1f",
+            "fx-texture-6509005618617200518.png": "a1f0ae851257b11d1d5b130ab776c2017dc650a4e8e51a2f6fb68dce3cc18dab"
+          },
+          "limits": {
+            "fullSceneAccepted": false,
+            "clientPlaybackVerified": false,
+            "originalCommandRecovered": false,
+            "soundProven": false,
+            "characterMotionProven": false
+          }
+        },
+        "audio": {
+          "cue": "thump01",
+          "method": "Full waveform and equal-energy thirds, independently refitted in signed 16 kHz mono against the continuous recording. Each triple is [onset, NCC, linear gain].",
+          "observations": [
+            {
+              "path": "data/extracted_archives/limeos/LIMEOS/audio/se_adv/thump01.wav",
+              "sha256": "aa3e5e8a0fcfcb6c7a9ffcaf8884b5d851089b4374ee331a130976724d27e4fd",
+              "duration": 0.8155,
+              "match": [
+                707.4895625,
+                0.97472,
+                0.16717
+              ],
+              "equalEnergy": [
+                [
+                  707.4895625,
+                  0.98276,
+                  0.17012
+                ],
+                [
+                  707.4895625,
+                  0.9949,
+                  0.1703
+                ],
+                [
+                  707.4895625,
+                  0.9464,
+                  0.16117
+                ]
+              ],
+              "edges16kHz": [
+                0,
+                1924,
+                2600,
+                13048
+              ]
+            },
+            {
+              "path": "story_crowd_data/assets/preview/sounds/thump01.flac",
+              "sha256": "9a93a1c3834af3be76a1c731716e72d2d409bfbe02405dd630776d6f632bdb7e",
+              "duration": 0.8155,
+              "match": [
+                707.4895625,
+                0.97472,
+                0.16717
+              ],
+              "equalEnergy": [
+                [
+                  707.4895625,
+                  0.98276,
+                  0.17012
+                ],
+                [
+                  707.4895625,
+                  0.9949,
+                  0.1703
+                ],
+                [
+                  707.4895625,
+                  0.9464,
+                  0.16117
+                ]
+              ],
+              "edges16kHz": [
+                0,
+                1924,
+                2600,
+                13048
+              ]
+            }
+          ]
+        },
+        "approximation": "Default horizontal CardQuake. Sound onset in the recording is later than the visible flash. A separate Wait would pause the simultaneous animation and dialogue, so no extra wait is inferred.",
+        "originalCommandPhaseRecovered": false
+      }
+    },
+    "54": {
+      "command": {
+        "visual": {
+          "sceneId": 10130003,
+          "scenarioId": 54,
+          "uniqId": 1013000300054,
+          "stableKey": "s10130003-p40-at0710",
+          "sourceText": "うぎゃ！",
+          "model": "live2d/AC_citizen_beast01",
+          "reviewer": "/root/otto_motion",
+          "recordingId": "bili-capital-40",
+          "sourceFile": "40-remote-qn32.mp4",
+          "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+          "sourceBasis": "Existing checked alternate encoding of P40. Same recording hash as the node review.",
+          "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/40-3-54",
+          "ptsSeconds": [
+            708.355,
+            712.122
+          ],
+          "frameCount": 114,
+          "observationMethod": "Consecutive source frames at native PTS, zero based. Stage timing is observational only.",
+          "timeline": [
+            {
+              "frames": [
+                0,
+                17
+              ],
+              "ptsSeconds": [
+                708.355,
+                708.922
+              ],
+              "event": "The man in the headband fades away."
+            },
+            {
+              "frames": [
+                18,
+                22
+              ],
+              "ptsSeconds": [
+                708.955,
+                709.089
+              ],
+              "event": "Empty street."
+            },
+            {
+              "frames": [
+                23,
+                32
+              ],
+              "ptsSeconds": [
+                709.122,
+                709.422
+              ],
+              "event": "The grey beastman enters and lowers his eyelids."
+            },
+            {
+              "frames": [
+                33,
+                36
+              ],
+              "ptsSeconds": [
+                709.455,
+                709.555
+              ],
+              "event": "The yellow cross grows at face height. The first clear horizontal motion is on f34."
+            },
+            {
+              "frames": [
+                37,
+                40
+              ],
+              "ptsSeconds": [
+                709.589,
+                709.689
+              ],
+              "event": "The jagged ring opens over the face, thins and vanishes. The panel appears."
+            },
+            {
+              "frames": [
+                41,
+                43
+              ],
+              "ptsSeconds": [
+                709.722,
+                709.789
+              ],
+              "event": "The last horizontal lobe finishes."
+            },
+            {
+              "frames": [
+                44,
+                92
+              ],
+              "ptsSeconds": [
+                709.822,
+                711.422
+              ],
+              "event": "The beastman opens his mouth and holds it open. No visible debris trail."
+            },
+            {
+              "frames": [
+                93,
+                98
+              ],
+              "ptsSeconds": [
+                711.455,
+                711.622
+              ],
+              "event": "He fades away."
+            },
+            {
+              "frames": [
+                99,
+                113
+              ],
+              "ptsSeconds": [
+                711.655,
+                712.122
+              ],
+              "event": "Otto comes back in and closes his eyes."
+            }
+          ],
+          "commandCandidate": {
+            "phase": 1,
+            "visual": [
+              "PlayFX,\"adv_ef_flash01\"",
+              "Quake,\"CardQuake\""
+            ],
+            "reason": "The character is already on screen. Flash and pulse precede the visible dialogue panel by a few video frames. No sound command, explicit wait or exact relative ordering is inferred."
+          },
+          "flash": {
+            "firstVisibleFrame": 33,
+            "ringFrame": 37,
+            "lastVisibleFrame": 40,
+            "dialoguePanelFrame": 37,
+            "firstSeconds": 709.455,
+            "countsFromFrame": 32,
+            "brightPixelCounts": [
+              31,
+              22219,
+              51579,
+              38093,
+              22943,
+              34808,
+              52218,
+              28882,
+              231,
+              31
+            ],
+            "criterion": "R and G >=238, rows 214..649, all columns.",
+            "basis": "A single pale yellow cross expands into a jagged hollow ring after about 0.1 s, then clears. The flash01 suji system starts immediately for 0.2 s. Its ef ring starts at 0.1 s with 0.15 s lifetime. Both use yellow additive tint [0.953,1,0.662]. Flash02 would cover the screen for 0.5 s. The repeated fire and sparks of attack_01 are absent.",
+            "caveat": "flash03 shares the same suji and ef settings but adds a tubu debris emitter. No distinct traveling debris is visible in the following frames. flash01 is the supported minimal match. The recording cannot rule out completely occluded tiny particles."
+          },
+          "quake": {
+            "visibleFrames": [
+              34,
+              43
+            ],
+            "ptsSeconds": [
+              709.489,
+              709.789
+            ],
+            "xPixels": [
+              -3.438,
+              -19.085,
+              -20.624,
+              12.012,
+              44.533,
+              -4.631,
+              -44.473,
+              -11.016,
+              22.235,
+              10.829
+            ],
+            "inlierCounts": [
+              8,
+              15,
+              17,
+              14,
+              12,
+              14,
+              16,
+              21,
+              22,
+              23
+            ],
+            "method": "Median X from 24 patches on the two walls, NCC >0.8 and absolute Y displacement below 1.9 px. Inlier counts within 1 px of the median. One time origin fit to each unscaled native curve across 30 frames with quiet flanks.",
+            "rms": {
+              "CardQuake:H:S": 3.3023,
+              "CardQuake:H:M": 1.6262,
+              "CardQuake:H:L": 2.9747,
+              "CardQuakeMiddle:H:S": 13.0008,
+              "CardQuakeMiddle:H:M": 15.7119,
+              "CardQuakeMiddle:H:L": 18.916
+            },
+            "reason": "The 10-frame horizontal CardQuake pulse reaches +44.5 and -44.5 px, matching the 44.44 px M bound. The M fit has the lowest RMS. No vertical pulse or long tail."
+          },
+          "files": {
+            "index.json": "58f08395580807fbde9f136dfdc3c0b7ec360a70076081063aafa07f25122c76",
+            "impact.json": "7e7d41e06534eaf12150bd3490fabc9a421dc86d11ba4b67697f6f1bf2c69bc9"
+          },
+          "nativeHashes": {
+            "effects.json": "5c3ffc320faaa098c48026910d1bea5dd61cc13b16518f6526184c6c2775fc22",
+            "quake_clips.json": "c7b8a7d2c0df2587204003fda085d5021c3eb97cf6ccaeb7d0691ff103258d1f",
+            "fx-texture-6509005618617200518.png": "a1f0ae851257b11d1d5b130ab776c2017dc650a4e8e51a2f6fb68dce3cc18dab"
+          },
+          "limits": {
+            "fullSceneAccepted": false,
+            "clientPlaybackVerified": false,
+            "originalCommandRecovered": false,
+            "soundProven": false,
+            "characterMotionProven": false
+          }
+        },
+        "audio": {
+          "cue": "thump01",
+          "method": "Full waveform and equal-energy thirds, independently refitted in signed 16 kHz mono against the continuous recording. Each triple is [onset, NCC, linear gain].",
+          "observations": [
+            {
+              "path": "data/extracted_archives/limeos/LIMEOS/audio/se_adv/thump01.wav",
+              "sha256": "aa3e5e8a0fcfcb6c7a9ffcaf8884b5d851089b4374ee331a130976724d27e4fd",
+              "duration": 0.8155,
+              "match": [
+                709.9196875,
+                0.93553,
+                0.16582
+              ],
+              "equalEnergy": [
+                [
+                  709.9196875,
+                  0.96803,
+                  0.16767
+                ],
+                [
+                  709.9196875,
+                  0.98571,
+                  0.16824
+                ],
+                [
+                  709.9196875,
+                  0.86216,
+                  0.16161
+                ]
+              ],
+              "edges16kHz": [
+                0,
+                1924,
+                2600,
+                13048
+              ]
+            },
+            {
+              "path": "story_crowd_data/assets/preview/sounds/thump01.flac",
+              "sha256": "9a93a1c3834af3be76a1c731716e72d2d409bfbe02405dd630776d6f632bdb7e",
+              "duration": 0.8155,
+              "match": [
+                709.9196875,
+                0.93553,
+                0.16582
+              ],
+              "equalEnergy": [
+                [
+                  709.9196875,
+                  0.96803,
+                  0.16767
+                ],
+                [
+                  709.9196875,
+                  0.98571,
+                  0.16824
+                ],
+                [
+                  709.9196875,
+                  0.86216,
+                  0.16161
+                ]
+              ],
+              "edges16kHz": [
+                0,
+                1924,
+                2600,
+                13048
+              ]
+            }
+          ]
+        },
+        "approximation": "Default horizontal CardQuake. Sound onset in the recording is later than the visible flash. A separate Wait would pause the simultaneous animation and dialogue, so no extra wait is inferred.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "sourceBasis": "Verified alternate encoding for the same recording, matching the imported dialogue timeline.",
+  "scope": "Three short impacts on the uncut P40 street sequence. Each flash and background displacement precedes the dialogue. The ordering convention follows 10140002:31, without copying unrelated actions or waits. The exact timing and original command text are unavailable.",
+  "sceneId": 10130003,
+  "dataHead": "1493ecc36277b9f84b068b9d479ec2835f7d40ec",
+  "batchId": "749ea9d59b29fa90a5a3",
+  "fieldCounts": {
+    "command": 3
+  },
+  "originalCsvRecovered": false,
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}
