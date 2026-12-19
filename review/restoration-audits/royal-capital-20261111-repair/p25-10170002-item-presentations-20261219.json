@@ -1,0 +1,712 @@
+{
+  "recordingId": "bili-capital-25",
+  "sourceFile": "25 11-IF库珥修「高洁之物」.mp4",
+  "sourceSha256": "0981f7f936a5a7f7864165568eee7857fe763c07a61914ee649dca31c8b75d8c",
+  "findings": {
+    "13": {
+      "character": {
+        "observed": "管家装，黑外衣白边，蝴蝶结，棕色马甲。预览 01 和 02 的纹理以及 moc3.gz 均逐字节相同，原片本身不区分这两个编号。",
+        "model": {
+          "model": "subaru_butler01",
+          "descriptorSha256": "6d83966f22ce77d2fcc9c1d579ed624d9963c8bf7047e0cc08ebaccbbb001bab",
+          "textures": {
+            "textures/texture_00.png": "02ae03e617ebbc9dcd7a52fc7101502f2bafaacb82bf4b4774f4c2fbab6b85ab"
+          }
+        },
+        "continuing": false,
+        "scope": "Character and visible outfit only. Pose and expression triggers are not inferred from the centered sprite."
+      }
+    },
+    "14": {
+      "character": {
+        "observed": "管家装，黑外衣白边，蝴蝶结，棕色马甲。预览 01 和 02 的纹理以及 moc3.gz 均逐字节相同，原片本身不区分这两个编号。",
+        "model": {
+          "model": "subaru_butler01",
+          "descriptorSha256": "6d83966f22ce77d2fcc9c1d579ed624d9963c8bf7047e0cc08ebaccbbb001bab",
+          "textures": {
+            "textures/texture_00.png": "02ae03e617ebbc9dcd7a52fc7101502f2bafaacb82bf4b4774f4c2fbab6b85ab"
+          }
+        },
+        "continuing": true,
+        "scope": "Character and visible outfit only. Pose and expression triggers are not inferred from the centered sprite."
+      },
+      "command": {
+        "scope": "The old panel is dismissed normally. The item enters over the retained actor before the next line. Release that line when the item starts its rightward exit.",
+        "observedAnchor": 13,
+        "placement": "after_panel",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "voiceMethod": "Independent continuous recording and resource decoding at 32 kHz, after a separate 8/16 kHz shortlist. Calibrate sub-millisecond source-clock drift by native sample rate (ppm is diagnostic only). Check full raw and first-difference peaks, four raw-energy and five first-difference energy partitions. Each pair is signed NCC and linear gain. The preview FLAC and original clip decode identically. A waveform shared with a second cue is tested jointly. Never replay a shared transient twice.",
+  "method": "Observed command equivalents. Phase 0 runs on the emptied stage, phase 1 follows actor entry and precedes the panel, phase 2 follows the last glyph. Keep normal user advance unless the transition has its own documented exit. Measured inter-effect delays are authored timing equivalents, not literal recovered command strings. Do not translate a device audio/video offset into a per-cue wait.",
+  "originalCsvRecovered": false,
+  "originalCommandPhaseRecovered": false,
+  "sound": {
+    "cutin_item01@231.4606875": {
+      "key": "cutin_item01",
+      "part": 25,
+      "sourceSha256": "0981f7f936a5a7f7864165568eee7857fe763c07a61914ee649dca31c8b75d8c",
+      "resource": {
+        "member": "LIMEOS/audio/se_adv/cutin_item01.wav",
+        "nativeRate": 28000,
+        "ppm": 239,
+        "nativeSha256": "46ce42877755dc2e27d4d5052fdbc82a229dca7ae83224b82b3922c969c99762",
+        "preview": "preview/sounds/cutin_item01.flac",
+        "previewSha256": "46e10b5e7187b7f08d2561944141697dc7c981f1866b189c836a4d23901af712"
+      },
+      "candidate": [
+        231.46075,
+        0.91672,
+        0.07385
+      ],
+      "origin": 231.4606875,
+      "fit": {
+        "origin": 231.4606875,
+        "raw": [
+          0.847518,
+          0.076582
+        ],
+        "firstDifference": [
+          0.946597,
+          0.07461
+        ],
+        "bestOther": 0.307549,
+        "fifths": [
+          [
+            0.920138,
+            0.076712
+          ],
+          [
+            0.978532,
+            0.077248
+          ],
+          [
+            0.971999,
+            0.076132
+          ],
+          [
+            0.96452,
+            0.071184
+          ],
+          [
+            0.904412,
+            0.071776
+          ]
+        ],
+        "indices": [
+          0,
+          4964,
+          6462,
+          7520,
+          8815,
+          25643
+        ],
+        "quarters": [
+          [
+            0.859744,
+            0.077413
+          ],
+          [
+            0.992164,
+            0.076927
+          ],
+          [
+            0.965254,
+            0.077665
+          ],
+          [
+            0.676638,
+            0.074322
+          ]
+        ]
+      },
+      "windows100ms": [
+        [
+          0.0,
+          0.643777,
+          0.076772
+        ],
+        [
+          0.1,
+          0.984644,
+          0.076842
+        ],
+        [
+          0.2,
+          0.966138,
+          0.073429
+        ],
+        [
+          0.3,
+          0.947714,
+          0.072443
+        ],
+        [
+          0.4,
+          0.680993,
+          0.069938
+        ],
+        [
+          0.5,
+          0.427296,
+          0.064774
+        ],
+        [
+          0.6,
+          0.226531,
+          0.06316
+        ]
+      ]
+    }
+  },
+  "effects": {
+    "adv_cutin_item002": {
+      "resource": {
+        "id": "adv_cutin_item002",
+        "label": "道具展示 ADV_cutin_item002",
+        "type": "cutin",
+        "blocking": true,
+        "texture": "/resource/cutins/ADV_cutin_item002.png",
+        "geometry": {
+          "size": [
+            1.0,
+            1.0
+          ],
+          "scale": [
+            2.0,
+            2.0,
+            2.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "clips": {
+          "entry": {
+            "duration": 0.8333333134651184,
+            "channels": [
+              [
+                {
+                  "time": 0.0,
+                  "coefficients": [
+                    -32.0,
+                    16.0,
+                    8.0,
+                    -4.0
+                  ]
+                },
+                {
+                  "time": 0.5,
+                  "coefficients": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              ],
+              [
+                {
+                  "time": 0.0,
+                  "coefficients": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "time": 0.5,
+                  "coefficients": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              ],
+              [
+                {
+                  "time": 0.0,
+                  "coefficients": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "time": 0.5,
+                  "coefficients": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              ]
+            ],
+            "events": [
+              {
+                "time": 0.8333333134651184,
+                "functionName": "OnAnimationEvent",
+                "data": "",
+                "objectReferenceParameter": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                },
+                "floatParameter": 0.0,
+                "intParameter": 0,
+                "messageOptions": 0
+              }
+            ]
+          },
+          "out": {
+            "duration": 0.5,
+            "channels": [
+              [
+                {
+                  "time": 0.0,
+                  "coefficients": [
+                    -32.0,
+                    32.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "time": 0.5,
+                  "coefficients": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    4.0
+                  ]
+                }
+              ],
+              [
+                {
+                  "time": 0.0,
+                  "coefficients": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "time": 0.5,
+                  "coefficients": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              ],
+              [
+                {
+                  "time": 0.0,
+                  "coefficients": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "time": 0.5,
+                  "coefficients": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              ]
+            ],
+            "events": []
+          }
+        },
+        "entry_done": 0.8333333134651184,
+        "auto_out_seconds": 3,
+        "keep_time": 4.333333313465118
+      },
+      "member": "LIMEOS/assets/downloadassets/assetbundle/images/adv_cutin/ADV_cutin_item002.png",
+      "sha256": "1d08c6570a4557c77b780f6481e76896bf2bb620b39bfde964a1e67529156966",
+      "previewSha256": "8d6aea682e6fd218b4060d893f19a26013bf7bce68882d66fe12301eebb5189c"
+    }
+  },
+  "visual": [
+    {
+      "index": 15,
+      "part": 25,
+      "sceneId": 10170002,
+      "recordingId": "bili-capital-25",
+      "sourceFile": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/25 11-IF库珥修「高洁之物」.mp4",
+      "sourceSha256": "0981f7f936a5a7f7864165568eee7857fe763c07a61914ee649dca31c8b75d8c",
+      "suppliedPTS": 231.4606875,
+      "before": {
+        "sceneId": 10170002,
+        "scenarioId": 13,
+        "stableKey": "s10170002-p25-at0231",
+        "recordingId": "bili-capital-25",
+        "segmentId": "p25-s10170002",
+        "start": 231.0,
+        "end": 231.0,
+        "speaker": "スバル",
+        "sourceText": "―――。",
+        "sourceTextObserved": "――――。",
+        "sourceSpeakerObserved": "スバル",
+        "reference": {
+          "pts": 230.056,
+          "frame": "found-items/15/raw/00035.jpg",
+          "sha256": "bfa2b27c9377d6fd68409c320fb0131d537524a581a05a1cbdab5a0d69c7ee58"
+        },
+        "nativeUniqId": 1017000200013
+      },
+      "after": {
+        "sceneId": 10170002,
+        "scenarioId": 14,
+        "stableKey": "s10170002-p25-at0235",
+        "recordingId": "bili-capital-25",
+        "segmentId": "p25-s10170002",
+        "start": 235.0,
+        "end": 239.0,
+        "speaker": "スバル",
+        "sourceText": "もう、こいつは拾っちまった。拾って、盗品蔵でエルザと出くわした",
+        "sourceTextObserved": "もう、こいつは拾っちまった。\n拾って、盗品蔵でエルザと出くわした",
+        "sourceSpeakerObserved": "スバル",
+        "reference": {
+          "pts": 238.689,
+          "frame": "found-items/15/following/00003.jpg",
+          "sha256": "bd72cb3ebcadc162d5451c00d75017cf9be55f9bd45f5393233d07617c7400d1"
+        },
+        "nativeUniqId": 1017000200014
+      },
+      "overlay": {
+        "scenarioId": 13,
+        "resource": "adv_cutin_item002",
+        "character": "live2d/AC_subaru_butler01",
+        "model": {
+          "character": "live2d/AC_subaru_butler01",
+          "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru_butler01/ac/ac.model3.json",
+          "sha256": "6d83966f22ce77d2fcc9c1d579ed624d9963c8bf7047e0cc08ebaccbbb001bab"
+        },
+        "visibleCostume": "管家装，黑外衣白边，蝴蝶结，棕色马甲。预览 01 和 02 的纹理以及 moc3.gz 均逐字节相同，原片本身不区分这两个编号。",
+        "placement": "after_panel",
+        "firstVisible": 231.356,
+        "centered": 231.689,
+        "startsLeaving": 234.556,
+        "lastVisible": 234.856,
+        "absent": 234.889,
+        "exit": "slide_right",
+        "nextPanelVisible": 234.356,
+        "nextPanelFirstGlyph": 234.423,
+        "previousPanelGone": 231.289,
+        "choiceVisible": null,
+        "choiceLabels": null,
+        "observed": "前句收框后左入、居中。同一人留在场上。下一句框和首字出现时图仍在，随后右移离场。",
+        "previousLine": "――――。",
+        "sourceText": "――――。",
+        "nextLine": "もう、こいつは拾っちまった。\n拾って、盗品蔵でエルザと出くわした",
+        "sha256": "1d08c6570a4557c77b780f6481e76896bf2bb620b39bfde964a1e67529156966",
+        "previewSha256": "8d6aea682e6fd218b4060d893f19a26013bf7bce68882d66fe12301eebb5189c",
+        "samplePTS": 232.556,
+        "sampleJpegSha256": "0d994444b31032055afc2b82ae510c98e2f0348511340d3672e589df70fce28c",
+        "peaks": [
+          {
+            "file": "/home/rikka/Projects/stella/data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/images/adv_cutin/ADV_cutin_item002.png",
+            "sha256": "1d08c6570a4557c77b780f6481e76896bf2bb620b39bfde964a1e67529156966",
+            "peak": [
+              0.992601,
+              121,
+              309
+            ]
+          },
+          {
+            "file": "/home/rikka/Projects/stella/story_crowd_data/assets/preview/cutins/ADV_cutin_item002.webp",
+            "sha256": "8d6aea682e6fd218b4060d893f19a26013bf7bce68882d66fe12301eebb5189c",
+            "peak": [
+              0.993074,
+              121,
+              309
+            ]
+          },
+          {
+            "file": "ADV_cutin_item033.png",
+            "peak": [
+              0.712609,
+              126,
+              306
+            ]
+          },
+          {
+            "file": "ADV_cutin_item005.png",
+            "peak": [
+              0.711032,
+              120,
+              306
+            ]
+          },
+          {
+            "file": "ADV_cutin_item068.png",
+            "peak": [
+              0.706307,
+              123,
+              312
+            ]
+          }
+        ],
+        "landmarks": {
+          "noItem": {
+            "pts": 231.323,
+            "frame": "found-items/15/raw/00073.jpg",
+            "sha256": "45c8792cfac48680d0be89d09b18f4f94403003eabbfdf475433cf7e473d1ef6"
+          },
+          "firstVisible": {
+            "pts": 231.356,
+            "frame": "found-items/15/raw/00074.jpg",
+            "sha256": "ba2f8862a903c439fb59c843a1a25c32bbd35c9c4b6d53aa76a3f9ac87beef95"
+          },
+          "entering": {
+            "pts": 231.489,
+            "frame": "found-items/15/raw/00078.jpg",
+            "sha256": "ac10bca99a6c507a0c48375e6fa03e7b1be9368c8a2f24138c32d0f08ca17794"
+          },
+          "centered": {
+            "pts": 231.689,
+            "frame": "found-items/15/raw/00084.jpg",
+            "sha256": "848de0abceb4c09eda1e614f5491161a1ad4446ccda74286b29b67a4352a1c56"
+          },
+          "stable": {
+            "pts": 232.556,
+            "frame": "found-items/15/raw/00110.jpg",
+            "sha256": "0d994444b31032055afc2b82ae510c98e2f0348511340d3672e589df70fce28c"
+          },
+          "lastStable": {
+            "pts": 234.523,
+            "frame": "found-items/15/raw/00169.jpg",
+            "sha256": "11f83706eab8efadd5a7d50c8c8c9cac501b30cbe0dac6502381ffa04e3af745"
+          },
+          "exitBegan": {
+            "pts": 234.556,
+            "frame": "found-items/15/raw/00170.jpg",
+            "sha256": "08bed260f29555ae22179f89c370eb44d432dbaa2a9666e98b3949c8cde4a45b"
+          },
+          "lastVisible": {
+            "pts": 234.856,
+            "frame": "found-items/15/raw/00179.jpg",
+            "sha256": "e4ff7cc4e8ea143aabb20e359cc4d439425f9c0ca6ed791d9b278d8f64cc8826"
+          },
+          "absent": {
+            "pts": 234.889,
+            "frame": "found-items/15/raw/00180.jpg",
+            "sha256": "63bdb0d2aef4001000e92c2782e842360ad2a8b7141320aff330d6df5e66261b"
+          },
+          "rightExit": {
+            "pts": 234.689,
+            "frame": "found-items/15/raw/00174.jpg",
+            "sha256": "4dfb4ca9fb63a18c2a21b355ae03547f39315d4f1e6f18a3f7b0cdbd0b16e801"
+          },
+          "oldPanelFading": {
+            "pts": 231.223,
+            "frame": "found-items/15/raw/00070.jpg",
+            "sha256": "13fcc0a67270034c369270f4393d11c37fa73597a5748a1a47836802b958cd63"
+          },
+          "oldPanelGone": {
+            "pts": 231.289,
+            "frame": "found-items/15/raw/00072.jpg",
+            "sha256": "62c725507032e5e90923d4c2c5fda969e701504d941914b136b4337a2ff1d686"
+          },
+          "nextPanel": {
+            "pts": 234.356,
+            "frame": "found-items/15/raw/00164.jpg",
+            "sha256": "cb0ac22ad44552253058969f87c2c70e40ee8de8cf779a07ded42f270401eced"
+          },
+          "firstGlyph": {
+            "pts": 234.423,
+            "frame": "found-items/15/raw/00166.jpg",
+            "sha256": "e10b2cdb930c029b1704109bea21547257bfb532d9eba6f818f86286d34ac0c8"
+          }
+        }
+      },
+      "background": {
+        "observed": {
+          "pts": 230.056,
+          "frame": "found-items/15/raw/00035.jpg",
+          "sha256": "bfa2b27c9377d6fd68409c320fb0131d537524a581a05a1cbdab5a0d69c7ee58"
+        },
+        "bg_picture": "bg/bg076b_roswaal",
+        "asset": {
+          "member": "LIMEOS/assets/downloadassets/assetbundle/images/adv_bg/ADV_bg076b_roswaal.png",
+          "memberSha256": "e173e510816ccf4b3d3e69dfa34b15d7984d62ac14fe4741411206223091bcd7",
+          "preview": "preview/backgrounds/ADV_bg076b_roswaal.webp",
+          "previewSha256": "789d79114549b4883c130d89e46f4da45202e210bf891f89c14a83334fcae0ae"
+        },
+        "rank": [
+          {
+            "name": "ADV_bg076b_roswaal",
+            "count": 42,
+            "minimum16MAE": 1.4119
+          },
+          {
+            "name": "ADV_bg023b_slum",
+            "count": 9,
+            "minimum16MAE": 11.6717
+          },
+          {
+            "name": "ADV_bg024b_slum",
+            "count": 7,
+            "minimum16MAE": 11.712
+          },
+          {
+            "name": "ADV_bg076d_roswaal",
+            "count": 6,
+            "minimum16MAE": 14.6289
+          }
+        ]
+      },
+      "sourceWindow": [
+        228.923,
+        236.989
+      ],
+      "fullRateFrames": 243,
+      "dimensions": [
+        480,
+        856
+      ],
+      "log": "found-items/15/raw/decode.log",
+      "logSha256": "155b61084178548273d045f5b41806e5baa47988b43495199f7a1113d7dde650",
+      "trace": "found-items/15/track.json",
+      "traceSha256": "6ff9b7f77511ee88f29498c640e3fd4b3e7d007fdb8dd9016b35286f250989ae"
+    }
+  ],
+  "scriptTimingRecovered": false,
+  "recordedTemplate": {
+    "script": "data/localization/ja-originals/skits/13004/822704.json",
+    "sha256": "177bb32864bd1ba8883f1b4f83c8b3a3313ebe18959438db687ef6f04115e960",
+    "row": 96,
+    "commands": [
+      "PlayFXState,\"ADV_ef_white_fog03\",0",
+      "",
+      "SE,\"cutin_item01\"\nPlayFX,\"adv_cutin_item077\"\nCardOut"
+    ]
+  },
+  "templateUse": "The sample illustrates command order for a visible line followed by an item and immediate card exit. Its item identity is not reused.",
+  "itemPolicy": "Distinguish completed dialogue under the item, arrival after the old panel has cleared, and a retained question. The engine owns the entry animation and user or automatic dismissal. No actor replacement, extra dialogue row or fixed wait solely for a cut-in. Cosmetically identical butler models are represented by the item-adjacent chapter model, without identifying a numeric variant from pixels alone.",
+  "itemDismissals": [
+    {
+      "before": 13,
+      "after": 14,
+      "window": [
+        230.80599999999998,
+        235.639
+      ],
+      "marks": {
+        "part": 25,
+        "sourceSha256": "0981f7f936a5a7f7864165568eee7857fe763c07a61914ee649dca31c8b75d8c",
+        "msg_send": {
+          "cue": 24,
+          "wave": {
+            "id": 65,
+            "sample_rate": 32000,
+            "samples": 27733,
+            "loop": false,
+            "loop_start": 0,
+            "loop_end": 0
+          },
+          "sequence": [
+            {
+              "opcode": 65,
+              "data": [
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            {
+              "opcode": 87,
+              "data": [
+                0,
+                75
+              ]
+            },
+            {
+              "opcode": 5,
+              "data": [
+                1,
+                244
+              ]
+            },
+            {
+              "opcode": 111,
+              "data": [
+                0,
+                0,
+                39,
+                16
+              ]
+            },
+            {
+              "opcode": 111,
+              "data": [
+                0,
+                1,
+                9,
+                196
+              ]
+            }
+          ],
+          "volume": 0.75,
+          "cents": 500,
+          "bank": "se_sys",
+          "bankSha256": "a3485b01727f83420ae3f6d86dcc3d83fcafa018185d477e0edc0109a0ae9045",
+          "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54",
+          "file": "se_sys/msg_send; select.wav"
+        },
+        "captureRate": 16000,
+        "center": 0.09036,
+        "hits": [
+          [
+            231.424375,
+            0.23793,
+            0.09314,
+            [
+              [
+                0.73168,
+                0.09423
+              ],
+              [
+                0.95068,
+                0.09029
+              ],
+              [
+                0.95279,
+                0.08801
+              ],
+              [
+                0.13155,
+                0.10004
+              ]
+            ]
+          ]
+        ],
+        "method": "Full pitched native cue, signed NCC and projection at 16 kHz. Gain centered on each source using peaks with NCC > 0.2 and every quarter of reference energy positive. Retain events within 28% of that median and positive quarter projections. No negative inference is drawn from the absence of a match."
+      }
+    }
+  ],
+  "sceneId": 10170002,
+  "dataHead": "3784bb960c0765cbd97bfe5c1cb9f5c64620d139",
+  "batchId": "8b1bc35aadd9d0270893",
+  "fieldCounts": {
+    "character": 2,
+    "command": 1
+  },
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}
