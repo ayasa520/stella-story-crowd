@@ -1,0 +1,2298 @@
+{
+  "recordingId": "bili-capital-28",
+  "sourceFile": "28 9本篇「结束与开始」.mp4",
+  "sourceSha256": "94a15269228ae1ee3197eaee1fbd8690203c190e3061e4a6f8d8bf5e09e141f1",
+  "findings": {
+    "6": {
+      "motion": {
+        "sceneId": 10040003,
+        "scenarioId": 6,
+        "uniqId": 1004000300006,
+        "stableKey": "s10040003-p28-at0375",
+        "model": "live2d/AC_subaru01",
+        "sourceText": "もういい加減、お前らの顔も見飽きたぜ、トン・チン・カン",
+        "motion": "act_tameiki,face_kangaeru",
+        "file": "28 9本篇「结束与开始」.mp4",
+        "sha256": "94a15269228ae1ee3197eaee1fbd8690203c190e3061e4a6f8d8bf5e09e141f1",
+        "recordingId": "bili-capital-28",
+        "recordingRange": [
+          374.999,
+          377.999
+        ],
+        "reviewer": "/root/subaru_motion",
+        "source": {
+          "timeBase": [
+            1,
+            16000
+          ],
+          "extract": "p28-372-381",
+          "indexSha256": "480fb37e3be0a327fa7c48e424329e90e1a5c936a65595a6f760ffec23a834f7",
+          "frames": 270,
+          "range": [
+            372.022,
+            380.988
+          ],
+          "reviewedEveryFrame": [
+            {
+              "first": 1,
+              "last": 270,
+              "fromPts": 372.022,
+              "toPts": 380.988
+            }
+          ],
+          "method": "FFmpeg -copyts, trim and showinfo, in presentation order. Every BGR24 frame included in ordered contacts. Full-resolution PNGs retain 8-bit luma per frame and RGB anchors every 15 frames. Continuous visual review including preceding panel, actor entry or change, hold and the next boundary. Inspect full-resolution details independently.",
+          "observations": [
+            "The round orange-haired man fades at frames 47–49. The empty alley blurs. Subaru appears faintly at 54 and is opaque around 59–61. Both arms stay low, with the N patch initially high on screen right. The chest settles down and to screen left. He looks toward screen left before facing forward.",
+            "The eyes are still open at frame 76, narrow around 81–84 and close by 87–91. The brows remain knitted, with a slight frown and no visible drops on cheeks or forehead. The eyes remain closed during speech and the pause to frame 191. The fade begins around 192 and the white-haired man arrives at 198–203.",
+            "Full-resolution checks at frames 54, 61, 76, 91 and 181. The visible final Japanese noun list uses centered dots."
+          ]
+        },
+        "rig": {
+          "bindings": {
+            "act_tameiki": {
+              "layer": "motion",
+              "trigger": "act_tameiki",
+              "state": "act_tameiki",
+              "next": "act_normal_w"
+            },
+            "face_kangaeru": {
+              "layer": "face",
+              "trigger": "face_kangaeru",
+              "state": "face_kangaeru",
+              "next": "face_kangaeru_w"
+            }
+          },
+          "controller": "AC_subaru01_ver2",
+          "controllerSha256": "adc6f77fbbe1054d5668c7057974137919fa8f2799e5f4d42a99039c6b25aec3",
+          "clipSha256": {
+            "ac_subaru01_act_normal_w.anim": "c55f7d9162c604fccc7a73f7860f4d2c3f132c6075799849f452f83b8b9f0a66",
+            "ac_subaru01_act_tameiki.anim": "0567335a24d9c0d5b0093510efda1674ba6b573a05ea0249e7bdc2dc216580e1",
+            "ac_subaru01_face_kangaeru.anim": "b0dc11d782b9a6c656f989810c7b59df62faaf23c794cd7f9fd89f9f05f4abb1",
+            "ac_subaru01_face_kangaeru_w.anim": "8a6e20330897e88b5e42cba11027bbcaa24e4a123d493a038ac868ba15608c92"
+          },
+          "validatedInputCount": 476,
+          "mocSha256": "f128efaef72bc832c0dcaf4ebab64a11b31d67fefe018653fab2581809cbc149",
+          "textureSha256": "65ffbc12f0a0d855ec4843a1c2efe9d057334b5bad3814375a72642b2d5c5f7c",
+          "detailSha256": "939c179a9fdd092c6216177238eb95195d523211e2c44010131b6f95d530722a",
+          "manifestSha256": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+          "nativeTracksSha256": "1862903364cf9e5c7549c0b4cf7ac4547116d65a924dcb06c862060a9d314bed",
+          "rigModel": "Installed Cubism Core 5.1.0 and original projection. Controller blend approximated linearly; no extra lip, look, physics or fade synthesized."
+        },
+        "measurements": {
+          "timeAlignment": "For each candidate maximize its mean over a common onset offset of -5 to +5 recording frames. Alignment shifts are measurement nuisance variables, never script waits.",
+          "bodyMethod": "30 supported body tokens, original Unity curves with controller entry and loop transitions, interpolated from 22 Cubism Core projections. Zero-mean normalized texture correlation on ArtMesh76. Bind opaque UV samples by triangle barycentric coordinates. Report the N badge, zipper and stripe as separate probes.",
+          "bodyFrameRange": [
+            58,
+            168
+          ],
+          "badgeFirst18": {
+            "act_zuboshi": 0.8487,
+            "act_zetsubou": 0.8487,
+            "act_tameiki": 0.8487
+          },
+          "badge": {
+            "act_zuboshi": 0.7622,
+            "act_zetsubou": 0.7622,
+            "act_normal_hai": 0.7622
+          },
+          "zip": {
+            "act_zuboshi": 0.5217,
+            "act_normal_hai": 0.5217,
+            "act_kandou_kuzu": 0.5217
+          },
+          "stripeRight": {
+            "act_zuboshi": 0.9214,
+            "act_zetsubou": 0.9214,
+            "act_tameiki": 0.9214
+          },
+          "faceMethod": "At 30 Hz evaluate body without facial override and 46 named expressions. Probe brightness difference of 0.75 and 3.5 px Gaussian scales under projected brows, lashes, nose, iris and sclera. Eye and brow positions are assessed throughout, excluding mouth, targeting local contrast rather than a probability. Separate option switches below.",
+          "faceFrameRange": [
+            58,
+            149
+          ],
+          "faceFirst23": {
+            "face_kangaeru": 61.82,
+            "face_normal02": 15.1805,
+            "face_kandou_kuzu": 13.0631
+          },
+          "faceFull": {
+            "face_kangaeru": 50.4684,
+            "face_normal02": 9.6663,
+            "face_zityou": 7.6062
+          },
+          "faceLast25": {
+            "face_kangaeru": 53.587,
+            "face_zityou": 13.6533,
+            "face_normal02": 10.5914
+          },
+          "scoreFileSha256": {
+            "badge-54.json": "00cb52c456037399c23a267c76b175807e92f2fb1b7c0cb84fe1b529aad8864b",
+            "faces-54-act_tameiki.json": "583c9f4565190b5210204ede03f6430383d7603eeed2203d3923121fc5db2d06"
+          },
+          "independentProbes": {
+            "fullTrajectory": {
+              "candidateOrder": [
+                "act_tameiki,face_kangaeru",
+                "act_kanashimu,face_kangaeru",
+                "act_kandou_kuzu,face_kangaeru",
+                "act_kyodatsu,face_kangaeru",
+                "act_normal_hai,face_kangaeru",
+                "act_zetsubou,face_kangaeru",
+                "act_zuboshi,face_kangaeru",
+                "act_normal,face_kangaeru",
+                "act_tameiki",
+                "act_kanashimu",
+                "act_kandou_kuzu",
+                "act_kyodatsu",
+                "act_normal_hai",
+                "act_zetsubou",
+                "act_zuboshi"
+              ],
+              "sourceFrames": [
+                58,
+                191
+              ],
+              "method": "Each candidate is evaluated over the entire visible performance after four fade frames. Maximize each probe mean over one common time offset in -5..5 ticks. Probe arrays are in candidateOrder. Body correlations and facial contrast use the methods above. Collar probes specifically sample ArtMesh72. No mouth score. Compare every draw order, opacity and projected mesh vertex against the first alternative, at 30 Hz from contact onset to the end plus the allowed 5-tick alignment margin. Keep each tick separately in the per-frame evidence.",
+              "first18": {
+                "badge": [
+                  0.84028,
+                  0.84028,
+                  0.84028,
+                  0.84028,
+                  0.84028,
+                  0.84028,
+                  0.84028,
+                  0.10579,
+                  0.84028,
+                  0.84028,
+                  0.84028,
+                  0.84028,
+                  0.84028,
+                  0.84028,
+                  0.84028
+                ],
+                "zip": [
+                  0.57376,
+                  0.57376,
+                  0.57376,
+                  0.57376,
+                  0.57376,
+                  0.57376,
+                  0.57376,
+                  0.28383,
+                  0.57376,
+                  0.57376,
+                  0.57376,
+                  0.57376,
+                  0.57376,
+                  0.57376,
+                  0.57376
+                ],
+                "stripeRight": [
+                  0.92728,
+                  0.92728,
+                  0.92728,
+                  0.92728,
+                  0.92728,
+                  0.92728,
+                  0.92728,
+                  0.67282,
+                  0.92728,
+                  0.92728,
+                  0.92728,
+                  0.92728,
+                  0.92728,
+                  0.92728,
+                  0.92728
+                ],
+                "collar": [
+                  0.52185,
+                  0.52185,
+                  0.52185,
+                  0.52185,
+                  0.52185,
+                  0.52185,
+                  0.52185,
+                  0.20311,
+                  0.52185,
+                  0.52185,
+                  0.52185,
+                  0.52185,
+                  0.52185,
+                  0.52185,
+                  0.52185
+                ],
+                "face": [
+                  69.07327,
+                  69.07327,
+                  69.07327,
+                  69.07327,
+                  69.07327,
+                  69.07327,
+                  69.07327,
+                  35.18401,
+                  -1.72902,
+                  0.84938,
+                  14.24863,
+                  0.04808,
+                  3.46996,
+                  3.24174,
+                  2.31817
+                ]
+              },
+              "all": {
+                "badge": [
+                  0.7693,
+                  0.7693,
+                  0.7693,
+                  0.7693,
+                  0.7693,
+                  0.7693,
+                  0.7693,
+                  0.60086,
+                  0.7693,
+                  0.7693,
+                  0.7693,
+                  0.7693,
+                  0.7693,
+                  0.7693,
+                  0.7693
+                ],
+                "zip": [
+                  0.5261,
+                  0.5261,
+                  0.5261,
+                  0.5261,
+                  0.5261,
+                  0.5261,
+                  0.5261,
+                  0.42891,
+                  0.5261,
+                  0.5261,
+                  0.5261,
+                  0.5261,
+                  0.5261,
+                  0.5261,
+                  0.5261
+                ],
+                "stripeRight": [
+                  0.92502,
+                  0.92502,
+                  0.92502,
+                  0.92502,
+                  0.92502,
+                  0.92502,
+                  0.92502,
+                  0.85853,
+                  0.92502,
+                  0.92502,
+                  0.92502,
+                  0.92502,
+                  0.92502,
+                  0.92502,
+                  0.92502
+                ],
+                "collar": [
+                  0.49124,
+                  0.52038,
+                  0.49258,
+                  0.49258,
+                  0.49124,
+                  0.49258,
+                  0.49258,
+                  0.39431,
+                  0.49124,
+                  0.52038,
+                  0.49258,
+                  0.49258,
+                  0.49124,
+                  0.49258,
+                  0.49258
+                ],
+                "face": [
+                  50.47572,
+                  50.47572,
+                  50.47572,
+                  50.47572,
+                  50.47572,
+                  50.47572,
+                  50.47572,
+                  36.26455,
+                  5.27621,
+                  0.72154,
+                  4.98007,
+                  -2.85748,
+                  0.89424,
+                  -0.26659,
+                  -0.99675
+                ]
+              },
+              "last25": {
+                "badge": [
+                  0.81626,
+                  0.81626,
+                  0.81626,
+                  0.81626,
+                  0.81626,
+                  0.81626,
+                  0.81626,
+                  0.81627,
+                  0.81626,
+                  0.81626,
+                  0.81626,
+                  0.81626,
+                  0.81626,
+                  0.81626,
+                  0.81626
+                ],
+                "zip": [
+                  0.55129,
+                  0.55129,
+                  0.55129,
+                  0.55129,
+                  0.55129,
+                  0.55129,
+                  0.55129,
+                  0.54074,
+                  0.55129,
+                  0.55129,
+                  0.55129,
+                  0.55129,
+                  0.55129,
+                  0.55129,
+                  0.55129
+                ],
+                "stripeRight": [
+                  0.94648,
+                  0.94648,
+                  0.94648,
+                  0.94648,
+                  0.94648,
+                  0.94648,
+                  0.94648,
+                  0.94648,
+                  0.94648,
+                  0.94648,
+                  0.94648,
+                  0.94648,
+                  0.94648,
+                  0.94648,
+                  0.94648
+                ],
+                "collar": [
+                  0.6093,
+                  0.6353,
+                  0.60916,
+                  0.60916,
+                  0.6093,
+                  0.60916,
+                  0.60916,
+                  0.60915,
+                  0.6093,
+                  0.6353,
+                  0.60916,
+                  0.60916,
+                  0.6093,
+                  0.60916,
+                  0.60916
+                ],
+                "face": [
+                  66.91034,
+                  66.91034,
+                  66.91034,
+                  66.91034,
+                  66.91034,
+                  66.91034,
+                  66.91034,
+                  66.91035,
+                  7.28146,
+                  0.36747,
+                  5.85981,
+                  -4.49949,
+                  0.52811,
+                  -2.23572,
+                  -0.89983
+                ]
+              },
+              "differences": {
+                "tickRange": [
+                  0,
+                  142
+                ],
+                "fps": 30,
+                "durationSeconds": 4.7333,
+                "meshCount": 135,
+                "vertexCount": 4574,
+                "reference": "act_tameiki,face_kangaeru",
+                "versus": {
+                  "act_kanashimu,face_kangaeru": {
+                    "maxOpacityDifference": 2.384185791015625e-07,
+                    "maxOrderDifference": 0,
+                    "maxCoordinateDifferencePx": 1.441991,
+                    "maxVertexDistancePx": 1.96872,
+                    "peakTick": 64,
+                    "meshesAbove1eMinus5px": {
+                      "ArtMesh71": 0.386937,
+                      "ArtMesh75": 0.54007,
+                      "ArtMesh72": 1.441991
+                    }
+                  },
+                  "act_kandou_kuzu,face_kangaeru": {
+                    "maxOpacityDifference": 2.384185791015625e-07,
+                    "maxOrderDifference": 0,
+                    "maxCoordinateDifferencePx": 0.6443,
+                    "maxVertexDistancePx": 0.644453,
+                    "peakTick": 121,
+                    "meshesAbove1eMinus5px": {
+                      "ArtMesh71": 0.372425,
+                      "ArtMesh75": 0.184902,
+                      "ArtMesh72": 0.6443
+                    }
+                  },
+                  "act_kyodatsu,face_kangaeru": {
+                    "maxOpacityDifference": 2.384185791015625e-07,
+                    "maxOrderDifference": 0,
+                    "maxCoordinateDifferencePx": 0.6443,
+                    "maxVertexDistancePx": 0.644453,
+                    "peakTick": 121,
+                    "meshesAbove1eMinus5px": {
+                      "ArtMesh71": 0.372425,
+                      "ArtMesh75": 0.184902,
+                      "ArtMesh72": 0.6443
+                    }
+                  },
+                  "act_normal_hai,face_kangaeru": {
+                    "maxOpacityDifference": 0.0,
+                    "maxOrderDifference": 0,
+                    "maxCoordinateDifferencePx": 0.0,
+                    "maxVertexDistancePx": 0.0,
+                    "peakTick": 0,
+                    "meshesAbove1eMinus5px": {}
+                  },
+                  "act_zetsubou,face_kangaeru": {
+                    "maxOpacityDifference": 2.384185791015625e-07,
+                    "maxOrderDifference": 0,
+                    "maxCoordinateDifferencePx": 0.6443,
+                    "maxVertexDistancePx": 0.644453,
+                    "peakTick": 121,
+                    "meshesAbove1eMinus5px": {
+                      "ArtMesh71": 0.372425,
+                      "ArtMesh75": 0.184902,
+                      "ArtMesh72": 0.6443
+                    }
+                  },
+                  "act_zuboshi,face_kangaeru": {
+                    "maxOpacityDifference": 2.384185791015625e-07,
+                    "maxOrderDifference": 0,
+                    "maxCoordinateDifferencePx": 0.6443,
+                    "maxVertexDistancePx": 0.644453,
+                    "peakTick": 121,
+                    "meshesAbove1eMinus5px": {
+                      "ArtMesh71": 0.372425,
+                      "ArtMesh75": 0.184902,
+                      "ArtMesh72": 0.6443
+                    }
+                  },
+                  "act_normal,face_kangaeru": {
+                    "maxOpacityDifference": 2.980232238769531e-07,
+                    "maxOrderDifference": 0,
+                    "maxCoordinateDifferencePx": 39.514423,
+                    "maxVertexDistancePx": 39.593857,
+                    "peakTick": 15,
+                    "meshesAbove1eMinus5px": {
+                      "ArtMesh18": 8.484148,
+                      "ArtMesh19": 8.104828,
+                      "ArtMesh22": 8.688515,
+                      "ArtMesh23": 7.977121,
+                      "ArtMesh24": 8.702316,
+                      "ArtMesh69": 8.912347,
+                      "ArtMesh70": 7.997173,
+                      "ArtMesh77": 21.983156,
+                      "ArtMesh78": 13.599597,
+                      "ArtMesh68": 8.762598,
+                      "ArtMesh62": 8.405346,
+                      "ArtMesh73": 8.98842,
+                      "ArtMesh74": 8.984364,
+                      "ArtMesh71": 21.496513,
+                      "ArtMesh89": 14.218183,
+                      "ArtMesh93": 8.034776,
+                      "ArtMesh94": 1.739121,
+                      "ArtMesh29": 8.472056,
+                      "ArtMesh30": 8.567799,
+                      "ArtMesh31": 8.637034,
+                      "ArtMesh33": 8.452004,
+                      "ArtMesh34": 8.641856,
+                      "ArtMesh36": 8.104012,
+                      "ArtMesh37": 7.966891,
+                      "ArtMesh38": 8.087558,
+                      "ArtMesh39": 8.13062,
+                      "ArtMesh40": 7.987734,
+                      "ArtMesh41": 8.131767,
+                      "ArtMesh42": 8.135058,
+                      "ArtMesh11": 8.148044,
+                      "ArtMesh98": 8.759945,
+                      "ArtMesh99": 8.201973,
+                      "ArtMesh100": 8.830406,
+                      "ArtMesh111": 8.642749,
+                      "ArtMesh112": 7.952299,
+                      "ArtMesh57": 8.13909,
+                      "ArtMesh56": 8.321951,
+                      "ArtMesh54": 8.307205,
+                      "ArtMesh27": 8.557364,
+                      "ArtMesh28": 8.070465,
+                      "ArtMesh26": 8.058271,
+                      "ArtMesh25": 8.54545,
+                      "ArtMesh114": 8.508792,
+                      "ArtMesh59": 8.657545,
+                      "ArtMesh58": 8.184473,
+                      "ArtMesh32": 8.614407,
+                      "ArtMesh20": 7.859746,
+                      "ArtMesh21": 8.527822,
+                      "ArtMesh97": 8.788262,
+                      "ArtMesh126": 7.942274,
+                      "ArtMesh127": 7.833598,
+                      "ArtMesh128": 7.804082,
+                      "ArtMesh129": 8.729256,
+                      "ArtMesh130": 8.934031,
+                      "ArtMesh14": 7.860384,
+                      "ArtMesh15": 7.840537,
+                      "ArtMesh131": 8.622646,
+                      "ArtMesh132": 8.884719,
+                      "ArtMesh134": 8.751323,
+                      "ArtMesh136": 8.334017,
+                      "ArtMesh140": 7.964646,
+                      "ArtMesh141": 8.61262,
+                      "ArtMesh95": 0.036531,
+                      "ArtMesh90": 6.167488,
+                      "ArtMesh91": 1.299213,
+                      "ArtMesh92": 0.030753,
+                      "ArtMesh137": 8.166361,
+                      "ArtMesh138": 8.30871,
+                      "ArtMesh139": 8.109701,
+                      "ArtMesh12": 7.862629,
+                      "ArtMesh13": 8.55545,
+                      "ArtMesh81": 32.469723,
+                      "ArtMesh84": 32.116348,
+                      "ArtMesh83": 33.970367,
+                      "ArtMesh116": 8.508919,
+                      "ArtMesh65": 8.500347,
+                      "ArtMesh87": 35.988987,
+                      "ArtMesh88": 34.179047,
+                      "ArtMesh85": 34.997944,
+                      "ArtMesh66": 8.517848,
+                      "ArtMesh115": 8.514991,
+                      "ArtMesh79": 35.093914,
+                      "ArtMesh75": 13.789856,
+                      "ArtMesh72": 21.804121,
+                      "ArtMesh86": 34.03088,
+                      "ArtMesh82": 32.768047,
+                      "ArtMesh80": 36.211647,
+                      "ArtMesh76": 39.514423,
+                      "ArtMesh64": 8.495245,
+                      "ArtMesh2": 8.431111,
+                      "ArtMesh3": 8.490042,
+                      "ArtMesh4": 8.284119,
+                      "ArtMesh135": 8.157763,
+                      "ArtMesh6": 8.27524,
+                      "ArtMesh5": 8.533563,
+                      "ArtMesh7": 9.796398,
+                      "ArtMesh8": 10.051416,
+                      "ArtMesh9": 10.714455,
+                      "ArtMesh10": 9.810824,
+                      "ArtMesh16": 9.810824,
+                      "ArtMesh17": 8.166462,
+                      "ArtMesh43": 8.698388,
+                      "ArtMesh44": 8.638973,
+                      "ArtMesh45": 8.196718,
+                      "ArtMesh46": 8.400983,
+                      "ArtMesh113": 8.207279,
+                      "ArtMesh63": 8.481112,
+                      "ArtMesh67": 8.476673,
+                      "ArtMesh103": 8.045694,
+                      "ArtMesh102": 8.252586,
+                      "ArtMesh106": 8.517338,
+                      "ArtMesh105": 8.498358,
+                      "ArtMesh104": 8.71122,
+                      "ArtMesh101": 8.497541,
+                      "ArtMesh133": 8.65132,
+                      "ArtMesh107": 8.699306,
+                      "ArtMesh96": 8.396774,
+                      "ArtMesh61": 8.777599,
+                      "ArtMesh60": 8.347334,
+                      "ArtMesh55": 8.249628,
+                      "ArtMesh53": 8.192101,
+                      "ArtMesh52": 8.149906,
+                      "ArtMesh51": 8.163912,
+                      "ArtMesh50": 8.158707,
+                      "ArtMesh48": 32.972031,
+                      "ArtMesh47": 34.214867,
+                      "ArtMesh49": 8.128197,
+                      "ArtMesh108": 8.331517,
+                      "ArtMesh110": 8.005055,
+                      "ArtMesh109": 8.497235,
+                      "ArtMesh35": 8.618412,
+                      "ArtMesh118": 8.070363,
+                      "ArtMesh117": 8.557339,
+                      "ArtMesh120": 8.048832,
+                      "ArtMesh119": 8.538843
+                    }
+                  },
+                  "act_tameiki": {
+                    "maxOpacityDifference": 0.009999999776482582,
+                    "maxOrderDifference": 0,
+                    "maxCoordinateDifferencePx": 36.537308,
+                    "maxVertexDistancePx": 36.931717,
+                    "peakTick": 12,
+                    "meshesAbove1eMinus5px": {
+                      "ArtMesh18": 29.906731,
+                      "ArtMesh19": 27.635582,
+                      "ArtMesh22": 16.525633,
+                      "ArtMesh23": 15.439997,
+                      "ArtMesh24": 16.063276,
+                      "ArtMesh69": 8.923622,
+                      "ArtMesh70": 10.65886,
+                      "ArtMesh68": 28.537439,
+                      "ArtMesh62": 22.23107,
+                      "ArtMesh73": 14.491199,
+                      "ArtMesh74": 23.404873,
+                      "ArtMesh29": 28.718437,
+                      "ArtMesh30": 17.217665,
+                      "ArtMesh31": 19.626343,
+                      "ArtMesh33": 31.099691,
+                      "ArtMesh34": 32.125889,
+                      "ArtMesh36": 28.449759,
+                      "ArtMesh37": 21.30036,
+                      "ArtMesh38": 16.40132,
+                      "ArtMesh39": 30.669018,
+                      "ArtMesh40": 29.282354,
+                      "ArtMesh41": 31.159718,
+                      "ArtMesh42": 32.140121,
+                      "ArtMesh11": 18.325878,
+                      "ArtMesh98": 18.44129,
+                      "ArtMesh99": 18.7265,
+                      "ArtMesh100": 18.548691,
+                      "ArtMesh111": 20.587435,
+                      "ArtMesh112": 21.552126,
+                      "ArtMesh57": 23.445307,
+                      "ArtMesh56": 24.007233,
+                      "ArtMesh54": 20.780092,
+                      "ArtMesh27": 16.493311,
+                      "ArtMesh28": 16.18634,
+                      "ArtMesh26": 23.490793,
+                      "ArtMesh25": 26.229248,
+                      "ArtMesh114": 17.699257,
+                      "ArtMesh59": 33.161167,
+                      "ArtMesh58": 33.745235,
+                      "ArtMesh32": 29.318733,
+                      "ArtMesh20": 28.647978,
+                      "ArtMesh21": 19.968849,
+                      "ArtMesh97": 20.013845,
+                      "ArtMesh126": 21.619768,
+                      "ArtMesh127": 19.201294,
+                      "ArtMesh128": 17.960573,
+                      "ArtMesh129": 29.153217,
+                      "ArtMesh130": 25.809826,
+                      "ArtMesh14": 21.187235,
+                      "ArtMesh15": 21.139381,
+                      "ArtMesh131": 21.48831,
+                      "ArtMesh132": 19.08536,
+                      "ArtMesh134": 19.286207,
+                      "ArtMesh136": 17.879696,
+                      "ArtMesh140": 30.622181,
+                      "ArtMesh141": 31.49572,
+                      "ArtMesh137": 35.105118,
+                      "ArtMesh138": 31.025148,
+                      "ArtMesh139": 34.428429,
+                      "ArtMesh12": 28.690353,
+                      "ArtMesh13": 19.795759,
+                      "ArtMesh116": 20.362099,
+                      "ArtMesh65": 17.301468,
+                      "ArtMesh66": 21.045023,
+                      "ArtMesh115": 16.496244,
+                      "ArtMesh64": 17.794081,
+                      "ArtMesh2": 15.366014,
+                      "ArtMesh3": 17.828724,
+                      "ArtMesh4": 17.706223,
+                      "ArtMesh135": 17.879696,
+                      "ArtMesh6": 16.054245,
+                      "ArtMesh5": 16.531094,
+                      "ArtMesh8": 36.537308,
+                      "ArtMesh9": 28.51763,
+                      "ArtMesh10": 5.505381,
+                      "ArtMesh16": 5.505381,
+                      "ArtMesh17": 28.384911,
+                      "ArtMesh43": 28.025999,
+                      "ArtMesh44": 25.926332,
+                      "ArtMesh45": 18.368099,
+                      "ArtMesh46": 22.268469,
+                      "ArtMesh113": 16.851023,
+                      "ArtMesh63": 21.409725,
+                      "ArtMesh67": 21.217577,
+                      "ArtMesh103": 11.849812,
+                      "ArtMesh102": 23.733553,
+                      "ArtMesh106": 21.907543,
+                      "ArtMesh105": 17.586933,
+                      "ArtMesh104": 16.088608,
+                      "ArtMesh101": 17.82102,
+                      "ArtMesh133": 19.286207,
+                      "ArtMesh107": 19.445803,
+                      "ArtMesh96": 21.660036,
+                      "ArtMesh61": 12.714347,
+                      "ArtMesh60": 14.167059,
+                      "ArtMesh55": 21.336254,
+                      "ArtMesh53": 18.763311,
+                      "ArtMesh52": 21.492353,
+                      "ArtMesh51": 17.414505,
+                      "ArtMesh50": 20.600115,
+                      "ArtMesh49": 22.4835,
+                      "ArtMesh108": 22.342119,
+                      "ArtMesh110": 15.885568,
+                      "ArtMesh109": 17.954185,
+                      "ArtMesh35": 31.66223,
+                      "ArtMesh118": 16.186365,
+                      "ArtMesh117": 16.493387,
+                      "ArtMesh120": 17.031513,
+                      "ArtMesh119": 18.049496
+                    }
+                  },
+                  "act_kanashimu": {
+                    "maxOpacityDifference": 1.0000499486923218,
+                    "maxOrderDifference": 0,
+                    "maxCoordinateDifferencePx": 41.838764,
+                    "maxVertexDistancePx": 41.839428,
+                    "peakTick": 32,
+                    "meshesAbove1eMinus5px": {
+                      "ArtMesh18": 41.838764,
+                      "ArtMesh19": 38.636318,
+                      "ArtMesh22": 16.525633,
+                      "ArtMesh23": 15.439997,
+                      "ArtMesh24": 16.063276,
+                      "ArtMesh69": 8.923622,
+                      "ArtMesh70": 10.65886,
+                      "ArtMesh68": 28.537439,
+                      "ArtMesh62": 22.23107,
+                      "ArtMesh73": 14.491199,
+                      "ArtMesh74": 23.434618,
+                      "ArtMesh71": 0.386937,
+                      "ArtMesh29": 28.718437,
+                      "ArtMesh30": 17.217665,
+                      "ArtMesh31": 19.626343,
+                      "ArtMesh33": 31.099691,
+                      "ArtMesh34": 32.125889,
+                      "ArtMesh36": 28.506571,
+                      "ArtMesh37": 22.143288,
+                      "ArtMesh38": 16.284225,
+                      "ArtMesh39": 29.764915,
+                      "ArtMesh40": 29.621162,
+                      "ArtMesh41": 30.68384,
+                      "ArtMesh42": 32.147495,
+                      "ArtMesh11": 18.325878,
+                      "ArtMesh98": 18.44129,
+                      "ArtMesh99": 18.7265,
+                      "ArtMesh100": 18.548691,
+                      "ArtMesh111": 20.587435,
+                      "ArtMesh112": 22.19589,
+                      "ArtMesh57": 25.894802,
+                      "ArtMesh56": 27.634842,
+                      "ArtMesh54": 20.780092,
+                      "ArtMesh27": 17.798571,
+                      "ArtMesh28": 17.683186,
+                      "ArtMesh26": 24.006647,
+                      "ArtMesh25": 25.880133,
+                      "ArtMesh114": 17.699257,
+                      "ArtMesh59": 33.161167,
+                      "ArtMesh58": 33.745235,
+                      "ArtMesh32": 29.318733,
+                      "ArtMesh20": 28.647978,
+                      "ArtMesh21": 19.968849,
+                      "ArtMesh97": 20.013845,
+                      "ArtMesh126": 21.619768,
+                      "ArtMesh127": 19.201294,
+                      "ArtMesh128": 17.960573,
+                      "ArtMesh129": 29.219624,
+                      "ArtMesh130": 25.82258,
+                      "ArtMesh14": 21.187235,
+                      "ArtMesh15": 21.139381,
+                      "ArtMesh131": 21.48831,
+                      "ArtMesh132": 19.08536,
+                      "ArtMesh134": 19.286207,
+                      "ArtMesh136": 17.879696,
+                      "ArtMesh140": 30.372456,
+                      "ArtMesh141": 31.49572,
+                      "ArtMesh137": 35.105118,
+                      "ArtMesh138": 31.051298,
+                      "ArtMesh139": 34.428429,
+                      "ArtMesh12": 28.690353,
+                      "ArtMesh13": 19.795759,
+                      "ArtMesh116": 22.735878,
+                      "ArtMesh65": 19.911221,
+                      "ArtMesh66": 22.012493,
+                      "ArtMesh115": 19.306839,
+                      "ArtMesh75": 0.54007,
+                      "ArtMesh72": 1.441991,
+                      "ArtMesh64": 19.197407,
+                      "ArtMesh2": 17.336367,
+                      "ArtMesh3": 17.522646,
+                      "ArtMesh4": 17.40147,
+                      "ArtMesh135": 17.879696,
+                      "ArtMesh6": 18.252298,
+                      "ArtMesh5": 16.709515,
+                      "ArtMesh8": 36.537308,
+                      "ArtMesh9": 28.51763,
+                      "ArtMesh10": 5.505381,
+                      "ArtMesh16": 5.505381,
+                      "ArtMesh17": 28.996326,
+                      "ArtMesh43": 28.025999,
+                      "ArtMesh44": 25.926332,
+                      "ArtMesh45": 18.368099,
+                      "ArtMesh46": 22.268469,
+                      "ArtMesh113": 16.851023,
+                      "ArtMesh63": 20.551899,
+                      "ArtMesh67": 20.498428,
+                      "ArtMesh103": 11.849812,
+                      "ArtMesh102": 23.733553,
+                      "ArtMesh106": 22.71904,
+                      "ArtMesh105": 18.93392,
+                      "ArtMesh104": 16.088608,
+                      "ArtMesh101": 19.821028,
+                      "ArtMesh133": 19.286207,
+                      "ArtMesh107": 19.445803,
+                      "ArtMesh96": 21.741417,
+                      "ArtMesh61": 12.714347,
+                      "ArtMesh60": 14.167059,
+                      "ArtMesh55": 21.336254,
+                      "ArtMesh53": 18.763311,
+                      "ArtMesh52": 21.492353,
+                      "ArtMesh51": 17.414505,
+                      "ArtMesh50": 20.600115,
+                      "ArtMesh49": 23.498348,
+                      "ArtMesh108": 21.685011,
+                      "ArtMesh110": 16.429152,
+                      "ArtMesh109": 17.668823,
+                      "ArtMesh35": 31.66223,
+                      "ArtMesh118": 17.683237,
+                      "ArtMesh117": 17.798571,
+                      "ArtMesh120": 17.529432,
+                      "ArtMesh119": 17.571039
+                    }
+                  },
+                  "act_kandou_kuzu": {
+                    "maxOpacityDifference": 1.0000500679016113,
+                    "maxOrderDifference": 0,
+                    "maxCoordinateDifferencePx": 35.220768,
+                    "maxVertexDistancePx": 37.367245,
+                    "peakTick": 34,
+                    "meshesAbove1eMinus5px": {
+                      "ArtMesh18": 31.171021,
+                      "ArtMesh19": 29.918108,
+                      "ArtMesh22": 17.997198,
+                      "ArtMesh23": 13.179945,
+                      "ArtMesh24": 17.837118,
+                      "ArtMesh69": 12.692612,
+                      "ArtMesh70": 8.890828,
+                      "ArtMesh68": 26.565201,
+                      "ArtMesh62": 21.992851,
+                      "ArtMesh73": 14.020015,
+                      "ArtMesh74": 20.3722,
+                      "ArtMesh71": 0.372425,
+                      "ArtMesh29": 25.862072,
+                      "ArtMesh30": 20.451921,
+                      "ArtMesh31": 18.251438,
+                      "ArtMesh33": 26.913754,
+                      "ArtMesh34": 29.544758,
+                      "ArtMesh36": 25.037128,
+                      "ArtMesh37": 17.608974,
+                      "ArtMesh38": 14.942535,
+                      "ArtMesh39": 25.163509,
+                      "ArtMesh40": 26.106848,
+                      "ArtMesh41": 27.840893,
+                      "ArtMesh42": 28.614328,
+                      "ArtMesh11": 16.921816,
+                      "ArtMesh98": 19.089417,
+                      "ArtMesh99": 17.494635,
+                      "ArtMesh100": 18.800915,
+                      "ArtMesh111": 18.125669,
+                      "ArtMesh112": 17.889364,
+                      "ArtMesh57": 26.513899,
+                      "ArtMesh56": 21.032293,
+                      "ArtMesh54": 23.51013,
+                      "ArtMesh27": 23.872816,
+                      "ArtMesh28": 20.820604,
+                      "ArtMesh26": 19.331795,
+                      "ArtMesh25": 21.875374,
+                      "ArtMesh114": 18.582134,
+                      "ArtMesh59": 30.770041,
+                      "ArtMesh58": 28.597441,
+                      "ArtMesh32": 26.996485,
+                      "ArtMesh20": 20.038782,
+                      "ArtMesh21": 21.235741,
+                      "ArtMesh97": 18.523256,
+                      "ArtMesh126": 17.849043,
+                      "ArtMesh127": 15.548918,
+                      "ArtMesh128": 14.505529,
+                      "ArtMesh129": 27.03414,
+                      "ArtMesh130": 24.657019,
+                      "ArtMesh14": 18.013702,
+                      "ArtMesh15": 15.658681,
+                      "ArtMesh131": 18.412539,
+                      "ArtMesh132": 18.281363,
+                      "ArtMesh134": 20.065561,
+                      "ArtMesh136": 17.551371,
+                      "ArtMesh140": 27.328892,
+                      "ArtMesh141": 28.898926,
+                      "ArtMesh137": 35.220768,
+                      "ArtMesh138": 29.176329,
+                      "ArtMesh139": 30.520191,
+                      "ArtMesh12": 20.687399,
+                      "ArtMesh13": 20.145639,
+                      "ArtMesh116": 21.301407,
+                      "ArtMesh65": 21.242527,
+                      "ArtMesh66": 19.68642,
+                      "ArtMesh115": 21.22217,
+                      "ArtMesh75": 0.184902,
+                      "ArtMesh72": 0.6443,
+                      "ArtMesh64": 21.154209,
+                      "ArtMesh2": 13.551994,
+                      "ArtMesh3": 18.434605,
+                      "ArtMesh4": 16.932837,
+                      "ArtMesh135": 17.551371,
+                      "ArtMesh6": 19.164928,
+                      "ArtMesh5": 21.300844,
+                      "ArtMesh8": 33.649342,
+                      "ArtMesh9": 26.33374,
+                      "ArtMesh10": 5.108739,
+                      "ArtMesh16": 5.108739,
+                      "ArtMesh17": 25.098381,
+                      "ArtMesh43": 25.641939,
+                      "ArtMesh44": 23.091652,
+                      "ArtMesh45": 17.02095,
+                      "ArtMesh46": 22.168774,
+                      "ArtMesh113": 16.183764,
+                      "ArtMesh63": 19.144468,
+                      "ArtMesh67": 20.471081,
+                      "ArtMesh103": 9.353275,
+                      "ArtMesh102": 22.278086,
+                      "ArtMesh106": 19.943314,
+                      "ArtMesh105": 20.900173,
+                      "ArtMesh104": 17.811504,
+                      "ArtMesh101": 21.53738,
+                      "ArtMesh133": 20.065561,
+                      "ArtMesh107": 20.713331,
+                      "ArtMesh96": 21.684681,
+                      "ArtMesh61": 13.298824,
+                      "ArtMesh60": 13.424211,
+                      "ArtMesh55": 20.559118,
+                      "ArtMesh53": 17.629536,
+                      "ArtMesh52": 17.237537,
+                      "ArtMesh51": 15.910236,
+                      "ArtMesh50": 16.534767,
+                      "ArtMesh49": 23.839945,
+                      "ArtMesh108": 14.032719,
+                      "ArtMesh110": 15.648209,
+                      "ArtMesh109": 16.541628,
+                      "ArtMesh35": 29.130667,
+                      "ArtMesh118": 20.820885,
+                      "ArtMesh117": 23.872971,
+                      "ArtMesh120": 18.043118,
+                      "ArtMesh119": 21.910553
+                    }
+                  },
+                  "act_kyodatsu": {
+                    "maxOpacityDifference": 1.0000499486923218,
+                    "maxOrderDifference": 0,
+                    "maxCoordinateDifferencePx": 57.806175,
+                    "maxVertexDistancePx": 60.682247,
+                    "peakTick": 14,
+                    "meshesAbove1eMinus5px": {
+                      "ArtMesh18": 29.460793,
+                      "ArtMesh19": 28.006483,
+                      "ArtMesh22": 11.071018,
+                      "ArtMesh23": 17.329376,
+                      "ArtMesh24": 12.876963,
+                      "ArtMesh69": 19.388626,
+                      "ArtMesh70": 21.126554,
+                      "ArtMesh68": 35.00465,
+                      "ArtMesh62": 18.160952,
+                      "ArtMesh73": 11.264748,
+                      "ArtMesh74": 54.926182,
+                      "ArtMesh71": 0.372425,
+                      "ArtMesh29": 18.748053,
+                      "ArtMesh30": 15.897905,
+                      "ArtMesh31": 17.988993,
+                      "ArtMesh33": 16.893009,
+                      "ArtMesh34": 19.2383,
+                      "ArtMesh36": 25.412138,
+                      "ArtMesh37": 23.760672,
+                      "ArtMesh38": 15.943732,
+                      "ArtMesh39": 23.574238,
+                      "ArtMesh40": 30.777311,
+                      "ArtMesh41": 30.261993,
+                      "ArtMesh42": 31.817183,
+                      "ArtMesh11": 17.471676,
+                      "ArtMesh98": 14.409443,
+                      "ArtMesh99": 17.684742,
+                      "ArtMesh100": 15.339283,
+                      "ArtMesh111": 19.432249,
+                      "ArtMesh112": 23.709547,
+                      "ArtMesh57": 19.864231,
+                      "ArtMesh56": 36.133457,
+                      "ArtMesh54": 22.162022,
+                      "ArtMesh27": 19.144529,
+                      "ArtMesh28": 23.230839,
+                      "ArtMesh26": 22.081347,
+                      "ArtMesh25": 17.801527,
+                      "ArtMesh114": 15.700356,
+                      "ArtMesh59": 22.326933,
+                      "ArtMesh58": 34.762222,
+                      "ArtMesh32": 19.480886,
+                      "ArtMesh20": 36.715706,
+                      "ArtMesh21": 30.476824,
+                      "ArtMesh97": 35.274837,
+                      "ArtMesh126": 37.746044,
+                      "ArtMesh127": 32.72604,
+                      "ArtMesh128": 29.308937,
+                      "ArtMesh129": 35.961433,
+                      "ArtMesh130": 29.840811,
+                      "ArtMesh14": 34.750996,
+                      "ArtMesh15": 32.205578,
+                      "ArtMesh131": 40.675282,
+                      "ArtMesh132": 33.632713,
+                      "ArtMesh134": 17.672991,
+                      "ArtMesh136": 17.80154,
+                      "ArtMesh140": 30.375338,
+                      "ArtMesh141": 18.72134,
+                      "ArtMesh137": 57.806175,
+                      "ArtMesh138": 47.582447,
+                      "ArtMesh139": 57.755325,
+                      "ArtMesh12": 36.049984,
+                      "ArtMesh13": 30.900789,
+                      "ArtMesh116": 19.081356,
+                      "ArtMesh65": 17.271467,
+                      "ArtMesh66": 16.034958,
+                      "ArtMesh115": 17.427185,
+                      "ArtMesh75": 0.184902,
+                      "ArtMesh72": 0.6443,
+                      "ArtMesh64": 17.752346,
+                      "ArtMesh2": 12.86907,
+                      "ArtMesh3": 14.219357,
+                      "ArtMesh4": 15.111264,
+                      "ArtMesh135": 17.80154,
+                      "ArtMesh6": 15.63949,
+                      "ArtMesh5": 14.614824,
+                      "ArtMesh8": 46.954666,
+                      "ArtMesh9": 48.660641,
+                      "ArtMesh10": 14.638396,
+                      "ArtMesh16": 14.638396,
+                      "ArtMesh17": 29.439425,
+                      "ArtMesh43": 18.377306,
+                      "ArtMesh44": 18.29694,
+                      "ArtMesh45": 20.700985,
+                      "ArtMesh46": 18.541546,
+                      "ArtMesh113": 15.340182,
+                      "ArtMesh63": 15.221471,
+                      "ArtMesh67": 17.509584,
+                      "ArtMesh103": 14.798502,
+                      "ArtMesh102": 26.93878,
+                      "ArtMesh106": 16.239607,
+                      "ArtMesh105": 16.544205,
+                      "ArtMesh104": 13.59873,
+                      "ArtMesh101": 16.830078,
+                      "ArtMesh133": 17.672991,
+                      "ArtMesh107": 28.87936,
+                      "ArtMesh96": 18.147711,
+                      "ArtMesh61": 16.500202,
+                      "ArtMesh60": 15.369535,
+                      "ArtMesh55": 32.049931,
+                      "ArtMesh53": 23.808872,
+                      "ArtMesh52": 18.806349,
+                      "ArtMesh51": 17.245853,
+                      "ArtMesh50": 17.196337,
+                      "ArtMesh49": 22.062172,
+                      "ArtMesh108": 28.768959,
+                      "ArtMesh110": 17.12756,
+                      "ArtMesh109": 15.700766,
+                      "ArtMesh35": 20.62649,
+                      "ArtMesh118": 23.231068,
+                      "ArtMesh117": 19.144623,
+                      "ArtMesh120": 20.475266,
+                      "ArtMesh119": 18.33713
+                    }
+                  },
+                  "act_normal_hai": {
+                    "maxOpacityDifference": 1.0,
+                    "maxOrderDifference": 0,
+                    "maxCoordinateDifferencePx": 44.343647,
+                    "maxVertexDistancePx": 45.592533,
+                    "peakTick": 14,
+                    "meshesAbove1eMinus5px": {
+                      "ArtMesh18": 28.268274,
+                      "ArtMesh19": 28.319195,
+                      "ArtMesh22": 9.356324,
+                      "ArtMesh23": 13.320375,
+                      "ArtMesh24": 10.167293,
+                      "ArtMesh69": 9.450095,
+                      "ArtMesh70": 14.520702,
+                      "ArtMesh68": 27.791998,
+                      "ArtMesh62": 16.792753,
+                      "ArtMesh73": 14.530281,
+                      "ArtMesh74": 28.798157,
+                      "ArtMesh29": 27.292206,
+                      "ArtMesh30": 13.993846,
+                      "ArtMesh31": 12.507607,
+                      "ArtMesh33": 30.34947,
+                      "ArtMesh34": 32.154179,
+                      "ArtMesh36": 27.444786,
+                      "ArtMesh37": 16.771158,
+                      "ArtMesh38": 14.899187,
+                      "ArtMesh39": 29.668255,
+                      "ArtMesh40": 24.899065,
+                      "ArtMesh41": 31.607534,
+                      "ArtMesh42": 31.776773,
+                      "ArtMesh11": 16.466543,
+                      "ArtMesh98": 13.930017,
+                      "ArtMesh99": 17.001228,
+                      "ArtMesh100": 15.135427,
+                      "ArtMesh111": 15.669058,
+                      "ArtMesh112": 16.571718,
+                      "ArtMesh57": 22.364491,
+                      "ArtMesh56": 26.10111,
+                      "ArtMesh54": 21.117849,
+                      "ArtMesh27": 14.615953,
+                      "ArtMesh28": 18.952641,
+                      "ArtMesh26": 19.057121,
+                      "ArtMesh25": 17.538157,
+                      "ArtMesh114": 14.860596,
+                      "ArtMesh59": 31.287579,
+                      "ArtMesh58": 27.744997,
+                      "ArtMesh32": 21.80282,
+                      "ArtMesh20": 33.756199,
+                      "ArtMesh21": 19.932364,
+                      "ArtMesh97": 26.047165,
+                      "ArtMesh126": 28.395273,
+                      "ArtMesh127": 25.586733,
+                      "ArtMesh128": 23.622227,
+                      "ArtMesh129": 23.326391,
+                      "ArtMesh130": 21.451536,
+                      "ArtMesh14": 28.746971,
+                      "ArtMesh15": 28.540819,
+                      "ArtMesh131": 27.058754,
+                      "ArtMesh132": 20.131079,
+                      "ArtMesh134": 14.147369,
+                      "ArtMesh136": 17.964365,
+                      "ArtMesh140": 30.554729,
+                      "ArtMesh141": 30.915707,
+                      "ArtMesh137": 44.343647,
+                      "ArtMesh138": 31.855803,
+                      "ArtMesh139": 44.032799,
+                      "ArtMesh12": 33.533054,
+                      "ArtMesh13": 20.775999,
+                      "ArtMesh116": 20.829964,
+                      "ArtMesh65": 22.07118,
+                      "ArtMesh66": 19.017311,
+                      "ArtMesh115": 22.157951,
+                      "ArtMesh64": 19.865923,
+                      "ArtMesh2": 10.621752,
+                      "ArtMesh3": 11.35465,
+                      "ArtMesh4": 18.824863,
+                      "ArtMesh135": 17.964365,
+                      "ArtMesh6": 20.124584,
+                      "ArtMesh5": 11.799615,
+                      "ArtMesh7": 5.1e-05,
+                      "ArtMesh8": 43.112614,
+                      "ArtMesh9": 38.143475,
+                      "ArtMesh10": 6.892122,
+                      "ArtMesh16": 6.892122,
+                      "ArtMesh17": 23.223236,
+                      "ArtMesh43": 19.258503,
+                      "ArtMesh44": 23.932564,
+                      "ArtMesh45": 19.042709,
+                      "ArtMesh46": 19.022734,
+                      "ArtMesh113": 16.004135,
+                      "ArtMesh63": 20.788328,
+                      "ArtMesh67": 19.887789,
+                      "ArtMesh103": 11.41177,
+                      "ArtMesh102": 22.569744,
+                      "ArtMesh106": 19.17721,
+                      "ArtMesh105": 21.553415,
+                      "ArtMesh104": 10.384789,
+                      "ArtMesh101": 20.397511,
+                      "ArtMesh133": 14.147369,
+                      "ArtMesh107": 21.76199,
+                      "ArtMesh96": 16.235853,
+                      "ArtMesh61": 13.617587,
+                      "ArtMesh60": 13.609358,
+                      "ArtMesh55": 24.079344,
+                      "ArtMesh53": 20.671743,
+                      "ArtMesh52": 18.259678,
+                      "ArtMesh51": 16.50872,
+                      "ArtMesh50": 16.678892,
+                      "ArtMesh49": 29.915787,
+                      "ArtMesh108": 28.952091,
+                      "ArtMesh110": 16.113235,
+                      "ArtMesh109": 12.333879,
+                      "ArtMesh35": 31.733252,
+                      "ArtMesh118": 18.95269,
+                      "ArtMesh117": 14.615985,
+                      "ArtMesh120": 18.392895,
+                      "ArtMesh119": 14.28635
+                    }
+                  },
+                  "act_zetsubou": {
+                    "maxOpacityDifference": 1.0000499486923218,
+                    "maxOrderDifference": 0,
+                    "maxCoordinateDifferencePx": 55.917263,
+                    "maxVertexDistancePx": 55.944279,
+                    "peakTick": 32,
+                    "meshesAbove1eMinus5px": {
+                      "ArtMesh18": 38.486366,
+                      "ArtMesh19": 38.792034,
+                      "ArtMesh22": 12.78299,
+                      "ArtMesh23": 20.425646,
+                      "ArtMesh24": 15.002847,
+                      "ArtMesh69": 18.603977,
+                      "ArtMesh70": 20.512415,
+                      "ArtMesh68": 36.133923,
+                      "ArtMesh62": 18.26149,
+                      "ArtMesh73": 14.362522,
+                      "ArtMesh74": 46.86454,
+                      "ArtMesh71": 0.372425,
+                      "ArtMesh29": 27.525272,
+                      "ArtMesh30": 17.95801,
+                      "ArtMesh31": 20.81226,
+                      "ArtMesh33": 31.079334,
+                      "ArtMesh34": 31.815933,
+                      "ArtMesh36": 36.808624,
+                      "ArtMesh37": 27.42351,
+                      "ArtMesh38": 20.771667,
+                      "ArtMesh39": 38.198605,
+                      "ArtMesh40": 36.583134,
+                      "ArtMesh41": 41.364494,
+                      "ArtMesh42": 42.015629,
+                      "ArtMesh11": 20.43631,
+                      "ArtMesh98": 16.57637,
+                      "ArtMesh99": 20.534985,
+                      "ArtMesh100": 17.425005,
+                      "ArtMesh111": 22.06979,
+                      "ArtMesh112": 28.026356,
+                      "ArtMesh57": 39.503593,
+                      "ArtMesh56": 25.182005,
+                      "ArtMesh54": 26.880354,
+                      "ArtMesh27": 22.76268,
+                      "ArtMesh28": 25.10537,
+                      "ArtMesh26": 27.838112,
+                      "ArtMesh25": 19.619509,
+                      "ArtMesh114": 18.602716,
+                      "ArtMesh59": 30.207758,
+                      "ArtMesh58": 39.867138,
+                      "ArtMesh32": 21.031326,
+                      "ArtMesh20": 32.669441,
+                      "ArtMesh21": 30.983713,
+                      "ArtMesh97": 36.419258,
+                      "ArtMesh126": 38.898781,
+                      "ArtMesh127": 34.061848,
+                      "ArtMesh128": 30.997049,
+                      "ArtMesh129": 35.944431,
+                      "ArtMesh130": 29.013527,
+                      "ArtMesh14": 35.412083,
+                      "ArtMesh15": 31.712116,
+                      "ArtMesh131": 36.798073,
+                      "ArtMesh132": 33.025455,
+                      "ArtMesh134": 20.866779,
+                      "ArtMesh136": 20.514526,
+                      "ArtMesh140": 40.69838,
+                      "ArtMesh141": 29.740732,
+                      "ArtMesh137": 55.917263,
+                      "ArtMesh138": 51.044178,
+                      "ArtMesh139": 51.470612,
+                      "ArtMesh12": 33.880497,
+                      "ArtMesh13": 31.257587,
+                      "ArtMesh116": 14.646152,
+                      "ArtMesh65": 15.534947,
+                      "ArtMesh66": 13.419439,
+                      "ArtMesh115": 15.062896,
+                      "ArtMesh75": 0.184902,
+                      "ArtMesh72": 0.6443,
+                      "ArtMesh64": 15.553621,
+                      "ArtMesh2": 9.208986,
+                      "ArtMesh3": 10.411175,
+                      "ArtMesh4": 12.306098,
+                      "ArtMesh135": 20.514526,
+                      "ArtMesh6": 14.7984,
+                      "ArtMesh5": 11.015395,
+                      "ArtMesh8": 50.357536,
+                      "ArtMesh9": 49.323006,
+                      "ArtMesh10": 15.115474,
+                      "ArtMesh16": 15.115474,
+                      "ArtMesh17": 34.417114,
+                      "ArtMesh43": 20.49663,
+                      "ArtMesh44": 23.173183,
+                      "ArtMesh45": 23.731627,
+                      "ArtMesh46": 21.48279,
+                      "ArtMesh113": 18.489323,
+                      "ArtMesh63": 14.347777,
+                      "ArtMesh67": 15.484283,
+                      "ArtMesh103": 17.609127,
+                      "ArtMesh102": 29.912933,
+                      "ArtMesh106": 14.781869,
+                      "ArtMesh105": 14.432065,
+                      "ArtMesh104": 15.699205,
+                      "ArtMesh101": 14.386299,
+                      "ArtMesh133": 20.866779,
+                      "ArtMesh107": 30.213013,
+                      "ArtMesh96": 18.547159,
+                      "ArtMesh61": 17.450285,
+                      "ArtMesh60": 17.900026,
+                      "ArtMesh55": 34.086262,
+                      "ArtMesh53": 26.499838,
+                      "ArtMesh52": 27.914619,
+                      "ArtMesh51": 20.010866,
+                      "ArtMesh50": 25.270758,
+                      "ArtMesh49": 39.797417,
+                      "ArtMesh108": 38.82127,
+                      "ArtMesh110": 22.396807,
+                      "ArtMesh109": 21.792807,
+                      "ArtMesh35": 31.591003,
+                      "ArtMesh118": 25.105089,
+                      "ArtMesh117": 22.762732,
+                      "ArtMesh120": 20.876564,
+                      "ArtMesh119": 20.233421
+                    }
+                  },
+                  "act_zuboshi": {
+                    "maxOpacityDifference": 1.0000499486923218,
+                    "maxOrderDifference": 0,
+                    "maxCoordinateDifferencePx": 45.996738,
+                    "maxVertexDistancePx": 47.314621,
+                    "peakTick": 12,
+                    "meshesAbove1eMinus5px": {
+                      "ArtMesh18": 27.887194,
+                      "ArtMesh19": 27.83301,
+                      "ArtMesh22": 16.999088,
+                      "ArtMesh23": 15.716048,
+                      "ArtMesh24": 16.870335,
+                      "ArtMesh69": 12.482174,
+                      "ArtMesh70": 12.33865,
+                      "ArtMesh68": 25.29711,
+                      "ArtMesh62": 20.803333,
+                      "ArtMesh73": 12.966879,
+                      "ArtMesh74": 22.541521,
+                      "ArtMesh71": 0.372425,
+                      "ArtMesh29": 28.054239,
+                      "ArtMesh30": 20.818819,
+                      "ArtMesh31": 19.714712,
+                      "ArtMesh33": 30.75856,
+                      "ArtMesh34": 31.687689,
+                      "ArtMesh36": 31.266966,
+                      "ArtMesh37": 19.870302,
+                      "ArtMesh38": 15.830643,
+                      "ArtMesh39": 32.640442,
+                      "ArtMesh40": 30.889687,
+                      "ArtMesh41": 36.085033,
+                      "ArtMesh42": 36.064526,
+                      "ArtMesh11": 16.054985,
+                      "ArtMesh98": 18.056459,
+                      "ArtMesh99": 16.615559,
+                      "ArtMesh100": 17.737217,
+                      "ArtMesh111": 19.00013,
+                      "ArtMesh112": 20.831421,
+                      "ArtMesh57": 22.669447,
+                      "ArtMesh56": 24.372047,
+                      "ArtMesh54": 26.321751,
+                      "ArtMesh27": 22.772333,
+                      "ArtMesh28": 20.946194,
+                      "ArtMesh26": 24.830696,
+                      "ArtMesh25": 20.868589,
+                      "ArtMesh114": 16.951433,
+                      "ArtMesh59": 30.904713,
+                      "ArtMesh58": 35.182335,
+                      "ArtMesh32": 21.858231,
+                      "ArtMesh20": 29.116552,
+                      "ArtMesh21": 20.331387,
+                      "ArtMesh97": 20.66642,
+                      "ArtMesh126": 25.275732,
+                      "ArtMesh127": 21.154795,
+                      "ArtMesh128": 20.519501,
+                      "ArtMesh129": 24.819572,
+                      "ArtMesh130": 25.660103,
+                      "ArtMesh14": 19.831837,
+                      "ArtMesh15": 20.476061,
+                      "ArtMesh131": 20.946091,
+                      "ArtMesh132": 17.030926,
+                      "ArtMesh134": 19.02393,
+                      "ArtMesh136": 17.720354,
+                      "ArtMesh140": 35.011234,
+                      "ArtMesh141": 30.437099,
+                      "ArtMesh137": 45.996738,
+                      "ArtMesh138": 34.651287,
+                      "ArtMesh139": 37.461266,
+                      "ArtMesh12": 30.459492,
+                      "ArtMesh13": 21.312784,
+                      "ArtMesh116": 19.42943,
+                      "ArtMesh65": 20.977289,
+                      "ArtMesh66": 20.167677,
+                      "ArtMesh115": 19.72328,
+                      "ArtMesh75": 0.184902,
+                      "ArtMesh72": 0.6443,
+                      "ArtMesh64": 22.751797,
+                      "ArtMesh2": 15.103355,
+                      "ArtMesh3": 17.955931,
+                      "ArtMesh4": 19.611233,
+                      "ArtMesh135": 17.720354,
+                      "ArtMesh6": 21.206148,
+                      "ArtMesh5": 18.549562,
+                      "ArtMesh8": 38.036476,
+                      "ArtMesh9": 28.384005,
+                      "ArtMesh10": 5.722504,
+                      "ArtMesh16": 5.722504,
+                      "ArtMesh17": 30.714684,
+                      "ArtMesh43": 22.61409,
+                      "ArtMesh44": 23.079456,
+                      "ArtMesh45": 16.155472,
+                      "ArtMesh46": 20.999359,
+                      "ArtMesh113": 15.251089,
+                      "ArtMesh63": 24.794333,
+                      "ArtMesh67": 21.473501,
+                      "ArtMesh103": 12.965755,
+                      "ArtMesh102": 20.748817,
+                      "ArtMesh106": 20.175987,
+                      "ArtMesh105": 20.413845,
+                      "ArtMesh104": 16.843422,
+                      "ArtMesh101": 21.855383,
+                      "ArtMesh133": 19.02393,
+                      "ArtMesh107": 19.449654,
+                      "ArtMesh96": 28.987499,
+                      "ArtMesh61": 12.47549,
+                      "ArtMesh60": 13.199638,
+                      "ArtMesh55": 19.464144,
+                      "ArtMesh53": 16.661222,
+                      "ArtMesh52": 22.810778,
+                      "ArtMesh51": 15.530203,
+                      "ArtMesh50": 20.991272,
+                      "ArtMesh49": 30.534729,
+                      "ArtMesh108": 27.788187,
+                      "ArtMesh110": 17.973089,
+                      "ArtMesh109": 16.388079,
+                      "ArtMesh35": 31.888153,
+                      "ArtMesh118": 20.94599,
+                      "ArtMesh117": 22.772461,
+                      "ArtMesh120": 17.238583,
+                      "ArtMesh119": 20.842543
+                    }
+                  }
+                }
+              },
+              "referenceFilesSha256": {
+                "family-sigh-think-poses.f32": "cb2753edc3e38e804cfff13a0929304f774656e0d45d0f0296eb13533e75f004",
+                "family-sigh-think-geometry.json": "df32c0e081b87e842c5982a28ae7df27a1ad5624aa2f872e67726a26ef262f60"
+              },
+              "perFrameEvidence": {
+                "p28-372-381/family-54-sigh-think-191.json": "e716ea91bc3ae4c5aaffa4831e761292ae3d9b7f8a33063430ca2d0d2cd4061b"
+              }
+            },
+            "authoringExamples": {
+              "root": "data/localization/ja-originals",
+              "model": "live2d/AC_subaru01",
+              "sameModelRows": 1116,
+              "scannedFiles": 440,
+              "skippedFiles": [],
+              "inventorySha256": "5d35b54d9f1a0302e0049576e496ad2963716937c11d7b668a1d90f385a0e134",
+              "candidates": {
+                "act_tameiki,face_kangaeru": {
+                  "bodyInFirstSlot": 89,
+                  "firstTwoSlots": 4,
+                  "exactCsv": 3,
+                  "examples": [
+                    {
+                      "file": "main/rezelos-2020-intro.json",
+                      "sha256": "4aaf15c9a0627b32323bbb1e26dd406e384e21a2614a24132bea6a689a921fb8",
+                      "scenarioId": 9,
+                      "uniqId": 100010009,
+                      "motion": "act_tameiki,face_kangaeru"
+                    },
+                    {
+                      "file": "skits/10000/100151.json",
+                      "sha256": "d19d02e4a84814f29e2c0e6168a942eca2585c071ebc078265593baa71207c0d",
+                      "scenarioId": 12,
+                      "uniqId": 30010015110012,
+                      "motion": "act_tameiki,face_kangaeru"
+                    }
+                  ]
+                },
+                "act_kanashimu,face_kangaeru": {
+                  "bodyInFirstSlot": 0,
+                  "firstTwoSlots": 0,
+                  "exactCsv": 0,
+                  "examples": []
+                },
+                "act_kandou_kuzu,face_kangaeru": {
+                  "bodyInFirstSlot": 0,
+                  "firstTwoSlots": 0,
+                  "exactCsv": 0,
+                  "examples": []
+                },
+                "act_kyodatsu,face_kangaeru": {
+                  "bodyInFirstSlot": 0,
+                  "firstTwoSlots": 0,
+                  "exactCsv": 0,
+                  "examples": []
+                },
+                "act_normal_hai,face_kangaeru": {
+                  "bodyInFirstSlot": 0,
+                  "firstTwoSlots": 0,
+                  "exactCsv": 0,
+                  "examples": []
+                },
+                "act_zetsubou,face_kangaeru": {
+                  "bodyInFirstSlot": 0,
+                  "firstTwoSlots": 0,
+                  "exactCsv": 0,
+                  "examples": []
+                },
+                "act_zuboshi,face_kangaeru": {
+                  "bodyInFirstSlot": 0,
+                  "firstTwoSlots": 0,
+                  "exactCsv": 0,
+                  "examples": []
+                }
+              },
+              "role": "The original rows establish a conventional representative only after the recording independently identifies a pair of visually equivalent actions. They cannot certify which CSV was authored for this line."
+            },
+            "independentCollarAlignment": {
+              "names": [
+                "act_tameiki,face_kangaeru",
+                "act_kanashimu,face_kangaeru",
+                "act_kandou_kuzu,face_kangaeru"
+              ],
+              "frames": [
+                60,
+                191
+              ],
+              "bestShiftBasedOnBadge": 2,
+              "calibrationFrameCount": 47,
+              "firstDivergentTick": 55,
+              "method": "ArtMesh72, 2,000 opaque UV samples. Align the jacket at the badge-optimal shift. At identical pre-divergence collar frames select a single shared offset in the range of one pixel per axis in 0.5-pixel steps. Test the rest with the fixed offset and compare with a freely optimized offset. Stable points have pre-divergence luma standard deviation below 14. Large motion points peak at over 0.7px separation. NearPeak frames have a separation exceeding 0.85px. RMSE measures drift relative to the pre-divergence patch. Sensitive to occlusion, movement phase and physics.",
+              "firstVsSecondDisplacementQuantiles": {
+                "percentiles": [
+                  50,
+                  70,
+                  90,
+                  95,
+                  99,
+                  100
+                ],
+                "pixels": [
+                  0.08741,
+                  0.26103,
+                  0.62884,
+                  0.80962,
+                  1.04054,
+                  1.37003
+                ]
+              },
+              "metrics": {
+                "whole": {
+                  "offset": [
+                    1.0,
+                    1.0
+                  ],
+                  "points": 2000,
+                  "calibrationNcc": 0.759804,
+                  "testFrames": 85,
+                  "frozenOffsetNcc": [
+                    0.81558,
+                    0.72939,
+                    0.8152
+                  ],
+                  "freeOffsetNcc": [
+                    0.81558,
+                    0.78135,
+                    0.8152
+                  ],
+                  "calibrationPatchRMSE": [
+                    4.38437,
+                    9.00628,
+                    4.2983
+                  ]
+                },
+                "wholeNearPeak": {
+                  "offset": [
+                    1.0,
+                    1.0
+                  ],
+                  "points": 2000,
+                  "calibrationNcc": 0.759804,
+                  "testFrames": 47,
+                  "frozenOffsetNcc": [
+                    0.81237,
+                    0.68519,
+                    0.81171
+                  ],
+                  "freeOffsetNcc": [
+                    0.81237,
+                    0.77827,
+                    0.81171
+                  ],
+                  "calibrationPatchRMSE": [
+                    4.76889,
+                    11.26006,
+                    4.66363
+                  ]
+                },
+                "large": {
+                  "offset": [
+                    1.0,
+                    1.0
+                  ],
+                  "points": 577,
+                  "calibrationNcc": 0.699976,
+                  "testFrames": 85,
+                  "frozenOffsetNcc": [
+                    0.81087,
+                    0.61168,
+                    0.80894
+                  ],
+                  "freeOffsetNcc": [
+                    0.81087,
+                    0.72769,
+                    0.80894
+                  ],
+                  "calibrationPatchRMSE": [
+                    6.12005,
+                    14.08998,
+                    6.02514
+                  ]
+                },
+                "largeNearPeak": {
+                  "offset": [
+                    1.0,
+                    1.0
+                  ],
+                  "points": 577,
+                  "calibrationNcc": 0.699976,
+                  "testFrames": 47,
+                  "frozenOffsetNcc": [
+                    0.80112,
+                    0.50255,
+                    0.79857
+                  ],
+                  "freeOffsetNcc": [
+                    0.8024,
+                    0.78909,
+                    0.80069
+                  ],
+                  "calibrationPatchRMSE": [
+                    6.69411,
+                    18.10141,
+                    6.5432
+                  ]
+                },
+                "stable": {
+                  "offset": [
+                    1.0,
+                    1.0
+                  ],
+                  "points": 1767,
+                  "calibrationNcc": 0.782965,
+                  "testFrames": 85,
+                  "frozenOffsetNcc": [
+                    0.81725,
+                    0.74126,
+                    0.81725
+                  ],
+                  "freeOffsetNcc": [
+                    0.81725,
+                    0.79308,
+                    0.81725
+                  ],
+                  "calibrationPatchRMSE": [
+                    3.6091,
+                    7.47872,
+                    3.62774
+                  ]
+                },
+                "stableNearPeak": {
+                  "offset": [
+                    1.0,
+                    1.0
+                  ],
+                  "points": 1767,
+                  "calibrationNcc": 0.782965,
+                  "testFrames": 47,
+                  "frozenOffsetNcc": [
+                    0.81281,
+                    0.70006,
+                    0.81223
+                  ],
+                  "freeOffsetNcc": [
+                    0.8194,
+                    0.78598,
+                    0.82123
+                  ],
+                  "calibrationPatchRMSE": [
+                    3.88207,
+                    9.44501,
+                    3.8857
+                  ]
+                },
+                "stableLarge": {
+                  "offset": [
+                    0.5,
+                    1.0
+                  ],
+                  "points": 409,
+                  "calibrationNcc": 0.752769,
+                  "testFrames": 85,
+                  "frozenOffsetNcc": [
+                    0.81812,
+                    0.74626,
+                    0.81822
+                  ],
+                  "freeOffsetNcc": [
+                    0.81812,
+                    0.77118,
+                    0.81822
+                  ],
+                  "calibrationPatchRMSE": [
+                    4.23709,
+                    10.79651,
+                    4.42015
+                  ]
+                },
+                "stableLargeNearPeak": {
+                  "offset": [
+                    0.5,
+                    1.0
+                  ],
+                  "points": 409,
+                  "calibrationNcc": 0.752769,
+                  "testFrames": 47,
+                  "frozenOffsetNcc": [
+                    0.82857,
+                    0.70174,
+                    0.83077
+                  ],
+                  "freeOffsetNcc": [
+                    0.82857,
+                    0.80556,
+                    0.83077
+                  ],
+                  "calibrationPatchRMSE": [
+                    4.232,
+                    14.49337,
+                    4.3949
+                  ]
+                }
+              },
+              "file": "p28-372-381/collar-54-sigh-think.json",
+              "sha256": "012426ce4227855e4031bf357a5877606bbb35c1ea59978808be444b52694759"
+            },
+            "observedPanel": {
+              "frame": "p28-372-381/00181.png",
+              "pts": 378.022,
+              "sha256": "37b4749ca7c7821aab0e0ef40f2d5174a2c44d4d18a79453eb2b41567a1293eb",
+              "sourceText": "もういい加減、お前らの顔も\n見飽きたぜ、トン・チン・カン"
+            },
+            "faceControl": "act_tameiki alone closes both eyes at 0.900 s and reopens them by 1.867 s. face_kangaeru has both eyes open at 0.933 s, closed by 1.400 s, holding closed. It wins among 46 faces and over body-only. The seven no-override controls also fail the time-aligned face test.",
+            "collarControl": "The larger motion in act_kanashimu starts only at tick 55 on mesh 72. Raw uncalibrated collar texture correlation is slightly higher for this alternative. Fixing a common displacement on 47 identical pre-divergence frames then comparing with the 85 remaining frames reverses this. On the 409 stable high-motion probes the source drift is 4.24 luma units for act_tameiki, 10.80 for act_kanashimu and 4.42 for act_kandou_kuzu. The five other aliases differ from act_tameiki by at most 0.645 px or are identical under this expression. The shirt, face, eye and arm motion agrees in all seven."
+          }
+        },
+        "decision": "Visually equivalent reconstruction. The N badge, stripe, zipper and head establish the sigh family and face_kangaeru. act_normal_hai has identical trajectories under this face. Four other aliases have subpixel differences only. The control for the larger act_kanashimu collar motion favors the smaller motion. Use act_tameiki as the only documented same-model body among these alternatives. The historical body token and full CSV cannot be determined uniquely.",
+        "originalCsvRecovered": false,
+        "clientPlaybackVerified": false,
+        "fullSceneAccepted": false
+      }
+    },
+    "9": {
+      "motion": {
+        "sceneId": 10040003,
+        "scenarioId": 9,
+        "uniqId": 1004000300009,
+        "stableKey": "s10040003-p28-at0405p5",
+        "model": "live2d/AC_subaru01",
+        "sourceText": "こっちも四度目となりゃ学習してんだ。\nてめえらが前回、\n何にビビってたかも覚えてるぜ！",
+        "motion": "act_unazuku,face_shinken",
+        "file": "28 9本篇「结束与开始」.mp4",
+        "sha256": "94a15269228ae1ee3197eaee1fbd8690203c190e3061e4a6f8d8bf5e09e141f1",
+        "recordingId": "bili-capital-28",
+        "recordingRange": [
+          404.9,
+          422.5
+        ],
+        "reviewer": "/root/subaru_motion",
+        "source": {
+          "timeBase": [
+            1,
+            16000
+          ],
+          "extract": "p28-402-426",
+          "indexSha256": "cf375a385b7bb4c660f3f46189e0a771604dffd6aaa1fb240b740bc1bf15bedd",
+          "frames": 720,
+          "range": [
+            402.022,
+            425.988
+          ],
+          "reviewedEveryFrame": [
+            {
+              "first": 1,
+              "last": 720,
+              "fromPts": 402.022,
+              "toPts": 425.988
+            }
+          ],
+          "method": "FFmpeg -copyts, trim and showinfo, in presentation order. Every BGR24 frame included in ordered contacts. Full-resolution PNGs retain 8-bit luma per frame and RGB anchors every 15 frames. Continuous visual review including preceding panel, actor entry or change, hold and the next boundary. Inspect full-resolution details independently.",
+          "observations": [
+            "The white-haired man fades at 72–74. Subaru appears faintly at 79 and is largely opaque by 83. Both arms are down. The N patch first rises on screen right, falls toward center, then settles. The eyes are open even through the downstroke at 106. The brows point inward and the frown persists through the spoken line.",
+            "The two-way menu appears over the lower shirt at frame 218. His frown and open eyes remain unchanged as he waits. At 360–362 the whole stage becomes a floating card. During the left drag the head and gaze favor screen left while the same narrow frown and both low sleeves remain. No new body trigger inferred. Subaru and the card fade together at 577–579. The confirmed left text flashes and disappears before the small orange-haired man enters at 679–684.",
+            "Full resolution at 79, 91, 106, 211, 346, 361, 376, 391, 406, 496, 571, 601, 613, 625 and 676. The second HUD slot shows 14 before the choice and 34 after."
+          ]
+        },
+        "rig": {
+          "bindings": {
+            "act_unazuku": {
+              "layer": "motion",
+              "trigger": "act_unazuku",
+              "state": "act_unazuku",
+              "next": "act_normal_w"
+            },
+            "face_shinken": {
+              "layer": "face",
+              "trigger": "face_shinken_w",
+              "state": "face_shinken_w",
+              "next": null
+            }
+          },
+          "controller": "AC_subaru01_ver2",
+          "controllerSha256": "adc6f77fbbe1054d5668c7057974137919fa8f2799e5f4d42a99039c6b25aec3",
+          "clipSha256": {
+            "ac_subaru01_act_normal_w.anim": "c55f7d9162c604fccc7a73f7860f4d2c3f132c6075799849f452f83b8b9f0a66",
+            "ac_subaru01_act_unazuku.anim": "0da9074c51c76fbb5d527677e3dcf0860e7b49ec17a81d6a781ca7587e58e7b3",
+            "ac_subaru01_face_shinken_w.anim": "aed586477161fac1ae1b7ec7a293f359107f9ac7f11ac86e8408707045b4b9d5"
+          },
+          "validatedInputCount": 476,
+          "mocSha256": "f128efaef72bc832c0dcaf4ebab64a11b31d67fefe018653fab2581809cbc149",
+          "textureSha256": "65ffbc12f0a0d855ec4843a1c2efe9d057334b5bad3814375a72642b2d5c5f7c",
+          "detailSha256": "939c179a9fdd092c6216177238eb95195d523211e2c44010131b6f95d530722a",
+          "manifestSha256": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+          "nativeTracksSha256": "1862903364cf9e5c7549c0b4cf7ac4547116d65a924dcb06c862060a9d314bed",
+          "rigModel": "Installed Cubism Core 5.1.0 and original projection. Controller blend approximated linearly; no extra lip, look, physics or fade synthesized."
+        },
+        "measurements": {
+          "timeAlignment": "For each candidate maximize its mean over a common onset offset of -5 to +5 recording frames. Alignment shifts are measurement nuisance variables, never script waits.",
+          "bodyMethod": "30 supported body tokens, original Unity curves with controller entry and loop transitions, interpolated from 22 Cubism Core projections. Zero-mean normalized texture correlation on ArtMesh76. Bind opaque UV samples by triangle barycentric coordinates. Report the N badge, zipper and stripe as separate probes.",
+          "bodyFrameRange": [
+            83,
+            194
+          ],
+          "badgeFirst18": {
+            "act_uru_kuzu": 0.7646,
+            "act_unazuku": 0.7646,
+            "act_unazuku02": 0.575
+          },
+          "badge": {
+            "act_uru_kuzu": 0.752,
+            "act_unazuku": 0.752,
+            "act_zuboshi": 0.6213
+          },
+          "zip": {
+            "act_uru_kuzu": 0.5408,
+            "act_unazuku": 0.5408,
+            "act_normal": 0.4731
+          },
+          "stripeRight": {
+            "act_uru_kuzu": 0.9209,
+            "act_unazuku": 0.9209,
+            "act_zuboshi": 0.8643
+          },
+          "faceMethod": "At 30 Hz evaluate body without facial override and 46 named expressions. Probe brightness difference of 0.75 and 3.5 px Gaussian scales under projected brows, lashes, nose, iris and sclera. Eye and brow positions are assessed throughout, excluding mouth, targeting local contrast rather than a probability. Separate option switches below.",
+          "faceFrameRange": [
+            83,
+            174
+          ],
+          "faceFirst23": {
+            "face_shinken": 70.4903,
+            "face_kanashimu": 19.3146,
+            "face_kuyashii": 17.5775
+          },
+          "faceFull": {
+            "face_shinken": 60.7417,
+            "face_kanashimu": 19.954,
+            "face_kangaeru": 16.8953
+          },
+          "faceLast25": {
+            "face_shinken": 74.3636,
+            "face_kangaeru": 35.4824,
+            "face_kandou_kuzu": 23.3774
+          },
+          "scoreFileSha256": {
+            "badge-79.json": "20652e98d371d83a000445e274085f6375be4d44990247994c7f58d2e5efdfd1",
+            "faces-79-act_unazuku.json": "0cfc80190731f6256719e1be82ca68544fc7cf0fa743835d6a10ab87e73a807e"
+          },
+          "independentProbes": {
+            "fullTrajectory": {
+              "candidateOrder": [
+                "act_unazuku",
+                "act_uru_kuzu",
+                "act_normal"
+              ],
+              "commonFace": "face_shinken",
+              "sourceFrames": [
+                83,
+                217
+              ],
+              "method": "Each candidate is evaluated over the entire visible performance after four fade frames with the same independent expression override. Maximize each probe mean over one common time offset in -5..5 ticks. Probe arrays are in candidateOrder. Body correlations and facial contrast use the methods above; collar probes specifically sample ArtMesh72. No mouth score. Compare every draw order, opacity and projected mesh vertex for the first two alternatives before comparing to the source, at 30 Hz from contact onset to the end plus the allowed 5-tick alignment margin.",
+              "first18": {
+                "badge": [
+                  0.74243,
+                  0.74243,
+                  0.4949
+                ],
+                "zip": [
+                  0.57955,
+                  0.57955,
+                  0.21
+                ],
+                "stripeRight": [
+                  0.92666,
+                  0.92666,
+                  0.80462
+                ],
+                "collar": [
+                  0.48879,
+                  0.48879,
+                  0.32063
+                ],
+                "face": [
+                  62.9411,
+                  62.9411,
+                  52.5201
+                ]
+              },
+              "all": {
+                "badge": [
+                  0.75454,
+                  0.75454,
+                  0.63269
+                ],
+                "zip": [
+                  0.54247,
+                  0.54247,
+                  0.48093
+                ],
+                "stripeRight": [
+                  0.9224,
+                  0.9224,
+                  0.85821
+                ],
+                "collar": [
+                  0.5003,
+                  0.50171,
+                  0.3407
+                ],
+                "face": [
+                  62.65559,
+                  62.65559,
+                  39.82492
+                ]
+              },
+              "last25": {
+                "badge": [
+                  0.80896,
+                  0.80896,
+                  0.78903
+                ],
+                "zip": [
+                  0.54885,
+                  0.54885,
+                  0.52236
+                ],
+                "stripeRight": [
+                  0.93921,
+                  0.93921,
+                  0.88507
+                ],
+                "collar": [
+                  0.59496,
+                  0.59408,
+                  0.50719
+                ],
+                "face": [
+                  84.38378,
+                  84.38378,
+                  75.31452
+                ]
+              },
+              "differences": {
+                "tickRange": [
+                  0,
+                  143
+                ],
+                "fps": 30,
+                "durationSeconds": 4.7667,
+                "meshCount": 135,
+                "vertexCount": 4574,
+                "maxOpacityDifference": 1.1920928955078125e-07,
+                "maxOrderDifference": 0,
+                "maxCoordinateDifferencePx": 0.644403,
+                "maxVertexDistancePx": 0.644557,
+                "peakTick": 112,
+                "meshesAbove1eMinus5px": {
+                  "ArtMesh71": 0.372371,
+                  "ArtMesh75": 0.184953,
+                  "ArtMesh72": 0.644403
+                }
+              },
+              "referenceFilesSha256": {
+                "pair-act_unazuku-face_shinken-460-poses.f32": "96cf15e8b9ab63af7516845f1bfcdabb0af5f5b9d9c4964b9807c4158bf89ae4",
+                "pair-act_unazuku-face_shinken-460-geometry.json": "6ee93a3ae8b98b28c6bb0ff0add601bc6d9222393fecc280a16ef83e9c5c0e21"
+              },
+              "perFrameEvidence": {
+                "p28-402-426/pair-79-act_unazuku-face_shinken-217.json": "c4229c75a9a5acc177b43b783b5dbd2a9f0ca03cf425986017f811285b0abd17"
+              }
+            },
+            "secondAliasFaceFits": {
+              "face_shinken": 60.7417,
+              "face_kanashimu": 19.954,
+              "face_kangaeru": 16.8953
+            },
+            "secondAliasFaceSha256": "3c86125219517b9e598fb7d7119a0c9e59257e5721846a6d7a09c56b6b2c2ef7",
+            "authoringExamples": {
+              "root": "data/localization/ja-originals",
+              "model": "live2d/AC_subaru01",
+              "sameModelRows": 1116,
+              "scannedFiles": 440,
+              "skippedFiles": [],
+              "inventorySha256": "5d35b54d9f1a0302e0049576e496ad2963716937c11d7b668a1d90f385a0e134",
+              "candidates": {
+                "act_unazuku,face_shinken": {
+                  "bodyInFirstSlot": 213,
+                  "firstTwoSlots": 57,
+                  "exactCsv": 51,
+                  "examples": [
+                    {
+                      "file": "main/rezelos-2020-intro.json",
+                      "sha256": "4aaf15c9a0627b32323bbb1e26dd406e384e21a2614a24132bea6a689a921fb8",
+                      "scenarioId": 68,
+                      "uniqId": 100010076,
+                      "motion": "act_unazuku,face_shinken"
+                    },
+                    {
+                      "file": "main/rezelos-2020-intro.json",
+                      "sha256": "4aaf15c9a0627b32323bbb1e26dd406e384e21a2614a24132bea6a689a921fb8",
+                      "scenarioId": 70,
+                      "uniqId": 100010078,
+                      "motion": "act_unazuku,face_shinken"
+                    }
+                  ]
+                },
+                "act_uru_kuzu,face_shinken": {
+                  "bodyInFirstSlot": 0,
+                  "firstTwoSlots": 0,
+                  "exactCsv": 0,
+                  "examples": []
+                }
+              },
+              "role": "The original rows establish a conventional representative only after the recording independently identifies a pair of visually equivalent actions. They cannot certify which CSV was authored for this line."
+            },
+            "equivalence": "The recording identifies an action family and an independently supported expression. Use its same-model documented representative. Original CSV not uniquely determined.",
+            "idleMenu": {
+              "warning": "Only facial probes remain unoccluded after the menu starts. The lower shirt probes are invalid during the overlay. This extension is retained for the independent face and geometry check. The primary run ends before the overlay.",
+              "extension": {
+                "candidateOrder": [
+                  "act_unazuku",
+                  "act_uru_kuzu",
+                  "act_normal"
+                ],
+                "commonFace": "face_shinken",
+                "sourceFrames": [
+                  83,
+                  359
+                ],
+                "method": "Each candidate is evaluated over the entire visible performance after four fade frames with the same independent expression override. Maximize each probe mean over one common time offset in -5..5 ticks. Probe arrays are in candidateOrder. Body correlations and facial contrast use the methods above; collar probes specifically sample ArtMesh72. No mouth score. Compare every draw order, opacity and projected mesh vertex for the first two alternatives before comparing to the source, at 30 Hz from contact onset to the end plus the allowed 5-tick alignment margin.",
+                "first18": {
+                  "badge": [
+                    0.74243,
+                    0.74243,
+                    0.4949
+                  ],
+                  "zip": [
+                    0.57955,
+                    0.57955,
+                    0.21
+                  ],
+                  "stripeRight": [
+                    0.92666,
+                    0.92666,
+                    0.80462
+                  ],
+                  "collar": [
+                    0.48879,
+                    0.48879,
+                    0.32063
+                  ],
+                  "face": [
+                    62.9411,
+                    62.9411,
+                    52.5201
+                  ]
+                },
+                "all": {
+                  "badge": [
+                    0.38635,
+                    0.38635,
+                    0.32407
+                  ],
+                  "zip": [
+                    0.27028,
+                    0.27028,
+                    0.23863
+                  ],
+                  "stripeRight": [
+                    0.61693,
+                    0.61693,
+                    0.58242
+                  ],
+                  "collar": [
+                    0.24511,
+                    0.24595,
+                    0.15223
+                  ],
+                  "face": [
+                    60.8843,
+                    60.8843,
+                    35.3263
+                  ]
+                },
+                "last25": {
+                  "badge": [
+                    0.04574,
+                    0.04574,
+                    0.02658
+                  ],
+                  "zip": [
+                    0.01405,
+                    0.01405,
+                    -0.00386
+                  ],
+                  "stripeRight": [
+                    0.32348,
+                    0.32348,
+                    0.30607
+                  ],
+                  "collar": [
+                    0.0149,
+                    0.0149,
+                    -0.05767
+                  ],
+                  "face": [
+                    67.04337,
+                    67.04337,
+                    19.55281
+                  ]
+                },
+                "differences": {
+                  "tickRange": [
+                    0,
+                    285
+                  ],
+                  "fps": 30,
+                  "durationSeconds": 9.5,
+                  "meshCount": 135,
+                  "vertexCount": 4574,
+                  "maxOpacityDifference": 1.1920928955078125e-07,
+                  "maxOrderDifference": 0,
+                  "maxCoordinateDifferencePx": 0.644403,
+                  "maxVertexDistancePx": 0.644557,
+                  "peakTick": 112,
+                  "meshesAbove1eMinus5px": {
+                    "ArtMesh71": 0.372371,
+                    "ArtMesh75": 0.184953,
+                    "ArtMesh72": 0.644403
+                  }
+                },
+                "referenceFilesSha256": {
+                  "pair-act_unazuku-face_shinken-460-poses.f32": "96cf15e8b9ab63af7516845f1bfcdabb0af5f5b9d9c4964b9807c4158bf89ae4",
+                  "pair-act_unazuku-face_shinken-460-geometry.json": "6ee93a3ae8b98b28c6bb0ff0add601bc6d9222393fecc280a16ef83e9c5c0e21"
+                },
+                "perFrameEvidence": {
+                  "p28-402-426/pair-79-act_unazuku-face_shinken-359.json": "88ffdba6380f3a86c4a24103a92295362b974c117028889f3e13bb3634df3c8f"
+                }
+              }
+            },
+            "throughDrag": {
+              "sourceFrames": [
+                79,
+                577
+              ],
+              "method": "Raw controller ticks including 5 alignment ticks past disappearance. Compare the two aliases in original stage coordinates. The moving, tilted and partially occluded UI preview is inspected visually, excluded from flat-stage correlations. No script motion inferred from the menu transform.",
+              "file": "p28-402-426/alias-79-577.json",
+              "sha256": "223e0cd132dcf60f71d0acfcc319386bc76ca7974a71bec3fffa100c16d1f9c4",
+              "metrics": {
+                "maxOpacityDifference": 1.1920928955078125e-07,
+                "maxOrderDifference": 0,
+                "maxCoordinateDifferencePx": 0.644403,
+                "maxVertexDistancePx": 0.644557,
+                "peakTick": 112,
+                "meshesAbove1eMinus5px": {
+                  "ArtMesh71": 0.372371,
+                  "ArtMesh75": 0.184953,
+                  "ArtMesh72": 0.644403
+                }
+              }
+            },
+            "observedPanel": {
+              "frame": "p28-402-426/00346.png",
+              "pts": 413.522,
+              "sha256": "66f6d72a1b56d1868df24f9996bf330f9bbe6ff787fa48663e159206fe4a07e6",
+              "sourceText": "こっちも四度目となりゃ学習してんだ。\nてめえらが前回、\n何にビビってたかも覚えてるぜ！"
+            },
+            "faceControl": "The eyes remain open with sharp brows during the dip and the idle menu. The plain act_unazuku would instead close them from 0.967 to 1.233 seconds. The entry and held face score both favor face_shinken. No cheek or forehead marks."
+          }
+        },
+        "decision": "Visually equivalent reconstruction. The recording supports the act_unazuku / act_uru_kuzu movement family with face_shinken. The neutral control gives lower full-run scores. Badge, zipper, stripe and face agree throughout. Small collar and fastener motion differs at subpixel scale in the loop. The dedicated ArtMesh72 score is slightly higher on the alternative. At this scale that does not reliably discriminate the clips. Use act_unazuku as the attested representative of that family. The exact historical body token and CSV remain uncertain. No added delay or inferred timing.",
+        "originalCsvRecovered": false,
+        "clientPlaybackVerified": false,
+        "fullSceneAccepted": false
+      }
+    }
+  },
+  "scope": "Full entry and continuing expression checked against original frames. Equivalent visible motion is recorded when animation overrides make several body tokens indistinguishable.",
+  "originalCsvRecovered": false,
+  "tracks": {
+    "act_tameiki": {
+      "layer": "motion",
+      "trigger": "act_tameiki",
+      "state": "act_tameiki",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru01/ac/motions/AC_subaru01_act_tameiki.motion3.json",
+      "sha256": "5372e37fea962a19ebf9cbe5025cf5441bcd6d13d3090afa70ffa78e3537538b"
+    },
+    "face_kangaeru": {
+      "layer": "face",
+      "trigger": "face_kangaeru",
+      "state": "face_kangaeru",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru01/ac/motions/AC_subaru01_face_kangaeru.motion3.json",
+      "sha256": "242da003a61e3603fddd9a8ee3a70f50df0f016eebc204acb8331b928a3d2b6e"
+    },
+    "act_unazuku": {
+      "layer": "motion",
+      "trigger": "act_unazuku",
+      "state": "act_unazuku",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru01/ac/motions/AC_subaru01_act_unazuku.motion3.json",
+      "sha256": "3c8f42cae8dec7bedcd63be59de12bba057d2ea7578a6454a29663d8a1adf4a6"
+    },
+    "face_shinken": {
+      "layer": "face",
+      "trigger": "face_shinken_w",
+      "state": "face_shinken_w",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru01/ac/motions/AC_subaru01_face_shinken_w.motion3.json",
+      "sha256": "737f596012c2865cd87194e227c4f07797109bea5b441408e19a05ae02f2e7e3"
+    }
+  },
+  "sceneId": 10040003,
+  "dataHead": "aae9e22a61aa885b1d24937291833e9dcbf86630",
+  "batchId": "ea517a9d1be5d7801e1d",
+  "fieldCounts": {
+    "motion": 2
+  },
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}
