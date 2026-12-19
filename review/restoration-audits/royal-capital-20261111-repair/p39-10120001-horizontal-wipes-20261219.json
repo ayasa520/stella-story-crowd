@@ -1,0 +1,244 @@
+{
+  "recordingId": "bili-capital-39",
+  "sourceFile": "39 12-IF奥托「新的出路，新的伙伴」.mp4",
+  "sourceSha256": "d524e1899de95060e61ede105a8bdcb5bb905b55e18ee015b87fadfeb26ce261",
+  "findings": {
+    "21": {
+      "command": {
+        "fromScenario": 20,
+        "toScenario": 21,
+        "method": "Fast darkening, ordinary msg_send and a horizontal reveal only. The incoming card starts fully covered to avoid exposing it before the reveal. This represents the observed black plate without animating an unobserved outward sweep or adding an input wait.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "reviewer": "/root/other_visual",
+  "phaseReference": {
+    "member": "data/localization/ja-originals/main/rezelos-2020-scene-10010001.json",
+    "sha256": "8d99af5d45b7470765e8a6f8d5d40e3a43c52c1a1aab9bcda8636e1ee45a557d",
+    "control": [
+      10010001,
+      21,
+      22
+    ],
+    "out": "Tap\nWipeOut,\"wipe_side_L\",\"\",0\nCardOut\nWait,500",
+    "incoming": "WipeIn",
+    "note": "Use the phase convention only. The control wait is specific to the original panel and has not been copied into the observed transitions."
+  },
+  "masks": {
+    "side_L": {
+      "id": "wipe_side_L",
+      "metadata": {
+        "file": "wipe_side_L-mask.png",
+        "scale": 5,
+        "size": [
+          450,
+          600
+        ],
+        "reverse": false,
+        "animations": {}
+      },
+      "image": "bf1c17d23d1a004fce8a0b2835961ae6ff26b07c5c5bcbee0efac9995a6c77a4",
+      "preview": "preview/player/wipe_side_L-mask.webp",
+      "previewSha256": "ef5fda2999de0aff09d6d902952da79241ae155904048880dc1de323c5b54bae",
+      "duration": 0.7
+    }
+  },
+  "scope": "Directed black wipes matched to both visible panels. A black interval includes native card transitions and loading. Its duration is not evidence of Wait, extra dialogue, custom easing or an authored pause.",
+  "recordedEdges": [
+    {
+      "hash": "d524e1899de95060e61ede105a8bdcb5bb905b55e18ee015b87fadfeb26ce261",
+      "reviewer": "/root/other_visual",
+      "before": {
+        "sceneId": 10120001,
+        "scenarioId": 20,
+        "stableKey": "s10120001-p39-at0098",
+        "start": 98.0,
+        "end": 99.0,
+        "speaker": "オットー",
+        "sourceText": "はい!"
+      },
+      "after": {
+        "sceneId": 10120001,
+        "scenarioId": 21,
+        "stableKey": "s10120001-p39-at0103",
+        "start": 103.0,
+        "end": 104.5,
+        "speaker": "",
+        "sourceText": "――貧民街の外れ・夜"
+      },
+      "start": 99.423,
+      "end": 101.389,
+      "samples": [
+        {
+          "phase": "in",
+          "reference": {
+            "pts": 103.089,
+            "frame": "contracts-39/clip-road/00144.jpg",
+            "sha256": "1411c2d3367d0adc2dd5ec6333da6fdd57f5891134208b9bd2c65a578e0e519f"
+          },
+          "sample": {
+            "pts": 101.789,
+            "frame": "contracts-39/clip-road/00105.jpg",
+            "sha256": "10496452a9f035591f475a414f8f1d522453197092ca07e452cbec05f7169e8e"
+          },
+          "horizontalPercent": [
+            99.94,
+            77.22,
+            16.8,
+            0.0,
+            0.0
+          ],
+          "ranking": [
+            {
+              "mask": "side_L",
+              "inverted": false,
+              "parameter": 0.42584,
+              "rmse": 0.03817,
+              "detailNcc": 0.65063
+            },
+            {
+              "mask": "side_R",
+              "inverted": true,
+              "parameter": 0.24325,
+              "rmse": 0.09152,
+              "detailNcc": -0.37754
+            },
+            {
+              "mask": "shutter_H",
+              "inverted": true,
+              "parameter": 0.09872,
+              "rmse": 0.51523,
+              "detailNcc": -0.00098
+            }
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "pts": 98.323,
+          "frame": "contracts-39/clip-road/00001.jpg",
+          "sha256": "bc7d991fa886db3b1666bd6bbfca3daf1c993447a128428823922e45a9654b7a"
+        },
+        {
+          "pts": 99.323,
+          "frame": "contracts-39/clip-road/00031.jpg",
+          "sha256": "52e673fb94cd8097594547e061b528b842de1c0150857f13edefb0cc9fe1530b"
+        },
+        {
+          "pts": 99.423,
+          "frame": "contracts-39/clip-road/00034.jpg",
+          "sha256": "29ab308d3d62ef5b4df69add4ba4a89d3035db80925b72bb417475012779ffc4"
+        },
+        {
+          "pts": 100.423,
+          "frame": "contracts-39/clip-road/00064.jpg",
+          "sha256": "1df25a03e6a01c647b164087ade4587830f626c3c2da8ced98a813f383e01c05"
+        },
+        {
+          "pts": 101.389,
+          "frame": "contracts-39/clip-road/00093.jpg",
+          "sha256": "922cd4e47cbb40e3ae13767877abcbf0820026050377e132edea63da8b0fb9c5"
+        },
+        {
+          "pts": 101.489,
+          "frame": "contracts-39/clip-road/00096.jpg",
+          "sha256": "6a12997fdcd99ae9f44b04e6b61e5bcfd1dd5114b4e5d23b6e0a074b1287385c"
+        },
+        {
+          "pts": 103.089,
+          "frame": "contracts-39/clip-road/00144.jpg",
+          "sha256": "1411c2d3367d0adc2dd5ec6333da6fdd57f5891134208b9bd2c65a578e0e519f"
+        }
+      ],
+      "shapes": {
+        "in": "side_L"
+      },
+      "original": {
+        "key": "road",
+        "visual": "整体快速暗下，未见出场侧向黑边。由左向右恢复到夜间貧民街外れ。"
+      },
+      "msgSend": [
+        [
+          99.6409375,
+          0.38757,
+          0.14037
+        ]
+      ],
+      "scanIntervalSeconds": [
+        98.07300000000001,
+        100.123
+      ],
+      "interactionCue": {
+        "cue": 24,
+        "wave": {
+          "id": 65,
+          "sample_rate": 32000,
+          "samples": 27733,
+          "loop": false,
+          "loop_start": 0,
+          "loop_end": 0
+        },
+        "sequence": [
+          {
+            "opcode": 65,
+            "data": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "opcode": 87,
+            "data": [
+              0,
+              75
+            ]
+          },
+          {
+            "opcode": 5,
+            "data": [
+              1,
+              244
+            ]
+          },
+          {
+            "opcode": 111,
+            "data": [
+              0,
+              0,
+              39,
+              16
+            ]
+          },
+          {
+            "opcode": 111,
+            "data": [
+              0,
+              1,
+              9,
+              196
+            ]
+          }
+        ],
+        "volume": 0.75,
+        "cents": 500,
+        "bank": "se_sys",
+        "bankSha256": "a3485b01727f83420ae3f6d86dcc3d83fcafa018185d477e0edc0109a0ae9045",
+        "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54",
+        "file": "se_sys/msg_send; select.wav"
+      }
+    }
+  ],
+  "originalCommandPhaseRecovered": false,
+  "sceneId": 10120001,
+  "dataHead": "c3890d95aa9caa10b5d965d78b8a2b3f763e595a",
+  "batchId": "d647f5e412e5c760567b",
+  "fieldCounts": {
+    "command": 1
+  },
+  "originalCsvRecovered": false,
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}
