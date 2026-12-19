@@ -1,0 +1,1176 @@
+{
+  "recordingId": "bili-capital-40",
+  "sourceFile": "40-remote-qn32.mp4",
+  "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+  "findings": {
+    "11": {
+      "motion": {
+        "sceneId": 10130001,
+        "scenarioId": 11,
+        "uniqId": 1013000100011,
+        "stableKey": "s10130001-p40-at0051",
+        "sourceText": "そうなんです。どうやら見回りが強化されてしまったようで",
+        "model": "live2d/AC_otto01",
+        "motion": "act_unazuku,face_shinken",
+        "reviewer": "/root/otto_motion",
+        "recordingId": "bili-capital-40",
+        "sourceFile": "40-remote-qn32.mp4",
+        "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+        "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/40-1-11",
+        "ptsSeconds": [
+          49.356,
+          55.623
+        ],
+        "frameCount": 189,
+        "observationMethod": "Review of consecutive source frames at recorded PTS, including the preceding state, entry, action, hold and next card or transition. Zero-based indices. All clock comparisons are measurements, not script timing.",
+        "timeline": [
+          {
+            "frames": [
+              0,
+              13
+            ],
+            "ptsSeconds": [
+              49.356,
+              49.789
+            ],
+            "event": "Subaru fades in the carriage interior."
+          },
+          {
+            "frames": [
+              14,
+              17
+            ],
+            "ptsSeconds": [
+              49.823,
+              49.923
+            ],
+            "event": "No actor."
+          },
+          {
+            "frames": [
+              18,
+              23
+            ],
+            "ptsSeconds": [
+              49.956,
+              50.123
+            ],
+            "event": "Otto arrives with raised inner brows and open eyes."
+          },
+          {
+            "frames": [
+              24,
+              55
+            ],
+            "ptsSeconds": [
+              50.156,
+              51.189
+            ],
+            "event": "The cape and bow dip in a nod and spring back. His eyelids stay open."
+          },
+          {
+            "frames": [
+              56,
+              110
+            ],
+            "ptsSeconds": [
+              51.223,
+              53.023
+            ],
+            "event": "He speaks with the same tented brows."
+          },
+          {
+            "frames": [
+              111,
+              159
+            ],
+            "ptsSeconds": [
+              53.056,
+              54.656
+            ],
+            "event": "Close-mouthed hold and shallow breathing."
+          },
+          {
+            "frames": [
+              160,
+              188
+            ],
+            "ptsSeconds": [
+              54.689,
+              55.623
+            ],
+            "event": "A new line changes the pose in place. The eyes shut and the head starts to roll for n12."
+          }
+        ],
+        "csvReason": "Bow rises 5.8 px by f26 and falls to 15.5 px below reference by f44. A full act_unazuku without a face would close the eyes and scores 2.910 px vs 0.348 for a static face override. face_shinken matches the eyebrow ridges on 100/101 frames, mean contrast 96.5 vs 28.9 for face_shinken02. No separate overlay.",
+        "rig": {
+          "controller": "AC_otto01_ver2",
+          "nativeClipCount": 45,
+          "bodyCandidates": 13,
+          "faceCandidates": 15,
+          "hashes": {
+            "ac.moc3": "665ab1e67b41439de73f6e379f2a78221826c57cb32ca69c9b8ef174fc1ed633",
+            "native-tracks.json": "2903d7310ad87f2644373a4f4f692920ff86452ad1d6158941fa77be092c8ab4",
+            "detail.json": "cf76c1c987dfe1735743b973a4410c586d89d8d8d3ddee5ebb1506f44f987213",
+            "animation.json": "a8d4ff6b24b9a545a0d20d5a234c7f4ed59afbee815fb3fafab81e3d1c74bd40",
+            "manifest.json": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+            "texture_00.png": "447494d470149cadc51feb57ee98b55b5a4d326da71b48ac0fa8657bba7cb0a1",
+            "ac_otto01_act_normal_w.anim": "7f048068429e91a9c24fe7de7537a32ebb71b816c4451e395929d8c00548e818",
+            "ac_otto01_act_unazuku.anim": "fd82e6280d69ea43a6f6f78834178614b5249bc0ba7ec4a3b017eaaa5a4cf5fc",
+            "ac_otto01_face_normal_w.anim": "5b2ffc681ea6bb0f58f888d4de016500a4f720ca6675b776194150a6e8bd418e",
+            "ac_otto01_face_shinken02_w.anim": "cf295a7ef03e9057809b6e10240e3cf642d98c44ebba77c27807e4ee83dbb7ec",
+            "ac_otto01_face_shinken_w.anim": "5e4c56d9ad36c8d0d086edab94bb55d05112b15ace09e1f8da927824d6839d02"
+          }
+        },
+        "analysis": {
+          "method": "Five source patches tracked from a clear reference by normalized template correlation, with a subpixel peak estimate. Relative XY paths compared against barycentric projections of the original Unity clips through the packaged MOC. One time offset per candidate. No per-point or per-frame registration. RMS is 2D distance in recording pixels.",
+          "probes": [
+            "bow knot",
+            "left cape chevron",
+            "right cape chevron",
+            "hat emblem",
+            "feather base"
+          ],
+          "clearFrames": [
+            22,
+            125
+          ],
+          "ptsSeconds": [
+            50.089,
+            53.523
+          ],
+          "sampleCount": 104,
+          "usableByProbe": [
+            104,
+            104,
+            104,
+            104,
+            104
+          ],
+          "minimumCorrelation": 0.7,
+          "alternatives": {
+            "body": {
+              "act_unazuku": 0.429,
+              "act_ikaru": 3.859,
+              "act_kyouhu": 4.324,
+              "act_bikkuri": 4.324,
+              "act_egao": 5.686
+            },
+            "head": {
+              "act_unazuku,face_shinken03": 0.161,
+              "act_unazuku,face_shinken02": 0.161,
+              "act_unazuku,face_normal": 0.161,
+              "act_unazuku,face_normal02": 0.161,
+              "act_unazuku,face_hohoemu": 0.161
+            },
+            "all": {
+              "act_unazuku,face_shinken03": 0.348,
+              "act_unazuku,face_shinken": 0.348,
+              "act_unazuku,face_odoroku": 0.348,
+              "act_unazuku,face_normal03": 0.348,
+              "act_unazuku,face_shinken02": 0.348
+            }
+          }
+        },
+        "hashes": {
+          "index.json": "5b58eb62f8b7585d157bf2f8ab3798d6f6e1c9935b249bdad560c6496c630445",
+          "pair.json": "d8b993de23fa9ca4aa449a5af9382242f735da7c23e5cc15d12ad2b515f55212"
+        },
+        "limits": {
+          "originalCsvRecovered": false,
+          "authoredAliasUnique": false,
+          "extraLayerProven": false,
+          "lipDriverProven": false,
+          "clientPlaybackVerified": false,
+          "fullSceneAccepted": false
+        },
+        "sourceBasis": "Checked alternate encoding of the same P40 recording. File + original hashes agree with the stored replacement record; source hash matches this node’s review.",
+        "pairing": {
+          "pairCount": 208,
+          "sourceMotionCount": 13,
+          "faceOverrides": 15,
+          "includesBodyOnly": true,
+          "hz": 30,
+          "parameterBasis": "Face parameters override the same-named channels on the body. The controller selects the wait state. No forced hold, added layer, artificial timing or talk driver is inferred.",
+          "projectionSha256": "f738077e99da30bf33c7f58b3e3b40d3ad1912c723d32e4d02876f8f671b02fd",
+          "generatorSha256": "0b82a7bedf973ee9b8d5431a089da71584c6b3ac351fa6e166d55a1ac392979d"
+        },
+        "facialRidges": {
+          "window": [
+            25,
+            125
+          ],
+          "commonOffsetXY": [
+            1.25,
+            1.25
+          ],
+          "calibration": "Recording offset determined before target comparison on five independently identified moving faces over 300 frames. A single global adjustment is applied only to absolute eyebrow and eyelid samples. The relative motion test is unchanged.",
+          "calibrationCards": [
+            "40-2-57",
+            "40-3-34",
+            "40-1-18",
+            "40-2-7",
+            "40-3-51"
+          ],
+          "method": "Bilinear source gray sampled on five opaque texture points per eyebrow and five per upper lid. First column is mean gray 3 px above and below the eyebrow ridge minus center gray. Second column uses the upper lid. No per-face or per-frame fitting.",
+          "ranking": {
+            "act_unazuku,face_shinken": [
+              96.473,
+              151.052
+            ],
+            "act_unazuku,face_shinken02": [
+              28.886,
+              77.616
+            ],
+            "act_unazuku,face_odoroku": [
+              3.407,
+              -10.52
+            ],
+            "act_unazuku,face_normal": [
+              0.078,
+              145.599
+            ],
+            "act_unazuku,face_normal02": [
+              -1.292,
+              145.599
+            ],
+            "act_unazuku,face_normal03": [
+              -1.433,
+              145.599
+            ],
+            "act_unazuku": [
+              -1.772,
+              85.011
+            ],
+            "act_unazuku,face_shinken03": [
+              -10.792,
+              151.052
+            ],
+            "act_unazuku,face_hohoemu": [
+              -11.848,
+              131.65
+            ]
+          },
+          "browWins": 100,
+          "calibrationHash": "d3851ed1b1a78ab225ed29c1ff19490665a6c4ba81aa24e33089d4bca935002d",
+          "sampleHash": "029fc5e1c0dd7d5704f8d94ed3df7e5a0877becca71975340effaa7140e3f9aa",
+          "generatorHash": "4d5fefa0aba70a0a761ffc8bc1edd28d7acc8c87e80c4c2d4149bc847394f87b"
+        },
+        "overlap": {
+          "firstScenario": 11,
+          "secondScenario": 12,
+          "sharedFrames": 69,
+          "startFrameOfSecondInFirst": 120,
+          "identicalBGR24": true,
+          "identicalPTS": true
+        }
+      }
+    },
+    "12": {
+      "motion": {
+        "sceneId": 10130001,
+        "scenarioId": 12,
+        "uniqId": 1013000100012,
+        "stableKey": "s10130001-p40-at0055",
+        "sourceText": "『マヨネーズ』が貧民街の公序良俗を、乱しているとかなんとか……",
+        "model": "live2d/AC_otto01",
+        "motion": "act_nayamu,face_nayamu02",
+        "reviewer": "/root/otto_motion",
+        "recordingId": "bili-capital-40",
+        "sourceFile": "40-remote-qn32.mp4",
+        "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+        "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/40-1-12",
+        "ptsSeconds": [
+          53.356,
+          60.123
+        ],
+        "frameCount": 204,
+        "observationMethod": "Review of consecutive source frames at recorded PTS, including the preceding state, entry, action, hold and next card or transition. Zero-based indices. All clock comparisons are measurements, not script timing.",
+        "timeline": [
+          {
+            "frames": [
+              0,
+              36
+            ],
+            "ptsSeconds": [
+              53.356,
+              54.556
+            ],
+            "event": "Otto is already visible in the carriage, eyes open and inner brows raised on the preceding line."
+          },
+          {
+            "frames": [
+              37,
+              46
+            ],
+            "ptsSeconds": [
+              54.589,
+              54.889
+            ],
+            "event": "New dialogue with no character fade. His eyelids close as the head starts to roll."
+          },
+          {
+            "frames": [
+              47,
+              66
+            ],
+            "ptsSeconds": [
+              54.923,
+              55.556
+            ],
+            "event": "Eyes stay closed, mouth moves and the hat continues to tilt."
+          },
+          {
+            "frames": [
+              67,
+              179
+            ],
+            "ptsSeconds": [
+              55.589,
+              59.323
+            ],
+            "event": "Eyes reopen and look to screen left. The hat leans strongly to screen right. A small sweat mark appears on the screen-left cheek."
+          },
+          {
+            "frames": [
+              180,
+              185
+            ],
+            "ptsSeconds": [
+              59.356,
+              59.523
+            ],
+            "event": "Otto fades out."
+          },
+          {
+            "frames": [
+              186,
+              203
+            ],
+            "ptsSeconds": [
+              59.556,
+              60.123
+            ],
+            "event": "Subaru enters."
+          }
+        ],
+        "csvReason": "An in-place change of pose. The bow and cape follow act_nayamu at 0.495 px RMS and the combined fit with face_nayamu02 is 1.028 px vs 7.834 for act_nayamu alone. The override turns the gaze to -0.8 from +0.6, increases ParamAngleZ and supplies ParamAse 1. No separate sweat overlay or character re-entry inferred.",
+        "rig": {
+          "controller": "AC_otto01_ver2",
+          "nativeClipCount": 45,
+          "bodyCandidates": 13,
+          "faceCandidates": 15,
+          "hashes": {
+            "ac.moc3": "665ab1e67b41439de73f6e379f2a78221826c57cb32ca69c9b8ef174fc1ed633",
+            "native-tracks.json": "2903d7310ad87f2644373a4f4f692920ff86452ad1d6158941fa77be092c8ab4",
+            "detail.json": "cf76c1c987dfe1735743b973a4410c586d89d8d8d3ddee5ebb1506f44f987213",
+            "animation.json": "a8d4ff6b24b9a545a0d20d5a234c7f4ed59afbee815fb3fafab81e3d1c74bd40",
+            "manifest.json": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+            "texture_00.png": "447494d470149cadc51feb57ee98b55b5a4d326da71b48ac0fa8657bba7cb0a1",
+            "ac_otto01_act_nayamu.anim": "223e1ca2c824ba815f9a8d6c5bb018116cf50714799f130f2d8f03dbcd0b6303",
+            "ac_otto01_act_nayamu_w.anim": "4fa63c16f9f1a897c009572fc7d5238b8700983b46bdcde9627363a05eb17236",
+            "ac_otto01_face_nayamu.anim": "60d8df5661f422dd71b56eb7c93e488dfdb60f419b6e965d5ac1915ac1fcfcdb",
+            "ac_otto01_face_nayamu02.anim": "64a748b3cb310b3c682168a0fa4f16e771da9a7c6287e112197ada6334ef3245",
+            "ac_otto01_face_nayamu02_w.anim": "792bf1502ef49607d237b0cf175f9a20564e173bf1e444a4b3c0edbd13f304e6",
+            "ac_otto01_face_nayamu_w.anim": "9a2c6c0c2ba9dec6fcefdce599a69faaa8eca1fddee16ef94610ee7e189b3511"
+          }
+        },
+        "analysis": {
+          "method": "Five source patches tracked from a clear reference by normalized template correlation, with a subpixel peak estimate. Relative XY paths compared against barycentric projections of the original Unity clips through the packaged MOC. One time offset per candidate. No per-point or per-frame registration. RMS is 2D distance in recording pixels.",
+          "probes": [
+            "bow knot",
+            "left cape chevron",
+            "right cape chevron",
+            "hat emblem",
+            "feather base"
+          ],
+          "clearFrames": [
+            44,
+            145
+          ],
+          "ptsSeconds": [
+            54.823,
+            58.189
+          ],
+          "sampleCount": 102,
+          "usableByProbe": [
+            102,
+            102,
+            102,
+            96,
+            102
+          ],
+          "minimumCorrelation": 0.7,
+          "alternatives": {
+            "body": {
+              "act_nayamu": 0.495,
+              "act_normal": 7.343,
+              "act_normal02": 7.343,
+              "act_normal03": 7.343,
+              "act_odoroku": 7.343
+            },
+            "head": {
+              "act_nayamu,face_nayamu02": 1.297,
+              "act_egao,face_nayamu02": 3.955,
+              "act_egao02,face_nayamu02": 3.955,
+              "act_unazuku,face_nayamu02": 4.126,
+              "act_kyouhu,face_nayamu02": 4.814
+            },
+            "all": {
+              "act_nayamu,face_nayamu02": 1.028,
+              "act_egao02,face_nayamu02": 6.537,
+              "act_egao,face_nayamu02": 6.537,
+              "act_unazuku,face_nayamu02": 6.731,
+              "act_odoroku,face_nayamu02": 6.756
+            }
+          }
+        },
+        "hashes": {
+          "index.json": "5e4fbf933db0e4d0af929fe0e544cb89dcf83f28b937d16316b5bbaeee23f059",
+          "pair.json": "0b10914ce8b2577b75b8adb4fb9f4d3ce6d3e12b9ef6860adfa13f7cab253171"
+        },
+        "limits": {
+          "originalCsvRecovered": false,
+          "authoredAliasUnique": false,
+          "extraLayerProven": false,
+          "lipDriverProven": false,
+          "clientPlaybackVerified": false,
+          "fullSceneAccepted": false
+        },
+        "sourceBasis": "Checked alternate encoding of the same P40 recording. File + original hashes agree with the stored replacement record; source hash matches this node’s review.",
+        "pairing": {
+          "pairCount": 208,
+          "sourceMotionCount": 13,
+          "faceOverrides": 15,
+          "includesBodyOnly": true,
+          "hz": 30,
+          "parameterBasis": "Face parameters override the same-named channels on the body. The controller selects the wait state. No forced hold, added layer, artificial timing or talk driver is inferred.",
+          "projectionSha256": "f738077e99da30bf33c7f58b3e3b40d3ad1912c723d32e4d02876f8f671b02fd",
+          "generatorSha256": "0b82a7bedf973ee9b8d5431a089da71584c6b3ac351fa6e166d55a1ac392979d"
+        }
+      }
+    },
+    "18": {
+      "motion": {
+        "sceneId": 10130001,
+        "scenarioId": 18,
+        "uniqId": 1013000100018,
+        "stableKey": "s10130001-p40-at0085",
+        "sourceText": "ええ、それはそうなんですが……",
+        "model": "live2d/AC_otto01",
+        "motion": "act_nayamu",
+        "reviewer": "/root/otto_motion",
+        "recordingId": "bili-capital-40",
+        "sourceFile": "40-remote-qn32.mp4",
+        "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+        "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/40-1-18",
+        "ptsSeconds": [
+          83.356,
+          88.123
+        ],
+        "frameCount": 144,
+        "observationMethod": "Review of consecutive source frames at recorded PTS, including the preceding state, entry, action, hold and next card or transition. Zero-based indices. All clock comparisons are measurements, not script timing.",
+        "timeline": [
+          {
+            "frames": [
+              0,
+              12
+            ],
+            "ptsSeconds": [
+              83.356,
+              83.756
+            ],
+            "event": "Subaru exits."
+          },
+          {
+            "frames": [
+              13,
+              17
+            ],
+            "ptsSeconds": [
+              83.789,
+              83.923
+            ],
+            "event": "No actor."
+          },
+          {
+            "frames": [
+              18,
+              22
+            ],
+            "ptsSeconds": [
+              83.956,
+              84.089
+            ],
+            "event": "Otto enters and narrows his eyes."
+          },
+          {
+            "frames": [
+              23,
+              44
+            ],
+            "ptsSeconds": [
+              84.123,
+              84.823
+            ],
+            "event": "Eyes closed, worried brows and drooping mouth."
+          },
+          {
+            "frames": [
+              45,
+              114
+            ],
+            "ptsSeconds": [
+              84.856,
+              87.156
+            ],
+            "event": "His eyes open under tented brows. The hat partly rights itself. The worried glance is toward screen right, opposite n12. No clear sweat mark."
+          },
+          {
+            "frames": [
+              115,
+              143
+            ],
+            "ptsSeconds": [
+              87.189,
+              88.123
+            ],
+            "event": "Next line on the same actor. His eyes begin closing again with no intervening fade."
+          }
+        ],
+        "csvReason": "act_nayamu alone reproduces all 37 face_nayamu channels over the entry and wait. All five patches track across the 94 measured frames. RMS is 0.529 px vs 6.984 for act_nayamu,face_nayamu02. The latter would hold a greater tilt and turn the gaze the other way with ParamAse 1. The base wait has ParamAse 0.",
+        "rig": {
+          "controller": "AC_otto01_ver2",
+          "nativeClipCount": 45,
+          "bodyCandidates": 13,
+          "faceCandidates": 15,
+          "hashes": {
+            "ac.moc3": "665ab1e67b41439de73f6e379f2a78221826c57cb32ca69c9b8ef174fc1ed633",
+            "native-tracks.json": "2903d7310ad87f2644373a4f4f692920ff86452ad1d6158941fa77be092c8ab4",
+            "detail.json": "cf76c1c987dfe1735743b973a4410c586d89d8d8d3ddee5ebb1506f44f987213",
+            "animation.json": "a8d4ff6b24b9a545a0d20d5a234c7f4ed59afbee815fb3fafab81e3d1c74bd40",
+            "manifest.json": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+            "texture_00.png": "447494d470149cadc51feb57ee98b55b5a4d326da71b48ac0fa8657bba7cb0a1",
+            "ac_otto01_act_nayamu.anim": "223e1ca2c824ba815f9a8d6c5bb018116cf50714799f130f2d8f03dbcd0b6303",
+            "ac_otto01_act_nayamu_w.anim": "4fa63c16f9f1a897c009572fc7d5238b8700983b46bdcde9627363a05eb17236",
+            "ac_otto01_face_nayamu.anim": "60d8df5661f422dd71b56eb7c93e488dfdb60f419b6e965d5ac1915ac1fcfcdb",
+            "ac_otto01_face_nayamu02.anim": "64a748b3cb310b3c682168a0fa4f16e771da9a7c6287e112197ada6334ef3245",
+            "ac_otto01_face_nayamu02_w.anim": "792bf1502ef49607d237b0cf175f9a20564e173bf1e444a4b3c0edbd13f304e6",
+            "ac_otto01_face_nayamu_w.anim": "9a2c6c0c2ba9dec6fcefdce599a69faaa8eca1fddee16ef94610ee7e189b3511"
+          }
+        },
+        "analysis": {
+          "method": "Five source patches tracked from a clear reference by normalized template correlation, with a subpixel peak estimate. Relative XY paths compared against barycentric projections of the original Unity clips through the packaged MOC. One time offset per candidate. No per-point or per-frame registration. RMS is 2D distance in recording pixels.",
+          "probes": [
+            "bow knot",
+            "left cape chevron",
+            "right cape chevron",
+            "hat emblem",
+            "feather base"
+          ],
+          "clearFrames": [
+            21,
+            114
+          ],
+          "ptsSeconds": [
+            84.056,
+            87.156
+          ],
+          "sampleCount": 94,
+          "usableByProbe": [
+            94,
+            94,
+            94,
+            94,
+            94
+          ],
+          "minimumCorrelation": 0.7,
+          "alternatives": {
+            "body": {
+              "act_nayamu": 0.416,
+              "act_normal": 7.385,
+              "act_normal02": 7.385,
+              "act_normal03": 7.385,
+              "act_odoroku": 7.385
+            },
+            "head": {
+              "act_nayamu,face_nayamu": 0.603,
+              "act_nayamu": 0.603,
+              "act_egao02,face_nayamu": 2.423,
+              "act_egao,face_nayamu": 2.423,
+              "act_unazuku,face_nayamu": 3.244
+            },
+            "all": {
+              "act_nayamu,face_nayamu": 0.529,
+              "act_nayamu": 0.529,
+              "act_nayamu,face_kyouhu": 6.012,
+              "act_egao02,face_nayamu": 6.291,
+              "act_egao,face_nayamu": 6.291
+            }
+          }
+        },
+        "hashes": {
+          "index.json": "92c05577088464e73e4d847ce02ef776b3390b237b33cc6de0215c098b4ded3d",
+          "pair.json": "16b9c81c969cdacc5b888e053e2b58b88f6b7d3d8a38185f4f22b344a0289aad"
+        },
+        "limits": {
+          "originalCsvRecovered": false,
+          "authoredAliasUnique": false,
+          "extraLayerProven": false,
+          "lipDriverProven": false,
+          "clientPlaybackVerified": false,
+          "fullSceneAccepted": false
+        },
+        "sourceBasis": "Checked alternate encoding of the same P40 recording. File + original hashes agree with the stored replacement record; source hash matches this node’s review.",
+        "pairing": {
+          "pairCount": 208,
+          "sourceMotionCount": 13,
+          "faceOverrides": 15,
+          "includesBodyOnly": true,
+          "hz": 30,
+          "parameterBasis": "Face parameters override the same-named channels on the body. The controller selects the wait state. No forced hold, added layer, artificial timing or talk driver is inferred.",
+          "projectionSha256": "f738077e99da30bf33c7f58b3e3b40d3ad1912c723d32e4d02876f8f671b02fd",
+          "generatorSha256": "0b82a7bedf973ee9b8d5431a089da71584c6b3ac351fa6e166d55a1ac392979d"
+        }
+      }
+    },
+    "19": {
+      "motion": {
+        "sceneId": 10130001,
+        "scenarioId": 19,
+        "uniqId": 1013000100019,
+        "stableKey": "s10130001-p40-at0087p5",
+        "sourceText": "ナツキさん、売人の伝手とかあるんですか？",
+        "model": "live2d/AC_otto01",
+        "motion": "act_nayamu,face_nayamu02",
+        "reviewer": "/root/otto_motion",
+        "recordingId": "bili-capital-40",
+        "sourceFile": "40-remote-qn32.mp4",
+        "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+        "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/40-1-19",
+        "ptsSeconds": [
+          85.856,
+          110.123
+        ],
+        "frameCount": 729,
+        "observationMethod": "Review of consecutive source frames at recorded PTS, including the preceding state, entry, action, hold and next card or transition. Zero-based indices. All clock comparisons are measurements, not script timing.",
+        "timeline": [
+          {
+            "frames": [
+              0,
+              46
+            ],
+            "ptsSeconds": [
+              85.856,
+              87.389
+            ],
+            "event": "The same Otto is still visible with a near-upright worried glance to screen right from n18."
+          },
+          {
+            "frames": [
+              47,
+              52
+            ],
+            "ptsSeconds": [
+              87.423,
+              87.589
+            ],
+            "event": "His eyes shut again. The head rolls without a fade."
+          },
+          {
+            "frames": [
+              53,
+              70
+            ],
+            "ptsSeconds": [
+              87.623,
+              88.189
+            ],
+            "event": "Eyelids remain closed, brows lift in the centre."
+          },
+          {
+            "frames": [
+              71,
+              90
+            ],
+            "ptsSeconds": [
+              88.223,
+              88.856
+            ],
+            "event": "Eyes reopen and turn to screen left. His head leans further to screen right and a small sweat mark appears on the screen-left cheek."
+          },
+          {
+            "frames": [
+              91,
+              105
+            ],
+            "ptsSeconds": [
+              88.889,
+              89.356
+            ],
+            "event": "The new worried gaze settles."
+          },
+          {
+            "frames": [
+              106,
+              506
+            ],
+            "ptsSeconds": [
+              89.389,
+              102.723
+            ],
+            "event": "The selection display overlaps the lower body. The tilted gaze persists. No second body gesture."
+          },
+          {
+            "frames": [
+              507,
+              649
+            ],
+            "ptsSeconds": [
+              102.756,
+              107.489
+            ],
+            "event": "Dialogue and selection overlays change while the same pose remains."
+          },
+          {
+            "frames": [
+              650,
+              656
+            ],
+            "ptsSeconds": [
+              107.523,
+              107.723
+            ],
+            "event": "Otto fades out."
+          },
+          {
+            "frames": [
+              657,
+              697
+            ],
+            "ptsSeconds": [
+              107.756,
+              109.089
+            ],
+            "event": "Text or selection overlay remains over the carriage."
+          },
+          {
+            "frames": [
+              698,
+              728
+            ],
+            "ptsSeconds": [
+              109.123,
+              110.123
+            ],
+            "event": "Empty carriage before the next character card."
+          }
+        ],
+        "csvReason": "The n18 pose is not simply held. An independent second closure and cape excursion lead to the opposite gaze. act_nayamu body RMS 0.355 px. The combined RMS is 1.094 with face_nayamu02 vs 6.881 with act_nayamu alone. ParamAse supplies the sweat. Bow and hat probes retain all 104 samples. Both cape probes are rejected from f106 when the selection display covers them. No extra command inferred from the long branch hold.",
+        "rig": {
+          "controller": "AC_otto01_ver2",
+          "nativeClipCount": 45,
+          "bodyCandidates": 13,
+          "faceCandidates": 15,
+          "hashes": {
+            "ac.moc3": "665ab1e67b41439de73f6e379f2a78221826c57cb32ca69c9b8ef174fc1ed633",
+            "native-tracks.json": "2903d7310ad87f2644373a4f4f692920ff86452ad1d6158941fa77be092c8ab4",
+            "detail.json": "cf76c1c987dfe1735743b973a4410c586d89d8d8d3ddee5ebb1506f44f987213",
+            "animation.json": "a8d4ff6b24b9a545a0d20d5a234c7f4ed59afbee815fb3fafab81e3d1c74bd40",
+            "manifest.json": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+            "texture_00.png": "447494d470149cadc51feb57ee98b55b5a4d326da71b48ac0fa8657bba7cb0a1",
+            "ac_otto01_act_nayamu.anim": "223e1ca2c824ba815f9a8d6c5bb018116cf50714799f130f2d8f03dbcd0b6303",
+            "ac_otto01_act_nayamu_w.anim": "4fa63c16f9f1a897c009572fc7d5238b8700983b46bdcde9627363a05eb17236",
+            "ac_otto01_face_nayamu.anim": "60d8df5661f422dd71b56eb7c93e488dfdb60f419b6e965d5ac1915ac1fcfcdb",
+            "ac_otto01_face_nayamu02.anim": "64a748b3cb310b3c682168a0fa4f16e771da9a7c6287e112197ada6334ef3245",
+            "ac_otto01_face_nayamu02_w.anim": "792bf1502ef49607d237b0cf175f9a20564e173bf1e444a4b3c0edbd13f304e6",
+            "ac_otto01_face_nayamu_w.anim": "9a2c6c0c2ba9dec6fcefdce599a69faaa8eca1fddee16ef94610ee7e189b3511"
+          }
+        },
+        "analysis": {
+          "method": "Five source patches tracked from a clear reference by normalized template correlation, with a subpixel peak estimate. Relative XY paths compared against barycentric projections of the original Unity clips through the packaged MOC. One time offset per candidate. No per-point or per-frame registration. RMS is 2D distance in recording pixels.",
+          "probes": [
+            "bow knot",
+            "left cape chevron",
+            "right cape chevron",
+            "hat emblem",
+            "feather base"
+          ],
+          "clearFrames": [
+            54,
+            157
+          ],
+          "ptsSeconds": [
+            87.656,
+            91.089
+          ],
+          "sampleCount": 104,
+          "usableByProbe": [
+            104,
+            52,
+            52,
+            104,
+            104
+          ],
+          "minimumCorrelation": 0.7,
+          "alternatives": {
+            "body": {
+              "act_nayamu": 0.355,
+              "act_kyouhu": 3.206,
+              "act_bikkuri": 3.206,
+              "act_normal": 3.852,
+              "act_normal02": 3.852
+            },
+            "head": {
+              "act_nayamu,face_nayamu02": 1.473,
+              "act_kyouhu,face_nayamu02": 2.068,
+              "act_bikkuri,face_nayamu02": 2.068,
+              "act_unazuku,face_nayamu02": 2.304,
+              "act_normal02,face_nayamu02": 2.499
+            },
+            "all": {
+              "act_nayamu,face_nayamu02": 1.094,
+              "act_kyouhu,face_nayamu02": 3.116,
+              "act_bikkuri,face_nayamu02": 3.116,
+              "act_hohoemu,face_nayamu02": 3.484,
+              "act_odoroku,face_nayamu02": 3.484
+            }
+          }
+        },
+        "hashes": {
+          "index.json": "cdf2cc8a5e42496006cf03b2f39dda70acae78d170930e4bfd9070daf4b18691",
+          "pair.json": "7d62b29896fcdf7ca11a08974f857da873391c88f623a56fc2fc4b04daaad826"
+        },
+        "limits": {
+          "originalCsvRecovered": false,
+          "authoredAliasUnique": false,
+          "extraLayerProven": false,
+          "lipDriverProven": false,
+          "clientPlaybackVerified": false,
+          "fullSceneAccepted": false
+        },
+        "sourceBasis": "Checked alternate encoding of the same P40 recording. File + original hashes agree with the stored replacement record; source hash matches this node’s review.",
+        "pairing": {
+          "pairCount": 208,
+          "sourceMotionCount": 13,
+          "faceOverrides": 15,
+          "includesBodyOnly": true,
+          "hz": 30,
+          "parameterBasis": "Face parameters override the same-named channels on the body. The controller selects the wait state. No forced hold, added layer, artificial timing or talk driver is inferred.",
+          "projectionSha256": "f738077e99da30bf33c7f58b3e3b40d3ad1912c723d32e4d02876f8f671b02fd",
+          "generatorSha256": "0b82a7bedf973ee9b8d5431a089da71584c6b3ac351fa6e166d55a1ac392979d"
+        },
+        "overlap": {
+          "firstScenario": 18,
+          "secondScenario": 19,
+          "sharedFrames": 69,
+          "startFrameOfSecondInFirst": 75,
+          "identicalBGR24": true,
+          "identicalPTS": true
+        }
+      }
+    },
+    "20": {
+      "motion": {
+        "sceneId": 10130001,
+        "scenarioId": 20,
+        "uniqId": 1013000100020,
+        "stableKey": "s10130001-p40-at0113",
+        "sourceText": "すごいですね。いつの間にそんな伝手を？",
+        "model": "live2d/AC_otto01",
+        "motion": "act_odoroku",
+        "reviewer": "/root/otto_motion",
+        "recordingId": "bili-capital-40",
+        "sourceFile": "40-remote-qn32.mp4",
+        "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+        "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/40-1-20",
+        "ptsSeconds": [
+          111.356,
+          117.123
+        ],
+        "frameCount": 174,
+        "observationMethod": "Review of consecutive source frames at recorded PTS, including the preceding state, entry, action, hold and next card or transition. Zero-based indices. All clock comparisons are measurements, not script timing.",
+        "timeline": [
+          {
+            "frames": [
+              0,
+              36
+            ],
+            "ptsSeconds": [
+              111.356,
+              112.556
+            ],
+            "event": "Empty carriage after the preceding choice."
+          },
+          {
+            "frames": [
+              37,
+              44
+            ],
+            "ptsSeconds": [
+              112.589,
+              112.823
+            ],
+            "event": "Otto fades back in, briefly retaining a tilted head before straightening. Eyebrows lift and his eyes open wide."
+          },
+          {
+            "frames": [
+              45,
+              78
+            ],
+            "ptsSeconds": [
+              112.856,
+              113.956
+            ],
+            "event": "A small rounded mouth, high brows and moderately wide pupils. No sharp torso recoil or closed-lid blink."
+          },
+          {
+            "frames": [
+              79,
+              149
+            ],
+            "ptsSeconds": [
+              113.989,
+              116.323
+            ],
+            "event": "He speaks and holds the same surprised face. The cape only breathes."
+          },
+          {
+            "frames": [
+              150,
+              156
+            ],
+            "ptsSeconds": [
+              116.356,
+              116.556
+            ],
+            "event": "Otto fades out."
+          },
+          {
+            "frames": [
+              157,
+              173
+            ],
+            "ptsSeconds": [
+              116.589,
+              117.123
+            ],
+            "event": "Subaru enters with eyes closing."
+          }
+        ],
+        "csvReason": "A new appearance after the empty interval. The body settles to the neutral breathing path. A reference during the fade at f41 retains a head offset, so use f45 onward for motion comparison. All 104 samples are usable and the combined RMS is 0.246 px. The higher, near-level eyebrows and tiny mouth match act_odoroku. It already contains all 37 face_odoroku channels. Mean brow contrast is 82.8 vs 0.1 on the neutral face. No extra face command.",
+        "rig": {
+          "controller": "AC_otto01_ver2",
+          "nativeClipCount": 45,
+          "bodyCandidates": 13,
+          "faceCandidates": 15,
+          "hashes": {
+            "ac.moc3": "665ab1e67b41439de73f6e379f2a78221826c57cb32ca69c9b8ef174fc1ed633",
+            "native-tracks.json": "2903d7310ad87f2644373a4f4f692920ff86452ad1d6158941fa77be092c8ab4",
+            "detail.json": "cf76c1c987dfe1735743b973a4410c586d89d8d8d3ddee5ebb1506f44f987213",
+            "animation.json": "a8d4ff6b24b9a545a0d20d5a234c7f4ed59afbee815fb3fafab81e3d1c74bd40",
+            "manifest.json": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+            "texture_00.png": "447494d470149cadc51feb57ee98b55b5a4d326da71b48ac0fa8657bba7cb0a1",
+            "ac_otto01_act_bikkuri.anim": "90cbb6f0eda28425048ea53eb9b684feb5752484ccbe29533f9f579cc2e572c7",
+            "ac_otto01_act_bikkuri_w.anim": "5c063788e02d3d29abc5f95c6d8046b1317b45606717ccf183532b06cd674288",
+            "ac_otto01_act_odoroku_w.anim": "cdf5df8a3745a6ff95442c48d114b42138671701f4473469a48b0554e93c8e24",
+            "ac_otto01_face_normal_w.anim": "5b2ffc681ea6bb0f58f888d4de016500a4f720ca6675b776194150a6e8bd418e",
+            "ac_otto01_face_odoroku_w.anim": "015a5e4686b7ee6c91798f6cc76198c3cd6800db22b0cb1903a3656fc296b7ea"
+          }
+        },
+        "analysis": {
+          "method": "Five source patches tracked from a clear reference by normalized template correlation, with a subpixel peak estimate. Relative XY paths compared against barycentric projections of the original Unity clips through the packaged MOC. One time offset per candidate. No per-point or per-frame registration. RMS is 2D distance in recording pixels.",
+          "probes": [
+            "bow knot",
+            "left cape chevron",
+            "right cape chevron",
+            "hat emblem",
+            "feather base"
+          ],
+          "clearFrames": [
+            45,
+            148
+          ],
+          "ptsSeconds": [
+            112.856,
+            116.289
+          ],
+          "sampleCount": 104,
+          "usableByProbe": [
+            104,
+            104,
+            104,
+            104,
+            104
+          ],
+          "minimumCorrelation": 0.7,
+          "alternatives": {
+            "body": {
+              "act_hohoemu": 0.307,
+              "act_normal02": 0.307,
+              "act_normal": 0.307,
+              "act_normal03": 0.307,
+              "act_odoroku": 0.307
+            },
+            "head": {
+              "act_hohoemu,face_normal03": 0.094,
+              "act_normal03,face_normal03": 0.094,
+              "act_normal03,face_odoroku": 0.094,
+              "act_normal03,face_shinken": 0.094,
+              "act_normal03,face_shinken02": 0.094
+            },
+            "all": {
+              "act_hohoemu,face_normal": 0.246,
+              "act_normal03,face_normal": 0.246,
+              "act_normal03,face_normal02": 0.246,
+              "act_normal03,face_normal03": 0.246,
+              "act_hohoemu,face_shinken03": 0.246
+            }
+          }
+        },
+        "hashes": {
+          "index.json": "38371fc1fcd592e7d7c1a4b1bafd7ae45854dca728ca2b715f9638e40958d86c",
+          "pair.json": "b7e301b23a571a633a0a6b74df145d376104ed5bf11fc6ab87a4d0b75823551a"
+        },
+        "limits": {
+          "originalCsvRecovered": false,
+          "authoredAliasUnique": false,
+          "extraLayerProven": false,
+          "lipDriverProven": false,
+          "clientPlaybackVerified": false,
+          "fullSceneAccepted": false
+        },
+        "sourceBasis": "Checked alternate encoding of the same P40 recording. File + original hashes agree with the stored replacement record; source hash matches this node’s review.",
+        "pairing": {
+          "pairCount": 208,
+          "sourceMotionCount": 13,
+          "faceOverrides": 15,
+          "includesBodyOnly": true,
+          "hz": 30,
+          "parameterBasis": "Face parameters override the same-named channels on the body. The controller selects the wait state. No forced hold, added layer, artificial timing or talk driver is inferred.",
+          "projectionSha256": "f738077e99da30bf33c7f58b3e3b40d3ad1912c723d32e4d02876f8f671b02fd",
+          "generatorSha256": "0b82a7bedf973ee9b8d5431a089da71584c6b3ac351fa6e166d55a1ac392979d"
+        },
+        "facialRidges": {
+          "window": [
+            46,
+            148
+          ],
+          "commonOffsetXY": [
+            1.25,
+            1.25
+          ],
+          "calibration": "Recording offset determined before target comparison on five independently identified moving faces over 300 frames. A single global adjustment is applied only to absolute eyebrow and eyelid samples. The relative motion test is unchanged.",
+          "calibrationCards": [
+            "40-2-57",
+            "40-3-34",
+            "40-1-18",
+            "40-2-7",
+            "40-3-51"
+          ],
+          "method": "Bilinear source gray sampled on five opaque texture points per eyebrow and five per upper lid. First column is mean gray 3 px above and below the eyebrow ridge minus center gray. Second column uses the upper lid. No per-face or per-frame fitting.",
+          "ranking": {
+            "act_odoroku": [
+              82.778,
+              155.942
+            ],
+            "act_odoroku,face_odoroku": [
+              82.778,
+              155.942
+            ],
+            "act_odoroku,face_normal": [
+              0.112,
+              64.971
+            ],
+            "act_odoroku,face_shinken02": [
+              0.004,
+              -46.84
+            ],
+            "act_odoroku,face_hohoemu": [
+              0.004,
+              22.221
+            ],
+            "act_odoroku,face_shinken": [
+              -0.046,
+              57.597
+            ],
+            "act_odoroku,face_normal03": [
+              -1.143,
+              64.971
+            ],
+            "act_odoroku,face_shinken03": [
+              -5.096,
+              57.597
+            ],
+            "act_odoroku,face_normal02": [
+              -16.95,
+              64.971
+            ]
+          },
+          "browWins": 103,
+          "calibrationHash": "d3851ed1b1a78ab225ed29c1ff19490665a6c4ba81aa24e33089d4bca935002d",
+          "sampleHash": "894583cbf0d68d91217c7c925d360bc7bf5532f67675d0d7be1c672d03832557",
+          "generatorHash": "4d5fefa0aba70a0a761ffc8bc1edd28d7acc8c87e80c4c2d4149bc847394f87b"
+        },
+        "bridge": {
+          "ptsSeconds": [
+            110.156,
+            111.323
+          ],
+          "frameCount": 36,
+          "sha256": "f58da0230f373dd2524d9f0664ab0aea43915dde7194cd04403375ca8cf29d51",
+          "event": "Empty carriage throughout the gap between n19 and n20 review windows. A small turquoise UI sparkle appears near the top left. No character appears in between."
+        },
+        "earlyFitSha256": "8b1116ff87649f0b065ef3e17860748a69bbb319ec3d01b1b33a93fef6f98b89"
+      }
+    }
+  },
+  "sourceBasis": "Verified alternate encoding for the same recording, matching the imported dialogue timeline.",
+  "scope": "Verified full entry, facial hold and body movement. Where overrides make different body clips indistinguishable, the audit specifies the equivalent representation. Omitted layers and the lost command text remain open.",
+  "originalCsvRecovered": false,
+  "tracks": {
+    "act_unazuku": {
+      "layer": "motion",
+      "trigger": "act_unazuku",
+      "state": "act_unazuku",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_otto01/ac/motions/AC_otto01_act_unazuku.motion3.json",
+      "sha256": "c96fcb437a966ec4116a5156759115b74995cc8601e676e26604192f29f10ad7"
+    },
+    "face_shinken": {
+      "layer": "face",
+      "trigger": "face_shinken_w",
+      "state": "face_shinken_w",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_otto01/ac/motions/AC_otto01_face_shinken_w.motion3.json",
+      "sha256": "5bc93e4020ce8fd02957f8c8ccbbb4621a859bc39dd7045a9bf313d2359cab86"
+    },
+    "act_nayamu": {
+      "layer": "motion",
+      "trigger": "act_nayamu",
+      "state": "act_nayamu",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_otto01/ac/motions/AC_otto01_act_nayamu.motion3.json",
+      "sha256": "45616064d489ecd42ec4da23e4d14ccbd734d33cdc1d141f6c415763a57d6ee7"
+    },
+    "face_nayamu02": {
+      "layer": "face",
+      "trigger": "face_nayamu02",
+      "state": "face_nayamu02",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_otto01/ac/motions/AC_otto01_face_nayamu02.motion3.json",
+      "sha256": "887eae7dc2cde4fd7325bd3397493f46bd16a9642f93bd5216b93348a35bcd18"
+    },
+    "act_odoroku": {
+      "layer": "motion",
+      "trigger": "act_odoroku_w",
+      "state": "act_odoroku_w",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_otto01/ac/motions/AC_otto01_act_odoroku_w.motion3.json",
+      "sha256": "32b15056190ec5da00d894a669cf6bae9d086a00e37bca68c5b96c22b160e3a3"
+    }
+  },
+  "sceneId": 10130001,
+  "dataHead": "e387ef719cd7ebd97f8ab0c92bf8accd89c2bba3",
+  "batchId": "72da6f5b9698437d4d6b",
+  "fieldCounts": {
+    "motion": 5
+  },
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}
