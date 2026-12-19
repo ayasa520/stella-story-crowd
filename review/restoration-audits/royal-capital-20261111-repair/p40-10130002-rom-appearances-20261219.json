@@ -1,0 +1,2550 @@
+{
+  "recordingId": "bili-capital-40",
+  "sourceFile": "40-remote-qn32.mp4",
+  "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+  "findings": {
+    "13": {
+      "motion": {
+        "sceneId": 10130002,
+        "scenarioId": 13,
+        "uniqId": 1013000200013,
+        "stableKey": "s10130002-p40-at0173p5",
+        "sourceSpeaker": "ロム爺",
+        "sourceText": "落ち着け、フェルト。\nこやつもそれなりの覚悟をしてここまで\nやってきたようじゃ",
+        "model": "live2d/AC_rom01",
+        "sourceFile": "40-remote-qn32.mp4",
+        "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+        "reviewer": "/root/otto_motion",
+        "recordingId": "bili-capital-40",
+        "ptsSeconds": [
+          171.356,
+          179.123
+        ],
+        "frameCount": 234,
+        "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/rom01-40-2-13",
+        "frameIndex": "Zero based, inclusive. Full PTS and decoded BGR24 SHA-256 in index.json. compact.jpg spans every frame.",
+        "timeline": [
+          {
+            "frames": [
+              0,
+              33
+            ],
+            "ptsSeconds": [
+              171.356,
+              172.456
+            ],
+            "event": "Felt fades out, leaving the dim room."
+          },
+          {
+            "frames": [
+              34,
+              50
+            ],
+            "ptsSeconds": [
+              172.489,
+              173.023
+            ],
+            "event": "Rom emerges. Eyelids reopen as the chest rises and the head tilts to screen right. Uneven brows, glance to screen left."
+          },
+          {
+            "frames": [
+              51,
+              63
+            ],
+            "ptsSeconds": [
+              173.056,
+              173.456
+            ],
+            "event": "The mouth moves under the new caption. The chest and necklace drop as one, retaining that angled face."
+          },
+          {
+            "frames": [
+              64,
+              89
+            ],
+            "ptsSeconds": [
+              173.489,
+              174.323
+            ],
+            "event": "Torso recovers, earrings swing."
+          },
+          {
+            "frames": [
+              90,
+              203
+            ],
+            "ptsSeconds": [
+              174.356,
+              178.123
+            ],
+            "event": "Unequal lids and sideways glance hold after speech."
+          },
+          {
+            "frames": [
+              204,
+              233
+            ],
+            "ptsSeconds": [
+              178.156,
+              179.123
+            ],
+            "event": "Panel changes while Rom stays on screen into #14."
+          }
+        ],
+        "japaneseLine": "落ち着け、フェルト。\nこやつもそれなりの覚悟をしてここまで\nやってきたようじゃ",
+        "japaneseFrame": {
+          "frame": 193,
+          "ptsSeconds": 177.789,
+          "bgrSha256": "98f52a943f25bb18dce88d3eb3d5aa1971463c1f27065af419eb9fcae40d9120",
+          "jpeg": "rom01-40-2-13/jp-193.jpg",
+          "jpegSha256": "b65eb9d8e8b5db647b670492102edbdba219196a787b1a781b91dce4559ce4cb"
+        },
+        "brightPanelFrames": [
+          45,
+          203
+        ],
+        "motion": "act_unazuku,face_nayamu",
+        "decisionBasis": "The rise, rapid descent and slower recovery form one nod. Relative torso landmarks and the combined head and torso test both favor unazuku over unazuku02. The persistent off-axis glance separates face_nayamu from the native unmodified nod and from symmetric stern eyes.",
+        "layerReview": "No independent cheek or sweat trigger in this controller. Pendant sway and brief eyelid closures stay on the actor. Mouth movement while lettering appears is not used to infer a trigger.",
+        "materialAgreement": {
+          "frames": [
+            38,
+            139
+          ],
+          "pairedCandidates": 108,
+          "probes": 237,
+          "method": "Whole-window mean of grayscale native material correlations on projected torso and head groups. Larger is better. One phase per candidate, at 30 Hz. The mouth is excluded. This is a cross-check, not an exact script identifier.",
+          "scores": {
+            "act_unazuku,face_nayamu": {
+              "score": 0.69051,
+              "offset": 7
+            },
+            "act_unazuku": {
+              "score": 0.4388,
+              "offset": 6
+            },
+            "act_unazuku02,face_nayamu": {
+              "score": 0.67112,
+              "offset": 7
+            },
+            "act_normal,face_nayamu": {
+              "score": 0.56204,
+              "offset": 9
+            },
+            "act_odoroku,face_nayamu": {
+              "score": 0.56204,
+              "offset": 9
+            }
+          }
+        },
+        "bodyComparison": {
+          "frames": [
+            39,
+            140
+          ],
+          "probes": 8,
+          "method": "Relative patch tracks, NCC > 0.72. Up and down extrema with frame and median displacement (px), then RMS on all valid torso positions. Crossing another actor invalidates an entry fit.",
+          "yExtrema": [
+            [
+              50,
+              -4.688
+            ],
+            [
+              63,
+              18.115
+            ]
+          ],
+          "bodyRmsPx": {
+            "act_unazuku": 1.123,
+            "act_normal": 6.966,
+            "act_unazuku02": 1.542
+          }
+        },
+        "sha256RelativeToEvidenceRoot": {
+          "rom01-40-2-13/index.json": "b0cb5e01967d4af2143b2fd97522e0f956a61b2fc6782f55ddea476605bead2e",
+          "rom01-40-2-13/entry.json": "a97fb056b4ee2569d5f41fe01f86be7324232d737d90bedf51f7ba7745752423",
+          "rom01-40-2-13/compact.jpg": "6876abdab193a88fc4844b91649f941a3f9abca02be43b262e06657e10510dfa",
+          "rom01-40-2-13/expression.jpg": "da6c78695234607a5ede7fa83869445173fb3f0157e0acb2d5f765e568da001c",
+          "rom01-40-2-13/jp.json": "d33bfba9e62525b11407186890c04e9b9400817d88d3c81ef4c275636b55dee5",
+          "rom01-40-2-13/material.json": "fc935905267b40ed45a20af82602882ffd23fab4c97f3e01b98924d517cb1319",
+          "rom01-40-2-13/pair.json": "40eb46290d61a6e950c797e654385d1714638b3d771fa2aca1e4dc4765bb429c",
+          "rom01-40-2-13/jp-193.jpg": "b65eb9d8e8b5db647b670492102edbdba219196a787b1a781b91dce4559ce4cb",
+          "rom01/paired.json": "09574022d12a3314df70fdbd8003aac5883164584a7dac49c30532357b8e7065",
+          "rom01-uv/paired.json": "c738499a194e043c715553d4981b283b34d396873f15a1f0d13bafc56d96bba2",
+          "role.mjs": "8cc5053c172f13ecd549ad66915d3dccea53b8341e24c5e55df27503b6c94063",
+          "material_role.py": "31acd92780a1b766d687f45f6a81523bd9f3af196edd0be5cfb60db1f9e263b4",
+          "trajectory_role.py": "623f3fd67ab122b9f0124bf38eca819456a3df04b4636a41326802dbfc072bbc"
+        }
+      }
+    },
+    "16": {
+      "motion": {
+        "sceneId": 10130002,
+        "scenarioId": 16,
+        "uniqId": 1013000200016,
+        "stableKey": "s10130002-p40-at0185",
+        "sourceSpeaker": "ロム爺",
+        "sourceText": "それで、お前さん、何用でここまで来た？",
+        "model": "live2d/AC_rom01",
+        "sourceFile": "40-remote-qn32.mp4",
+        "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+        "reviewer": "/root/otto_motion",
+        "recordingId": "bili-capital-40",
+        "ptsSeconds": [
+          183.356,
+          189.123
+        ],
+        "frameCount": 174,
+        "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/rom01-40-2-16",
+        "frameIndex": "Zero based, inclusive. Full PTS and decoded BGR24 SHA-256 in index.json. compact.jpg spans every frame.",
+        "timeline": [
+          {
+            "frames": [
+              0,
+              38
+            ],
+            "ptsSeconds": [
+              183.356,
+              184.623
+            ],
+            "event": "Felt clears, then an empty stretch."
+          },
+          {
+            "frames": [
+              39,
+              55
+            ],
+            "ptsSeconds": [
+              184.656,
+              185.189
+            ],
+            "event": "Rom appears looking down and forward. The chest lifts while both inner white eyebrows converge sharply."
+          },
+          {
+            "frames": [
+              56,
+              67
+            ],
+            "ptsSeconds": [
+              185.223,
+              185.589
+            ],
+            "event": "The chest drops, speech begins."
+          },
+          {
+            "frames": [
+              68,
+              90
+            ],
+            "ptsSeconds": [
+              185.623,
+              186.356
+            ],
+            "event": "Brief blink during the recovery. Narrow challenging gaze resumes."
+          },
+          {
+            "frames": [
+              91,
+              148
+            ],
+            "ptsSeconds": [
+              186.389,
+              188.289
+            ],
+            "event": "Expression holds centered, mouth stops."
+          },
+          {
+            "frames": [
+              149,
+              173
+            ],
+            "ptsSeconds": [
+              188.323,
+              189.123
+            ],
+            "event": "Rom fades, Subaru appears."
+          }
+        ],
+        "japaneseLine": "それで、お前さん、何用でここまで来た？",
+        "japaneseFrame": {
+          "frame": 133,
+          "ptsSeconds": 187.789,
+          "bgrSha256": "6f92495f118cb3bcbbd19adc0b52335e7ecb06c09b24ba3a0ea0f3dc161ace00",
+          "jpeg": "rom01-40-2-16/jp-133.jpg",
+          "jpegSha256": "284d21eac0644ad379b45b8e8a7188cb6267f6a5879866dfb4ba716bedb1449a"
+        },
+        "brightPanelFrames": [
+          50,
+          148
+        ],
+        "motion": "act_unazuku,face_shinken",
+        "decisionBasis": "The rise, rapid descent and slower recovery form one nod. Relative torso landmarks and the combined head and torso test both favor unazuku over unazuku02. Lowered chin and inward-slanting lids throughout the movement require face_shinken.",
+        "layerReview": "No independent cheek or sweat trigger in this controller. Pendant sway and brief eyelid closures stay on the actor. Mouth movement while lettering appears is not used to infer a trigger.",
+        "materialAgreement": {
+          "frames": [
+            41,
+            142
+          ],
+          "pairedCandidates": 108,
+          "probes": 237,
+          "method": "Whole-window mean of grayscale native material correlations on projected torso and head groups. Larger is better. One phase per candidate, at 30 Hz. The mouth is excluded. This is a cross-check, not an exact script identifier.",
+          "scores": {
+            "act_unazuku,face_shinken": {
+              "score": 0.69147,
+              "offset": 6
+            },
+            "act_unazuku": {
+              "score": 0.46722,
+              "offset": 4
+            },
+            "act_unazuku02,face_shinken": {
+              "score": 0.67426,
+              "offset": 6
+            },
+            "act_normal,face_shinken": {
+              "score": 0.53887,
+              "offset": 5
+            },
+            "act_odoroku,face_shinken": {
+              "score": 0.53886,
+              "offset": 5
+            }
+          }
+        },
+        "bodyComparison": {
+          "frames": [
+            39,
+            140
+          ],
+          "probes": 8,
+          "method": "Relative patch tracks, NCC > 0.72. Up and down extrema with frame and median displacement (px), then RMS on all valid torso positions. Crossing another actor invalidates an entry fit.",
+          "yExtrema": [
+            [
+              55,
+              -8.288
+            ],
+            [
+              67,
+              14.812
+            ]
+          ],
+          "bodyRmsPx": {
+            "act_unazuku": 1.006,
+            "act_normal": 5.49,
+            "act_unazuku02": 1.507
+          }
+        },
+        "sha256RelativeToEvidenceRoot": {
+          "rom01-40-2-16/index.json": "b304616ccfc1b140fc1fddc99b6d427c554f1ec155dec62108010d6823c179a3",
+          "rom01-40-2-16/entry.json": "31a492ec975c25505bb976a25794d8f81a3c6ddba32665746c62009ad34f62ec",
+          "rom01-40-2-16/compact.jpg": "a5851a7ea7748a4c527a7fa23ac8bea4959962b47a05ec63ca145b6a9af044b5",
+          "rom01-40-2-16/expression.jpg": "51b5921c652b3a6f479e00799192e61185b2d3904251554d0ee280e5561c89e3",
+          "rom01-40-2-16/jp.json": "eecba419d55b1a7a39864544b6cdbba1969d1e1dc17ba3eeba1dc8c2dfd383f0",
+          "rom01-40-2-16/material.json": "5b415df984847cf28f6a67201a5b0d352c339ae9d92e5bfd790a662d7b8b5e0f",
+          "rom01-40-2-16/pair.json": "71f47b93100a93f9eec681de8c41e37d405997759b5e0b4e936eb187a014622e",
+          "rom01-40-2-16/jp-133.jpg": "284d21eac0644ad379b45b8e8a7188cb6267f6a5879866dfb4ba716bedb1449a",
+          "rom01/paired.json": "09574022d12a3314df70fdbd8003aac5883164584a7dac49c30532357b8e7065",
+          "rom01-uv/paired.json": "c738499a194e043c715553d4981b283b34d396873f15a1f0d13bafc56d96bba2",
+          "role.mjs": "8cc5053c172f13ecd549ad66915d3dccea53b8341e24c5e55df27503b6c94063",
+          "material_role.py": "31acd92780a1b766d687f45f6a81523bd9f3af196edd0be5cfb60db1f9e263b4",
+          "trajectory_role.py": "623f3fd67ab122b9f0124bf38eca819456a3df04b4636a41326802dbfc072bbc"
+        }
+      }
+    },
+    "19": {
+      "motion": {
+        "sceneId": 10130002,
+        "scenarioId": 19,
+        "uniqId": 1013000200019,
+        "stableKey": "s10130002-p40-at0196",
+        "sourceSpeaker": "ロム爺",
+        "sourceText": "む？",
+        "model": "live2d/AC_rom01",
+        "sourceFile": "40-remote-qn32.mp4",
+        "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+        "reviewer": "/root/otto_motion",
+        "recordingId": "bili-capital-40",
+        "ptsSeconds": [
+          194.356,
+          197.623
+        ],
+        "frameCount": 99,
+        "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/rom01-40-2-19",
+        "frameIndex": "Zero based, inclusive. Full PTS and decoded BGR24 SHA-256 in index.json. compact.jpg spans every frame.",
+        "timeline": [
+          {
+            "frames": [
+              0,
+              18
+            ],
+            "ptsSeconds": [
+              194.356,
+              194.956
+            ],
+            "event": "Otto clears, room visible alone."
+          },
+          {
+            "frames": [
+              19,
+              29
+            ],
+            "ptsSeconds": [
+              194.989,
+              195.323
+            ],
+            "event": "Rom fades in with the chin lowered and both brows sloping sharply inward."
+          },
+          {
+            "frames": [
+              30,
+              73
+            ],
+            "ptsSeconds": [
+              195.356,
+              196.789
+            ],
+            "event": "Short utterance and closure. Eyes remain narrow. The chest makes no large nod."
+          },
+          {
+            "frames": [
+              74,
+              98
+            ],
+            "ptsSeconds": [
+              196.823,
+              197.623
+            ],
+            "event": "Blink near the end, fade out to Felt."
+          }
+        ],
+        "japaneseLine": "む？",
+        "japaneseFrame": {
+          "frame": 58,
+          "ptsSeconds": 196.289,
+          "bgrSha256": "6d226449c7175233ed44be4c22f42cfb0062d33c2dfa1adfdb10d61d8136a442",
+          "jpeg": "rom01-40-2-19/jp-058.jpg",
+          "jpegSha256": "1fbfe6fb5afb59f4b5fcbb778eaf3aba14c26de9f548aaa63d59c35c14e4ddd9"
+        },
+        "brightPanelFrames": [
+          30,
+          77
+        ],
+        "motion": "act_shinken",
+        "decisionBasis": "Small regular breathing and blinking only. The listed single token includes the observed face. The original spelling cannot be separated from a two-token equivalent by this film.",
+        "visualAliases": [
+          {
+            "token": "act_normal,face_shinken",
+            "maxLandmarkDeltaPixels": 0.05145,
+            "intervalSeconds": [
+              0,
+              4
+            ],
+            "probeCount": 22,
+            "samplingHz": 30
+          },
+          {
+            "token": "act_shinken,face_shinken",
+            "maxLandmarkDeltaPixels": 0.0,
+            "intervalSeconds": [
+              0,
+              4
+            ],
+            "probeCount": 22,
+            "samplingHz": 30
+          }
+        ],
+        "layerReview": "No independent cheek or sweat trigger in this controller. Pendant sway and brief eyelid closures stay on the actor. Mouth movement while lettering appears is not used to infer a trigger.",
+        "materialAgreement": {
+          "frames": [
+            22,
+            74
+          ],
+          "pairedCandidates": 108,
+          "probes": 237,
+          "method": "Whole-window mean of grayscale native material correlations on projected torso and head groups. Larger is better. One phase per candidate, at 30 Hz. The mouth is excluded. This is a cross-check, not an exact script identifier.",
+          "scores": {
+            "act_shinken": {
+              "score": 0.69362,
+              "offset": 9
+            },
+            "act_normal": {
+              "score": 0.44918,
+              "offset": 16
+            },
+            "act_unazuku,face_shinken": {
+              "score": 0.43809,
+              "offset": 17
+            },
+            "act_normal,face_shinken": {
+              "score": 0.69363,
+              "offset": 9
+            },
+            "act_odoroku,face_shinken": {
+              "score": 0.69362,
+              "offset": 9
+            },
+            "act_shinken,face_shinken": {
+              "score": 0.69362,
+              "offset": 9
+            }
+          }
+        },
+        "bodyComparison": {
+          "frames": [
+            22,
+            74
+          ],
+          "probes": 8,
+          "method": "Relative patch tracks, NCC > 0.72. Up and down extrema with frame and median displacement (px), then RMS on all valid torso positions. Crossing another actor invalidates an entry fit.",
+          "yExtrema": [
+            [
+              44,
+              -3.115
+            ],
+            [
+              74,
+              0.529
+            ]
+          ],
+          "bodyRmsPx": {
+            "act_shinken": 0.708,
+            "act_normal": 0.708,
+            "act_unazuku": 7.205,
+            "act_unazuku02": 7.205
+          }
+        },
+        "sha256RelativeToEvidenceRoot": {
+          "rom01-40-2-19/index.json": "0f5b547f99cf9aab6fb3ff65e3777b7448827f0c7748d56efa5056aaeb5d1a9b",
+          "rom01-40-2-19/entry.json": "f7115db50128bef343d859ecd20fdc9837b8ca519e76aeccb38aac859bac42f0",
+          "rom01-40-2-19/compact.jpg": "3d1733cb3de6205bfc33c8ee9f9b8730a3fff7246d92e2d451c83c40cc881f7e",
+          "rom01-40-2-19/expression.jpg": "f9882a3c32a9b0bf3f9a68e33b29fca1d99e404e3db033c4365ea647ac7e0b92",
+          "rom01-40-2-19/jp.json": "e2ae458185b704c0962d033aee2e41cb137eaed7baea316f7d6badefbcba48c9",
+          "rom01-40-2-19/material.json": "56d5131acf771415a62c35eaeb7fbd862a80a4dafe01c2baf94da3ec4ac74529",
+          "rom01-40-2-19/pair.json": "68948931b88633d8e61c20baf3624c177fc4ebfebf8ca6699fb19e532da771cf",
+          "rom01-40-2-19/jp-058.jpg": "1fbfe6fb5afb59f4b5fcbb778eaf3aba14c26de9f548aaa63d59c35c14e4ddd9",
+          "rom01/paired.json": "09574022d12a3314df70fdbd8003aac5883164584a7dac49c30532357b8e7065",
+          "rom01-uv/paired.json": "c738499a194e043c715553d4981b283b34d396873f15a1f0d13bafc56d96bba2",
+          "role.mjs": "8cc5053c172f13ecd549ad66915d3dccea53b8341e24c5e55df27503b6c94063",
+          "material_role.py": "31acd92780a1b766d687f45f6a81523bd9f3af196edd0be5cfb60db1f9e263b4",
+          "trajectory_role.py": "623f3fd67ab122b9f0124bf38eca819456a3df04b4636a41326802dbfc072bbc"
+        }
+      }
+    },
+    "23": {
+      "motion": {
+        "sceneId": 10130002,
+        "scenarioId": 23,
+        "uniqId": 1013000200023,
+        "stableKey": "s10130002-p40-at0213",
+        "sourceSpeaker": "ロム爺",
+        "sourceText": "何？『マヨネーズ』じゃと?これが噂の『マヨネーズ』なのか？",
+        "model": "live2d/AC_rom01",
+        "sourceFile": "40-remote-qn32.mp4",
+        "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+        "reviewer": "/root/otto_motion",
+        "recordingId": "bili-capital-40",
+        "ptsSeconds": [
+          211.356,
+          217.623
+        ],
+        "frameCount": 189,
+        "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/rom01-40-2-23",
+        "frameIndex": "Zero based, inclusive. Full PTS and decoded BGR24 SHA-256 in index.json. compact.jpg spans every frame.",
+        "timeline": [
+          {
+            "frames": [
+              0,
+              10
+            ],
+            "ptsSeconds": [
+              211.356,
+              211.689
+            ],
+            "event": "Felt disappears."
+          },
+          {
+            "frames": [
+              11,
+              22
+            ],
+            "ptsSeconds": [
+              211.723,
+              212.089
+            ],
+            "event": "Rom comes in upright, wide round eyes, raised inner brows, teeth already showing."
+          },
+          {
+            "frames": [
+              23,
+              158
+            ],
+            "ptsSeconds": [
+              212.123,
+              216.623
+            ],
+            "event": "Mouth moves with speech and settles back to exposed teeth. Frontal eyes remain wide. No large shoulder drop."
+          },
+          {
+            "frames": [
+              159,
+              188
+            ],
+            "ptsSeconds": [
+              216.656,
+              217.623
+            ],
+            "event": "Rom clears and Felt enters."
+          }
+        ],
+        "japaneseLine": "何？　『マヨネーズ』じゃと？\nこれが噂の『マヨネーズ』なのか？",
+        "japaneseFrame": {
+          "frame": 148,
+          "ptsSeconds": 216.289,
+          "bgrSha256": "04d7d7b278b5ad51b6e14b381aafe37c900e8f78649b24b60440019229f074d6",
+          "jpeg": "rom01-40-2-23/jp-148.jpg",
+          "jpegSha256": "5116e10477de1a9c662700fec18418e2c6460296c4f622ed2b1a7f46877e25a3"
+        },
+        "brightPanelFrames": [
+          23,
+          158
+        ],
+        "motion": "act_odoroku",
+        "decisionBasis": "Small regular breathing and blinking only. The listed single token includes the observed face. The original spelling cannot be separated from a two-token equivalent by this film. The sustained exposed teeth and wide gaze on a level torso separate this from the displaced bikkuri pose.",
+        "visualAliases": [
+          {
+            "token": "act_normal,face_odoroku",
+            "maxLandmarkDeltaPixels": 0.01167,
+            "intervalSeconds": [
+              0,
+              4
+            ],
+            "probeCount": 22,
+            "samplingHz": 30
+          },
+          {
+            "token": "act_odoroku,face_odoroku",
+            "maxLandmarkDeltaPixels": 0.0,
+            "intervalSeconds": [
+              0,
+              4
+            ],
+            "probeCount": 22,
+            "samplingHz": 30
+          }
+        ],
+        "layerReview": "No independent cheek or sweat trigger in this controller. Pendant sway and brief eyelid closures stay on the actor. Mouth movement while lettering appears is not used to infer a trigger.",
+        "materialAgreement": {
+          "frames": [
+            16,
+            117
+          ],
+          "pairedCandidates": 108,
+          "probes": 237,
+          "method": "Whole-window mean of grayscale native material correlations on projected torso and head groups. Larger is better. One phase per candidate, at 30 Hz. The mouth is excluded. This is a cross-check, not an exact script identifier.",
+          "scores": {
+            "act_odoroku": {
+              "score": 0.67654,
+              "offset": 7
+            },
+            "act_normal": {
+              "score": 0.50134,
+              "offset": -6
+            },
+            "act_bikkuri": {
+              "score": 0.15209,
+              "offset": -6
+            },
+            "act_normal,face_odoroku": {
+              "score": 0.67657,
+              "offset": 7
+            },
+            "act_odoroku,face_odoroku": {
+              "score": 0.67654,
+              "offset": 7
+            },
+            "act_shinken,face_odoroku": {
+              "score": 0.67648,
+              "offset": 7
+            }
+          }
+        },
+        "bodyComparison": {
+          "frames": [
+            16,
+            117
+          ],
+          "probes": 8,
+          "method": "Relative patch tracks, NCC > 0.72. Up and down extrema with frame and median displacement (px), then RMS on all valid torso positions. Crossing another actor invalidates an entry fit.",
+          "yExtrema": [
+            [
+              40,
+              -2.983
+            ],
+            [
+              68,
+              0.604
+            ]
+          ],
+          "bodyRmsPx": {
+            "act_odoroku": 0.175,
+            "act_normal": 0.175,
+            "act_unazuku": 5.446,
+            "act_unazuku02": 5.507
+          }
+        },
+        "sha256RelativeToEvidenceRoot": {
+          "rom01-40-2-23/index.json": "988faae90af2f0b666f6f339bd83c639fd87eff032e1c7b92d383d81bce1924f",
+          "rom01-40-2-23/entry.json": "ee17763429de580258c5626954ef1e63f7350f4e2c25a35050d7d97023b637e4",
+          "rom01-40-2-23/compact.jpg": "c2f10df00b1e854343efbeac868ad52d62ec2cb72295120b1f69c42d5041f70b",
+          "rom01-40-2-23/expression.jpg": "2d576c7df76d3b737b8d912f477216cdc0522deac03b0e94cfc3fd3231a3ec90",
+          "rom01-40-2-23/jp.json": "1691ce100a1f9f924cbf96f8687d7ddfe28d7ba1173de49a996c68116e837bec",
+          "rom01-40-2-23/material.json": "0d7ff289953b52778ca7c1159f374b401847f14823c81d04f9f2e5adfa8fe972",
+          "rom01-40-2-23/pair.json": "74b55b64b8e2f870299dfe07c84e79a833c0226b9607424f828ed61d4bf12107",
+          "rom01-40-2-23/jp-148.jpg": "5116e10477de1a9c662700fec18418e2c6460296c4f622ed2b1a7f46877e25a3",
+          "rom01/paired.json": "09574022d12a3314df70fdbd8003aac5883164584a7dac49c30532357b8e7065",
+          "rom01-uv/paired.json": "c738499a194e043c715553d4981b283b34d396873f15a1f0d13bafc56d96bba2",
+          "role.mjs": "8cc5053c172f13ecd549ad66915d3dccea53b8341e24c5e55df27503b6c94063",
+          "material_role.py": "31acd92780a1b766d687f45f6a81523bd9f3af196edd0be5cfb60db1f9e263b4",
+          "trajectory_role.py": "623f3fd67ab122b9f0124bf38eca819456a3df04b4636a41326802dbfc072bbc"
+        }
+      }
+    },
+    "29": {
+      "motion": {
+        "sceneId": 10130002,
+        "scenarioId": 29,
+        "uniqId": 1013000200029,
+        "stableKey": "s10130002-p40-at0240",
+        "sourceSpeaker": "ロム爺",
+        "sourceText": "なんと……噂の『マヨネーズ』とやらを作っておったのはお前さんじゃったのか！",
+        "model": "live2d/AC_rom01",
+        "sourceFile": "40-remote-qn32.mp4",
+        "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+        "reviewer": "/root/otto_motion",
+        "recordingId": "bili-capital-40",
+        "ptsSeconds": [
+          238.356,
+          246.123
+        ],
+        "frameCount": 234,
+        "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/rom01-40-2-29",
+        "frameIndex": "Zero based, inclusive. Full PTS and decoded BGR24 SHA-256 in index.json. compact.jpg spans every frame.",
+        "timeline": [
+          {
+            "frames": [
+              0,
+              33
+            ],
+            "ptsSeconds": [
+              238.356,
+              239.456
+            ],
+            "event": "Subaru leaves. Brief empty background."
+          },
+          {
+            "frames": [
+              34,
+              44
+            ],
+            "ptsSeconds": [
+              239.489,
+              239.823
+            ],
+            "event": "Rom fades up with lowered lids, then round blue eyes and high arches over the eyes."
+          },
+          {
+            "frames": [
+              45,
+              121
+            ],
+            "ptsSeconds": [
+              239.856,
+              242.389
+            ],
+            "event": "He speaks, upright and centered. No displaced shoulder or large nod."
+          },
+          {
+            "frames": [
+              122,
+              200
+            ],
+            "ptsSeconds": [
+              242.423,
+              245.023
+            ],
+            "event": "Brief closure of the lids, wide eyes again. Teeth exposed even after speech."
+          },
+          {
+            "frames": [
+              201,
+              233
+            ],
+            "ptsSeconds": [
+              245.056,
+              246.123
+            ],
+            "event": "Fades out to Felt."
+          }
+        ],
+        "japaneseLine": "なんと……噂の『マヨネーズ』とやらを\n作っておったのはお前さんじゃったのか！",
+        "japaneseFrame": {
+          "frame": 193,
+          "ptsSeconds": 244.789,
+          "bgrSha256": "482a6c8410fe5dab7c1cf4a0c92297ff2f3335ded1ced7379fdab28144cb5826",
+          "jpeg": "rom01-40-2-29/jp-193.jpg",
+          "jpegSha256": "ad98ce0bbd587ed43fdcf30c6131af98a1ab0f939cdbb1568e4e78d2ccb8f533"
+        },
+        "brightPanelFrames": [
+          45,
+          200
+        ],
+        "motion": "act_odoroku",
+        "decisionBasis": "Small regular breathing and blinking only. The listed single token includes the observed face. The original spelling cannot be separated from a two-token equivalent by this film. The sustained exposed teeth and wide gaze on a level torso separate this from the displaced bikkuri pose.",
+        "visualAliases": [
+          {
+            "token": "act_normal,face_odoroku",
+            "maxLandmarkDeltaPixels": 0.01167,
+            "intervalSeconds": [
+              0,
+              4
+            ],
+            "probeCount": 22,
+            "samplingHz": 30
+          },
+          {
+            "token": "act_odoroku,face_odoroku",
+            "maxLandmarkDeltaPixels": 0.0,
+            "intervalSeconds": [
+              0,
+              4
+            ],
+            "probeCount": 22,
+            "samplingHz": 30
+          }
+        ],
+        "layerReview": "No independent cheek or sweat trigger in this controller. Pendant sway and brief eyelid closures stay on the actor. Mouth movement while lettering appears is not used to infer a trigger.",
+        "materialAgreement": {
+          "frames": [
+            38,
+            139
+          ],
+          "pairedCandidates": 108,
+          "probes": 237,
+          "method": "Whole-window mean of grayscale native material correlations on projected torso and head groups. Larger is better. One phase per candidate, at 30 Hz. The mouth is excluded. This is a cross-check, not an exact script identifier.",
+          "scores": {
+            "act_odoroku": {
+              "score": 0.67054,
+              "offset": 8
+            },
+            "act_normal": {
+              "score": 0.50121,
+              "offset": 17
+            },
+            "act_bikkuri": {
+              "score": 0.15138,
+              "offset": -6
+            },
+            "act_normal,face_odoroku": {
+              "score": 0.67057,
+              "offset": 8
+            },
+            "act_odoroku,face_odoroku": {
+              "score": 0.67054,
+              "offset": 8
+            },
+            "act_shinken,face_odoroku": {
+              "score": 0.67047,
+              "offset": 8
+            }
+          }
+        },
+        "bodyComparison": {
+          "frames": [
+            37,
+            138
+          ],
+          "probes": 8,
+          "method": "Relative patch tracks, NCC > 0.72. Up and down extrema with frame and median displacement (px), then RMS on all valid torso positions. Crossing another actor invalidates an entry fit.",
+          "yExtrema": [
+            [
+              120,
+              -3.007
+            ],
+            [
+              88,
+              0.567
+            ]
+          ],
+          "bodyRmsPx": {
+            "act_odoroku": 0.177,
+            "act_normal": 0.177,
+            "act_unazuku": 5.48,
+            "act_unazuku02": 5.542
+          }
+        },
+        "sha256RelativeToEvidenceRoot": {
+          "rom01-40-2-29/index.json": "25b29930d51a51ac71991f05d73bd0af92922fd20c3d807ebe7932d68550c859",
+          "rom01-40-2-29/entry.json": "24a64b4f1f915f0cf5b7d10a24a92a2fae54d34b78cc3b43af3c6b6b438ef214",
+          "rom01-40-2-29/compact.jpg": "0cbad8a14ccc92fb2f8f20710f1fa25097f4d3b615885aac7fcb9d8240cb2c23",
+          "rom01-40-2-29/expression.jpg": "8b133d7f456a7c61680f014b4b8eaab42a1fa0e1e908667805490b6d0c7bf1f7",
+          "rom01-40-2-29/jp.json": "803e99f98e89e2bd3f081f5f2edad28ee71288d347d3e3d094c64089934ceb0c",
+          "rom01-40-2-29/material.json": "7b65a3a3ee75d03f84c57cd6e0e24acfc913b521745153841ee8bc617fe5b06a",
+          "rom01-40-2-29/pair.json": "afea8b0d3e464cda5549f614298db76af836a075d5d504ae9224633c9f1a9b72",
+          "rom01-40-2-29/jp-193.jpg": "ad98ce0bbd587ed43fdcf30c6131af98a1ab0f939cdbb1568e4e78d2ccb8f533",
+          "rom01/paired.json": "09574022d12a3314df70fdbd8003aac5883164584a7dac49c30532357b8e7065",
+          "rom01-uv/paired.json": "c738499a194e043c715553d4981b283b34d396873f15a1f0d13bafc56d96bba2",
+          "role.mjs": "8cc5053c172f13ecd549ad66915d3dccea53b8341e24c5e55df27503b6c94063",
+          "material_role.py": "31acd92780a1b766d687f45f6a81523bd9f3af196edd0be5cfb60db1f9e263b4",
+          "trajectory_role.py": "623f3fd67ab122b9f0124bf38eca819456a3df04b4636a41326802dbfc072bbc"
+        }
+      }
+    },
+    "35": {
+      "motion": {
+        "sceneId": 10130002,
+        "scenarioId": 35,
+        "uniqId": 1013000200035,
+        "stableKey": "s10130002-p40-at0271",
+        "sourceSpeaker": "ロム爺",
+        "sourceText": "なるほど、確かに今の状況で、路上で売り捌くのは得策ではなかろうよ",
+        "model": "live2d/AC_rom01",
+        "sourceFile": "40-remote-qn32.mp4",
+        "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+        "reviewer": "/root/otto_motion",
+        "recordingId": "bili-capital-40",
+        "ptsSeconds": [
+          269.356,
+          276.623
+        ],
+        "frameCount": 219,
+        "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/rom01-40-2-35",
+        "frameIndex": "Zero based, inclusive. Full PTS and decoded BGR24 SHA-256 in index.json. compact.jpg spans every frame.",
+        "timeline": [
+          {
+            "frames": [
+              0,
+              38
+            ],
+            "ptsSeconds": [
+              269.356,
+              270.623
+            ],
+            "event": "Otto leaves, room briefly empty."
+          },
+          {
+            "frames": [
+              39,
+              55
+            ],
+            "ptsSeconds": [
+              270.656,
+              271.189
+            ],
+            "event": "Rom fades in with flat half-lids and level face. Chest lifts as the panel opens."
+          },
+          {
+            "frames": [
+              56,
+              66
+            ],
+            "ptsSeconds": [
+              271.223,
+              271.556
+            ],
+            "event": "Chest drops, mouth moving."
+          },
+          {
+            "frames": [
+              67,
+              89
+            ],
+            "ptsSeconds": [
+              271.589,
+              272.323
+            ],
+            "event": "Returns to breathing height with brief blink and pendant swing."
+          },
+          {
+            "frames": [
+              90,
+              189
+            ],
+            "ptsSeconds": [
+              272.356,
+              275.656
+            ],
+            "event": "Neutral and forward to the end of the reply."
+          },
+          {
+            "frames": [
+              190,
+              218
+            ],
+            "ptsSeconds": [
+              275.689,
+              276.623
+            ],
+            "event": "Fades into Felt."
+          }
+        ],
+        "japaneseLine": "なるほど、確かに今の状況で、\n路上で売り捌くのは得策ではなかろうよ",
+        "japaneseFrame": {
+          "frame": 178,
+          "ptsSeconds": 275.289,
+          "bgrSha256": "7a7f41e534a4b13932d76903f602bf1c406c0503b51d9d575c935143bd3e8216",
+          "jpeg": "rom01-40-2-35/jp-178.jpg",
+          "jpegSha256": "a130691b1384f829e156c82e5ea1fbf0049cf899d98f9fce5ae96604999645d2"
+        },
+        "brightPanelFrames": [
+          49,
+          189
+        ],
+        "motion": "act_unazuku,face_normal",
+        "decisionBasis": "The rise, rapid descent and slower recovery form one nod. Relative torso landmarks and the combined head and torso test both favor unazuku over unazuku02. The level resting face persists throughout the nod. The unmodified nod alone would add a different head movement. The face_normal override scores above both that motion and a smiling face.",
+        "layerReview": "No independent cheek or sweat trigger in this controller. Pendant sway and brief eyelid closures stay on the actor. Mouth movement while lettering appears is not used to infer a trigger.",
+        "materialAgreement": {
+          "frames": [
+            42,
+            143
+          ],
+          "pairedCandidates": 108,
+          "probes": 237,
+          "method": "Whole-window mean of grayscale native material correlations on projected torso and head groups. Larger is better. One phase per candidate, at 30 Hz. The mouth is excluded. This is a cross-check, not an exact script identifier.",
+          "scores": {
+            "act_unazuku,face_normal": {
+              "score": 0.6836,
+              "offset": 7
+            },
+            "act_unazuku": {
+              "score": 0.61528,
+              "offset": 7
+            },
+            "act_unazuku02,face_normal": {
+              "score": 0.66252,
+              "offset": 7
+            },
+            "act_normal,face_normal": {
+              "score": 0.54362,
+              "offset": 7
+            },
+            "act_unazuku02,face_hohoemu": {
+              "score": 0.62286,
+              "offset": 7
+            },
+            "act_unazuku,face_hohoemu": {
+              "score": 0.61979,
+              "offset": 7
+            }
+          }
+        },
+        "bodyComparison": {
+          "frames": [
+            42,
+            143
+          ],
+          "probes": 8,
+          "method": "Relative patch tracks, NCC > 0.72. Up and down extrema with frame and median displacement (px), then RMS on all valid torso positions. Crossing another actor invalidates an entry fit.",
+          "yExtrema": [
+            [
+              55,
+              -5.386
+            ],
+            [
+              66,
+              17.322
+            ]
+          ],
+          "bodyRmsPx": {
+            "act_unazuku": 1.102,
+            "act_normal": 6.664,
+            "act_unazuku02": 1.621
+          }
+        },
+        "sha256RelativeToEvidenceRoot": {
+          "rom01-40-2-35/index.json": "13b7a45fc936a2566c48d1da9ee4c156e68284c66682a92410e59d4261dc3c22",
+          "rom01-40-2-35/entry.json": "c65cb5ccfb40e98c1e8353983df8586a3b14817f7b678094302fdfea96846987",
+          "rom01-40-2-35/compact.jpg": "483b1c2e4813876511c1d2416969d4ffbab7ea8eacc1aaec1156e30a8e9bc4c0",
+          "rom01-40-2-35/expression.jpg": "caf8f5f5d48f0e906892974e19de95542d33109d4713ba855a496e7d6fe707f0",
+          "rom01-40-2-35/jp.json": "9fc3c44ba09685b86012b470a8e1b2a26b85a5aa3f94b62ac6fb1128dfc42291",
+          "rom01-40-2-35/material.json": "bedc1d81932aa8b949b74f678683b0ce3e5a5cdb41b0dd0381e21366ec4b952e",
+          "rom01-40-2-35/pair.json": "7eeada0af4a1827e7bdb0982339622e0c45e3514f71e5d12002b4202a82fa61a",
+          "rom01-40-2-35/jp-178.jpg": "a130691b1384f829e156c82e5ea1fbf0049cf899d98f9fce5ae96604999645d2",
+          "rom01/paired.json": "09574022d12a3314df70fdbd8003aac5883164584a7dac49c30532357b8e7065",
+          "rom01-uv/paired.json": "c738499a194e043c715553d4981b283b34d396873f15a1f0d13bafc56d96bba2",
+          "role.mjs": "8cc5053c172f13ecd549ad66915d3dccea53b8341e24c5e55df27503b6c94063",
+          "material_role.py": "31acd92780a1b766d687f45f6a81523bd9f3af196edd0be5cfb60db1f9e263b4",
+          "trajectory_role.py": "623f3fd67ab122b9f0124bf38eca819456a3df04b4636a41326802dbfc072bbc"
+        }
+      }
+    },
+    "50": {
+      "motion": {
+        "sceneId": 10130002,
+        "scenarioId": 50,
+        "uniqId": 1013000200050,
+        "stableKey": "s10130002-p40-at0339",
+        "sourceSpeaker": "ロム爺",
+        "sourceText": "な、なんじゃその大金は！？",
+        "model": "live2d/AC_rom01",
+        "sourceFile": "40-remote-qn32.mp4",
+        "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+        "reviewer": "/root/otto_motion",
+        "recordingId": "bili-capital-40",
+        "ptsSeconds": [
+          337.356,
+          341.623
+        ],
+        "frameCount": 129,
+        "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/rom01-40-2-50",
+        "frameIndex": "Zero based, inclusive. Full PTS and decoded BGR24 SHA-256 in index.json. compact.jpg spans every frame.",
+        "timeline": [
+          {
+            "frames": [
+              0,
+              12
+            ],
+            "ptsSeconds": [
+              337.356,
+              337.756
+            ],
+            "event": "Otto clears."
+          },
+          {
+            "frames": [
+              13,
+              20
+            ],
+            "ptsSeconds": [
+              337.789,
+              338.023
+            ],
+            "event": "Rom enters upright with level eyes. Eyes close briefly before the large reaction."
+          },
+          {
+            "frames": [
+              21,
+              30
+            ],
+            "ptsSeconds": [
+              338.056,
+              338.356
+            ],
+            "event": "Rapid drop and lateral head turn. Independent background oscillation. Eyelids briefly close again, then open wide over a lowered, offset jaw."
+          },
+          {
+            "frames": [
+              31,
+              61
+            ],
+            "ptsSeconds": [
+              338.389,
+              339.389
+            ],
+            "event": "Room stationary again. He retains the oblique lean through the first words."
+          },
+          {
+            "frames": [
+              62,
+              107
+            ],
+            "ptsSeconds": [
+              339.423,
+              340.923
+            ],
+            "event": "Mouth open, teeth visible. The leaning torso and turned wide-eyed pose hold after the quake."
+          },
+          {
+            "frames": [
+              108,
+              128
+            ],
+            "ptsSeconds": [
+              340.956,
+              341.623
+            ],
+            "event": "Fades out to Subaru."
+          }
+        ],
+        "japaneseLine": "な、なんじゃその大金は！？",
+        "japaneseFrame": {
+          "frame": 88,
+          "ptsSeconds": 340.289,
+          "bgrSha256": "bf4c275e2741a9f808f14fa605382e9775ba136efe1ad7b979520e40472f0122",
+          "jpeg": "rom01-40-2-50/jp-088.jpg",
+          "jpegSha256": "3831c0d5b9bc2989c00ba0fc6eb41bba7e9c7e0c122fd22bc3f9a58de6ee1386"
+        },
+        "brightPanelFrames": [
+          26,
+          107
+        ],
+        "motion": "act_bikkuri",
+        "decisionBasis": "Both bikkuri variants project to the same visible pose. Next face loses over 0.18 material correlation. Relative body templates reach the search border during the large motion and quake, so their RMS is unreliable. The compact sequence and absolute material fit include the whole entrance. Quake measured separately on masonry.",
+        "visualAliases": [
+          {
+            "token": "act_bikkuri,face_bikkuri",
+            "maxLandmarkDeltaPixels": 6e-05,
+            "intervalSeconds": [
+              0,
+              4
+            ],
+            "probeCount": 22,
+            "samplingHz": 30
+          }
+        ],
+        "layerReview": "Bright cheek flecks follow the face. The controller has no separate sweat or cheek trigger. The rapid horizontal background movement is independent of the sustained pose. See quake.json.",
+        "materialAgreement": {
+          "frames": [
+            17,
+            104
+          ],
+          "pairedCandidates": 108,
+          "probes": 237,
+          "method": "Whole-window mean of grayscale native material correlations on projected torso and head groups. Larger is better. One phase per candidate, at 30 Hz. The mouth is excluded. This is a cross-check, not an exact script identifier.",
+          "scores": {
+            "act_bikkuri": {
+              "score": 0.62728,
+              "offset": 7
+            },
+            "act_odoroku": {
+              "score": 0.00874,
+              "offset": 12
+            },
+            "act_bikkuri,face_bikkuri": {
+              "score": 0.62739,
+              "offset": 7
+            },
+            "act_bikkuri,face_ikaru": {
+              "score": 0.44541,
+              "offset": 7
+            },
+            "act_bikkuri,face_nayamu": {
+              "score": 0.43743,
+              "offset": 7
+            }
+          }
+        },
+        "sha256RelativeToEvidenceRoot": {
+          "rom01-40-2-50/index.json": "6053ba7fe2645e1397d42d82d793bef9eb06677bee9c0f89c467ec3d74f584e7",
+          "rom01-40-2-50/entry.json": "4ea8d48fb5245e43f36492e0b8098ea0be9eaaed88c11ef3a41012132437d22f",
+          "rom01-40-2-50/compact.jpg": "a6ec8311d54fd6d38e96935cd4e66b343b3ef43026dcca8404252b6a6c350010",
+          "rom01-40-2-50/expression.jpg": "4defca3b194ce9cec3349a68a18bae50564268a2cc4d35267f1366e6a92374cb",
+          "rom01-40-2-50/jp.json": "206ba97a1dd174d5aadeb0124f2c419ad1cd24a416d4fa7818ab6bfa2aa45841",
+          "rom01-40-2-50/material.json": "ac590274d68b5f0bb9a45c3bc0b691b0981f1a1dcba2493c0211e6cca7b3d264",
+          "rom01-40-2-50/pair.json": "2e6e9f34fa601bd040ec8db3c7d501412c71bb6ca61b1caeaa600f503ec62489",
+          "rom01-40-2-50/jp-088.jpg": "3831c0d5b9bc2989c00ba0fc6eb41bba7e9c7e0c122fd22bc3f9a58de6ee1386",
+          "rom01/paired.json": "09574022d12a3314df70fdbd8003aac5883164584a7dac49c30532357b8e7065",
+          "rom01-uv/paired.json": "c738499a194e043c715553d4981b283b34d396873f15a1f0d13bafc56d96bba2",
+          "role.mjs": "8cc5053c172f13ecd549ad66915d3dccea53b8341e24c5e55df27503b6c94063",
+          "material_role.py": "31acd92780a1b766d687f45f6a81523bd9f3af196edd0be5cfb60db1f9e263b4",
+          "trajectory_role.py": "623f3fd67ab122b9f0124bf38eca819456a3df04b4636a41326802dbfc072bbc",
+          "rom01-40-2-50/quake.json": "8447f814a4015fb85a2ac269f10fc3424b3ab422693a4dbbfbcb7bb10281d6fe"
+        },
+        "quake": {
+          "activeFrames": [
+            21,
+            30
+          ],
+          "activePTS": [
+            338.056,
+            338.356
+          ],
+          "clip": "CardQuake",
+          "direction": "H",
+          "size": "M",
+          "decision": "First negative peak exceeds S bound. M has lowest global timing error. Four lobes and immediate stop exclude CardQuakeMiddle. Cadence mismatch in the captured film precludes exact phase reconstruction."
+        }
+      },
+      "command": {
+        "trajectory": {
+          "activeFrames": [
+            21,
+            30
+          ],
+          "activePTS": [
+            338.056,
+            338.356
+          ],
+          "clip": "CardQuake",
+          "direction": "H",
+          "size": "M",
+          "decision": "First negative peak exceeds S bound. M has lowest global timing error. Four lobes and immediate stop exclude CardQuakeMiddle. Cadence mismatch in the captured film precludes exact phase reconstruction."
+        },
+        "scope": "One brief horizontal displacement of two static masonry areas at actor entry. Default preset is a measured visual equivalent; literal phase, argument count and strength tokens are unavailable.",
+        "originalCommandPhaseRecovered": false
+      }
+    },
+    "55": {
+      "motion": {
+        "sceneId": 10130002,
+        "scenarioId": 55,
+        "uniqId": 1013000200055,
+        "stableKey": "s10130002-p40-at0359p5",
+        "sourceSpeaker": "ロム爺",
+        "sourceText": "お前さん……\nいい相棒を捕まえたようじゃな",
+        "model": "live2d/AC_rom01",
+        "sourceFile": "40-remote-qn32.mp4",
+        "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+        "reviewer": "/root/otto_motion",
+        "recordingId": "bili-capital-40",
+        "ptsSeconds": [
+          357.356,
+          362.623
+        ],
+        "frameCount": 159,
+        "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/rom01-40-2-55",
+        "frameIndex": "Zero based, inclusive. Full PTS and decoded BGR24 SHA-256 in index.json. compact.jpg spans every frame.",
+        "timeline": [
+          {
+            "frames": [
+              0,
+              18
+            ],
+            "ptsSeconds": [
+              357.356,
+              357.956
+            ],
+            "event": "Otto fades out."
+          },
+          {
+            "frames": [
+              19,
+              36
+            ],
+            "ptsSeconds": [
+              357.989,
+              358.556
+            ],
+            "event": "Rom appears upright and level-eyed. Chest rises as speech begins."
+          },
+          {
+            "frames": [
+              37,
+              48
+            ],
+            "ptsSeconds": [
+              358.589,
+              358.956
+            ],
+            "event": "Fast chest descent, no held head turn."
+          },
+          {
+            "frames": [
+              49,
+              70
+            ],
+            "ptsSeconds": [
+              358.989,
+              359.689
+            ],
+            "event": "A blink around f64 and gradual return."
+          },
+          {
+            "frames": [
+              71,
+              134
+            ],
+            "ptsSeconds": [
+              359.723,
+              361.823
+            ],
+            "event": "Relaxed half-lids remain while lips settle."
+          },
+          {
+            "frames": [
+              135,
+              158
+            ],
+            "ptsSeconds": [
+              361.856,
+              362.623
+            ],
+            "event": "Fades out to Subaru."
+          }
+        ],
+        "japaneseLine": "お前さん……\nいい相棒を捕まえたようじゃな",
+        "japaneseFrame": {
+          "frame": 118,
+          "ptsSeconds": 361.289,
+          "bgrSha256": "aab50d1de62e427cf036d65ebfa28cc5a28299138c6d6d911b7b6d22485f1a26",
+          "jpeg": "rom01-40-2-55/jp-118.jpg",
+          "jpegSha256": "72837dbd62f4985c0d72a624cbf5fd65bbb45188e051fedf4a9f63c36004e2d3"
+        },
+        "brightPanelFrames": [
+          29,
+          134
+        ],
+        "motion": "act_unazuku,face_normal",
+        "decisionBasis": "The rise, rapid descent and slower recovery form one nod. Relative torso landmarks and the combined head and torso test both favor unazuku over unazuku02. The level resting face persists throughout the nod. The unmodified nod alone would add a different head movement. The face_normal override scores above both that motion and a smiling face.",
+        "layerReview": "No independent cheek or sweat trigger in this controller. Pendant sway and brief eyelid closures stay on the actor. Mouth movement while lettering appears is not used to infer a trigger.",
+        "materialAgreement": {
+          "frames": [
+            23,
+            124
+          ],
+          "pairedCandidates": 108,
+          "probes": 237,
+          "method": "Whole-window mean of grayscale native material correlations on projected torso and head groups. Larger is better. One phase per candidate, at 30 Hz. The mouth is excluded. This is a cross-check, not an exact script identifier.",
+          "scores": {
+            "act_unazuku,face_normal": {
+              "score": 0.68248,
+              "offset": 7
+            },
+            "act_unazuku": {
+              "score": 0.61156,
+              "offset": 6
+            },
+            "act_unazuku02,face_normal": {
+              "score": 0.6655,
+              "offset": 7
+            },
+            "act_normal,face_normal": {
+              "score": 0.54374,
+              "offset": 6
+            },
+            "act_unazuku02,face_hohoemu": {
+              "score": 0.62087,
+              "offset": 7
+            },
+            "act_unazuku,face_hohoemu": {
+              "score": 0.61733,
+              "offset": 6
+            }
+          }
+        },
+        "bodyComparison": {
+          "frames": [
+            23,
+            124
+          ],
+          "probes": 8,
+          "method": "Relative patch tracks, NCC > 0.72. Up and down extrema with frame and median displacement (px), then RMS on all valid torso positions. Crossing another actor invalidates an entry fit.",
+          "yExtrema": [
+            [
+              36,
+              -5.976
+            ],
+            [
+              48,
+              16.956
+            ]
+          ],
+          "bodyRmsPx": {
+            "act_unazuku": 1.064,
+            "act_normal": 6.444,
+            "act_unazuku02": 1.566
+          }
+        },
+        "sha256RelativeToEvidenceRoot": {
+          "rom01-40-2-55/index.json": "9b1c4609372f5620c50bf32b16ad74fe501263cf50892d37dfac488063aa4805",
+          "rom01-40-2-55/entry.json": "865bc781e42304a6a7095df9ebf7ed9679b1e3ca20190508a8b9f51f2b826642",
+          "rom01-40-2-55/compact.jpg": "e9459b2296da3982528c0fe9a9730e782efba9c7ced39137b291e6b189bbef37",
+          "rom01-40-2-55/expression.jpg": "73b7135c7be6d2c6f927fe21fdc1cb223ea255beb87d01b8ef4c51001ae34857",
+          "rom01-40-2-55/jp.json": "da507c44e1582c0ac95be876abd44d4e79584c46c0db600c7866177716ad8c9a",
+          "rom01-40-2-55/material.json": "21c0a4f45652c68c287022bc965549b53e72ba326716c2bf6502507809051964",
+          "rom01-40-2-55/pair.json": "ad0357763128844f64cc8ff7f38c1fa92ccaa57406705df7a8099baf84212475",
+          "rom01-40-2-55/jp-118.jpg": "72837dbd62f4985c0d72a624cbf5fd65bbb45188e051fedf4a9f63c36004e2d3",
+          "rom01/paired.json": "09574022d12a3314df70fdbd8003aac5883164584a7dac49c30532357b8e7065",
+          "rom01-uv/paired.json": "c738499a194e043c715553d4981b283b34d396873f15a1f0d13bafc56d96bba2",
+          "role.mjs": "8cc5053c172f13ecd549ad66915d3dccea53b8341e24c5e55df27503b6c94063",
+          "material_role.py": "31acd92780a1b766d687f45f6a81523bd9f3af196edd0be5cfb60db1f9e263b4",
+          "trajectory_role.py": "623f3fd67ab122b9f0124bf38eca819456a3df04b4636a41326802dbfc072bbc"
+        }
+      }
+    },
+    "61": {
+      "motion": {
+        "sceneId": 10130002,
+        "scenarioId": 61,
+        "uniqId": 1013000200061,
+        "stableKey": "s10130002-p40-at0387",
+        "sourceSpeaker": "ロム爺",
+        "sourceText": "あいわかった。\n儂の知り合いで、お前さんの要望に\n応えられそうなのがおる",
+        "model": "live2d/AC_rom01",
+        "sourceFile": "40-remote-qn32.mp4",
+        "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+        "reviewer": "/root/otto_motion",
+        "recordingId": "bili-capital-40",
+        "ptsSeconds": [
+          385.355,
+          392.122
+        ],
+        "frameCount": 204,
+        "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/rom01-40-2-61",
+        "frameIndex": "Zero based, inclusive. Full PTS and decoded BGR24 SHA-256 in index.json. compact.jpg spans every frame.",
+        "timeline": [
+          {
+            "frames": [
+              0,
+              18
+            ],
+            "ptsSeconds": [
+              385.355,
+              385.955
+            ],
+            "event": "Subaru fades to the bare room."
+          },
+          {
+            "frames": [
+              19,
+              35
+            ],
+            "ptsSeconds": [
+              385.989,
+              386.522
+            ],
+            "event": "Rom appears with pinched inner brows. Chest rises, chin remains lowered."
+          },
+          {
+            "frames": [
+              36,
+              48
+            ],
+            "ptsSeconds": [
+              386.555,
+              386.955
+            ],
+            "event": "Blink near f37, mouth opens and torso drops."
+          },
+          {
+            "frames": [
+              49,
+              73
+            ],
+            "ptsSeconds": [
+              386.989,
+              387.789
+            ],
+            "event": "The torso returns. Sharp, narrow eyes keep the same frontal direction."
+          },
+          {
+            "frames": [
+              74,
+              180
+            ],
+            "ptsSeconds": [
+              387.822,
+              391.355
+            ],
+            "event": "Mouth stills with chin low and tense brow."
+          },
+          {
+            "frames": [
+              181,
+              203
+            ],
+            "ptsSeconds": [
+              391.389,
+              392.122
+            ],
+            "event": "Next panel, same figure continuing into #62."
+          }
+        ],
+        "japaneseLine": "あいわかった。\n儂の知り合いで、お前さんの要望に\n応えられそうなのがおる",
+        "japaneseFrame": {
+          "frame": 163,
+          "ptsSeconds": 390.789,
+          "bgrSha256": "9b83a6e63e763f997f53f1275cc3fac58fbe626b626b1f3e900b26173e9789c9",
+          "jpeg": "rom01-40-2-61/jp-163.jpg",
+          "jpegSha256": "7563c89ce4d1cda52e91dcc46d209d43893f5e11a3873dc9f4113faa415958ec"
+        },
+        "brightPanelFrames": [
+          30,
+          180
+        ],
+        "motion": "act_unazuku,face_shinken",
+        "decisionBasis": "The rise, rapid descent and slower recovery form one nod. Relative torso landmarks and the combined head and torso test both favor unazuku over unazuku02. The narrowed eyes and chin angle persist through the vertical movement and into #62.",
+        "layerReview": "No independent cheek or sweat trigger in this controller. Pendant sway and brief eyelid closures stay on the actor. Mouth movement while lettering appears is not used to infer a trigger.",
+        "materialAgreement": {
+          "frames": [
+            22,
+            123
+          ],
+          "pairedCandidates": 108,
+          "probes": 237,
+          "method": "Whole-window mean of grayscale native material correlations on projected torso and head groups. Larger is better. One phase per candidate, at 30 Hz. The mouth is excluded. This is a cross-check, not an exact script identifier.",
+          "scores": {
+            "act_unazuku,face_shinken": {
+              "score": 0.68577,
+              "offset": 6
+            },
+            "act_unazuku": {
+              "score": 0.46253,
+              "offset": 5
+            },
+            "act_unazuku02,face_shinken": {
+              "score": 0.66637,
+              "offset": 6
+            },
+            "act_normal,face_shinken": {
+              "score": 0.53742,
+              "offset": 7
+            },
+            "act_shinken,face_shinken": {
+              "score": 0.53743,
+              "offset": 8
+            },
+            "act_shinken": {
+              "score": 0.53743,
+              "offset": 8
+            }
+          }
+        },
+        "bodyComparison": {
+          "frames": [
+            22,
+            123
+          ],
+          "probes": 8,
+          "method": "Relative patch tracks, NCC > 0.72. Up and down extrema with frame and median displacement (px), then RMS on all valid torso positions. Crossing another actor invalidates an entry fit.",
+          "yExtrema": [
+            [
+              35,
+              -6.014
+            ],
+            [
+              48,
+              16.939
+            ]
+          ],
+          "bodyRmsPx": {
+            "act_unazuku": 1.334,
+            "act_normal": 6.486,
+            "act_unazuku02": 1.651
+          }
+        },
+        "sha256RelativeToEvidenceRoot": {
+          "rom01-40-2-61/index.json": "1985172466c164789382f1bbf11d9c70ba069edf00f0d2c3fba53c8e0255837c",
+          "rom01-40-2-61/entry.json": "e1b39c48a6f5e594385a2c19120939862e3539afb6a4a27fc606a4ae18b30be2",
+          "rom01-40-2-61/compact.jpg": "b16c2221967220a34faaf601c829e047070551b90d12de9aeca99934c93d46e4",
+          "rom01-40-2-61/expression.jpg": "f37bda7beaee7b5d5075e7dd5e7ef55915fcbbbd682ae8ef62270ce38f78ba44",
+          "rom01-40-2-61/jp.json": "f781fe442a7b94672573abeee972dad8a66c9559893cf0e497106cc3df4280f0",
+          "rom01-40-2-61/material.json": "3a3a907cf5af3d6d4218a940bd37f64b22d51d4509a477700f2ed5d347946f39",
+          "rom01-40-2-61/pair.json": "f9036e0a4e57969459ec4c45838fd886ee8849f7dcc8ed8317589cf183d76e80",
+          "rom01-40-2-61/jp-163.jpg": "7563c89ce4d1cda52e91dcc46d209d43893f5e11a3873dc9f4113faa415958ec",
+          "rom01/paired.json": "09574022d12a3314df70fdbd8003aac5883164584a7dac49c30532357b8e7065",
+          "rom01-uv/paired.json": "c738499a194e043c715553d4981b283b34d396873f15a1f0d13bafc56d96bba2",
+          "role.mjs": "8cc5053c172f13ecd549ad66915d3dccea53b8341e24c5e55df27503b6c94063",
+          "material_role.py": "31acd92780a1b766d687f45f6a81523bd9f3af196edd0be5cfb60db1f9e263b4",
+          "trajectory_role.py": "623f3fd67ab122b9f0124bf38eca819456a3df04b4636a41326802dbfc072bbc"
+        }
+      }
+    },
+    "64": {
+      "motion": {
+        "sceneId": 10130002,
+        "scenarioId": 64,
+        "uniqId": 1013000200064,
+        "stableKey": "s10130002-p40-at0398p5",
+        "sourceSpeaker": "ロム爺",
+        "sourceText": "なあに、もらうものをもらったんじゃ。\nなら、儂も筋を通さねばなるまいよ",
+        "model": "live2d/AC_rom01",
+        "sourceFile": "40-remote-qn32.mp4",
+        "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+        "reviewer": "/root/otto_motion",
+        "recordingId": "bili-capital-40",
+        "ptsSeconds": [
+          396.355,
+          403.622
+        ],
+        "frameCount": 219,
+        "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/rom01-40-2-64",
+        "frameIndex": "Zero based, inclusive. Full PTS and decoded BGR24 SHA-256 in index.json. compact.jpg spans every frame.",
+        "timeline": [
+          {
+            "frames": [
+              0,
+              38
+            ],
+            "ptsSeconds": [
+              396.355,
+              397.622
+            ],
+            "event": "Subaru disappears."
+          },
+          {
+            "frames": [
+              39,
+              55
+            ],
+            "ptsSeconds": [
+              397.655,
+              398.189
+            ],
+            "event": "Rom brightens into view. The chest rises under a forward-facing head with level lids."
+          },
+          {
+            "frames": [
+              56,
+              67
+            ],
+            "ptsSeconds": [
+              398.222,
+              398.589
+            ],
+            "event": "Chest and chain descend steeply. Mouth moving."
+          },
+          {
+            "frames": [
+              68,
+              91
+            ],
+            "ptsSeconds": [
+              398.622,
+              399.389
+            ],
+            "event": "Torso recovers, brief closure of the eyes and reopening to the same posture."
+          },
+          {
+            "frames": [
+              92,
+              197
+            ],
+            "ptsSeconds": [
+              399.422,
+              402.922
+            ],
+            "event": "He finishes speaking and holds with no lateral gaze."
+          },
+          {
+            "frames": [
+              198,
+              218
+            ],
+            "ptsSeconds": [
+              402.955,
+              403.622
+            ],
+            "event": "Panel changes, the actor stays into #65."
+          }
+        ],
+        "japaneseLine": "なあに、もらうものをもらったんじゃ。\nなら、儂も筋を通さねばなるまいよ",
+        "japaneseFrame": {
+          "frame": 178,
+          "ptsSeconds": 402.289,
+          "bgrSha256": "134ae50adcd9fd084f2ee5d7de2259e9a1eb141ce31e2750159e5dd0f2316bfc",
+          "jpeg": "rom01-40-2-64/jp-178.jpg",
+          "jpegSha256": "7b47a08ce17df46ce18eade7dfe00da8e871c73788ddbe0b3a35aebd438d4951"
+        },
+        "brightPanelFrames": [
+          50,
+          197
+        ],
+        "motion": "act_unazuku,face_normal",
+        "decisionBasis": "The rise, rapid descent and slower recovery form one nod. Relative torso landmarks and the combined head and torso test both favor unazuku over unazuku02. The level resting face persists throughout the nod. The unmodified nod alone would add a different head movement. The face_normal override scores above both that motion and a smiling face.",
+        "layerReview": "No independent cheek or sweat trigger in this controller. Pendant sway and brief eyelid closures stay on the actor. Mouth movement while lettering appears is not used to infer a trigger.",
+        "materialAgreement": {
+          "frames": [
+            43,
+            144
+          ],
+          "pairedCandidates": 108,
+          "probes": 237,
+          "method": "Whole-window mean of grayscale native material correlations on projected torso and head groups. Larger is better. One phase per candidate, at 30 Hz. The mouth is excluded. This is a cross-check, not an exact script identifier.",
+          "scores": {
+            "act_unazuku,face_normal": {
+              "score": 0.68511,
+              "offset": 7
+            },
+            "act_unazuku": {
+              "score": 0.61221,
+              "offset": 7
+            },
+            "act_unazuku02,face_normal": {
+              "score": 0.66457,
+              "offset": 7
+            },
+            "act_normal,face_normal": {
+              "score": 0.54288,
+              "offset": 6
+            },
+            "act_unazuku02,face_hohoemu": {
+              "score": 0.62518,
+              "offset": 7
+            },
+            "act_unazuku,face_hohoemu": {
+              "score": 0.6219,
+              "offset": 7
+            }
+          }
+        },
+        "bodyComparison": {
+          "frames": [
+            43,
+            144
+          ],
+          "probes": 8,
+          "method": "Relative patch tracks, NCC > 0.72. Up and down extrema with frame and median displacement (px), then RMS on all valid torso positions. Crossing another actor invalidates an entry fit.",
+          "yExtrema": [
+            [
+              55,
+              -5.578
+            ],
+            [
+              67,
+              17.272
+            ]
+          ],
+          "bodyRmsPx": {
+            "act_unazuku": 1.043,
+            "act_normal": 6.585,
+            "act_unazuku02": 1.559
+          }
+        },
+        "sha256RelativeToEvidenceRoot": {
+          "rom01-40-2-64/index.json": "b72228270fa730ca786ee86370be194a3673ac29abb084dd254c465b269c8078",
+          "rom01-40-2-64/entry.json": "9e3a0065ead2ba2f9dd098d877068184d9682366a0652e469081101cfb86a8f4",
+          "rom01-40-2-64/compact.jpg": "eb0512cc08932e34f197f845b1e98df7648deee3191f763fadd4fdd7894e9d6a",
+          "rom01-40-2-64/expression.jpg": "f272ea2509b5e0cad41f47f732ac4680bf5b992aa2043baebecf14752dc2c731",
+          "rom01-40-2-64/jp.json": "bbdc59ed532de0924bea11b7ba1af214f65f0e5ba21d4b8ab3a5ea20ef001170",
+          "rom01-40-2-64/material.json": "8b300d529b4e1aa19d46d20ded0b99cf86768e2ec84554f66cf03e996db43537",
+          "rom01-40-2-64/pair.json": "a0f98bba3a86ba23e86831b9e196ba6c134edf44084f4eacebe4b3e16a32b7ce",
+          "rom01-40-2-64/jp-178.jpg": "7b47a08ce17df46ce18eade7dfe00da8e871c73788ddbe0b3a35aebd438d4951",
+          "rom01/paired.json": "09574022d12a3314df70fdbd8003aac5883164584a7dac49c30532357b8e7065",
+          "rom01-uv/paired.json": "c738499a194e043c715553d4981b283b34d396873f15a1f0d13bafc56d96bba2",
+          "role.mjs": "8cc5053c172f13ecd549ad66915d3dccea53b8341e24c5e55df27503b6c94063",
+          "material_role.py": "31acd92780a1b766d687f45f6a81523bd9f3af196edd0be5cfb60db1f9e263b4",
+          "trajectory_role.py": "623f3fd67ab122b9f0124bf38eca819456a3df04b4636a41326802dbfc072bbc"
+        }
+      }
+    },
+    "68": {
+      "motion": {
+        "sceneId": 10130002,
+        "scenarioId": 68,
+        "uniqId": 1013000200068,
+        "stableKey": "s10130002-p40-at0417",
+        "sourceSpeaker": "ロム爺",
+        "sourceText": "とはいえ、儂のできるのはそこまでじゃ。あとの交渉は自分たちの腕次第じゃぞ？",
+        "model": "live2d/AC_rom01",
+        "sourceFile": "40-remote-qn32.mp4",
+        "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+        "reviewer": "/root/otto_motion",
+        "recordingId": "bili-capital-40",
+        "ptsSeconds": [
+          415.355,
+          422.622
+        ],
+        "frameCount": 219,
+        "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/rom01-40-2-68",
+        "frameIndex": "Zero based, inclusive. Full PTS and decoded BGR24 SHA-256 in index.json. compact.jpg spans every frame.",
+        "timeline": [
+          {
+            "frames": [
+              0,
+              25
+            ],
+            "ptsSeconds": [
+              415.355,
+              416.189
+            ],
+            "event": "Subaru clears, room alone."
+          },
+          {
+            "frames": [
+              26,
+              42
+            ],
+            "ptsSeconds": [
+              416.222,
+              416.755
+            ],
+            "event": "Rom enters with sloped white brows, narrow eyes and low chin. Chest rises as the words appear."
+          },
+          {
+            "frames": [
+              43,
+              54
+            ],
+            "ptsSeconds": [
+              416.789,
+              417.155
+            ],
+            "event": "Brief blink around f48, torso drops quickly."
+          },
+          {
+            "frames": [
+              55,
+              78
+            ],
+            "ptsSeconds": [
+              417.189,
+              417.955
+            ],
+            "event": "Returns to resting height and earrings swing."
+          },
+          {
+            "frames": [
+              79,
+              193
+            ],
+            "ptsSeconds": [
+              417.989,
+              421.789
+            ],
+            "event": "Tense, forward stare and low chin persist after speech."
+          },
+          {
+            "frames": [
+              194,
+              218
+            ],
+            "ptsSeconds": [
+              421.822,
+              422.622
+            ],
+            "event": "Fades out and Otto enters."
+          }
+        ],
+        "japaneseLine": "とはいえ、儂のできるのはそこまでじゃ。\nあとの交渉は自分たちの腕次第じゃぞ？",
+        "japaneseFrame": {
+          "frame": 178,
+          "ptsSeconds": 421.289,
+          "bgrSha256": "fe7e6c82a82709539cbe06300280933b7b61630e6eb190dedf65790adf3e4b14",
+          "jpeg": "rom01-40-2-68/jp-178.jpg",
+          "jpegSha256": "731adb73a9b0df8aae607d653c45bca9451327ca9d85de739dde40a34bcb41f3"
+        },
+        "brightPanelFrames": [
+          37,
+          193
+        ],
+        "motion": "act_unazuku,face_shinken",
+        "decisionBasis": "The rise, rapid descent and slower recovery form one nod. Relative torso landmarks and the combined head and torso test both favor unazuku over unazuku02. The chin angle and tense brows agree throughout with face_shinken.",
+        "layerReview": "No independent cheek or sweat trigger in this controller. Pendant sway and brief eyelid closures stay on the actor. Mouth movement while lettering appears is not used to infer a trigger.",
+        "materialAgreement": {
+          "frames": [
+            30,
+            131
+          ],
+          "pairedCandidates": 108,
+          "probes": 237,
+          "method": "Whole-window mean of grayscale native material correlations on projected torso and head groups. Larger is better. One phase per candidate, at 30 Hz. The mouth is excluded. This is a cross-check, not an exact script identifier.",
+          "scores": {
+            "act_unazuku,face_shinken": {
+              "score": 0.69243,
+              "offset": 7
+            },
+            "act_unazuku": {
+              "score": 0.47011,
+              "offset": 6
+            },
+            "act_unazuku02,face_shinken": {
+              "score": 0.67243,
+              "offset": 7
+            },
+            "act_normal,face_shinken": {
+              "score": 0.53861,
+              "offset": 9
+            },
+            "act_shinken,face_shinken": {
+              "score": 0.53862,
+              "offset": 9
+            },
+            "act_shinken": {
+              "score": 0.53862,
+              "offset": 9
+            }
+          }
+        },
+        "bodyComparison": {
+          "frames": [
+            30,
+            131
+          ],
+          "probes": 8,
+          "method": "Relative patch tracks, NCC > 0.72. Up and down extrema with frame and median displacement (px), then RMS on all valid torso positions. Crossing another actor invalidates an entry fit.",
+          "yExtrema": [
+            [
+              42,
+              -5.442
+            ],
+            [
+              54,
+              17.487
+            ]
+          ],
+          "bodyRmsPx": {
+            "act_unazuku": 1.119,
+            "act_normal": 6.631,
+            "act_unazuku02": 1.592
+          }
+        },
+        "sha256RelativeToEvidenceRoot": {
+          "rom01-40-2-68/index.json": "2d433dd82c2b4b43dd493d596e6f999478d315d9b52dd43ac2d9955e1152ec35",
+          "rom01-40-2-68/entry.json": "da3eb3dbe6f94bdf3fc7691096a6c89c7e30b262b3c0a5504792fc05ee4b13b5",
+          "rom01-40-2-68/compact.jpg": "bbdbb8c0af0e08ef8d5d79147db3c91191335ec76f9efe455c05a03a12b29ec4",
+          "rom01-40-2-68/expression.jpg": "780a1b4a5b71ca4df5cad4c998b74f58cabf3c6f97d8b4870056dc0b6d9fbe24",
+          "rom01-40-2-68/jp.json": "7ca0eda39c4ca777f3c917f2cfdad46666553c62f4df2ca4a216f04675b79e32",
+          "rom01-40-2-68/material.json": "05f744346e11bc9cb2522a1406d5ea56eebc0fd0061f7c10f0dc657eae4c11db",
+          "rom01-40-2-68/pair.json": "9df74a53bd79a53bd49ff86284569d9eafae2eba18a033dd04934a4cd3c79110",
+          "rom01-40-2-68/jp-178.jpg": "731adb73a9b0df8aae607d653c45bca9451327ca9d85de739dde40a34bcb41f3",
+          "rom01/paired.json": "09574022d12a3314df70fdbd8003aac5883164584a7dac49c30532357b8e7065",
+          "rom01-uv/paired.json": "c738499a194e043c715553d4981b283b34d396873f15a1f0d13bafc56d96bba2",
+          "role.mjs": "8cc5053c172f13ecd549ad66915d3dccea53b8341e24c5e55df27503b6c94063",
+          "material_role.py": "31acd92780a1b766d687f45f6a81523bd9f3af196edd0be5cfb60db1f9e263b4",
+          "trajectory_role.py": "623f3fd67ab122b9f0124bf38eca819456a3df04b4636a41326802dbfc072bbc"
+        }
+      }
+    }
+  },
+  "sourceBasis": "Verified alternate encoding for the same recording, matching the imported dialogue timeline.",
+  "receiptSha256": "b2761540a4d1117191c0dd6d93ebaa21bfbbed3e8525bad6a060fd36618e7052",
+  "continuations": {
+    "14": {
+      "sceneId": 10130002,
+      "scenarioId": 14,
+      "uniqId": 1013000200014,
+      "stableKey": "s10130002-p40-at0178p5",
+      "sourceSpeaker": "ロム爺",
+      "sourceText": "ひとまず、話だけでも聞いてやるわい",
+      "model": "live2d/AC_rom01",
+      "sourceFile": "40-remote-qn32.mp4",
+      "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+      "reviewer": "/root/otto_motion",
+      "recordingId": "bili-capital-40",
+      "ptsSeconds": [
+        176.856,
+        182.123
+      ],
+      "frameCount": 159,
+      "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/rom01-40-2-14",
+      "frameIndex": "Zero based, inclusive. Full PTS and decoded BGR24 SHA-256 in index.json. compact.jpg spans every frame.",
+      "timeline": [
+        {
+          "frames": [
+            0,
+            38
+          ],
+          "ptsSeconds": [
+            176.856,
+            178.123
+          ],
+          "event": "Last part of #13, same head tilt and sideways gaze."
+        },
+        {
+          "frames": [
+            39,
+            44
+          ],
+          "ptsSeconds": [
+            178.156,
+            178.323
+          ],
+          "event": "Panel transition, eyes briefly close, no disappearance of the figure."
+        },
+        {
+          "frames": [
+            45,
+            137
+          ],
+          "ptsSeconds": [
+            178.356,
+            181.423
+          ],
+          "event": "Mouth starts again, then closes. The angled face, asymmetric lids and quiet breathing continue."
+        },
+        {
+          "frames": [
+            138,
+            158
+          ],
+          "ptsSeconds": [
+            181.456,
+            182.123
+          ],
+          "event": "Rom fades away and Felt enters."
+        }
+      ],
+      "japaneseLine": "ひとまず、話だけでも聞いてやるわい",
+      "japaneseFrame": {
+        "frame": 118,
+        "ptsSeconds": 180.789,
+        "bgrSha256": "7a2244ecc35c13d6dc218199d1e88acda05c13bec55b006f303974d303fb6a6d",
+        "jpeg": "rom01-40-2-14/jp-118.jpg",
+        "jpegSha256": "4cd969883ff1ebc0268afbb190efd986b38ed25c8ae9a908b1ecce48a6e1abe6"
+      },
+      "brightPanelFrames": [
+        45,
+        137
+      ],
+      "motion": "",
+      "decisionBasis": "Continuous identity across matching original PTS and hashes. No repeat of the preceding large chest excursion and no new expression. Preserve the pose and leave motion empty.",
+      "previousCard": {
+        "previous": "rom01-40-2-13",
+        "previousIndexSha256": "b0cb5e01967d4af2143b2fd97522e0f956a61b2fc6782f55ddea476605bead2e",
+        "overlapIdenticalBGRFrames": 69,
+        "rangesInclusive": [
+          [
+            165,
+            0
+          ],
+          [
+            233,
+            68
+          ]
+        ]
+      },
+      "layerReview": "No independent cheek or sweat trigger in this controller. Pendant sway and brief eyelid closures stay on the actor. Mouth movement while lettering appears is not used to infer a trigger.",
+      "materialAgreement": {
+        "frames": [
+          33,
+          134
+        ],
+        "pairedCandidates": 108,
+        "probes": 237,
+        "method": "Whole-window mean of grayscale native material correlations on projected torso and head groups. Larger is better. One phase per candidate, at 30 Hz. The mouth is excluded. This is a cross-check, not an exact script identifier.",
+        "scores": {
+          "act_normal,face_nayamu": {
+            "score": 0.59466,
+            "offset": -6
+          },
+          "act_shinken,face_nayamu": {
+            "score": 0.59473,
+            "offset": -6
+          },
+          "act_hohoemu,face_nayamu": {
+            "score": 0.59467,
+            "offset": -6
+          },
+          "act_odoroku,face_nayamu": {
+            "score": 0.59466,
+            "offset": -6
+          }
+        }
+      },
+      "bodyComparison": {
+        "frames": [
+          33,
+          134
+        ],
+        "probes": 8,
+        "method": "Relative patch tracks, NCC > 0.72. Up and down extrema with frame and median displacement (px), then RMS on all valid torso positions. Crossing another actor invalidates an entry fit.",
+        "yExtrema": [
+          [
+            79,
+            -1.605
+          ],
+          [
+            48,
+            1.935
+          ]
+        ],
+        "bodyRmsPx": {
+          "act_normal": 2.534,
+          "act_unazuku": 6.157,
+          "act_unazuku02": 5.965
+        }
+      },
+      "sha256RelativeToEvidenceRoot": {
+        "rom01-40-2-14/index.json": "0fd19b29855fb0a6569ac4f7e80f1500f08a0cf81fd24fe950774143cc7c457d",
+        "rom01-40-2-14/entry.json": "81543028b59b1933206364229d6f54ecba0fa83f2ae4f866d6e2f85bd3c3982f",
+        "rom01-40-2-14/compact.jpg": "fc463038cebb7f4c823edfefa7f401aadc28a434a4e0eff4313b2e7fd4581229",
+        "rom01-40-2-14/expression.jpg": "72af0197902253ee430bd50fa6a02d339ac998b941061fb04b25af24b099ae5d",
+        "rom01-40-2-14/jp.json": "c566e851d51bc5429e000478f836804de7e160a61985f4c076b897abafb26ae4",
+        "rom01-40-2-14/material.json": "073106fe719b2f87ea01689f8a7cf9a5dc75c4e8896e95d6740372eeaf2b2dd4",
+        "rom01-40-2-14/pair.json": "0113c997a3d0e8401c7f2107310a9d103b6be4d2b3e4151ad85ff346abbb57aa",
+        "rom01-40-2-14/jp-118.jpg": "4cd969883ff1ebc0268afbb190efd986b38ed25c8ae9a908b1ecce48a6e1abe6",
+        "rom01/paired.json": "09574022d12a3314df70fdbd8003aac5883164584a7dac49c30532357b8e7065",
+        "rom01-uv/paired.json": "c738499a194e043c715553d4981b283b34d396873f15a1f0d13bafc56d96bba2",
+        "role.mjs": "8cc5053c172f13ecd549ad66915d3dccea53b8341e24c5e55df27503b6c94063",
+        "material_role.py": "31acd92780a1b766d687f45f6a81523bd9f3af196edd0be5cfb60db1f9e263b4",
+        "trajectory_role.py": "623f3fd67ab122b9f0124bf38eca819456a3df04b4636a41326802dbfc072bbc"
+      }
+    },
+    "62": {
+      "sceneId": 10130002,
+      "scenarioId": 62,
+      "uniqId": 1013000200062,
+      "stableKey": "s10130002-p40-at0391p5",
+      "sourceSpeaker": "ロム爺",
+      "sourceText": "そいつを紹介してやろう",
+      "model": "live2d/AC_rom01",
+      "sourceFile": "40-remote-qn32.mp4",
+      "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+      "reviewer": "/root/otto_motion",
+      "recordingId": "bili-capital-40",
+      "ptsSeconds": [
+        389.855,
+        395.122
+      ],
+      "frameCount": 159,
+      "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/rom01-40-2-62",
+      "frameIndex": "Zero based, inclusive. Full PTS and decoded BGR24 SHA-256 in index.json. compact.jpg spans every frame.",
+      "timeline": [
+        {
+          "frames": [
+            0,
+            45
+          ],
+          "ptsSeconds": [
+            389.855,
+            391.355
+          ],
+          "event": "Tail of #61 with sharp inward brows and low chin."
+        },
+        {
+          "frames": [
+            46,
+            51
+          ],
+          "ptsSeconds": [
+            391.389,
+            391.555
+          ],
+          "event": "Panel swaps over a continuous torso, chin and eyebrow position."
+        },
+        {
+          "frames": [
+            52,
+            87
+          ],
+          "ptsSeconds": [
+            391.589,
+            392.755
+          ],
+          "event": "The lips move again, then close. Only small breathing excursions."
+        },
+        {
+          "frames": [
+            88,
+            125
+          ],
+          "ptsSeconds": [
+            392.789,
+            394.022
+          ],
+          "event": "Brief blink around f88, same sharp stare to the end."
+        },
+        {
+          "frames": [
+            126,
+            158
+          ],
+          "ptsSeconds": [
+            394.055,
+            395.122
+          ],
+          "event": "Fades out to Subaru."
+        }
+      ],
+      "japaneseLine": "そいつを紹介してやろう",
+      "japaneseFrame": {
+        "frame": 118,
+        "ptsSeconds": 393.789,
+        "bgrSha256": "84d36af0e249e45651bdddfd7fdeaaa92b1f8b0128049b6d6d142bb1ce1f8520",
+        "jpeg": "rom01-40-2-62/jp-118.jpg",
+        "jpegSha256": "76ae71661ab52c4387a97e0be12b7faba2b0cb057e195bc65d387f8fa2b8904f"
+      },
+      "brightPanelFrames": [
+        50,
+        125
+      ],
+      "motion": "",
+      "decisionBasis": "Continuous identity across matching original PTS and hashes. No repeat of the preceding large chest excursion and no new expression. Preserve the pose and leave motion empty.",
+      "previousCard": {
+        "previous": "rom01-40-2-61",
+        "previousIndexSha256": "1985172466c164789382f1bbf11d9c70ba069edf00f0d2c3fba53c8e0255837c",
+        "overlapIdenticalBGRFrames": 69,
+        "rangesInclusive": [
+          [
+            135,
+            0
+          ],
+          [
+            203,
+            68
+          ]
+        ]
+      },
+      "layerReview": "No independent cheek or sweat trigger in this controller. Pendant sway and brief eyelid closures stay on the actor. Mouth movement while lettering appears is not used to infer a trigger.",
+      "materialAgreement": {
+        "frames": [
+          33,
+          122
+        ],
+        "pairedCandidates": 108,
+        "probes": 237,
+        "method": "Whole-window mean of grayscale native material correlations on projected torso and head groups. Larger is better. One phase per candidate, at 30 Hz. The mouth is excluded. This is a cross-check, not an exact script identifier.",
+        "scores": {
+          "act_shinken": {
+            "score": 0.62486,
+            "offset": -6
+          },
+          "act_shinken,face_shinken": {
+            "score": 0.62486,
+            "offset": -6
+          },
+          "act_normal,face_shinken": {
+            "score": 0.62479,
+            "offset": -6
+          },
+          "act_hohoemu,face_shinken": {
+            "score": 0.62479,
+            "offset": -6
+          }
+        }
+      },
+      "bodyComparison": {
+        "frames": [
+          33,
+          122
+        ],
+        "probes": 8,
+        "method": "Relative patch tracks, NCC > 0.72. Up and down extrema with frame and median displacement (px), then RMS on all valid torso positions. Crossing another actor invalidates an entry fit.",
+        "yExtrema": [
+          [
+            35,
+            -0.008
+          ],
+          [
+            108,
+            3.74
+          ]
+        ],
+        "bodyRmsPx": {
+          "act_shinken": 2.987,
+          "act_normal": 2.987,
+          "act_unazuku": 5.985,
+          "act_unazuku02": 5.739
+        }
+      },
+      "sha256RelativeToEvidenceRoot": {
+        "rom01-40-2-62/index.json": "5279d0d583ff3242671af567c9eb1dbbed4bebf496b9dad4ae776904952ed04f",
+        "rom01-40-2-62/entry.json": "956f9f7d1f9a293214f152e28b96728afb573a0b694638521842c6fcc41a9a65",
+        "rom01-40-2-62/compact.jpg": "1abacc76f80bb8991f9b4b5cc7ab839e6e29463ffbf922b55daac82899850093",
+        "rom01-40-2-62/expression.jpg": "761c26d16a8c627e53a7fb426c1eaa6663dbd13385de6cb3337b6586ef5a9c54",
+        "rom01-40-2-62/jp.json": "455ab432a9d958ac578b005a30debd990e2da58f923d45e9577dc6744e3897a1",
+        "rom01-40-2-62/material.json": "c9954bf7bf70e4fa4241994b424b8311bd2046e034693fbb430d28958d053510",
+        "rom01-40-2-62/pair.json": "16660232a289c43883cd9585f7eaec81cd993ace441f446bd6bbc3394bc651f1",
+        "rom01-40-2-62/jp-118.jpg": "76ae71661ab52c4387a97e0be12b7faba2b0cb057e195bc65d387f8fa2b8904f",
+        "rom01/paired.json": "09574022d12a3314df70fdbd8003aac5883164584a7dac49c30532357b8e7065",
+        "rom01-uv/paired.json": "c738499a194e043c715553d4981b283b34d396873f15a1f0d13bafc56d96bba2",
+        "role.mjs": "8cc5053c172f13ecd549ad66915d3dccea53b8341e24c5e55df27503b6c94063",
+        "material_role.py": "31acd92780a1b766d687f45f6a81523bd9f3af196edd0be5cfb60db1f9e263b4",
+        "trajectory_role.py": "623f3fd67ab122b9f0124bf38eca819456a3df04b4636a41326802dbfc072bbc"
+      }
+    },
+    "65": {
+      "sceneId": 10130002,
+      "scenarioId": 65,
+      "uniqId": 1013000200065,
+      "stableKey": "s10130002-p40-at0404",
+      "sourceSpeaker": "ロム爺",
+      "sourceText": "フェルトも、それで構わんじゃろ",
+      "model": "live2d/AC_rom01",
+      "sourceFile": "40-remote-qn32.mp4",
+      "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+      "reviewer": "/root/otto_motion",
+      "recordingId": "bili-capital-40",
+      "ptsSeconds": [
+        402.355,
+        407.122
+      ],
+      "frameCount": 144,
+      "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/rom01-40-2-65",
+      "frameIndex": "Zero based, inclusive. Full PTS and decoded BGR24 SHA-256 in index.json. compact.jpg spans every frame.",
+      "timeline": [
+        {
+          "frames": [
+            0,
+            17
+          ],
+          "ptsSeconds": [
+            402.355,
+            402.922
+          ],
+          "event": "End of #64 with frontal half-lids."
+        },
+        {
+          "frames": [
+            18,
+            27
+          ],
+          "ptsSeconds": [
+            402.955,
+            403.255
+          ],
+          "event": "Panel change, brief narrowing of the lids."
+        },
+        {
+          "frames": [
+            28,
+            109
+          ],
+          "ptsSeconds": [
+            403.289,
+            405.989
+          ],
+          "event": "Same relaxed half-lids and body, moving mouth then still. No new nod or sideways tilt."
+        },
+        {
+          "frames": [
+            110,
+            143
+          ],
+          "ptsSeconds": [
+            406.022,
+            407.122
+          ],
+          "event": "Rom leaves and Felt appears."
+        }
+      ],
+      "japaneseLine": "フェルトも、それで構わんじゃろ",
+      "japaneseFrame": {
+        "frame": 103,
+        "ptsSeconds": 405.789,
+        "bgrSha256": "fd97d55d674b8344c60318155fc8baa0382d1004fac72ed755093aa42523a879",
+        "jpeg": "rom01-40-2-65/jp-103.jpg",
+        "jpegSha256": "e01645a02355d5e97378b403d1637cfa54527c5448c0c52d1568a796eafaf568"
+      },
+      "brightPanelFrames": [
+        22,
+        109
+      ],
+      "motion": "",
+      "decisionBasis": "Continuous identity across matching original PTS and hashes. No repeat of the preceding large chest excursion and no new expression. Preserve the pose and leave motion empty.",
+      "previousCard": {
+        "previous": "rom01-40-2-64",
+        "previousIndexSha256": "b72228270fa730ca786ee86370be194a3673ac29abb084dd254c465b269c8078",
+        "overlapIdenticalBGRFrames": 39,
+        "rangesInclusive": [
+          [
+            180,
+            0
+          ],
+          [
+            218,
+            38
+          ]
+        ]
+      },
+      "layerReview": "No independent cheek or sweat trigger in this controller. Pendant sway and brief eyelid closures stay on the actor. Mouth movement while lettering appears is not used to infer a trigger.",
+      "materialAgreement": {
+        "frames": [
+          33,
+          106
+        ],
+        "pairedCandidates": 108,
+        "probes": 237,
+        "method": "Whole-window mean of grayscale native material correlations on projected torso and head groups. Larger is better. One phase per candidate, at 30 Hz. The mouth is excluded. This is a cross-check, not an exact script identifier.",
+        "scores": {
+          "act_normal": {
+            "score": 0.69166,
+            "offset": -6
+          },
+          "act_normal,face_normal": {
+            "score": 0.69166,
+            "offset": -6
+          },
+          "act_odoroku,face_normal": {
+            "score": 0.69163,
+            "offset": -6
+          },
+          "act_shinken,face_normal": {
+            "score": 0.69158,
+            "offset": -6
+          }
+        }
+      },
+      "bodyComparison": {
+        "frames": [
+          33,
+          106
+        ],
+        "probes": 8,
+        "method": "Relative patch tracks, NCC > 0.72. Up and down extrema with frame and median displacement (px), then RMS on all valid torso positions. Crossing another actor invalidates an entry fit.",
+        "yExtrema": [
+          [
+            68,
+            -3.216
+          ],
+          [
+            98,
+            0.265
+          ]
+        ],
+        "bodyRmsPx": {
+          "act_normal": 0.484,
+          "act_unazuku": 7.416,
+          "act_unazuku02": 7.417
+        }
+      },
+      "sha256RelativeToEvidenceRoot": {
+        "rom01-40-2-65/index.json": "ab73a3d087304d8e183fcfaf0d32c0bb200794c07454ffa843f1b7bdd7044c00",
+        "rom01-40-2-65/entry.json": "e42c7d7f3fcaa880adf78ba38d79c6a1256080c461526536104caac2fc7fcd19",
+        "rom01-40-2-65/compact.jpg": "4bc763924ff3c0ec8bb4f5b1e557127bb65bb5ecd1dee40f17ef514bfb6a841e",
+        "rom01-40-2-65/expression.jpg": "bcd4bfc9157bef50e5d7a31d701a46a51e07d46f5678c6dc6605579ae04f4b31",
+        "rom01-40-2-65/jp.json": "07872423d33cb36322053ab698eb1ea34f6979ab23ebd45b3ac5e8d595ccc48d",
+        "rom01-40-2-65/material.json": "4c2e1270f429cdf2d55b7bddd2e3fd97dece6331a448b3a7ec152cc4e1536bec",
+        "rom01-40-2-65/pair.json": "1738b9047212415e677dbd403a3d5bc67d6ea666a4006259efec3a8d0af9a9cc",
+        "rom01-40-2-65/jp-103.jpg": "e01645a02355d5e97378b403d1637cfa54527c5448c0c52d1568a796eafaf568",
+        "rom01/paired.json": "09574022d12a3314df70fdbd8003aac5883164584a7dac49c30532357b8e7065",
+        "rom01-uv/paired.json": "c738499a194e043c715553d4981b283b34d396873f15a1f0d13bafc56d96bba2",
+        "role.mjs": "8cc5053c172f13ecd549ad66915d3dccea53b8341e24c5e55df27503b6c94063",
+        "material_role.py": "31acd92780a1b766d687f45f6a81523bd9f3af196edd0be5cfb60db1f9e263b4",
+        "trajectory_role.py": "623f3fd67ab122b9f0124bf38eca819456a3df04b4636a41326802dbfc072bbc"
+      }
+    }
+  },
+  "method": "Review of the full source entrances, motion and facial layers against the supplied model tracks. Where an action carries its own expression, use the separately verified body trigger without repeating the facial layer. Non-unique byte or visual equivalents remain recorded. No trigger is added on continuation panels.",
+  "tracks": {
+    "act_unazuku": {
+      "layer": "motion",
+      "trigger": "act_unazuku",
+      "state": "act_unazuku",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_rom01/ac/motions/AC_rom01_act_unazuku.motion3.json",
+      "sha256": "959f8d2f2f963adc3e0d08c1646c6279237e5424890df4236d1dca15ca9098b1"
+    },
+    "face_nayamu": {
+      "layer": "face",
+      "trigger": "face_nayamu",
+      "state": "face_nayamu",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_rom01/ac/motions/AC_rom01_face_nayamu.motion3.json",
+      "sha256": "c46c2ee9b5fc0fb38088ca80a991b00e361730e973f4ecdd1bde0891f3730f27"
+    },
+    "face_shinken": {
+      "layer": "face",
+      "trigger": "face_shinken_w",
+      "state": "face_shinken_w",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_rom01/ac/motions/AC_rom01_face_shinken_w.motion3.json",
+      "sha256": "5c3364effd9928933b6ea92a9828e84fcfc4b824db5780d3fa00b0a4981c79b0"
+    },
+    "act_shinken": {
+      "layer": "motion",
+      "trigger": "act_shinken_w",
+      "state": "act_shinken_w",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_rom01/ac/motions/AC_rom01_act_shinken_w.motion3.json",
+      "sha256": "b2afd0f549c93a0c3ad06139c837fabc4f51072ca16ccf8fa4c577f197027052"
+    },
+    "act_odoroku": {
+      "layer": "motion",
+      "trigger": "act_odoroku_w",
+      "state": "act_odoroku_w",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_rom01/ac/motions/AC_rom01_act_odoroku_w.motion3.json",
+      "sha256": "9f7a5666dce5dc17589ffaff1185f2fcfe4627a08c3d167d1be77137a970502c"
+    },
+    "face_normal": {
+      "layer": "face",
+      "trigger": "face_normal_w",
+      "state": "face_normal_w",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_rom01/ac/motions/AC_rom01_face_normal_w.motion3.json",
+      "sha256": "c7e57cdea246c0a10b2029a6884ba85e8e4b6ad3049eed8b285b59860a5d4736"
+    },
+    "act_bikkuri": {
+      "layer": "motion",
+      "trigger": "act_bikkuri",
+      "state": "act_bikkuri",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_rom01/ac/motions/AC_rom01_act_bikkuri.motion3.json",
+      "sha256": "6b784073bff9d296944c47cfae8a29da204faf8409772b09f3749b027dd89d61"
+    }
+  },
+  "sceneId": 10130002,
+  "dataHead": "2abc4f8cbd4822e4c311e8d53b671e0bc0eba1a2",
+  "batchId": "69146b309cc9094181ba",
+  "fieldCounts": {
+    "motion": 11,
+    "command": 1
+  },
+  "originalCsvRecovered": false,
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}
