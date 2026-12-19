@@ -1,0 +1,291 @@
+{
+  "recordingId": "bili-capital-40",
+  "sourceFile": "40-remote-qn32.mp4",
+  "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+  "findings": {
+    "8": {
+      "command": {
+        "fromScenario": 8,
+        "toScenario": 9,
+        "method": "The outgoing image is visibly covered in the measured direction while the old speech panel remains, as at the source control.",
+        "originalCommandPhaseRecovered": false
+      }
+    },
+    "9": {
+      "command": {
+        "fromScenario": 8,
+        "toScenario": 9,
+        "method": "Reveal the next card. Reuse the cover only when both directions agree.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "sourceBasis": "Verified alternate encoding for the same recording, matching the imported dialogue timeline.",
+  "reviewer": "/root/other_visual",
+  "phaseReference": {
+    "member": "data/localization/ja-originals/main/rezelos-2020-scene-10010001.json",
+    "sha256": "8d99af5d45b7470765e8a6f8d5d40e3a43c52c1a1aab9bcda8636e1ee45a557d",
+    "control": [
+      10010001,
+      21,
+      22
+    ],
+    "out": "Tap\nWipeOut,\"wipe_side_L\",\"\",0\nCardOut\nWait,500",
+    "incoming": "WipeIn",
+    "note": "Use the phase convention only. The control wait is specific to the original panel and has not been copied into the observed transitions."
+  },
+  "masks": {
+    "side_L": {
+      "id": "wipe_side_L",
+      "metadata": {
+        "file": "wipe_side_L-mask.png",
+        "scale": 5,
+        "size": [
+          450,
+          600
+        ],
+        "reverse": false,
+        "animations": {}
+      },
+      "image": "bf1c17d23d1a004fce8a0b2835961ae6ff26b07c5c5bcbee0efac9995a6c77a4",
+      "preview": "preview/player/wipe_side_L-mask.webp",
+      "previewSha256": "ef5fda2999de0aff09d6d902952da79241ae155904048880dc1de323c5b54bae",
+      "duration": 0.7
+    }
+  },
+  "scope": "Directed black wipes matched to both visible panels. A black interval includes native card transitions and loading. Its duration is not evidence of Wait, extra dialogue, custom easing or an authored pause.",
+  "recordedEdges": [
+    {
+      "hash": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+      "reviewer": "/root/other_visual",
+      "before": {
+        "sceneId": 10130001,
+        "scenarioId": 8,
+        "stableKey": "s10130001-p40-at0036",
+        "start": 36.0,
+        "end": 39.5,
+        "speaker": "オットー",
+        "sourceText": "これはナツキさんに報告しないと……"
+      },
+      "after": {
+        "sceneId": 10130001,
+        "scenarioId": 9,
+        "stableKey": "s10130001-p40-at0044",
+        "start": 44.0,
+        "end": 46.0,
+        "speaker": "",
+        "sourceText": "――オットーの竜車・昼"
+      },
+      "start": 39.389,
+      "end": 42.723,
+      "samples": [
+        {
+          "phase": "out",
+          "reference": {
+            "pts": 38.289,
+            "frame": "contracts-40/clip-cart/00001.jpg",
+            "sha256": "736c5499203323f7eaff72272f3051d7a960d071931679015ac5bb69b986860c"
+          },
+          "sample": {
+            "pts": 38.923,
+            "frame": "contracts-40/clip-cart/00020.jpg",
+            "sha256": "022310bef8986e13ad5a7d2e8f0851d1869fd0b1a32049b1d9e33d4fc0b01680"
+          },
+          "horizontalPercent": [
+            99.98,
+            95.81,
+            50.85,
+            2.38,
+            0.02
+          ],
+          "ranking": [
+            {
+              "mask": "side_L",
+              "inverted": false,
+              "parameter": 0.30802,
+              "rmse": 0.0459,
+              "detailNcc": 0.50755
+            },
+            {
+              "mask": "side_R",
+              "inverted": true,
+              "parameter": 0.16514,
+              "rmse": 0.09974,
+              "detailNcc": -0.25848
+            },
+            {
+              "mask": "shutter_H",
+              "inverted": true,
+              "parameter": 0.11525,
+              "rmse": 0.55732,
+              "detailNcc": -0.0108
+            }
+          ]
+        },
+        {
+          "phase": "in",
+          "reference": {
+            "pts": 43.889,
+            "frame": "contracts-40/clip-cart/00169.jpg",
+            "sha256": "99fe2b1092dc1bfacf7a66bb3aa900e41e3fd532d441414b980554acc959df44"
+          },
+          "sample": {
+            "pts": 43.189,
+            "frame": "contracts-40/clip-cart/00148.jpg",
+            "sha256": "9b30b31ed32214a1c5d0bd95463538fecdef44bfee9b3b3c47bae672e2519f19"
+          },
+          "horizontalPercent": [
+            100.0,
+            91.39,
+            34.18,
+            0.05,
+            0.0
+          ],
+          "ranking": [
+            {
+              "mask": "side_L",
+              "inverted": false,
+              "parameter": 0.35344,
+              "rmse": 0.0334,
+              "detailNcc": 0.61458
+            },
+            {
+              "mask": "side_R",
+              "inverted": true,
+              "parameter": 0.19128,
+              "rmse": 0.08333,
+              "detailNcc": -0.29861
+            },
+            {
+              "mask": "shutter_H",
+              "inverted": true,
+              "parameter": 0.11628,
+              "rmse": 0.55229,
+              "detailNcc": -0.00359
+            }
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "pts": 38.289,
+          "frame": "contracts-40/clip-cart/00001.jpg",
+          "sha256": "736c5499203323f7eaff72272f3051d7a960d071931679015ac5bb69b986860c"
+        },
+        {
+          "pts": 39.289,
+          "frame": "contracts-40/clip-cart/00031.jpg",
+          "sha256": "30b1f71a9b090434d3bbd7ea16c03320a56c96af71744dfa96c2216118a7827f"
+        },
+        {
+          "pts": 39.389,
+          "frame": "contracts-40/clip-cart/00034.jpg",
+          "sha256": "005a1b3d177910037fde0f0ccb68cde11e5a231e71dea8ac20f650c40a1c5afc"
+        },
+        {
+          "pts": 41.056,
+          "frame": "contracts-40/clip-cart/00084.jpg",
+          "sha256": "e7ae4e6bfc97de0b6da431acaf54065e04dce7484dd6a34944c9b72c647d4ce7"
+        },
+        {
+          "pts": 42.723,
+          "frame": "contracts-40/clip-cart/00134.jpg",
+          "sha256": "cfa24ee53a615d4a4beab40b20443522fa0525bf99aa68e2983a8257a9b18f8f"
+        },
+        {
+          "pts": 42.823,
+          "frame": "contracts-40/clip-cart/00137.jpg",
+          "sha256": "953ba58f8d9873afc282d4a77368d53eaaf7ddda60c63bdd2c13fad35d4b402f"
+        },
+        {
+          "pts": 43.889,
+          "frame": "contracts-40/clip-cart/00169.jpg",
+          "sha256": "99fe2b1092dc1bfacf7a66bb3aa900e41e3fd532d441414b980554acc959df44"
+        }
+      ],
+      "shapes": {
+        "out": "side_L",
+        "in": "side_L"
+      },
+      "original": {
+        "key": "cart",
+        "visual": "貧民街昼转竜車内景。"
+      },
+      "msgSend": [],
+      "scanIntervalSeconds": [
+        38.039,
+        40.089000000000006
+      ],
+      "interactionCue": {
+        "cue": 24,
+        "wave": {
+          "id": 65,
+          "sample_rate": 32000,
+          "samples": 27733,
+          "loop": false,
+          "loop_start": 0,
+          "loop_end": 0
+        },
+        "sequence": [
+          {
+            "opcode": 65,
+            "data": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "opcode": 87,
+            "data": [
+              0,
+              75
+            ]
+          },
+          {
+            "opcode": 5,
+            "data": [
+              1,
+              244
+            ]
+          },
+          {
+            "opcode": 111,
+            "data": [
+              0,
+              0,
+              39,
+              16
+            ]
+          },
+          {
+            "opcode": 111,
+            "data": [
+              0,
+              1,
+              9,
+              196
+            ]
+          }
+        ],
+        "volume": 0.75,
+        "cents": 500,
+        "bank": "se_sys",
+        "bankSha256": "a3485b01727f83420ae3f6d86dcc3d83fcafa018185d477e0edc0109a0ae9045",
+        "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54",
+        "file": "se_sys/msg_send; select.wav"
+      }
+    }
+  ],
+  "originalCommandPhaseRecovered": false,
+  "sceneId": 10130001,
+  "dataHead": "5a0c5a9e89b6d2730f94850d1fac3d2187952127",
+  "batchId": "25272df4fdabb5d42d0a",
+  "fieldCounts": {
+    "command": 2
+  },
+  "originalCsvRecovered": false,
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}
