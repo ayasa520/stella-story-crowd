@@ -3669,11 +3669,18 @@
           "sourceQuote": "",
           "labelTranslation": "",
           "quoteTranslation": "",
-          "state": "proposed",
+          "state": "confirmed",
           "sourceState": "proposed",
           "notes": "录像中的相邻对白；待人工审核。",
           "origin": "video",
-          "score": null
+          "score": null,
+          "verification": "observed",
+          "recordedPath": [
+            18,
+            27,
+            19
+          ],
+          "repairAudit": "review/restoration-audits/royal-capital-20261111-repair/p08-10090014-missing-panels-20261219.json"
         }
       ],
       "repairEvidence": {
@@ -5433,6 +5440,70 @@
         ]
       },
       "issues": []
+    },
+    "27": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10090014-p08-observed-18-27",
+      "sourceText": "盗品蔵……？",
+      "sourceSpeaker": "スバル",
+      "translation": "赃物库……？",
+      "recordings": [
+        {
+          "recordingId": "bili-capital-08",
+          "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/08 5本编「起始的终结」.mp4",
+          "sourceSha256": "cd4b1fdad11f695e5bc572aa1cd376cad227cc5d1983828fe51e65c7eba3fc3a",
+          "start": 396.722,
+          "end": 398.855,
+          "visualTime": 397.688,
+          "sourceAnchorSeconds": 397.688,
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p08-10090014-missing-panels-20261219.json",
+          "timeMapping": "Recorded presentation interval; no runtime wait or voice delay inferred."
+        }
+      ],
+      "issues": [
+        {
+          "code": "node_review_pending",
+          "severity": "blocker",
+          "scenarioId": 27,
+          "message": "原片中有独立显示的卡片，当前使用重建编号，待核验客户端连续播放。"
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "character_image",
+        "command",
+        "motion",
+        "original_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "authoredReconstruction": {
+        "sourcePacket": "review/restoration-audits/royal-capital-20261111-repair/p08-10090014-missing-panels-20261219.json",
+        "originalNodeIdKnown": false,
+        "originalCommandPhaseRecovered": false
+      },
+      "branches": [
+        {
+          "branchId": 217,
+          "nativeIdOrigin": "authored",
+          "state": "confirmed",
+          "sourceState": "confirmed",
+          "verification": "observed",
+          "gainPointsRecovered": false,
+          "recordedPath": [
+            18,
+            27,
+            19
+          ],
+          "repairAudit": "review/restoration-audits/royal-capital-20261111-repair/p08-10090014-missing-panels-20261219.json"
+        }
+      ]
     }
   },
   "unresolvedBranches": [
@@ -5598,6 +5669,12 @@
       "severity": "blocker",
       "message": "当前工作台节点仍未审核。",
       "scenarioId": 18
+    },
+    {
+      "code": "node_review_pending",
+      "severity": "blocker",
+      "scenarioId": 27,
+      "message": "原片中有独立显示的卡片，当前使用重建编号，待核验客户端连续播放。"
     },
     {
       "code": "node_review_pending",
@@ -6139,6 +6216,25 @@
         },
         "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/08 5本编「起始的终结」.mp4",
         "sourceSha256": "cd4b1fdad11f695e5bc572aa1cd376cad227cc5d1983828fe51e65c7eba3fc3a"
+      }
+    },
+    {
+      "key": "p08-observed-after-18",
+      "packet": "review/restoration-audits/royal-capital-20261111-repair/p08-10090014-missing-panels-20261219.json",
+      "sceneId": 10090014,
+      "baseSha": "f670eee992955202cac69cec19c9243df1edbf1f",
+      "authoredReconstruction": true,
+      "originalNodeIdKnown": false,
+      "originalCommandPhaseRecovered": false,
+      "source": 18,
+      "target": 19,
+      "addedIds": [
+        27
+      ],
+      "evidence": {
+        "recordingId": "bili-capital-08",
+        "recordingSha256": "cd4b1fdad11f695e5bc572aa1cd376cad227cc5d1983828fe51e65c7eba3fc3a",
+        "reviewer": "/root/other_visual"
       }
     }
   ]
