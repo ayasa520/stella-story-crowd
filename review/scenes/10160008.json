@@ -712,9 +712,10 @@
               "originalOCRText": "まさ、か。",
               "ocrConfidence": 0.99368,
               "ocrReviewReasons": [],
-              "nextStableKey": "s10160008-p24-at0262",
-              "basis": "Consecutive fixed recording anchors inside one manually identified scene.",
-              "recordingId": "bili-capital-24"
+              "nextStableKey": "s10160008-p24-panel-6-1",
+              "basis": "The previous balloon closes. A distinct panel reaches its final glyph before the next verified line appears. Keep the recorded number of advances and speaker identities.",
+              "recordingId": "bili-capital-24",
+              "visualProof": "review/restoration-audits/royal-capital-20261111-repair/p24-10160008-reaction-after-6-20261219.json"
             }
           ],
           "gainPointsRecovered": false
@@ -3536,6 +3537,94 @@
           }
         ]
       }
+    },
+    "28": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10160008-p24-panel-6-1",
+      "sourceText": "――――。",
+      "translation": "————。",
+      "sourceSpeaker": "スバル",
+      "recordings": [
+        {
+          "segmentId": "p24-s10160008",
+          "recordingId": "bili-capital-24",
+          "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/24 10-IF库珥修「噩梦的继续」.mp4",
+          "sourceSha256": "f2d737a8b4f4f144ecead5bc8cb1f9f63f1306f881273268dc78e12755ab0186",
+          "start": 259.023,
+          "end": 261.056,
+          "sourceAnchorSeconds": 260.456,
+          "visualTime": 260.456,
+          "visualReviewer": "Independent source reviews",
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p24-10160008-reaction-after-6-20261219.json",
+          "ocrReviewed": true
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [
+        {
+          "code": "performance_unrecovered",
+          "severity": "warning",
+          "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+          "scenarioId": 28,
+          "fields": [
+            "bg_music",
+            "bg_picture",
+            "character_image",
+            "command",
+            "motion",
+            "native_array_order",
+            "original_command_phase",
+            "original_scenario_id",
+            "position",
+            "se",
+            "talk_chara",
+            "video",
+            "voice"
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "branchId": 281,
+          "stableKey": "s10160008-p24-panel-6-1-next",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "gainPointsRecovered": false,
+          "evidence": [
+            {
+              "segmentId": "p24-s10160008",
+              "recordingId": "bili-capital-24",
+              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/24 10-IF库珥修「噩梦的继续」.mp4",
+              "sourceSha256": "f2d737a8b4f4f144ecead5bc8cb1f9f63f1306f881273268dc78e12755ab0186",
+              "start": 259.023,
+              "end": 261.056,
+              "sourceAnchorSeconds": 260.456,
+              "visualTime": 260.456,
+              "visualReviewer": "Independent source reviews",
+              "evidence": "review/restoration-audits/royal-capital-20261111-repair/p24-10160008-reaction-after-6-20261219.json",
+              "ocrReviewed": true,
+              "nextStableKey": "s10160008-p24-at0262",
+              "basis": "The previous balloon closes. A distinct panel reaches its final glyph before the next verified line appears. Keep the recorded number of advances and speaker identities."
+            }
+          ]
+        }
+      ]
     }
   },
   "issues": [
@@ -3691,6 +3780,27 @@
       "severity": "warning",
       "message": "Some text evidence still needs visual review.",
       "scenarioId": 6
+    },
+    {
+      "code": "performance_unrecovered",
+      "severity": "warning",
+      "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+      "scenarioId": 28,
+      "fields": [
+        "bg_music",
+        "bg_picture",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ]
     },
     {
       "code": "performance_unrecovered",
@@ -4233,6 +4343,11 @@
       "stableKey": "s10160008-p24-at0257",
       "scenarioId": 6,
       "order": 2670.0
+    },
+    {
+      "stableKey": "s10160008-p24-panel-6-1",
+      "scenarioId": 28,
+      "order": 2695.0
     },
     {
       "stableKey": "s10160008-p24-at0262",
