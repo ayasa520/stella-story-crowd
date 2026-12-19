@@ -1,0 +1,57 @@
+{
+  "recordingId": "bili-capital-29",
+  "sourceFile": "29 9本篇「结束与开始」Ver尤里乌斯.mp4",
+  "sourceSha256": "2301181cfd466b5126f1a37df45194b6b1fac71c15ffdd7ee90146f5109e6a90",
+  "findings": {
+    "23": {
+      "bg_picture": {
+        "visible": {
+          "part": 29,
+          "sceneId": 10040053,
+          "scenarioId": 23,
+          "stableKey": "s10040053-p29-at0583",
+          "sourceText": "――盗品蔵・夕方",
+          "visibleSourceText": "――盗品蔵・夕方",
+          "priorPicture": "bg/bg031a_stealshop",
+          "pictureAtReview": "",
+          "displayedPicture": "bg/bg031b_stealshop",
+          "reference": {
+            "pts": 583.722,
+            "frame": "score-review/29/location-10040053-23/00004.jpg",
+            "sha256": "fce200b986c0512f24136c5ccc7e08157290976555ac0b3c3475fc4ebe752597"
+          },
+          "details": {
+            "previewStem": "ADV_bg031b_stealshop",
+            "ncc": 0.97737,
+            "rgbMAE": 1.28,
+            "rgbRunnerUp": [
+              10.535,
+              "ADV_bg031a_stealshop"
+            ]
+          },
+          "needsPicture": true,
+          "needsSourceText": false,
+          "visual": "本节点背景原为空。此处与上一张显式背景不同。"
+        },
+        "asset": {
+          "member": "LIMEOS/assets/downloadassets/assetbundle/images/adv_bg/ADV_bg031b_stealshop.png",
+          "memberSha256": "be0cb9f08a752bbf06925edfd726483ebc783d745bfde9f5cd836e300022b342",
+          "preview": "preview/backgrounds/ADV_bg031b_stealshop.webp",
+          "previewSha256": "112d3091b36d6f4f69aa5c3dd878b2abf2b82c217d7bba594e4cb4da3527b6b3"
+        }
+      }
+    }
+  },
+  "reviewer": "/root/other_visual",
+  "method": "地点条正中原始帧逐张核字，对照场景中现有 sourceText。图片匹配使用中央舞台灰度相关与 RGB 误差。黑底单独检查 x8:472 y285:731，不能将过场黑底直接指定为新资产。详细各帧见 captions.json。",
+  "scope": "Assign the visible background on its first observed location card. Do not duplicate the inherited location on later dialogue or infer a command from a dark interval.",
+  "sceneId": 10040053,
+  "dataHead": "e374c0fc88fae60fe71cc7dc514cd25262acf2a6",
+  "batchId": "35133f86a294a54a006a",
+  "fieldCounts": {
+    "bg_picture": 1
+  },
+  "originalCsvRecovered": false,
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}
