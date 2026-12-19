@@ -405,7 +405,7 @@
       "command": [
         "",
         "Quake,\"CardQuake\"\nPlayFX,\"adv_ef_explosion01\"\nSE,\"explosion_l01\"",
-        ""
+        "Wait,500\nWipeOut,\"wipe_warp\",\"fade_color_white\",0\nCardOut"
       ],
       "branch_list": [
         {
@@ -413,12 +413,60 @@
             {
               "uniq_id": 1049001710081,
               "transition_id": 8101,
-              "next_scenario_id": 9,
+              "next_scenario_id": 32,
               "next_scenario_label": ""
             }
           ],
           "uniq_id": 1049001710081,
           "branch_id": 81,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
+      "bg_picture": "bg/bg001_black",
+      "character": "",
+      "character_image": "",
+      "motion": "",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 32,
+      "uniq_id": 1049001700032,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "",
+        "WipeIn,\"wipe_warp\",\"fade_color_white\",0",
+        "CardOut"
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1049001710321,
+              "transition_id": 32101,
+              "next_scenario_id": 9,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1049001710321,
+          "branch_id": 321,
           "type": 1,
           "quote_voice": "",
           "gain_points": [

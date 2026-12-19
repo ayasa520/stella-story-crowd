@@ -1030,9 +1030,10 @@
                 "witnessTime": 394.999
               },
               "rootReviewWitnessTime": 394.999,
-              "nextStableKey": "s10490017-p43-at0402",
-              "basis": "Consecutive fixed recording anchors inside one manually identified scene.",
-              "recordingId": "bili-capital-43"
+              "nextStableKey": "s10490017-p43-stage-after-8",
+              "basis": "The reveal exposes an empty black stage. Keep the picture off the stage until the white wipe is gone and automatically advance without another tap.",
+              "recordingId": "bili-capital-43",
+              "visualProof": "review/restoration-audits/royal-capital-20261111-repair/p43-10490017-warp-to-black-20261219.json"
             }
           ],
           "gainPointsRecovered": false
@@ -1065,6 +1066,19 @@
               "recordingId": "bili-capital-43",
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490017-yellow-impact-20261219.json",
               "node": 8,
+              "originalCommandPhaseRecovered": false
+            }
+          },
+          {
+            "packet": "review/restoration-audits/royal-capital-20261111-repair/p43-10490017-warp-to-black-20261219.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490017-warp-to-black-20261219.json",
+              "recordingId": "bili-capital-43",
+              "node": 8,
+              "phase": 2,
               "originalCommandPhaseRecovered": false
             }
           }
@@ -4268,6 +4282,92 @@
           }
         ]
       }
+    },
+    "32": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10490017-p43-stage-after-8",
+      "sourceText": "",
+      "translation": "未設定",
+      "sourceSpeaker": "未設定",
+      "recordings": [
+        {
+          "segmentId": "p43-s10490017",
+          "recordingId": "bili-capital-43",
+          "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/43 13本篇「从零开始的异世界生活」.mp4",
+          "sourceSha256": "4298a77de3b84ce064e38eb121583579d472112fcdfb6c0fe3e36c7b44441b79",
+          "start": 396.455,
+          "end": 400.989,
+          "sourceAnchorSeconds": 397.722,
+          "visualTime": 397.722,
+          "visualReviewer": "Independent source reviews",
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p43-10490017-warp-to-black-20261219.json"
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [
+        {
+          "code": "performance_unrecovered",
+          "severity": "warning",
+          "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+          "scenarioId": 32,
+          "fields": [
+            "bg_music",
+            "character",
+            "character_image",
+            "command",
+            "motion",
+            "native_array_order",
+            "original_command_phase",
+            "original_scenario_id",
+            "position",
+            "se",
+            "talk_chara",
+            "video",
+            "voice"
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "branchId": 321,
+          "stableKey": "s10490017-p43-stage-after-8-next",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "gainPointsRecovered": false,
+          "evidence": [
+            {
+              "segmentId": "p43-s10490017",
+              "recordingId": "bili-capital-43",
+              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/43 13本篇「从零开始的异世界生活」.mp4",
+              "sourceSha256": "4298a77de3b84ce064e38eb121583579d472112fcdfb6c0fe3e36c7b44441b79",
+              "start": 396.455,
+              "end": 400.989,
+              "sourceAnchorSeconds": 397.722,
+              "visualTime": 397.722,
+              "visualReviewer": "Independent source reviews",
+              "evidence": "review/restoration-audits/royal-capital-20261111-repair/p43-10490017-warp-to-black-20261219.json",
+              "nextStableKey": "s10490017-p43-at0402",
+              "basis": "The reveal exposes an empty black stage. Keep the picture off the stage until the white wipe is gone and automatically advance without another tap."
+            }
+          ]
+        }
+      ]
     }
   },
   "issues": [
@@ -4466,6 +4566,27 @@
         "command",
         "motion",
         "native_array_order",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ]
+    },
+    {
+      "code": "performance_unrecovered",
+      "severity": "warning",
+      "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+      "scenarioId": 32,
+      "fields": [
+        "bg_music",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
         "original_scenario_id",
         "position",
         "se",
@@ -5055,6 +5176,11 @@
       "stableKey": "s10490017-p43-at0394",
       "scenarioId": 8,
       "order": 4039.9900000000002
+    },
+    {
+      "stableKey": "s10490017-p43-stage-after-8",
+      "scenarioId": 32,
+      "order": 4079.99
     },
     {
       "stableKey": "s10490017-p43-at0402",
