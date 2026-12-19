@@ -1196,9 +1196,10 @@
               "originalOCRText": "そこまでだ",
               "ocrConfidence": 0.99984,
               "ocrReviewReasons": [],
-              "nextStableKey": "s10040004-p28-at0481",
-              "basis": "Consecutive fixed recording anchors inside one manually identified scene.",
-              "recordingId": "bili-capital-28"
+              "nextStableKey": "s10040004-p28-after-6-recorded-card",
+              "basis": "Separate square movie, with no dialogue card, in the recorded interval.",
+              "recordingId": "bili-capital-28",
+              "visualProof": "review/restoration-audits/royal-capital-20261111-repair/p28-10040004-after-6-20261219.json"
             }
           ],
           "gainPointsRecovered": false
@@ -4155,6 +4156,92 @@
           ]
         }
       ]
+    },
+    "19": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10040004-p28-after-6-recorded-card",
+      "sourceText": "",
+      "translation": "",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "segmentId": "p28-s10040004",
+          "recordingId": "bili-capital-28",
+          "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/28 9本篇「结束与开始」.mp4",
+          "sourceSha256": "94a15269228ae1ee3197eaee1fbd8690203c190e3061e4a6f8d8bf5e09e141f1",
+          "start": 470.255,
+          "end": 481.055,
+          "sourceAnchorSeconds": 474.688,
+          "visualTime": 474.688,
+          "visualReviewer": "Independent source reviews",
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p28-10040004-after-6-20261219.json"
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "voice"
+      ],
+      "issues": [
+        {
+          "code": "performance_unrecovered",
+          "severity": "warning",
+          "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+          "scenarioId": 19,
+          "fields": [
+            "bg_music",
+            "bg_picture",
+            "character",
+            "character_image",
+            "command",
+            "motion",
+            "native_array_order",
+            "original_command_phase",
+            "original_scenario_id",
+            "position",
+            "se",
+            "talk_chara",
+            "voice"
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "branchId": 191,
+          "stableKey": "s10040004-p28-after-6-recorded-card-next",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "gainPointsRecovered": false,
+          "evidence": [
+            {
+              "segmentId": "p28-s10040004",
+              "recordingId": "bili-capital-28",
+              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/28 9本篇「结束与开始」.mp4",
+              "sourceSha256": "94a15269228ae1ee3197eaee1fbd8690203c190e3061e4a6f8d8bf5e09e141f1",
+              "start": 470.255,
+              "end": 481.055,
+              "sourceAnchorSeconds": 474.688,
+              "visualTime": 474.688,
+              "visualReviewer": "Independent source reviews",
+              "evidence": "review/restoration-audits/royal-capital-20261111-repair/p28-10040004-after-6-20261219.json",
+              "nextStableKey": "s10040004-p28-at0481",
+              "basis": "Separate square movie, with no dialogue card, in the recorded interval."
+            }
+          ]
+        }
+      ]
     }
   },
   "issues": [
@@ -4318,6 +4405,27 @@
       "severity": "warning",
       "message": "Some text evidence still needs visual review.",
       "scenarioId": 6
+    },
+    {
+      "code": "performance_unrecovered",
+      "severity": "warning",
+      "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+      "scenarioId": 19,
+      "fields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "voice"
+      ]
     },
     {
       "code": "performance_unrecovered",
@@ -4648,6 +4756,11 @@
       "stableKey": "s10040004-p28-at0467",
       "scenarioId": 6,
       "order": 4770.0
+    },
+    {
+      "stableKey": "s10040004-p28-after-6-recorded-card",
+      "scenarioId": 19,
+      "order": 4840.0
     },
     {
       "stableKey": "s10040004-p28-at0481",
