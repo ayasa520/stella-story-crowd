@@ -3443,9 +3443,10 @@
               "originalOCRText": "ん? あそこにいるのは……",
               "ocrConfidence": 0.97046,
               "ocrReviewReasons": [],
-              "nextStableKey": "s10150003-p23-at0109",
-              "basis": "Consecutive fixed recording anchors inside one manually identified scene.",
-              "recordingId": "bili-capital-23"
+              "nextStableKey": "s10150003-p23-panel-19-1",
+              "basis": "The previous balloon closes. A distinct panel reaches its final glyph before the next verified line appears. Keep the recorded number of advances and speaker identities.",
+              "recordingId": "bili-capital-23",
+              "visualProof": "review/restoration-audits/royal-capital-20261111-repair/p23-10150003-reaction-after-19-20261219.json"
             }
           ],
           "gainPointsRecovered": false
@@ -13033,6 +13034,94 @@
           }
         ]
       }
+    },
+    "69": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10150003-p23-panel-19-1",
+      "sourceText": "――！",
+      "translation": "——！",
+      "sourceSpeaker": "老紳士",
+      "recordings": [
+        {
+          "segmentId": "p23-s10150003",
+          "recordingId": "bili-capital-23",
+          "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/23 9-IF库珥修「被委任的工作」.mp4",
+          "sourceSha256": "cde8f107bc864da9185e78e756da468f8d71b390cf1bd005d71910b0bc2e528e",
+          "start": 106.056,
+          "end": 107.889,
+          "sourceAnchorSeconds": 106.989,
+          "visualTime": 106.989,
+          "visualReviewer": "Independent source reviews",
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p23-10150003-reaction-after-19-20261219.json",
+          "ocrReviewed": true
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [
+        {
+          "code": "performance_unrecovered",
+          "severity": "warning",
+          "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+          "scenarioId": 69,
+          "fields": [
+            "bg_music",
+            "bg_picture",
+            "character_image",
+            "command",
+            "motion",
+            "native_array_order",
+            "original_command_phase",
+            "original_scenario_id",
+            "position",
+            "se",
+            "talk_chara",
+            "video",
+            "voice"
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "branchId": 691,
+          "stableKey": "s10150003-p23-panel-19-1-next",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "gainPointsRecovered": false,
+          "evidence": [
+            {
+              "segmentId": "p23-s10150003",
+              "recordingId": "bili-capital-23",
+              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/23 9-IF库珥修「被委任的工作」.mp4",
+              "sourceSha256": "cde8f107bc864da9185e78e756da468f8d71b390cf1bd005d71910b0bc2e528e",
+              "start": 106.056,
+              "end": 107.889,
+              "sourceAnchorSeconds": 106.989,
+              "visualTime": 106.989,
+              "visualReviewer": "Independent source reviews",
+              "evidence": "review/restoration-audits/royal-capital-20261111-repair/p23-10150003-reaction-after-19-20261219.json",
+              "ocrReviewed": true,
+              "nextStableKey": "s10150003-p23-at0109",
+              "basis": "The previous balloon closes. A distinct panel reaches its final glyph before the next verified line appears. Keep the recorded number of advances and speaker identities."
+            }
+          ]
+        }
+      ]
     }
   },
   "issues": [
@@ -13506,6 +13595,27 @@
       "severity": "warning",
       "message": "Some text evidence still needs visual review.",
       "scenarioId": 19
+    },
+    {
+      "code": "performance_unrecovered",
+      "severity": "warning",
+      "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+      "scenarioId": 69,
+      "fields": [
+        "bg_music",
+        "bg_picture",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ]
     },
     {
       "code": "performance_unrecovered",
@@ -14833,6 +14943,11 @@
       "stableKey": "s10150003-p23-at0102",
       "scenarioId": 19,
       "order": 1120.0
+    },
+    {
+      "stableKey": "s10150003-p23-panel-19-1",
+      "scenarioId": 69,
+      "order": 1155.0
     },
     {
       "stableKey": "s10150003-p23-at0109",
