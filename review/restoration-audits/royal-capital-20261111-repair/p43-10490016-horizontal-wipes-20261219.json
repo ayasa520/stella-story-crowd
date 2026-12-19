@@ -1,0 +1,290 @@
+{
+  "recordingId": "bili-capital-43",
+  "sourceFile": "43 13本篇「从零开始的异世界生活」.mp4",
+  "sourceSha256": "4298a77de3b84ce064e38eb121583579d472112fcdfb6c0fe3e36c7b44441b79",
+  "findings": {
+    "9": {
+      "command": {
+        "fromScenario": 9,
+        "toScenario": 10,
+        "method": "The outgoing image is visibly covered in the measured direction while the old speech panel remains, as at the source control.",
+        "originalCommandPhaseRecovered": false
+      }
+    },
+    "10": {
+      "command": {
+        "fromScenario": 9,
+        "toScenario": 10,
+        "method": "Reveal the next card. Reuse the cover only when both directions agree.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "reviewer": "/root/other_visual",
+  "phaseReference": {
+    "member": "data/localization/ja-originals/main/rezelos-2020-scene-10010001.json",
+    "sha256": "8d99af5d45b7470765e8a6f8d5d40e3a43c52c1a1aab9bcda8636e1ee45a557d",
+    "control": [
+      10010001,
+      21,
+      22
+    ],
+    "out": "Tap\nWipeOut,\"wipe_side_L\",\"\",0\nCardOut\nWait,500",
+    "incoming": "WipeIn",
+    "note": "Use the phase convention only. The control wait is specific to the original panel and has not been copied into the observed transitions."
+  },
+  "masks": {
+    "side_L": {
+      "id": "wipe_side_L",
+      "metadata": {
+        "file": "wipe_side_L-mask.png",
+        "scale": 5,
+        "size": [
+          450,
+          600
+        ],
+        "reverse": false,
+        "animations": {}
+      },
+      "image": "bf1c17d23d1a004fce8a0b2835961ae6ff26b07c5c5bcbee0efac9995a6c77a4",
+      "preview": "preview/player/wipe_side_L-mask.webp",
+      "previewSha256": "ef5fda2999de0aff09d6d902952da79241ae155904048880dc1de323c5b54bae",
+      "duration": 0.7
+    }
+  },
+  "scope": "Directed black wipes matched to both visible panels. A black interval includes native card transitions and loading. Its duration is not evidence of Wait, extra dialogue, custom easing or an authored pause.",
+  "recordedEdges": [
+    {
+      "hash": "4298a77de3b84ce064e38eb121583579d472112fcdfb6c0fe3e36c7b44441b79",
+      "reviewer": "/root/other_visual",
+      "before": {
+        "sceneId": 10490016,
+        "scenarioId": 9,
+        "stableKey": "s10490016-p43-at0200",
+        "start": 200.0,
+        "end": 202.0,
+        "speaker": "スバル",
+        "sourceText": "はは……"
+      },
+      "after": {
+        "sceneId": 10490016,
+        "scenarioId": 10,
+        "stableKey": "s10490016-p43-at0205",
+        "start": 205.0,
+        "end": 206.5,
+        "speaker": "",
+        "sourceText": "――盗品蔵の中央・夜"
+      },
+      "start": 202.123,
+      "end": 203.289,
+      "samples": [
+        {
+          "phase": "out",
+          "reference": {
+            "pts": 201.056,
+            "frame": "contracts-43/clip-side/00001.jpg",
+            "sha256": "32646482de8e0392f28fd0b59abdcdffc36e982c05c47e71cdeabb25694e0e7b"
+          },
+          "sample": {
+            "pts": 201.689,
+            "frame": "contracts-43/clip-side/00020.jpg",
+            "sha256": "1e8ea76b1d5adeba28d39c5e32ed50f8f7ee3afb1ea082e8f895e83ec4865c50"
+          },
+          "horizontalPercent": [
+            100.38,
+            86.79,
+            33.42,
+            0.14,
+            0.05
+          ],
+          "ranking": [
+            {
+              "mask": "side_L",
+              "inverted": false,
+              "parameter": 0.36118,
+              "rmse": 0.08023,
+              "detailNcc": 0.36972
+            },
+            {
+              "mask": "side_R",
+              "inverted": true,
+              "parameter": 0.19686,
+              "rmse": 0.1185,
+              "detailNcc": -0.17299
+            },
+            {
+              "mask": "shutter_H",
+              "inverted": true,
+              "parameter": 0.12202,
+              "rmse": 0.54802,
+              "detailNcc": 0.00355
+            }
+          ]
+        },
+        {
+          "phase": "in",
+          "reference": {
+            "pts": 204.989,
+            "frame": "contracts-43/clip-side/00119.jpg",
+            "sha256": "e3262218c77b440a41a96ff86ecd9ab1f7bb83b5895eca11883907f8f8192dbc"
+          },
+          "sample": {
+            "pts": 203.656,
+            "frame": "contracts-43/clip-side/00079.jpg",
+            "sha256": "5a0013d30fac6e2487ba9ef0c087b87ee9f150b81446cc2452b696477c8066c9"
+          },
+          "horizontalPercent": [
+            99.78,
+            85.28,
+            25.88,
+            0.0,
+            0.04
+          ],
+          "ranking": [
+            {
+              "mask": "side_L",
+              "inverted": false,
+              "parameter": 0.3871,
+              "rmse": 0.04014,
+              "detailNcc": 0.56964
+            },
+            {
+              "mask": "side_R",
+              "inverted": true,
+              "parameter": 0.22134,
+              "rmse": 0.0733,
+              "detailNcc": -0.33197
+            },
+            {
+              "mask": "shutter_H",
+              "inverted": false,
+              "parameter": 0.38787,
+              "rmse": 0.56898,
+              "detailNcc": -0.01853
+            }
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "pts": 201.056,
+          "frame": "contracts-43/clip-side/00001.jpg",
+          "sha256": "32646482de8e0392f28fd0b59abdcdffc36e982c05c47e71cdeabb25694e0e7b"
+        },
+        {
+          "pts": 202.023,
+          "frame": "contracts-43/clip-side/00030.jpg",
+          "sha256": "7d9526f82267f68a8293feaea2833a08b835e40677aab8c3185b5215587cc4b4"
+        },
+        {
+          "pts": 202.123,
+          "frame": "contracts-43/clip-side/00033.jpg",
+          "sha256": "ffd3a5180939080f3438a184a7464beef32c8828af9c3c82e93a5fc50d447933"
+        },
+        {
+          "pts": 202.689,
+          "frame": "contracts-43/clip-side/00050.jpg",
+          "sha256": "6cacdbebb29064c209bb1846204c744270ba6db8cad8b7acd234d9ecc06bf444"
+        },
+        {
+          "pts": 203.289,
+          "frame": "contracts-43/clip-side/00068.jpg",
+          "sha256": "84b84748428863b28794346a0073a03f31fdcd39e8eb6ecf729a541c3eb5d1a0"
+        },
+        {
+          "pts": 203.389,
+          "frame": "contracts-43/clip-side/00071.jpg",
+          "sha256": "a8d52d48293703b99d791481b10fb20ff2ac37b1b6708f6c54bc5ad537e35eb3"
+        },
+        {
+          "pts": 204.989,
+          "frame": "contracts-43/clip-side/00119.jpg",
+          "sha256": "e3262218c77b440a41a96ff86ecd9ab1f7bb83b5895eca11883907f8f8192dbc"
+        }
+      ],
+      "shapes": {
+        "out": "side_L",
+        "in": "side_L"
+      },
+      "original": {
+        "key": "side",
+        "visual": "侧向转到盗品蔵の中央・夜。"
+      },
+      "msgSend": [],
+      "scanIntervalSeconds": [
+        200.773,
+        202.82299999999998
+      ],
+      "interactionCue": {
+        "cue": 24,
+        "wave": {
+          "id": 65,
+          "sample_rate": 32000,
+          "samples": 27733,
+          "loop": false,
+          "loop_start": 0,
+          "loop_end": 0
+        },
+        "sequence": [
+          {
+            "opcode": 65,
+            "data": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "opcode": 87,
+            "data": [
+              0,
+              75
+            ]
+          },
+          {
+            "opcode": 5,
+            "data": [
+              1,
+              244
+            ]
+          },
+          {
+            "opcode": 111,
+            "data": [
+              0,
+              0,
+              39,
+              16
+            ]
+          },
+          {
+            "opcode": 111,
+            "data": [
+              0,
+              1,
+              9,
+              196
+            ]
+          }
+        ],
+        "volume": 0.75,
+        "cents": 500,
+        "bank": "se_sys",
+        "bankSha256": "a3485b01727f83420ae3f6d86dcc3d83fcafa018185d477e0edc0109a0ae9045",
+        "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54",
+        "file": "se_sys/msg_send; select.wav"
+      }
+    }
+  ],
+  "originalCommandPhaseRecovered": false,
+  "sceneId": 10490016,
+  "dataHead": "f9088f71300bc0f7a7d90a5d6ef9d289eb70977b",
+  "batchId": "b4bec101bd2ed2a953aa",
+  "fieldCounts": {
+    "command": 2
+  },
+  "originalCsvRecovered": false,
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}
