@@ -13332,9 +13332,10 @@
               "originalOCRText": "あ、ああ、ありがとう……",
               "ocrConfidence": 0.99605,
               "ocrReviewReasons": [],
-              "nextStableKey": "s10250053-p18-at0821",
-              "basis": "Consecutive fixed recording anchors inside one manually identified scene.",
-              "recordingId": "bili-capital-18"
+              "nextStableKey": "s10250053-p18-after-65-recorded-card",
+              "basis": "Full square film between these exact lines on this recording. Match to the native movie by the complete moving sequence, without copying timing or script commands from another route.",
+              "recordingId": "bili-capital-18",
+              "visualProof": "review/restoration-audits/royal-capital-20261111-repair/p18-10250053-after-65-20261219.json"
             }
           ],
           "gainPointsRecovered": false
@@ -17393,6 +17394,92 @@
           ]
         }
       ]
+    },
+    "81": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10250053-p18-after-65-recorded-card",
+      "sourceText": "",
+      "translation": "",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "segmentId": "p18-s10250053",
+          "recordingId": "bili-capital-18",
+          "sourceVideo": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/18-remote-qn32.mp4",
+          "sourceSha256": "08705190ab12fc4b6cfbbfb1e1dfe30632cf5a96deb84f82f5354f8558a96f5d",
+          "start": 810.088,
+          "end": 817.821,
+          "sourceAnchorSeconds": 812.888,
+          "visualTime": 812.888,
+          "visualReviewer": "Independent source reviews",
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p18-10250053-after-65-20261219.json"
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "voice"
+      ],
+      "issues": [
+        {
+          "code": "performance_unrecovered",
+          "severity": "warning",
+          "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+          "scenarioId": 81,
+          "fields": [
+            "bg_music",
+            "bg_picture",
+            "character",
+            "character_image",
+            "command",
+            "motion",
+            "native_array_order",
+            "original_command_phase",
+            "original_scenario_id",
+            "position",
+            "se",
+            "talk_chara",
+            "voice"
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "branchId": 811,
+          "stableKey": "s10250053-p18-after-65-recorded-card-next",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "gainPointsRecovered": false,
+          "evidence": [
+            {
+              "segmentId": "p18-s10250053",
+              "recordingId": "bili-capital-18",
+              "sourceVideo": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/18-remote-qn32.mp4",
+              "sourceSha256": "08705190ab12fc4b6cfbbfb1e1dfe30632cf5a96deb84f82f5354f8558a96f5d",
+              "start": 810.088,
+              "end": 817.821,
+              "sourceAnchorSeconds": 812.888,
+              "visualTime": 812.888,
+              "visualReviewer": "Independent source reviews",
+              "evidence": "review/restoration-audits/royal-capital-20261111-repair/p18-10250053-after-65-20261219.json",
+              "nextStableKey": "s10250053-p18-at0821",
+              "basis": "Full square film between these exact lines on this recording. Match to the native movie by the complete moving sequence, without copying timing or script commands from another route."
+            }
+          ]
+        }
+      ]
     }
   },
   "issues": [
@@ -18978,6 +19065,27 @@
       "code": "performance_unrecovered",
       "severity": "warning",
       "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+      "scenarioId": 81,
+      "fields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "voice"
+      ]
+    },
+    {
+      "code": "performance_unrecovered",
+      "severity": "warning",
+      "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
       "scenarioId": 66,
       "fields": [
         "bg_music",
@@ -19571,6 +19679,11 @@
       "stableKey": "s10250053-p18-at0806",
       "scenarioId": 65,
       "order": 8159.9800000000005
+    },
+    {
+      "stableKey": "s10250053-p18-after-65-recorded-card",
+      "scenarioId": 81,
+      "order": 8234.98
     },
     {
       "stableKey": "s10250053-p18-at0821",
