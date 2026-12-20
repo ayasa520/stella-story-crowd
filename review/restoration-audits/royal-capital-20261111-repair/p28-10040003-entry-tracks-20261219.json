@@ -1,0 +1,172 @@
+{
+  "recordingId": "bili-capital-28",
+  "sourceFile": "28 9本篇「结束与开始」.mp4",
+  "sourceSha256": "94a15269228ae1ee3197eaee1fbd8690203c190e3061e4a6f8d8bf5e09e141f1",
+  "findings": {
+    "11": {
+      "motion": {
+        "sceneId": 10040003,
+        "scenarioId": 11,
+        "uniqId": 1004000300011,
+        "stableKey": "s10040003-p28-at0432",
+        "model": "live2d/AC_subaru01",
+        "sourceText": "そろそろ助けが…………あれ?失敗？",
+        "motion": "act_odoroku",
+        "file": "28 9本篇「结束与开始」.mp4",
+        "sha256": "94a15269228ae1ee3197eaee1fbd8690203c190e3061e4a6f8d8bf5e09e141f1",
+        "recordingId": "bili-capital-28",
+        "recordingRange": [
+          431.999,
+          434.499
+        ],
+        "reviewer": "/root/subaru_motion",
+        "source": {
+          "timeBase": [
+            1,
+            16000
+          ],
+          "extract": "p28-428-438",
+          "indexSha256": "5f0a0df426549f2d0a83dfb2c7ee9147df8f184f82a156229e05624a58760dbd",
+          "frames": 300,
+          "range": [
+            428.022,
+            437.988
+          ],
+          "reviewedEveryFrame": [
+            {
+              "first": 1,
+              "last": 206,
+              "fromPts": 428.022,
+              "toPts": 434.855
+            }
+          ],
+          "method": "FFmpeg -copyts, trim and showinfo, lossless source frames in presentation order. Continuous visual review including preceding panel, actor entry, hold and the next change. Inspect full-resolution details independently.",
+          "observations": [
+            "Kan fades at frames 49–50. After a short empty blurred panel, Subaru becomes faint at 55–56, is clearly identifiable at 58, dips and closes his eyes by 60–61, then springs to screen right with wide eyes and a slight head tilt during 63–73. The arms stay low and the mouth is a small open curve.",
+            "He keeps the surprised look, shifting subtly with the idle. Speech arrives after the initial motion. There are two tiny sweat marks on screen left and one under the opposite eye. No forehead drop. The card fades at 196–198 and Ton enters at 203–206.",
+            "Frames 61, 68, 148 and 175 checked at native resolution. Two consecutive source windows (428–431 and 430–438) were joined by exact PTS and byte-identical overlaps."
+          ]
+        },
+        "rig": {
+          "bindings": {
+            "act_odoroku": {
+              "layer": "motion",
+              "trigger": "act_odoroku",
+              "state": "act_odoroku",
+              "next": "act_odoroku_w"
+            }
+          },
+          "controller": "AC_subaru01_ver2",
+          "controllerSha256": "adc6f77fbbe1054d5668c7057974137919fa8f2799e5f4d42a99039c6b25aec3",
+          "clipSha256": {
+            "ac_subaru01_act_odoroku.anim": "302a9cf6fc61e854f7f696ff7393de0c9b9a702ba2906ccd9558dca1f1947a2c",
+            "ac_subaru01_act_odoroku_w.anim": "204bcf4ecb465ad61b6a01a7ec28f8b05986fd67ca848b7eea87524a6cbd0024"
+          },
+          "validatedInputCount": 476,
+          "mocSha256": "f128efaef72bc832c0dcaf4ebab64a11b31d67fefe018653fab2581809cbc149",
+          "textureSha256": "65ffbc12f0a0d855ec4843a1c2efe9d057334b5bad3814375a72642b2d5c5f7c",
+          "detailSha256": "939c179a9fdd092c6216177238eb95195d523211e2c44010131b6f95d530722a",
+          "manifestSha256": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+          "nativeTracksSha256": "1862903364cf9e5c7549c0b4cf7ac4547116d65a924dcb06c862060a9d314bed",
+          "rigModel": "Installed Cubism Core 5.1.0 and original projection. Controller blend approximated linearly; no extra lip, look, physics or fade synthesized."
+        },
+        "measurements": {
+          "timeAlignment": "For each candidate maximize its mean over a common onset offset of -5 to +5 recording frames. Alignment shifts are measurement nuisance variables, never script waits.",
+          "bodyMethod": "30 supported body tokens, original Unity curves with controller entry and loop transitions, interpolated from 22 Cubism Core projections. Zero-mean normalized texture correlation on ArtMesh76. Bind opaque UV samples by triangle barycentric coordinates. Report the N badge, zipper and stripe as separate probes.",
+          "bodyFrameRange": [
+            59,
+            170
+          ],
+          "badgeFirst18": {
+            "act_odoroku": 0.7105,
+            "act_syosou": 0.7105,
+            "act_odoroku2": 0.7105
+          },
+          "badge": {
+            "act_odoroku": 0.7415,
+            "act_syosou": 0.7415,
+            "act_odoroku2": 0.7415
+          },
+          "zip": {
+            "act_odoroku": 0.5293,
+            "act_syosou": 0.5293,
+            "act_odoroku2": 0.5293
+          },
+          "stripeRight": {
+            "act_odoroku": 0.9174,
+            "act_syosou": 0.9174,
+            "act_odoroku2": 0.9174
+          },
+          "faceMethod": "At 30 Hz evaluate body without facial override and 46 named expressions. Probe brightness difference of 0.75 and 3.5 px Gaussian scales under projected brows, lashes, nose, iris and sclera. Eye and brow positions are assessed throughout, excluding mouth, targeting local contrast rather than a probability. Separate option switches below.",
+          "faceFrameRange": [
+            59,
+            150
+          ],
+          "faceFirst23": {
+            "bodyOnly": 52.6935,
+            "face_odoroku": 52.6935,
+            "face_odoroku2": 52.6935
+          },
+          "faceFull": {
+            "bodyOnly": 68.7009,
+            "face_odoroku2": 68.7009,
+            "face_odoroku": 68.7009
+          },
+          "faceLast25": {
+            "bodyOnly": 76.164,
+            "face_odoroku": 76.164,
+            "face_odoroku2": 76.164
+          },
+          "scoreFileSha256": {
+            "badge-55.json": "c78fce273e74d607b41a915651242bdf68f1963aa60cc1107546abe7b0a4dfd9",
+            "faces-55-act_odoroku.json": "ce767669560a9b1376f26467ea9fe107fe7f383927cc5a746c928e53b7134d91"
+          },
+          "independentProbes": {
+            "accessory": "ParamAse is already active in act_odoroku. It projects ArtMesh22/23/24 onto the three visible cheek drops. act_odoroku2 lacks those drops. The separate option02 switch would require the absent forehead and lower right cheek pair.",
+            "method": "Frames 59–152. Project the original bead meshes at elapsed time plus 2/30 s. Max central 3x3 minus median of surrounding 11x11 in 8-bit gray.",
+            "meanContrast": {
+              "22": 4.74,
+              "23": 5.01,
+              "24": 4.91,
+              "102": 0.46,
+              "103": 0.85,
+              "104": 4.5
+            },
+            "framesAboveFourOf94": {
+              "22": 66,
+              "23": 69,
+              "24": 64,
+              "102": 0,
+              "103": 0,
+              "104": 53
+            },
+            "aliases": "The torso is shared with act_syosou and act_odoroku2. Only act_odoroku by itself supplies the entire facial movement and ordinary ParamAse cheek pattern. Do not claim an explicit redundant face clip."
+          }
+        },
+        "decision": "Shortest observed-equivalent motion is act_odoroku. Distinguish the cheek set from the independent forehead option. No redundant face, accessory command, timing or held trigger inferred.",
+        "originalCsvRecovered": false,
+        "clientPlaybackVerified": false,
+        "fullSceneAccepted": false
+      }
+    }
+  },
+  "scope": "Verified full entry, facial hold and body movement. Where overrides make different body clips indistinguishable, the audit specifies the equivalent representation. Omitted layers and the lost command text remain open.",
+  "originalCsvRecovered": false,
+  "tracks": {
+    "act_odoroku": {
+      "layer": "motion",
+      "trigger": "act_odoroku",
+      "state": "act_odoroku",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru01/ac/motions/AC_subaru01_act_odoroku.motion3.json",
+      "sha256": "56d35b8cd712a31dedae7e7050e6d0535b56c659e3d7dd6578f883f7e79fc5b9"
+    }
+  },
+  "sceneId": 10040003,
+  "dataHead": "9c2f6781b6099f86fa398149014f1bed45b85228",
+  "batchId": "9dfa134af24dff78992e",
+  "fieldCounts": {
+    "motion": 1
+  },
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}

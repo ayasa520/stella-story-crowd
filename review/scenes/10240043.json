@@ -157,7 +157,6 @@
         }
       ],
       "unknownFields": [
-        "bg_music",
         "character",
         "character_image",
         "command",
@@ -177,7 +176,6 @@
           "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
           "scenarioId": 2,
           "fields": [
-            "bg_music",
             "character",
             "character_image",
             "command",
@@ -267,6 +265,17 @@
                 "time": 17.85
               },
               "decision": "Original recording and native background visually match."
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p14-10240043-bgm-entry-20261219/fields.json",
+            "fields": [
+              "bg_music"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-bgm-entry-20261219.json",
+              "node": 2
             }
           }
         ]
@@ -453,8 +462,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -473,8 +481,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         }
       ],
@@ -757,6 +764,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p14-10240043-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-voices-20261219.json",
+              "node": 4
+            }
           }
         ]
       }
@@ -797,8 +815,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -818,8 +835,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         },
         {
@@ -880,8 +896,31 @@
             }
           ],
           "gainPointsRecovered": false,
-          "sourceQuote": "",
-          "sourceLabel": "おどける"
+          "sourceQuote": "俺と同業ってことは、\n無職ってことになるぜ！",
+          "sourceLabel": "おどける",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_nori_up",
+            "normal": "ADV_SEL_subaru_nori_up_02",
+            "selected": "ADV_SEL_subaru_nori_up_01",
+            "recordingId": "bili-capital-14",
+            "at": 49.233,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-memory-points-20261219.json"
+          },
+          "choicePreviewSlots": [
+            3
+          ],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-14",
+            "at": 44.1,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-choice-observations-20261219.json"
+          },
+          "quoteTranslation": "跟我同行的话，那你可就是无业游民了！",
+          "quoteTranslationOrigin": "reconstructed_zh_CN",
+          "sourceQuoteEvidence": {
+            "recordingId": "bili-capital-14",
+            "at": 44.233,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-choice-observations-20261219.json"
+          }
         },
         {
           "branchId": 53,
@@ -925,9 +964,38 @@
               "recordingId": "bili-capital-14"
             }
           ],
-          "gainPointsRecovered": false,
-          "sourceQuote": "違うけど、悪いことは言わねえ。\n人のものを盗ませる依頼主とは\n手を切った方がいいと思うぜ",
-          "sourceLabel": "忠告する"
+          "gainPointsRecovered": true,
+          "sourceQuote": "違うけど、悪いことは言わねぇ。\n人のものを盗ませる依頼主とは\n手を切った方がいいと思うぜ",
+          "sourceLabel": "忠告する",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_courage_up",
+            "normal": "ADV_SEL_subaru_courage_up_02",
+            "selected": "ADV_SEL_subaru_courage_up_01",
+            "recordingId": "bili-capital-14",
+            "at": 49.233,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-memory-points-20261219.json"
+          },
+          "gainPointsSource": "recorded_hud",
+          "gainPointsEvidence": {
+            "recordingId": "bili-capital-14",
+            "at": 52.233,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-memory-points-20261219.json",
+            "originalServerResponseRecovered": false
+          },
+          "choicePreviewSlots": [
+            2,
+            4
+          ],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-14",
+            "at": 48.567,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-choice-observations-20261219.json"
+          },
+          "sourceQuoteEvidence": {
+            "recordingId": "bili-capital-14",
+            "at": 49.233,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-choice-observations-20261219.json"
+          }
         }
       ],
       "repairEvidence": {
@@ -935,7 +1003,20 @@
           "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-low/10240043.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
-        }
+        },
+        "performance": [
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p14-10240043-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-voices-20261219.json",
+              "node": 5
+            }
+          }
+        ]
       }
     },
     "6": {
@@ -973,8 +1054,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -993,8 +1073,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         },
         {
@@ -1350,6 +1429,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p14-10240043-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-voices-20261219.json",
+              "node": 6
+            }
           }
         ]
       }
@@ -1389,8 +1479,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -1409,8 +1498,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         },
         {
@@ -1441,9 +1529,10 @@
               "originalOCRText": "お、俺の話は、どうだっていいだろ",
               "ocrConfidence": 0.99958,
               "ocrReviewReasons": [],
-              "nextStableKey": "s10240043-p14-at0066",
-              "basis": "Consecutive fixed recording anchors inside one manually identified scene.",
-              "recordingId": "bili-capital-14"
+              "nextStableKey": "s10240043-p14-panel-7-1",
+              "basis": "The previous balloon closes. A distinct panel reaches its final glyph before the next verified line appears. Keep the recorded number of advances and speaker identities.",
+              "recordingId": "bili-capital-14",
+              "visualProof": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-reaction-after-7-20261219.json"
             }
           ],
           "gainPointsRecovered": false
@@ -1684,6 +1773,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p14-10240043-panel-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-panel-voices-20261219.json",
+              "node": 7
+            }
           }
         ]
       }
@@ -1735,8 +1835,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -1756,8 +1855,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         },
         {
@@ -1806,9 +1904,32 @@
               "recordingId": "bili-capital-14"
             }
           ],
-          "gainPointsRecovered": false,
+          "gainPointsRecovered": true,
           "sourceQuote": "ああ！、仲介ありがとな、ロム爺！",
-          "sourceLabel": "合わせる"
+          "sourceLabel": "合わせる",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_charm_up",
+            "normal": "ADV_SEL_subaru_charm_up_02",
+            "selected": "ADV_SEL_subaru_charm_up_01",
+            "recordingId": "bili-capital-14",
+            "at": 82.867,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-memory-points-20261219.json"
+          },
+          "gainPointsSource": "recorded_hud",
+          "gainPointsEvidence": {
+            "recordingId": "bili-capital-14",
+            "at": 85.867,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-memory-points-20261219.json",
+            "originalServerResponseRecovered": false
+          },
+          "choicePreviewSlots": [
+            4
+          ],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-14",
+            "at": 82.2,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-choice-observations-20261219.json"
+          }
         },
         {
           "branchId": 83,
@@ -1849,7 +1970,14 @@
           ],
           "gainPointsRecovered": false,
           "sourceQuote": "",
-          "sourceLabel": "ツッコむ"
+          "sourceLabel": "ツッコむ",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_courage_up",
+            "normal": "ADV_SEL_subaru_courage_up_02",
+            "recordingId": "bili-capital-14",
+            "at": 82.867,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-memory-points-20261219.json"
+          }
         }
       ],
       "repairEvidence": {
@@ -1857,7 +1985,20 @@
           "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-low/10240043.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
-        }
+        },
+        "performance": [
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p14-10240043-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-voices-20261219.json",
+              "node": 8
+            }
+          }
+        ]
       }
     },
     "9": {
@@ -1906,8 +2047,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -1926,8 +2066,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         }
       ],
@@ -2206,6 +2345,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p14-10240043-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-voices-20261219.json",
+              "node": 9
+            }
           }
         ]
       }
@@ -2245,8 +2395,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -2265,8 +2414,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         },
         {
@@ -2622,6 +2770,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p14-10240043-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-voices-20261219.json",
+              "node": 10
+            }
           }
         ]
       }
@@ -2661,8 +2820,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -2681,8 +2839,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         },
         {
@@ -2956,6 +3113,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p14-10240043-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-voices-20261219.json",
+              "node": 11
+            }
           }
         ]
       }
@@ -2996,8 +3164,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -3017,8 +3184,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         },
         {
@@ -3074,8 +3240,31 @@
             }
           ],
           "gainPointsRecovered": false,
-          "sourceQuote": "",
-          "sourceLabel": "恩返し"
+          "sourceQuote": "強いて言えば……\n恩返しみたいなもんかな？",
+          "sourceLabel": "恩返し",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_nori_up",
+            "normal": "ADV_SEL_subaru_nori_up_02",
+            "selected": "ADV_SEL_subaru_nori_up_01",
+            "recordingId": "bili-capital-14",
+            "at": 123.0,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-memory-points-20261219.json"
+          },
+          "choicePreviewSlots": [
+            3
+          ],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-14",
+            "at": 114.4,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-choice-observations-20261219.json"
+          },
+          "quoteTranslation": "硬要说的话……大概算是报恩吧？",
+          "quoteTranslationOrigin": "reconstructed_zh_CN",
+          "sourceQuoteEvidence": {
+            "recordingId": "bili-capital-14",
+            "at": 114.4,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-choice-observations-20261219.json"
+          }
         },
         {
           "branchId": 123,
@@ -3114,9 +3303,37 @@
               "recordingId": "bili-capital-14"
             }
           ],
-          "gainPointsRecovered": false,
-          "sourceQuote": "実は俺の方も、\n俺が欲しがってるわけじゃねえんだけどな",
-          "sourceLabel": "俺以外"
+          "gainPointsRecovered": true,
+          "sourceQuote": "実は俺の方も、\n俺が欲しがってるわけじゃねぇんだけどな",
+          "sourceLabel": "俺以外",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_charm_up",
+            "normal": "ADV_SEL_subaru_charm_up_02",
+            "selected": "ADV_SEL_subaru_charm_up_01",
+            "recordingId": "bili-capital-14",
+            "at": 123.0,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-memory-points-20261219.json"
+          },
+          "gainPointsSource": "recorded_hud",
+          "gainPointsEvidence": {
+            "recordingId": "bili-capital-14",
+            "at": 126.0,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-memory-points-20261219.json",
+            "originalServerResponseRecovered": false
+          },
+          "choicePreviewSlots": [
+            4
+          ],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-14",
+            "at": 122.367,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-choice-observations-20261219.json"
+          },
+          "sourceQuoteEvidence": {
+            "recordingId": "bili-capital-14",
+            "at": 123.0,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-choice-observations-20261219.json"
+          }
         }
       ],
       "repairEvidence": {
@@ -3124,7 +3341,20 @@
           "packet": "/home/rikka/Projects/stella/artifacts/zh-dialogue-20261214/seven/packet-10240043.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
-        }
+        },
+        "performance": [
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p14-10240043-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-voices-20261219.json",
+              "node": 12
+            }
+          }
+        ]
       }
     },
     "13": {
@@ -3162,8 +3392,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -3182,8 +3411,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         },
         {
@@ -3538,6 +3766,17 @@
                   "character"
                 ]
               }
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p14-10240043-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-voices-20261219.json",
+              "node": 13
             }
           }
         ]
@@ -4308,8 +4547,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -4328,8 +4566,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         },
         {
@@ -4688,9 +4925,108 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p14-10240043-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-voices-20261219.json",
+              "node": 16
+            }
           }
         ]
       }
+    },
+    "17": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10240043-p14-panel-7-1",
+      "sourceText": "――――",
+      "translation": "————",
+      "sourceSpeaker": "エルザ",
+      "recordings": [
+        {
+          "segmentId": "p14-s10240043",
+          "recordingId": "bili-capital-14",
+          "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/14 7本篇Ver蜜蜜·后篇「蜜蜜的报恩」.mp4",
+          "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1",
+          "start": 63.1,
+          "end": 65.033,
+          "sourceAnchorSeconds": 64.133,
+          "visualTime": 64.133,
+          "visualReviewer": "Independent source reviews",
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-reaction-after-7-20261219.json",
+          "ocrReviewed": true
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [
+        {
+          "code": "performance_unrecovered",
+          "severity": "warning",
+          "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+          "scenarioId": 17,
+          "fields": [
+            "bg_music",
+            "bg_picture",
+            "character_image",
+            "command",
+            "motion",
+            "native_array_order",
+            "original_command_phase",
+            "original_scenario_id",
+            "position",
+            "se",
+            "talk_chara",
+            "video",
+            "voice"
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "branchId": 171,
+          "stableKey": "s10240043-p14-panel-7-1-next",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "gainPointsRecovered": false,
+          "evidence": [
+            {
+              "segmentId": "p14-s10240043",
+              "recordingId": "bili-capital-14",
+              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/14 7本篇Ver蜜蜜·后篇「蜜蜜的报恩」.mp4",
+              "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1",
+              "start": 63.1,
+              "end": 65.033,
+              "sourceAnchorSeconds": 64.133,
+              "visualTime": 64.133,
+              "visualReviewer": "Independent source reviews",
+              "evidence": "review/restoration-audits/royal-capital-20261111-repair/p14-10240043-reaction-after-7-20261219.json",
+              "ocrReviewed": true,
+              "nextStableKey": "s10240043-p14-at0066",
+              "basis": "The previous balloon closes. A distinct panel reaches its final glyph before the next verified line appears. Keep the recorded number of advances and speaker identities."
+            }
+          ]
+        }
+      ]
     }
   },
   "issues": [
@@ -4731,7 +5067,6 @@
       "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
       "scenarioId": 2,
       "fields": [
-        "bg_music",
         "character",
         "character_image",
         "command",
@@ -4782,8 +5117,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -4803,8 +5137,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -4836,8 +5169,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -4862,8 +5194,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -4871,6 +5202,27 @@
       "severity": "warning",
       "message": "Some text evidence still needs visual review.",
       "scenarioId": 7
+    },
+    {
+      "code": "performance_unrecovered",
+      "severity": "warning",
+      "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+      "scenarioId": 17,
+      "fields": [
+        "bg_music",
+        "bg_picture",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ]
     },
     {
       "code": "performance_unrecovered",
@@ -4889,8 +5241,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -4916,8 +5267,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -4936,8 +5286,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -4962,8 +5311,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -4989,8 +5337,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -5022,8 +5369,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -5094,8 +5440,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -5163,6 +5508,11 @@
       "stableKey": "s10240043-p14-at0061",
       "scenarioId": 7,
       "order": 710.0
+    },
+    {
+      "stableKey": "s10240043-p14-panel-7-1",
+      "scenarioId": 17,
+      "order": 735.0
     },
     {
       "stableKey": "s10240043-p14-at0066",

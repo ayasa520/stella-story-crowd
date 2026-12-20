@@ -1,0 +1,57 @@
+{
+  "recordingId": "bili-capital-10",
+  "sourceFile": "10 6本编「不可理解的再会」Ver拉姆.mp4",
+  "sourceSha256": "96a3db9d785b238488c9bc5776542fde797673af94aa5a431b0f75e743c9f7f8",
+  "findings": {
+    "6": {
+      "bg_picture": {
+        "visible": {
+          "part": 10,
+          "sceneId": 10020011,
+          "scenarioId": 6,
+          "stableKey": "s10020011-p10-at0043",
+          "sourceText": "王都の裏通り・昼",
+          "visibleSourceText": "――王都の裏通り・昼",
+          "priorPicture": "bg/bg134a_castletown",
+          "pictureAtReview": "",
+          "displayedPicture": "bg/bg010a_backstreet",
+          "reference": {
+            "pts": 43.756,
+            "frame": "score-review/10/location-10020011-6/00004.jpg",
+            "sha256": "dc7d50c5c38589a7f6a8540612cac3a2f5fbacd60d893c99a3251edb3a534ea2"
+          },
+          "details": {
+            "previewStem": "ADV_bg010a_backstreet",
+            "ncc": 0.99091,
+            "rgbMAE": 3.894,
+            "rgbRunnerUp": [
+              47.977,
+              "ADV_bg101b_forest"
+            ]
+          },
+          "needsPicture": true,
+          "needsSourceText": true,
+          "visual": "本节点背景原为空。此处与上一张显式背景不同。"
+        },
+        "asset": {
+          "member": "LIMEOS/assets/downloadassets/assetbundle/images/adv_bg/ADV_bg010a_backstreet.png",
+          "memberSha256": "9e00d8105fd5110a0b64d4e090de19a6d59e2cc0723962d1e6574c9d1e8c0b5a",
+          "preview": "preview/backgrounds/ADV_bg010a_backstreet.webp",
+          "previewSha256": "5dbb431fbaf59a9a49ed1fd92b233e0f4e250b43bbd4321d8191d2b5a6972aa1"
+        }
+      }
+    }
+  },
+  "reviewer": "/root/other_visual",
+  "method": "地点条正中原始帧逐张核字，对照场景中现有 sourceText。图片匹配使用中央舞台灰度相关与 RGB 误差。黑底单独检查 x8:472 y285:731，不能将过场黑底直接指定为新资产。详细各帧见 captions.json。",
+  "scope": "Assign the visible background on its first observed location card. Do not duplicate the inherited location on later dialogue or infer a command from a dark interval.",
+  "sceneId": 10020011,
+  "dataHead": "0e7bab1cdf134a7e26d02506ae7bb00f0ad25777",
+  "batchId": "69a176b4032c65784e61",
+  "fieldCounts": {
+    "bg_picture": 1
+  },
+  "originalCsvRecovered": false,
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}

@@ -142,7 +142,6 @@
         }
       ],
       "unknownFields": [
-        "bg_music",
         "character",
         "character_image",
         "command",
@@ -162,7 +161,6 @@
           "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
           "scenarioId": 2,
           "fields": [
-            "bg_music",
             "character",
             "character_image",
             "command",
@@ -243,6 +241,17 @@
                 "time": 225.85
               },
               "decision": "Original recording and native background visually match."
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p19-10210006-bgm-entry-20261219/fields.json",
+            "fields": [
+              "bg_music"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-19",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-bgm-entry-20261219.json",
+              "node": 2
             }
           }
         ]
@@ -425,8 +434,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -445,8 +453,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         }
       ],
@@ -605,6 +612,17 @@
                   "character"
                 ]
               }
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p19-10210006-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-19",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-voices-20261219.json",
+              "node": 4
             }
           }
         ]
@@ -882,8 +900,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -902,8 +919,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         },
         {
@@ -1047,6 +1063,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p19-10210006-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-19",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-voices-20261219.json",
+              "node": 6
+            }
           }
         ]
       }
@@ -1086,8 +1113,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -1106,8 +1132,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         },
         {
@@ -1251,6 +1276,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p19-10210006-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-19",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-voices-20261219.json",
+              "node": 7
+            }
           }
         ]
       }
@@ -1378,7 +1414,14 @@
           ],
           "gainPointsRecovered": false,
           "sourceQuote": "",
-          "sourceLabel": "欲張りだ"
+          "sourceLabel": "欲張りだ",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_nori_up",
+            "normal": "ADV_SEL_subaru_nori_up_02",
+            "recordingId": "bili-capital-19",
+            "at": 259.956,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-memory-points-20261219.json"
+          }
         },
         {
           "branchId": 83,
@@ -1418,9 +1461,31 @@
               "recordingId": "bili-capital-19"
             }
           ],
-          "gainPointsRecovered": false,
+          "gainPointsRecovered": true,
           "sourceQuote": "おいおい、ロム爺の見立てを疑うのかよ？",
-          "sourceLabel": "不誠実だ"
+          "sourceLabel": "不誠実だ",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_courage_up",
+            "selected": "ADV_SEL_subaru_courage_up_01",
+            "recordingId": "bili-capital-19",
+            "at": 259.956,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-memory-points-20261219.json"
+          },
+          "gainPointsSource": "recorded_hud",
+          "gainPointsEvidence": {
+            "recordingId": "bili-capital-19",
+            "at": 263.356,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-memory-points-20261219.json",
+            "originalServerResponseRecovered": false
+          },
+          "choicePreviewSlots": [
+            2
+          ],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-19",
+            "at": 259.323,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-choice-observations-20261219.json"
+          }
         }
       ],
       "repairEvidence": {
@@ -1582,8 +1647,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -1602,8 +1666,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         },
         {
@@ -1746,6 +1809,17 @@
                   "character"
                 ]
               }
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p19-10210006-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-19",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-voices-20261219.json",
+              "node": 9
             }
           }
         ]
@@ -2003,8 +2077,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -2023,8 +2096,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         },
         {
@@ -2073,9 +2145,31 @@
               "recordingId": "bili-capital-19"
             }
           ],
-          "gainPointsRecovered": false,
+          "gainPointsRecovered": true,
           "sourceQuote": "マジか。\n盗みの依頼が先約かよ……",
-          "sourceLabel": "驚く"
+          "sourceLabel": "驚く",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_charm_up",
+            "selected": "ADV_SEL_subaru_charm_up_01",
+            "recordingId": "bili-capital-19",
+            "at": 293.29,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-memory-points-20261219.json"
+          },
+          "gainPointsSource": "recorded_hud",
+          "gainPointsEvidence": {
+            "recordingId": "bili-capital-19",
+            "at": 296.69,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-memory-points-20261219.json",
+            "originalServerResponseRecovered": false
+          },
+          "choicePreviewSlots": [
+            4
+          ],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-19",
+            "at": 292.656,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-choice-observations-20261219.json"
+          }
         },
         {
           "branchId": 113,
@@ -2116,7 +2210,14 @@
           ],
           "gainPointsRecovered": false,
           "sourceQuote": "",
-          "sourceLabel": "そそのかす"
+          "sourceLabel": "そそのかす",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_courage_up",
+            "normal": "ADV_SEL_subaru_courage_up_02",
+            "recordingId": "bili-capital-19",
+            "at": 293.29,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-memory-points-20261219.json"
+          }
         }
       ],
       "repairEvidence": {
@@ -2237,6 +2338,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p19-10210006-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-19",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-voices-20261219.json",
+              "node": 11
+            }
           }
         ]
       }
@@ -2291,8 +2403,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -2311,8 +2422,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         }
       ],
@@ -2480,6 +2590,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p19-10210006-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-19",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-voices-20261219.json",
+              "node": 12
+            }
           }
         ]
       }
@@ -2519,8 +2640,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -2539,8 +2659,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         },
         {
@@ -2684,6 +2803,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p19-10210006-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-19",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-voices-20261219.json",
+              "node": 13
+            }
           }
         ],
         "sourceCorrections": [
@@ -2752,8 +2882,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -2772,8 +2901,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         }
       ],
@@ -2933,6 +3061,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p19-10210006-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-19",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-voices-20261219.json",
+              "node": 14
+            }
           }
         ]
       }
@@ -2988,8 +3127,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -3008,8 +3146,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         },
         {
@@ -3061,7 +3198,14 @@
           ],
           "gainPointsRecovered": false,
           "sourceQuote": "",
-          "sourceLabel": "聖金貨の価値"
+          "sourceLabel": "聖金貨の価値",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_courage_up",
+            "normal": "ADV_SEL_subaru_courage_up_02",
+            "recordingId": "bili-capital-19",
+            "at": 333.623,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-memory-points-20261219.json"
+          }
         },
         {
           "branchId": 153,
@@ -3101,9 +3245,31 @@
               "recordingId": "bili-capital-19"
             }
           ],
-          "gainPointsRecovered": false,
+          "gainPointsRecovered": true,
           "sourceQuote": "それって、この徽章の売値としちゃ、\nどうなの？",
-          "sourceLabel": "徽章の価値"
+          "sourceLabel": "徽章の価値",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_int_up",
+            "selected": "ADV_SEL_subaru_int_up_01",
+            "recordingId": "bili-capital-19",
+            "at": 333.623,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-memory-points-20261219.json"
+          },
+          "gainPointsSource": "recorded_hud",
+          "gainPointsEvidence": {
+            "recordingId": "bili-capital-19",
+            "at": 337.023,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-memory-points-20261219.json",
+            "originalServerResponseRecovered": false
+          },
+          "choicePreviewSlots": [
+            1
+          ],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-19",
+            "at": 332.99,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-choice-observations-20261219.json"
+          }
         }
       ],
       "repairEvidence": {
@@ -3227,6 +3393,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p19-10210006-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-19",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-voices-20261219.json",
+              "node": 15
+            }
           }
         ]
       }
@@ -3277,8 +3454,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -3297,8 +3473,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         }
       ],
@@ -3458,6 +3633,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p19-10210006-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-19",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-voices-20261219.json",
+              "node": 16
+            }
           }
         ]
       }
@@ -3497,8 +3683,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -3517,8 +3702,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         },
         {
@@ -3662,6 +3846,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p19-10210006-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-19",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-voices-20261219.json",
+              "node": 17
+            }
           }
         ]
       }
@@ -3712,8 +3907,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -3732,8 +3926,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         }
       ],
@@ -3893,6 +4086,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p19-10210006-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-19",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-voices-20261219.json",
+              "node": 18
+            }
           }
         ]
       }
@@ -3932,8 +4136,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -3952,8 +4155,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         },
         {
@@ -4097,6 +4299,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p19-10210006-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-19",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-voices-20261219.json",
+              "node": 19
+            }
           }
         ]
       }
@@ -4147,8 +4360,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -4167,8 +4379,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         }
       ],
@@ -4328,6 +4539,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p19-10210006-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-19",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-voices-20261219.json",
+              "node": 20
+            }
           }
         ]
       }
@@ -4367,8 +4589,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -4387,8 +4608,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         },
         {
@@ -4532,6 +4752,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p19-10210006-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-19",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-voices-20261219.json",
+              "node": 21
+            }
           }
         ]
       }
@@ -4571,8 +4802,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -4591,8 +4821,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         },
         {
@@ -4735,6 +4964,17 @@
                   "character"
                 ]
               }
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p19-10210006-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-19",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-voices-20261219.json",
+              "node": 22
             }
           }
         ]
@@ -5465,8 +5705,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -5485,8 +5724,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         },
         {
@@ -5633,6 +5871,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p19-10210006-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-19",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p19-10210006-voices-20261219.json",
+              "node": 26
+            }
           }
         ]
       }
@@ -5676,7 +5925,6 @@
       "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
       "scenarioId": 2,
       "fields": [
-        "bg_music",
         "character",
         "character_image",
         "command",
@@ -5733,8 +5981,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -5773,8 +6020,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -5799,8 +6045,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -5852,8 +6097,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -5904,8 +6148,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -5931,8 +6174,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -5951,8 +6193,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -5977,8 +6218,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -5997,8 +6237,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -6024,8 +6263,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -6044,8 +6282,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -6070,8 +6307,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -6090,8 +6326,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -6116,8 +6351,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -6136,8 +6370,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -6162,8 +6395,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -6254,8 +6486,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {

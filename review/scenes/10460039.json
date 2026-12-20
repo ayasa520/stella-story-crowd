@@ -141,7 +141,6 @@
         }
       ],
       "unknownFields": [
-        "bg_music",
         "character",
         "character_image",
         "command",
@@ -161,7 +160,6 @@
           "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
           "scenarioId": 2,
           "fields": [
-            "bg_music",
             "character",
             "character_image",
             "command",
@@ -249,6 +247,17 @@
                 "time": 494.849
               },
               "decision": "Original recording and native background visually match."
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p34-10460039-bgm-entry-20261219/fields.json",
+            "fields": [
+              "bg_music"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-34",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p34-10460039-bgm-entry-20261219.json",
+              "node": 2
             }
           }
         ]
@@ -3262,9 +3271,43 @@
               "recordingId": "bili-capital-34"
             }
           ],
-          "gainPointsRecovered": false,
+          "gainPointsRecovered": true,
           "sourceQuote": "そんなことは些細な問題だぜ！\n何しろ君が無事で、\nこうして出会えたんだからな！",
-          "sourceLabel": "気にしない"
+          "sourceLabel": "気にしない",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_nori_up",
+            "normal": "ADV_SEL_subaru_nori_up_02",
+            "selected": "ADV_SEL_subaru_nori_up_01",
+            "recordingId": "bili-capital-34",
+            "at": 606.055,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p34-10460039-memory-points-20261219.json"
+          },
+          "choicePreviewSlots": [
+            3
+          ],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-34",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p34-10460039-memory-points-20261219.json"
+          },
+          "gainPointsSource": "recorded_hud",
+          "gainPointsEvidence": {
+            "recordingId": "bili-capital-34",
+            "at": 621.455,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p34-10460039-memory-points-20261219.json",
+            "originalServerResponseRecovered": false
+          },
+          "recordedCrystalBonus": {
+            "recordingId": "bili-capital-34",
+            "at": 622.788,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p34-10460039-choice-observations-20261219.json",
+            "values": [
+              0,
+              0,
+              20,
+              0
+            ],
+            "accountSpecific": true
+          }
         },
         {
           "branchId": 263,
@@ -3306,7 +3349,14 @@
           ],
           "gainPointsRecovered": false,
           "sourceQuote": "",
-          "sourceLabel": "落ち込む"
+          "sourceLabel": "落ち込む",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_charm_up",
+            "normal": "ADV_SEL_subaru_charm_up_02",
+            "recordingId": "bili-capital-34",
+            "at": 606.055,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p34-10460039-memory-points-20261219.json"
+          }
         }
       ],
       "repairEvidence": {
@@ -4001,7 +4051,6 @@
       "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
       "scenarioId": 2,
       "fields": [
-        "bg_music",
         "character",
         "character_image",
         "command",

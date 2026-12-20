@@ -1,0 +1,58 @@
+{
+  "recordingId": "bili-capital-09",
+  "sourceFile": "09-remote-qn32.mp4",
+  "sourceSha256": "5c983351b6eea1cc89344669b3db2984908e9ac38b516a906bedfeff4519163f",
+  "findings": {
+    "14": {
+      "bg_picture": {
+        "visible": {
+          "part": 9,
+          "sceneId": 10020003,
+          "scenarioId": 14,
+          "stableKey": "s10020003-p09-at0402",
+          "sourceText": "――盗品蔵・昼",
+          "visibleSourceText": "――盗品蔵・昼",
+          "priorPicture": "bg/bg027a_stealshop",
+          "pictureAtReview": "",
+          "displayedPicture": "bg/bg031a_stealshop",
+          "reference": {
+            "pts": 402.255,
+            "frame": "score-review/09/location-10020003-14/00004.jpg",
+            "sha256": "007d2351e0169d227e920ad01f08bb375989a6ada65ac0ce928aa5466d142441"
+          },
+          "details": {
+            "previewStem": "ADV_bg031a_stealshop",
+            "ncc": 0.98214,
+            "rgbMAE": 1.758,
+            "rgbRunnerUp": [
+              10.137,
+              "ADV_bg031b_stealshop"
+            ]
+          },
+          "needsPicture": true,
+          "needsSourceText": false,
+          "visual": "本节点背景原为空。此处与上一张显式背景不同。"
+        },
+        "asset": {
+          "member": "LIMEOS/assets/downloadassets/assetbundle/images/adv_bg/ADV_bg031a_stealshop.png",
+          "memberSha256": "5bb0d0651d607030e7a952d31692871d03c12211892274c26091b40ebcb4cfc0",
+          "preview": "preview/backgrounds/ADV_bg031a_stealshop.webp",
+          "previewSha256": "9574d58ba6535d4ab8af708f83366b341998bd2a75881f475e9be6dc019253b3"
+        }
+      }
+    }
+  },
+  "sourceBasis": "Verified alternate encoding for the same recording, matching the imported dialogue timeline.",
+  "reviewer": "/root/other_visual",
+  "method": "地点条正中原始帧逐张核字，对照场景中现有 sourceText。图片匹配使用中央舞台灰度相关与 RGB 误差。黑底单独检查 x8:472 y285:731，不能将过场黑底直接指定为新资产。详细各帧见 captions.json。",
+  "scope": "Assign the visible background on its first observed location card. Do not duplicate the inherited location on later dialogue or infer a command from a dark interval.",
+  "sceneId": 10020003,
+  "dataHead": "5a9a3cf43cee70957b42b95d6409172a00ccc466",
+  "batchId": "0d0cb2bdc1a36ac1a123",
+  "fieldCounts": {
+    "bg_picture": 1
+  },
+  "originalCsvRecovered": false,
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}

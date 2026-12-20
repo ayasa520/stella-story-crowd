@@ -1,0 +1,2215 @@
+{
+  "recordingId": "bili-capital-43",
+  "sourceFile": "43 13本篇「从零开始的异世界生活」.mp4",
+  "sourceSha256": "4298a77de3b84ce064e38eb121583579d472112fcdfb6c0fe3e36c7b44441b79",
+  "findings": {
+    "19": {
+      "motion": {
+        "sceneId": 10490018,
+        "scenarioId": 19,
+        "uniqId": 1049001800019,
+        "stableKey": "s10490018-p43-at0637",
+        "model": "live2d/AC_subaru01",
+        "sourceText": "（あれだけ傷ついて、あれだけ嘆いて、\nあれだけ痛い思いをして、\nあれだけ命懸けで戦い抜いて……）",
+        "motion": "act_unazuku,face_normal",
+        "file": "43 13本篇「从零开始的异世界生活」.mp4",
+        "sha256": "4298a77de3b84ce064e38eb121583579d472112fcdfb6c0fe3e36c7b44441b79",
+        "recordingId": "bili-capital-43",
+        "recordingRange": [
+          636.999,
+          642.499
+        ],
+        "reviewer": "/root/subaru_motion",
+        "source": {
+          "timeBase": [
+            1,
+            16000
+          ],
+          "extract": "p43-634-651",
+          "indexSha256": "e3c2b5485b4466a2ecd956e27445999b9abfd72d8bb225a43eb270111f394dbf",
+          "frames": 510,
+          "range": [
+            634.022,
+            650.989
+          ],
+          "reviewedEveryFrame": [
+            {
+              "first": 1,
+              "last": 292,
+              "fromPts": 634.022,
+              "toPts": 643.722
+            }
+          ],
+          "method": "FFmpeg -copyts, trim and showinfo, in presentation order. Every BGR24 frame included in ordered contacts. Full-resolution PNGs retain 8-bit luma per frame and RGB anchors every 15 frames. Continuous visual review including preceding panel, actor entry or change, hold and the next boundary. Inspect full-resolution details independently.",
+          "observations": [
+            "The ruins reappear at 21 after the dark cutaway. Subaru appears faintly at 24. His shoulders and N patch rise and settle in a small vertical nod, with both arms low. His eyebrows are mildly angled. His eyes stay open. The small smile persists through the long thought panel and has no visible drops.",
+            "The text clears at 260. His brow and smile then change as his head begins a different movement, with a new eye closure.",
+            "Native checks at 24–25, 28, 31, 36, 46, 76, 136, 196, 256, 259 and 261–269."
+          ]
+        },
+        "rig": {
+          "bindings": {
+            "act_unazuku": {
+              "layer": "motion",
+              "trigger": "act_unazuku",
+              "state": "act_unazuku",
+              "next": "act_normal_w"
+            },
+            "face_normal": {
+              "layer": "face",
+              "trigger": "face_normal_w",
+              "state": "face_normal_w",
+              "next": null
+            }
+          },
+          "controller": "AC_subaru01_ver2",
+          "controllerSha256": "adc6f77fbbe1054d5668c7057974137919fa8f2799e5f4d42a99039c6b25aec3",
+          "clipSha256": {
+            "ac_subaru01_act_normal_w.anim": "c55f7d9162c604fccc7a73f7860f4d2c3f132c6075799849f452f83b8b9f0a66",
+            "ac_subaru01_act_unazuku.anim": "0da9074c51c76fbb5d527677e3dcf0860e7b49ec17a81d6a781ca7587e58e7b3",
+            "ac_subaru01_face_normal_w.anim": "0b18bc26aef88c18eb050979803cb2b4c60bb0fe6abd04223d66ef55476ba18a"
+          },
+          "validatedInputCount": 476,
+          "mocSha256": "f128efaef72bc832c0dcaf4ebab64a11b31d67fefe018653fab2581809cbc149",
+          "textureSha256": "65ffbc12f0a0d855ec4843a1c2efe9d057334b5bad3814375a72642b2d5c5f7c",
+          "detailSha256": "939c179a9fdd092c6216177238eb95195d523211e2c44010131b6f95d530722a",
+          "manifestSha256": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+          "nativeTracksSha256": "1862903364cf9e5c7549c0b4cf7ac4547116d65a924dcb06c862060a9d314bed",
+          "rigModel": "Installed Cubism Core 5.1.0 and original projection. Controller blend approximated linearly; no extra lip, look, physics or fade synthesized."
+        },
+        "measurements": {
+          "timeAlignment": "For each candidate maximize its mean over a common onset offset of -5 to +5 recording frames. Alignment shifts are measurement nuisance variables, never script waits.",
+          "bodyMethod": "30 supported body tokens, original Unity curves with controller entry and loop transitions, interpolated from 22 Cubism Core projections. Zero-mean normalized texture correlation on ArtMesh76. Bind opaque UV samples by triangle barycentric coordinates. Report the N badge, zipper and stripe as separate probes.",
+          "bodyFrameRange": [
+            28,
+            139
+          ],
+          "badgeFirst18": {
+            "act_uru_kuzu": 0.7068,
+            "act_unazuku": 0.7068,
+            "act_normal": 0.4853
+          },
+          "badge": {
+            "act_uru_kuzu": 0.7015,
+            "act_unazuku": 0.7015,
+            "act_zuboshi": 0.573
+          },
+          "zip": {
+            "act_uru_kuzu": 0.4725,
+            "act_unazuku": 0.4725,
+            "act_normal": 0.4315
+          },
+          "stripeRight": {
+            "act_uru_kuzu": 0.9238,
+            "act_unazuku": 0.9238,
+            "act_zuboshi": 0.8616
+          },
+          "faceMethod": "At 30 Hz evaluate body without facial override and 46 named expressions. Probe brightness difference of 0.75 and 3.5 px Gaussian scales under projected brows, lashes, nose, iris and sclera. Eye and brow positions are assessed throughout, excluding mouth, targeting local contrast rather than a probability. Separate option switches below.",
+          "faceFrameRange": [
+            28,
+            119
+          ],
+          "faceFirst23": {
+            "face_normal": 63.8592,
+            "face_normal03": 56.5122,
+            "face_shinken03": 26.6608
+          },
+          "faceFull": {
+            "face_normal": 60.9586,
+            "face_normal03": 54.869,
+            "bodyOnly": 35.6598
+          },
+          "faceLast25": {
+            "bodyOnly": 69.4801,
+            "face_normal": 69.4801,
+            "face_normal03": 61.2779
+          },
+          "scoreFileSha256": {
+            "badge-24.json": "d7458329beaa85d9fc3c90aae9ab8e8bd333af694cb419a21ee692137c8bf059",
+            "faces-24-act_unazuku.json": "521dee13fd8909bcdb7563d5cb260c9acf3c014577dbe654d2594058a942d270"
+          },
+          "independentProbes": {
+            "fullTrajectory": {
+              "candidateOrder": [
+                "act_unazuku",
+                "act_uru_kuzu",
+                "act_normal"
+              ],
+              "commonFace": "face_normal",
+              "sourceFrames": [
+                28,
+                259
+              ],
+              "method": "Each candidate is evaluated over the entire visible performance after four fade frames with the same independent expression override. Maximize each probe mean over one common time offset in -5..5 ticks. Probe arrays are in candidateOrder. Body correlations and facial contrast use the methods above; collar probes specifically sample ArtMesh72. No mouth score. Compare every draw order, opacity and projected mesh vertex for the first two alternatives before comparing to the source, at 30 Hz from contact onset to the end plus the allowed 5-tick alignment margin.",
+              "first18": {
+                "badge": [
+                  0.69581,
+                  0.69581,
+                  0.48592
+                ],
+                "zip": [
+                  0.55552,
+                  0.55552,
+                  0.15924
+                ],
+                "stripeRight": [
+                  0.92201,
+                  0.92201,
+                  0.82339
+                ],
+                "collar": [
+                  0.47868,
+                  0.47868,
+                  0.32871
+                ],
+                "face": [
+                  60.47552,
+                  60.47552,
+                  61.11995
+                ]
+              },
+              "all": {
+                "badge": [
+                  0.70165,
+                  0.70165,
+                  0.60571
+                ],
+                "zip": [
+                  0.46517,
+                  0.46517,
+                  0.44925
+                ],
+                "stripeRight": [
+                  0.92566,
+                  0.92566,
+                  0.86808
+                ],
+                "collar": [
+                  0.46008,
+                  0.45994,
+                  0.38706
+                ],
+                "face": [
+                  59.86747,
+                  59.86747,
+                  36.85397
+                ]
+              },
+              "last25": {
+                "badge": [
+                  0.69979,
+                  0.69979,
+                  0.60787
+                ],
+                "zip": [
+                  0.46715,
+                  0.46715,
+                  0.50667
+                ],
+                "stripeRight": [
+                  0.92436,
+                  0.92436,
+                  0.88221
+                ],
+                "collar": [
+                  0.46498,
+                  0.46555,
+                  0.35554
+                ],
+                "face": [
+                  58.85814,
+                  58.85814,
+                  24.36897
+                ]
+              },
+              "differences": {
+                "tickRange": [
+                  0,
+                  240
+                ],
+                "fps": 30,
+                "durationSeconds": 8.0,
+                "meshCount": 135,
+                "vertexCount": 4574,
+                "maxOpacityDifference": 1.1920928955078125e-07,
+                "maxOrderDifference": 0,
+                "maxCoordinateDifferencePx": 0.644403,
+                "maxVertexDistancePx": 0.644557,
+                "peakTick": 112,
+                "meshesAbove1eMinus5px": {
+                  "ArtMesh71": 0.372371,
+                  "ArtMesh75": 0.184953,
+                  "ArtMesh72": 0.644403
+                }
+              },
+              "referenceFilesSha256": {
+                "pair-act_unazuku-face_normal-360-poses.f32": "b9cc94c24ac6e8086c3287d112d74b9f5194b6630c56119392f921e9472d35cd",
+                "pair-act_unazuku-face_normal-360-geometry.json": "8725bde9ecb1b455d421b8368de411fba520930d957b5b04f02acc2a7e0576db"
+              },
+              "perFrameEvidence": {
+                "p43-634-651/pair-24-act_unazuku-face_normal-259.json": "714d44741a7419fb9ee1de8b9b92bd4a7b2c9f0cc9dbcc78d32f89e128530753"
+              }
+            },
+            "secondAliasFaceFits": {
+              "face_normal": 60.9586,
+              "face_normal03": 54.869,
+              "face_shinken03": 21.4186
+            },
+            "secondAliasFaceSha256": "5ca5abdda454868ec42a4d9af8d01995f6a6e5c9410a5a1c5ce9ae03871298cd",
+            "authoringExamples": {
+              "root": "data/localization/ja-originals",
+              "model": "live2d/AC_subaru01",
+              "sameModelRows": 1116,
+              "scannedFiles": 440,
+              "skippedFiles": [],
+              "inventorySha256": "5d35b54d9f1a0302e0049576e496ad2963716937c11d7b668a1d90f385a0e134",
+              "candidates": {
+                "act_unazuku,face_normal": {
+                  "bodyInFirstSlot": 213,
+                  "firstTwoSlots": 32,
+                  "exactCsv": 32,
+                  "examples": [
+                    {
+                      "file": "main/rezelos-2020-scene-10010001.json",
+                      "sha256": "8d99af5d45b7470765e8a6f8d5d40e3a43c52c1a1aab9bcda8636e1ee45a557d",
+                      "scenarioId": 6,
+                      "uniqId": 100100010008,
+                      "motion": "act_unazuku,face_normal"
+                    },
+                    {
+                      "file": "main/rezelos-2020-scene-10010001.json",
+                      "sha256": "8d99af5d45b7470765e8a6f8d5d40e3a43c52c1a1aab9bcda8636e1ee45a557d",
+                      "scenarioId": 8,
+                      "uniqId": 100100010010,
+                      "motion": "act_unazuku,face_normal"
+                    }
+                  ]
+                },
+                "act_uru_kuzu,face_normal": {
+                  "bodyInFirstSlot": 0,
+                  "firstTwoSlots": 0,
+                  "exactCsv": 0,
+                  "examples": []
+                }
+              },
+              "role": "The original rows establish a conventional representative only after the recording independently identifies a pair of visually equivalent actions. They cannot certify which CSV was authored for this line."
+            },
+            "equivalence": "The recording identifies an action family and an independently supported expression. Use its same-model documented representative. Original CSV not uniquely determined.",
+            "observedPanel": {
+              "frame": "p43-634-651/00256.png",
+              "pts": 642.522,
+              "sha256": "4f8faec806b4f13cc6a4630f229387fcd7804a5d2eac29e03ff15e043c479ad9",
+              "sourceText": "（あれだけ傷ついて、あれだけ嘆いて、\nあれだけ痛い思いをして、\nあれだけ命懸けで戦い抜いて……）"
+            },
+            "expressionControl": "The no-override nod and face_normal reach the same resting gaze but differ during the entrance. The initial eyes stay open through the nod in the recording. face_normal leads the 47-way face screen. face_normal03 is second and lower on the opening and held scores."
+          }
+        },
+        "decision": "Visually equivalent reconstruction. The recording supports the act_unazuku / act_uru_kuzu movement family with face_normal. The neutral control gives lower full-run scores. Badge, zipper, stripe and face agree throughout. Small collar and fastener motion differs at subpixel scale in the loop. The small ArtMesh72 residual does not reliably discriminate the clips. Use act_unazuku as the attested representative of that family. The exact historical body token and CSV remain uncertain. No added delay or inferred timing.",
+        "originalCsvRecovered": false,
+        "clientPlaybackVerified": false,
+        "fullSceneAccepted": false
+      }
+    },
+    "20": {
+      "motion": {
+        "sceneId": 10490018,
+        "scenarioId": 20,
+        "uniqId": 1049001800020,
+        "stableKey": "s10490018-p43-at0643",
+        "model": "live2d/AC_subaru01",
+        "sourceText": "（その報酬が、\n彼女の名前と笑顔が一つ――）",
+        "motion": "act_unazuku,face_oioi",
+        "file": "43 13本篇「从零开始的异世界生活」.mp4",
+        "sha256": "4298a77de3b84ce064e38eb121583579d472112fcdfb6c0fe3e36c7b44441b79",
+        "recordingId": "bili-capital-43",
+        "recordingRange": [
+          642.999,
+          645.999
+        ],
+        "reviewer": "/root/subaru_motion",
+        "source": {
+          "timeBase": [
+            1,
+            16000
+          ],
+          "extract": "p43-634-651",
+          "indexSha256": "e3c2b5485b4466a2ecd956e27445999b9abfd72d8bb225a43eb270111f394dbf",
+          "frames": 510,
+          "range": [
+            634.022,
+            650.989
+          ],
+          "reviewedEveryFrame": [
+            {
+              "first": 241,
+              "last": 510,
+              "fromPts": 642.022,
+              "toPts": 650.989
+            }
+          ],
+          "method": "FFmpeg -copyts, trim and showinfo, in presentation order. Every BGR24 frame included in ordered contacts. Full-resolution PNGs retain 8-bit luma per frame and RGB anchors every 15 frames. Continuous visual review including preceding panel, actor entry or change, hold and the next boundary. Inspect full-resolution details independently.",
+          "observations": [
+            "The earlier smile changes at 260–265 into a wide grin with raised inner eyebrows as Subaru nods again. His head tilts to screen left, with eyes closed into arcs by 268. The head turns back and the eyes reopen through 284–294. His shoulders move with the N patch and both elbows stay low.",
+            "A nervous smile remains in place through the thought. The panel clears around 375. From 376 the same face and arms remain as the mouth starts moving for dialogue. No repeated closure, head tip, nod or sweat. Subaru leaves at 471 and Reinhard enters around 476–482.",
+            "Native checks at 256, 259, 261–265, 268, 271, 291, 316, 361, 365, 368, 371, 373, 375, 381, 386, 391, 406, 421, 436, 451 and 466–473."
+          ]
+        },
+        "rig": {
+          "bindings": {
+            "act_unazuku": {
+              "layer": "motion",
+              "trigger": "act_unazuku",
+              "state": "act_unazuku",
+              "next": "act_normal_w"
+            },
+            "face_oioi": {
+              "layer": "face",
+              "trigger": "face_oioi",
+              "state": "face_oioi",
+              "next": "face_oioi_w"
+            }
+          },
+          "controller": "AC_subaru01_ver2",
+          "controllerSha256": "adc6f77fbbe1054d5668c7057974137919fa8f2799e5f4d42a99039c6b25aec3",
+          "clipSha256": {
+            "ac_subaru01_act_normal_w.anim": "c55f7d9162c604fccc7a73f7860f4d2c3f132c6075799849f452f83b8b9f0a66",
+            "ac_subaru01_act_unazuku.anim": "0da9074c51c76fbb5d527677e3dcf0860e7b49ec17a81d6a781ca7587e58e7b3",
+            "ac_subaru01_face_oioi.anim": "d1629e278e79defe9ffe74ec0284ca2cfe2e88bc6d0419d72e46691f8389ea94",
+            "ac_subaru01_face_oioi_w.anim": "4ee423c6119dbeb12fcc911baa59d2a621fe570a8bd0936dd99dff0ea9f363bf"
+          },
+          "validatedInputCount": 476,
+          "mocSha256": "f128efaef72bc832c0dcaf4ebab64a11b31d67fefe018653fab2581809cbc149",
+          "textureSha256": "65ffbc12f0a0d855ec4843a1c2efe9d057334b5bad3814375a72642b2d5c5f7c",
+          "detailSha256": "939c179a9fdd092c6216177238eb95195d523211e2c44010131b6f95d530722a",
+          "manifestSha256": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+          "nativeTracksSha256": "1862903364cf9e5c7549c0b4cf7ac4547116d65a924dcb06c862060a9d314bed",
+          "rigModel": "Installed Cubism Core 5.1.0 and original projection. Controller blend approximated linearly; no extra lip, look, physics or fade synthesized."
+        },
+        "measurements": {
+          "timeAlignment": "For each candidate maximize its mean over a common onset offset of -5 to +5 recording frames. Alignment shifts are measurement nuisance variables, never script waits.",
+          "bodyMethod": "30 supported body tokens, original Unity curves with controller entry and loop transitions, interpolated from 22 Cubism Core projections. Zero-mean normalized texture correlation on ArtMesh76. Bind opaque UV samples by triangle barycentric coordinates. Report the N badge, zipper and stripe as separate probes.",
+          "bodyFrameRange": [
+            264,
+            374
+          ],
+          "badgeFirst18": {
+            "act_uru_kuzu": 0.701,
+            "act_unazuku": 0.701,
+            "act_normal": 0.4819
+          },
+          "badge": {
+            "act_uru_kuzu": 0.6954,
+            "act_unazuku": 0.6954,
+            "act_normal": 0.5762
+          },
+          "zip": {
+            "act_uru_kuzu": 0.4746,
+            "act_unazuku": 0.4746,
+            "act_normal": 0.4321
+          },
+          "stripeRight": {
+            "act_uru_kuzu": 0.9213,
+            "act_unazuku": 0.9213,
+            "act_zuboshi": 0.8704
+          },
+          "faceMethod": "At 30 Hz evaluate body without facial override and 46 named expressions. Probe brightness difference of 0.75 and 3.5 px Gaussian scales under projected brows, lashes, nose, iris and sclera. Eye and brow positions are assessed throughout, excluding mouth, targeting local contrast rather than a probability. Separate option switches below.",
+          "faceFrameRange": [
+            264,
+            355
+          ],
+          "faceFirst23": {
+            "face_oioi": 44.5097,
+            "face_kyodatsu02": 19.9433,
+            "face_shinken02": 15.8407
+          },
+          "faceFull": {
+            "face_oioi": 52.3892,
+            "face_egao02": 22.3044,
+            "face_ikaru_hai": 14.5121
+          },
+          "faceLast25": {
+            "face_oioi": 78.1501,
+            "face_egao02": 32.3056,
+            "face_ikaru_hai": 22.627
+          },
+          "scoreFileSha256": {
+            "badge-260.json": "0dfc9d65293355975d5563b10403df328178950416c950de768e833d4063f7f4",
+            "faces-260-act_unazuku.json": "e1f3eb90dd2280a37470e71b7066fcba5f3ab1a6934b2ad0f7d0baf7b292c426"
+          },
+          "independentProbes": {
+            "fullTrajectory": {
+              "candidateOrder": [
+                "act_unazuku",
+                "act_uru_kuzu",
+                "act_normal"
+              ],
+              "commonFace": "face_oioi",
+              "sourceFrames": [
+                264,
+                470
+              ],
+              "method": "Each candidate is evaluated over the entire visible performance after four fade frames with the same independent expression override. Maximize each probe mean over one common time offset in -5..5 ticks. Probe arrays are in candidateOrder. Body correlations and facial contrast use the methods above; collar probes specifically sample ArtMesh72. No mouth score. Compare every draw order, opacity and projected mesh vertex for the first two alternatives before comparing to the source, at 30 Hz from contact onset to the end plus the allowed 5-tick alignment margin.",
+              "first18": {
+                "badge": [
+                  0.69476,
+                  0.69476,
+                  0.48235
+                ],
+                "zip": [
+                  0.52433,
+                  0.52433,
+                  0.14526
+                ],
+                "stripeRight": [
+                  0.91908,
+                  0.91908,
+                  0.82059
+                ],
+                "collar": [
+                  0.46611,
+                  0.46611,
+                  0.32342
+                ],
+                "face": [
+                  53.8815,
+                  53.8815,
+                  44.95525
+                ]
+              },
+              "all": {
+                "badge": [
+                  0.70085,
+                  0.70085,
+                  0.61917
+                ],
+                "zip": [
+                  0.4673,
+                  0.4673,
+                  0.44361
+                ],
+                "stripeRight": [
+                  0.92483,
+                  0.92483,
+                  0.87316
+                ],
+                "collar": [
+                  0.46012,
+                  0.45927,
+                  0.41253
+                ],
+                "face": [
+                  55.76478,
+                  55.76478,
+                  39.70023
+                ]
+              },
+              "last25": {
+                "badge": [
+                  0.71947,
+                  0.71947,
+                  0.67713
+                ],
+                "zip": [
+                  0.46405,
+                  0.46405,
+                  0.46077
+                ],
+                "stripeRight": [
+                  0.93171,
+                  0.93171,
+                  0.89424
+                ],
+                "collar": [
+                  0.49261,
+                  0.49234,
+                  0.47021
+                ],
+                "face": [
+                  70.4531,
+                  70.4531,
+                  53.87776
+                ]
+              },
+              "differences": {
+                "tickRange": [
+                  0,
+                  215
+                ],
+                "fps": 30,
+                "durationSeconds": 7.1667,
+                "meshCount": 135,
+                "vertexCount": 4574,
+                "maxOpacityDifference": 1.1920928955078125e-07,
+                "maxOrderDifference": 0,
+                "maxCoordinateDifferencePx": 0.644403,
+                "maxVertexDistancePx": 0.644557,
+                "peakTick": 112,
+                "meshesAbove1eMinus5px": {
+                  "ArtMesh71": 0.372371,
+                  "ArtMesh75": 0.184953,
+                  "ArtMesh72": 0.644403
+                }
+              },
+              "referenceFilesSha256": {
+                "pair-act_unazuku-face_oioi-240-poses.f32": "061cf7d5b37ea2a7e068a543a623a49dfe77206ccca863af970a501ac1da7d76",
+                "pair-act_unazuku-face_oioi-240-geometry.json": "ac41b5573960669ee0d4c2c3387fd6fe6e926f64facf6c3fa7f0c5c38a96099d"
+              },
+              "perFrameEvidence": {
+                "p43-634-651/pair-260-act_unazuku-face_oioi-470.json": "7c672df43a756f45fc5454d3df045e82b3b6a8a9f2ce70dbad25c8a543fa1590"
+              }
+            },
+            "secondAliasFaceFits": {
+              "face_oioi": 52.3892,
+              "face_egao02": 22.3044,
+              "face_ikaru_hai": 14.5121
+            },
+            "secondAliasFaceSha256": "997f0fac791b3819388b5ede41b56d4ee2763c8874b7dccc22da2a3f55b1de58",
+            "authoringExamples": {
+              "root": "data/localization/ja-originals",
+              "model": "live2d/AC_subaru01",
+              "sameModelRows": 1116,
+              "scannedFiles": 440,
+              "skippedFiles": [],
+              "inventorySha256": "5d35b54d9f1a0302e0049576e496ad2963716937c11d7b668a1d90f385a0e134",
+              "candidates": {
+                "act_unazuku,face_oioi": {
+                  "bodyInFirstSlot": 213,
+                  "firstTwoSlots": 4,
+                  "exactCsv": 4,
+                  "examples": [
+                    {
+                      "file": "skits/10000/101471.json",
+                      "sha256": "0df41970d59d37d3b6dff57f556ce400c175f09db6b0773a276814ae556da878",
+                      "scenarioId": 36,
+                      "uniqId": 30010147110036,
+                      "motion": "act_unazuku,face_oioi"
+                    },
+                    {
+                      "file": "skits/13004/822804.json",
+                      "sha256": "fc976698b2063132e3bb11f6a2e8bd0355dd86c92822fba1ec99f844deb3a81c",
+                      "scenarioId": 171,
+                      "uniqId": 822882280410171,
+                      "motion": "act_unazuku,face_oioi"
+                    }
+                  ]
+                },
+                "act_uru_kuzu,face_oioi": {
+                  "bodyInFirstSlot": 0,
+                  "firstTwoSlots": 0,
+                  "exactCsv": 0,
+                  "examples": []
+                }
+              },
+              "role": "The original rows establish a conventional representative only after the recording independently identifies a pair of visually equivalent actions. They cannot certify which CSV was authored for this line."
+            },
+            "equivalence": "The recording identifies an action family and an independently supported expression. Use its same-model documented representative. Original CSV not uniquely determined.",
+            "observedPanels": [
+              {
+                "frame": "p43-634-651/00361.png",
+                "pts": 646.022,
+                "sha256": "3cccd4cff647dc917eebde85462861a2b5c5eee648ab7aa906fb9a3822573dec",
+                "sourceText": "（その報酬が、\n彼女の名前と笑顔が一つ――）"
+              },
+              {
+                "frame": "p43-634-651/00466.png",
+                "pts": 649.522,
+                "sha256": "6b8ea38c0403b5b4e4f2978f9977b2138642d3e498925effac3371e430dd5075",
+                "sourceText": "ああ、まったく……わりに合わねぇ"
+              }
+            ],
+            "panelControl": {
+              "frames": [
+                380,
+                470
+              ],
+              "restartAt": 376,
+              "columns": [
+                "continue from first panel",
+                "restart from this panel",
+                "neutral with same face from this panel"
+              ],
+              "measurements": {
+                "badge": {
+                  "all": [
+                    0.70494,
+                    0.62218,
+                    0.68564
+                  ],
+                  "first18": [
+                    0.74199,
+                    0.49411,
+                    0.74226
+                  ]
+                },
+                "zip": {
+                  "all": [
+                    0.45969,
+                    0.36022,
+                    0.46053
+                  ],
+                  "first18": [
+                    0.48133,
+                    0.30107,
+                    0.46484
+                  ]
+                },
+                "stripeRight": {
+                  "all": [
+                    0.92699,
+                    0.89019,
+                    0.90586
+                  ],
+                  "first18": [
+                    0.93759,
+                    0.83752,
+                    0.92489
+                  ]
+                },
+                "collar": {
+                  "all": [
+                    0.47716,
+                    0.41091,
+                    0.47562
+                  ],
+                  "first18": [
+                    0.56599,
+                    0.36876,
+                    0.58262
+                  ]
+                },
+                "face": {
+                  "all": [
+                    58.52918,
+                    33.20729,
+                    34.44994
+                  ],
+                  "first18": [
+                    80.63428,
+                    -2.52756,
+                    0.11929
+                  ]
+                }
+              },
+              "restartEvidence": {
+                "p43-634-651/pair-376-act_unazuku-face_oioi-470.json": "e8930bc8019b62eb7f8cb7c039745710ebc0b6dc9be96ebc229bddcdad831983"
+              }
+            }
+          }
+        },
+        "decision": "Visually equivalent reconstruction. The recording supports the act_unazuku / act_uru_kuzu movement family with face_oioi. The neutral control gives lower full-run scores. Badge, zipper, stripe and face agree throughout. Small collar and fastener motion differs at subpixel scale in the loop. The small ArtMesh72 residual does not reliably discriminate the clips. Use act_unazuku as the attested representative of that family. The exact historical body token and CSV remain uncertain. No added delay or inferred timing. The spoken panel 21 holds the gesture from panel 20.",
+        "originalCsvRecovered": false,
+        "clientPlaybackVerified": false,
+        "fullSceneAccepted": false
+      }
+    },
+    "23": {
+      "motion": {
+        "sceneId": 10490018,
+        "scenarioId": 23,
+        "uniqId": 1049001800023,
+        "stableKey": "s10490018-p43-at0654",
+        "model": "live2d/AC_subaru01",
+        "sourceText": "その棍棒でとっさにガードしたかんな。それがなきゃ、今頃は胴体真っ二つだ",
+        "motion": "act_unazuku,face_oioi",
+        "file": "43 13本篇「从零开始的异世界生活」.mp4",
+        "sha256": "4298a77de3b84ce064e38eb121583579d472112fcdfb6c0fe3e36c7b44441b79",
+        "recordingId": "bili-capital-43",
+        "recordingRange": [
+          653.999,
+          658.499
+        ],
+        "reviewer": "/root/subaru_motion",
+        "source": {
+          "timeBase": [
+            1,
+            16000
+          ],
+          "extract": "p43-652-661",
+          "indexSha256": "7a787f53270edd0ad0a8975d01c4a6292a64ea1d9edcb41b22eaaeafd9358f38",
+          "frames": 270,
+          "range": [
+            652.022,
+            660.989
+          ],
+          "reviewedEveryFrame": [
+            {
+              "first": 1,
+              "last": 270,
+              "fromPts": 652.022,
+              "toPts": 660.989
+            }
+          ],
+          "method": "FFmpeg -copyts, trim and showinfo, in presentation order. Every BGR24 frame included in ordered contacts. Full-resolution PNGs retain 8-bit luma per frame and RGB anchors every 15 frames. Continuous visual review including preceding panel, actor entry or change, hold and the next boundary. Inspect full-resolution details independently.",
+          "observations": [
+            "Reinhard fades around 43–44, then Subaru appears at 49. Both sleeves stay low. The N patch rises and descends as he tips his head to screen left with closed smiling eyes and high inner brows by 55. His eyes reopen around 68–76 as he turns back.",
+            "The worried smile and lack of sweat persist through the sentence, with independent mouth motion. Subaru fades at 210–211 and Reinhard enters around 216–222.",
+            "Native checks at 49, 55, 58, 61, 68, 74, 91, 106, 151, 196 and 205–212."
+          ]
+        },
+        "rig": {
+          "bindings": {
+            "act_unazuku": {
+              "layer": "motion",
+              "trigger": "act_unazuku",
+              "state": "act_unazuku",
+              "next": "act_normal_w"
+            },
+            "face_oioi": {
+              "layer": "face",
+              "trigger": "face_oioi",
+              "state": "face_oioi",
+              "next": "face_oioi_w"
+            }
+          },
+          "controller": "AC_subaru01_ver2",
+          "controllerSha256": "adc6f77fbbe1054d5668c7057974137919fa8f2799e5f4d42a99039c6b25aec3",
+          "clipSha256": {
+            "ac_subaru01_act_normal_w.anim": "c55f7d9162c604fccc7a73f7860f4d2c3f132c6075799849f452f83b8b9f0a66",
+            "ac_subaru01_act_unazuku.anim": "0da9074c51c76fbb5d527677e3dcf0860e7b49ec17a81d6a781ca7587e58e7b3",
+            "ac_subaru01_face_oioi.anim": "d1629e278e79defe9ffe74ec0284ca2cfe2e88bc6d0419d72e46691f8389ea94",
+            "ac_subaru01_face_oioi_w.anim": "4ee423c6119dbeb12fcc911baa59d2a621fe570a8bd0936dd99dff0ea9f363bf"
+          },
+          "validatedInputCount": 476,
+          "mocSha256": "f128efaef72bc832c0dcaf4ebab64a11b31d67fefe018653fab2581809cbc149",
+          "textureSha256": "65ffbc12f0a0d855ec4843a1c2efe9d057334b5bad3814375a72642b2d5c5f7c",
+          "detailSha256": "939c179a9fdd092c6216177238eb95195d523211e2c44010131b6f95d530722a",
+          "manifestSha256": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+          "nativeTracksSha256": "1862903364cf9e5c7549c0b4cf7ac4547116d65a924dcb06c862060a9d314bed",
+          "rigModel": "Installed Cubism Core 5.1.0 and original projection. Controller blend approximated linearly; no extra lip, look, physics or fade synthesized."
+        },
+        "measurements": {
+          "timeAlignment": "For each candidate maximize its mean over a common onset offset of -5 to +5 recording frames. Alignment shifts are measurement nuisance variables, never script waits.",
+          "bodyMethod": "30 supported body tokens, original Unity curves with controller entry and loop transitions, interpolated from 22 Cubism Core projections. Zero-mean normalized texture correlation on ArtMesh76. Bind opaque UV samples by triangle barycentric coordinates. Report the N badge, zipper and stripe as separate probes.",
+          "bodyFrameRange": [
+            53,
+            164
+          ],
+          "badgeFirst18": {
+            "act_uru_kuzu": 0.7107,
+            "act_unazuku": 0.7107,
+            "act_unazuku02": 0.4895
+          },
+          "badge": {
+            "act_uru_kuzu": 0.6937,
+            "act_unazuku": 0.6937,
+            "act_zuboshi": 0.5785
+          },
+          "zip": {
+            "act_uru_kuzu": 0.4792,
+            "act_unazuku": 0.4792,
+            "act_normal": 0.4354
+          },
+          "stripeRight": {
+            "act_uru_kuzu": 0.9216,
+            "act_unazuku": 0.9216,
+            "act_zuboshi": 0.8668
+          },
+          "faceMethod": "At 30 Hz evaluate body without facial override and 46 named expressions. Probe brightness difference of 0.75 and 3.5 px Gaussian scales under projected brows, lashes, nose, iris and sclera. Eye and brow positions are assessed throughout, excluding mouth, targeting local contrast rather than a probability. Separate option switches below.",
+          "faceFrameRange": [
+            53,
+            144
+          ],
+          "faceFirst23": {
+            "face_oioi": 45.0193,
+            "face_kuyashii": 10.6943,
+            "face_kandou_kuzu": 9.7876
+          },
+          "faceFull": {
+            "face_oioi": 52.1014,
+            "face_egao02": 22.8138,
+            "face_egao_kuzu": 12.7162
+          },
+          "faceLast25": {
+            "face_oioi": 70.8114,
+            "face_egao02": 32.6307,
+            "face_shinken03": 20.1701
+          },
+          "scoreFileSha256": {
+            "badge-49.json": "77f81a92410cdc5d6d18e524377486c34033ff19112fffe79422e48ae6873b7a",
+            "faces-49-act_unazuku.json": "cc11001a7f1ee91e20310af43fa062cab234b41654260664ad982a4ed8ec0190"
+          },
+          "independentProbes": {
+            "fullTrajectory": {
+              "candidateOrder": [
+                "act_unazuku",
+                "act_uru_kuzu",
+                "act_normal"
+              ],
+              "commonFace": "face_oioi",
+              "sourceFrames": [
+                53,
+                209
+              ],
+              "method": "Each candidate is evaluated over the entire visible performance after four fade frames with the same independent expression override. Maximize each probe mean over one common time offset in -5..5 ticks. Probe arrays are in candidateOrder. Body correlations and facial contrast use the methods above; collar probes specifically sample ArtMesh72. No mouth score. Compare every draw order, opacity and projected mesh vertex for the first two alternatives before comparing to the source, at 30 Hz from contact onset to the end plus the allowed 5-tick alignment margin.",
+              "first18": {
+                "badge": [
+                  0.69714,
+                  0.69714,
+                  0.48917
+                ],
+                "zip": [
+                  0.58328,
+                  0.58328,
+                  0.17373
+                ],
+                "stripeRight": [
+                  0.92566,
+                  0.92566,
+                  0.82249
+                ],
+                "collar": [
+                  0.48259,
+                  0.48259,
+                  0.3346
+                ],
+                "face": [
+                  49.85427,
+                  49.85427,
+                  36.7302
+                ]
+              },
+              "all": {
+                "badge": [
+                  0.69835,
+                  0.69835,
+                  0.58903
+                ],
+                "zip": [
+                  0.47389,
+                  0.47389,
+                  0.44155
+                ],
+                "stripeRight": [
+                  0.92477,
+                  0.92477,
+                  0.86161
+                ],
+                "collar": [
+                  0.45736,
+                  0.45728,
+                  0.38697
+                ],
+                "face": [
+                  54.37489,
+                  54.37489,
+                  32.10067
+                ]
+              },
+              "last25": {
+                "badge": [
+                  0.7275,
+                  0.7275,
+                  0.58792
+                ],
+                "zip": [
+                  0.46163,
+                  0.46163,
+                  0.47376
+                ],
+                "stripeRight": [
+                  0.93684,
+                  0.93684,
+                  0.87525
+                ],
+                "collar": [
+                  0.5021,
+                  0.5021,
+                  0.3319
+                ],
+                "face": [
+                  71.81526,
+                  71.81526,
+                  24.78743
+                ]
+              },
+              "differences": {
+                "tickRange": [
+                  0,
+                  165
+                ],
+                "fps": 30,
+                "durationSeconds": 5.5,
+                "meshCount": 135,
+                "vertexCount": 4574,
+                "maxOpacityDifference": 1.1920928955078125e-07,
+                "maxOrderDifference": 0,
+                "maxCoordinateDifferencePx": 0.644403,
+                "maxVertexDistancePx": 0.644557,
+                "peakTick": 112,
+                "meshesAbove1eMinus5px": {
+                  "ArtMesh71": 0.372371,
+                  "ArtMesh75": 0.184953,
+                  "ArtMesh72": 0.644403
+                }
+              },
+              "referenceFilesSha256": {
+                "pair-act_unazuku-face_oioi-180-poses.f32": "372d7b081e229dfcb3f5db60ff1165b16d72b9666a1c89530e8db30107c07129",
+                "pair-act_unazuku-face_oioi-180-geometry.json": "b511bf98782fa7098559d0f35f2e848317d6802c30d6f5c511a22bd8d9f9b41b"
+              },
+              "perFrameEvidence": {
+                "p43-652-661/pair-49-act_unazuku-face_oioi-209.json": "9128f92a22bae9fd6657fb84de6ef5241208fb8f9c317cfca96efeb12b3239cc"
+              }
+            },
+            "secondAliasFaceFits": {
+              "face_oioi": 52.1014,
+              "face_egao02": 22.8138,
+              "face_egao_kuzu": 12.7162
+            },
+            "secondAliasFaceSha256": "adac31fe8f9b0fb9eb683b26f730e163389d5e801b7b6085530417ade0db392a",
+            "authoringExamples": {
+              "root": "data/localization/ja-originals",
+              "model": "live2d/AC_subaru01",
+              "sameModelRows": 1116,
+              "scannedFiles": 440,
+              "skippedFiles": [],
+              "inventorySha256": "5d35b54d9f1a0302e0049576e496ad2963716937c11d7b668a1d90f385a0e134",
+              "candidates": {
+                "act_unazuku,face_oioi": {
+                  "bodyInFirstSlot": 213,
+                  "firstTwoSlots": 4,
+                  "exactCsv": 4,
+                  "examples": [
+                    {
+                      "file": "skits/10000/101471.json",
+                      "sha256": "0df41970d59d37d3b6dff57f556ce400c175f09db6b0773a276814ae556da878",
+                      "scenarioId": 36,
+                      "uniqId": 30010147110036,
+                      "motion": "act_unazuku,face_oioi"
+                    },
+                    {
+                      "file": "skits/13004/822804.json",
+                      "sha256": "fc976698b2063132e3bb11f6a2e8bd0355dd86c92822fba1ec99f844deb3a81c",
+                      "scenarioId": 171,
+                      "uniqId": 822882280410171,
+                      "motion": "act_unazuku,face_oioi"
+                    }
+                  ]
+                },
+                "act_uru_kuzu,face_oioi": {
+                  "bodyInFirstSlot": 0,
+                  "firstTwoSlots": 0,
+                  "exactCsv": 0,
+                  "examples": []
+                }
+              },
+              "role": "The original rows establish a conventional representative only after the recording independently identifies a pair of visually equivalent actions. They cannot certify which CSV was authored for this line."
+            },
+            "equivalence": "The recording identifies an action family and an independently supported expression. Use its same-model documented representative. Original CSV not uniquely determined.",
+            "observedPanel": {
+              "frame": "p43-652-661/00196.png",
+              "pts": 658.522,
+              "sha256": "4517ce98507b9e4f643eeb76a127f7d4cb30f3de45656f06ee2b51b6167625dc",
+              "sourceText": "その棍棒でとっさにガードしたかんな。\nそれがなきゃ、今頃は胴体真っ二つだ"
+            }
+          }
+        },
+        "decision": "Visually equivalent reconstruction. The recording supports the act_unazuku / act_uru_kuzu movement family with face_oioi. The neutral control gives lower full-run scores. Badge, zipper, stripe and face agree throughout. Small collar and fastener motion differs at subpixel scale in the loop. The small ArtMesh72 residual does not reliably discriminate the clips. Use act_unazuku as the attested representative of that family. The exact historical body token and CSV remain uncertain. No added delay or inferred timing.",
+        "originalCsvRecovered": false,
+        "clientPlaybackVerified": false,
+        "fullSceneAccepted": false
+      }
+    },
+    "27": {
+      "motion": {
+        "sceneId": 10490018,
+        "scenarioId": 27,
+        "uniqId": 1049001800027,
+        "stableKey": "s10490018-p43-at0668",
+        "model": "live2d/AC_subaru01",
+        "sourceText": "え……",
+        "motion": "act_normal,face_odoroku",
+        "file": "43 13本篇「从零开始的异世界生活」.mp4",
+        "sha256": "4298a77de3b84ce064e38eb121583579d472112fcdfb6c0fe3e36c7b44441b79",
+        "recordingId": "bili-capital-43",
+        "recordingRange": [
+          667.999,
+          668.999
+        ],
+        "reviewer": "/root/subaru_motion",
+        "source": {
+          "timeBase": [
+            1,
+            16000
+          ],
+          "extract": "p43-666-676",
+          "indexSha256": "1de68353a6c2641040022568f205ceb1cbfb056a8aea6f1fdb8daa3e119e62fb",
+          "frames": 300,
+          "range": [
+            666.022,
+            675.989
+          ],
+          "reviewedEveryFrame": [
+            {
+              "first": 1,
+              "last": 300,
+              "fromPts": 666.022,
+              "toPts": 675.989
+            }
+          ],
+          "method": "FFmpeg -copyts, trim and showinfo, in presentation order. Every BGR24 frame included in ordered contacts. Full-resolution PNGs retain 8-bit luma per frame and RGB anchors every 15 frames. Continuous visual review including preceding panel, actor entry or change, hold and the next boundary. Inspect full-resolution details independently.",
+          "observations": [
+            "Emilia fades around 34–35. Subaru appears at 40, with both arms down and the N patch near the center. The eyes narrow around 44, close at 45–47 and reopen by 50. His chin rises, the eyes widen with a small open mouth and three faint cheek drops appear by 61.",
+            "The first text clears by 116 but he stays visible. No new eye closure or shoulder movement when the next panel appears at 136–141. The three drops and open gaze remain. The stage shifts sideways at 227–230 under a fixed balloon. He fades at 230–231. Emilia enters around 237, followed by a distinct horizontal impact at 245–254.",
+            "Native checks at 40, 44, 46, 50, 60–61, 76, 91, 106, 116, 121, 130–131, 136, 141, 151, 181, 211, 221–232, 235, 239, 245–251 and 254–255."
+          ]
+        },
+        "rig": {
+          "bindings": {
+            "act_normal": {
+              "layer": "motion",
+              "trigger": "act_normal_w",
+              "state": "act_normal_w",
+              "next": null
+            },
+            "face_odoroku": {
+              "layer": "face",
+              "trigger": "face_odoroku",
+              "state": "face_odoroku",
+              "next": "face_odoroku_w"
+            }
+          },
+          "controller": "AC_subaru01_ver2",
+          "controllerSha256": "adc6f77fbbe1054d5668c7057974137919fa8f2799e5f4d42a99039c6b25aec3",
+          "clipSha256": {
+            "ac_subaru01_act_normal_w.anim": "c55f7d9162c604fccc7a73f7860f4d2c3f132c6075799849f452f83b8b9f0a66",
+            "ac_subaru01_face_odoroku.anim": "318e5fd6c91de0c5976375cd4636109b6d83c5f3adc3d977fd04aa92cebcde63",
+            "ac_subaru01_face_odoroku_w.anim": "28b5a4fca2a6eb7105a779324b27d013dd482964df5967ece637674d39a315da"
+          },
+          "validatedInputCount": 476,
+          "mocSha256": "f128efaef72bc832c0dcaf4ebab64a11b31d67fefe018653fab2581809cbc149",
+          "textureSha256": "65ffbc12f0a0d855ec4843a1c2efe9d057334b5bad3814375a72642b2d5c5f7c",
+          "detailSha256": "939c179a9fdd092c6216177238eb95195d523211e2c44010131b6f95d530722a",
+          "manifestSha256": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+          "nativeTracksSha256": "1862903364cf9e5c7549c0b4cf7ac4547116d65a924dcb06c862060a9d314bed",
+          "rigModel": "Installed Cubism Core 5.1.0 and original projection. Controller blend approximated linearly; no extra lip, look, physics or fade synthesized."
+        },
+        "measurements": {
+          "timeAlignment": "For each candidate maximize its mean over a common onset offset of -5 to +5 recording frames. Alignment shifts are measurement nuisance variables, never script waits.",
+          "bodyMethod": "30 supported body tokens, original Unity curves with controller entry and loop transitions, interpolated from 22 Cubism Core projections. Zero-mean normalized texture correlation on ArtMesh76. Bind opaque UV samples by triangle barycentric coordinates. Report the N badge, zipper and stripe as separate probes.",
+          "bodyFrameRange": [
+            44,
+            155
+          ],
+          "badgeFirst18": {
+            "act_normal": 0.7488,
+            "act_unazuku02": 0.4915,
+            "act_suneru": 0.4562
+          },
+          "badge": {
+            "act_normal": 0.7015,
+            "act_uru_kuzu": 0.6023,
+            "act_unazuku": 0.6023
+          },
+          "zip": {
+            "act_normal": 0.4633,
+            "act_suneru": 0.3783,
+            "act_uru_kuzu": 0.3743
+          },
+          "stripeRight": {
+            "act_normal": 0.9252,
+            "act_uru_kuzu": 0.8815,
+            "act_unazuku": 0.8815
+          },
+          "faceMethod": "At 30 Hz evaluate body without facial override and 46 named expressions. Probe brightness difference of 0.75 and 3.5 px Gaussian scales under projected brows, lashes, nose, iris and sclera. Eye and brow positions are assessed throughout, excluding mouth, targeting local contrast rather than a probability. Separate option switches below.",
+          "faceFrameRange": [
+            44,
+            135
+          ],
+          "faceFirst23": {
+            "face_odoroku": 54.4594,
+            "face_odoroku2": 54.4594,
+            "face_odoroku3": 44.5578
+          },
+          "faceFull": {
+            "face_odoroku": 65.229,
+            "face_odoroku2": 65.229,
+            "face_odoroku3": 44.266
+          },
+          "faceLast25": {
+            "face_odoroku2": 85.9545,
+            "face_odoroku": 85.9545,
+            "face_odoroku3": 57.6488
+          },
+          "scoreFileSha256": {
+            "badge-40.json": "7ddcedb8f6619819f8e9091d985b9d5ac4e65a24a03f3ea1fbe059401ecd3d35",
+            "faces-40-act_normal.json": "e7c2daa3aba7cd1bd7c015feb9cfe8d610e6d055923f62ebfc44367ee2e64261"
+          },
+          "independentProbes": {
+            "fullTrajectory": {
+              "candidateOrder": [
+                "act_normal,face_odoroku",
+                "act_normal,face_odoroku2",
+                "act_normal,face_odoroku3",
+                "act_normal",
+                "act_unazuku,face_odoroku",
+                "act_odoroku",
+                "act_syosou"
+              ],
+              "sourceFrames": [
+                44,
+                229
+              ],
+              "method": "Each candidate is evaluated over the entire visible performance after four fade frames. Maximize each probe mean over one common time offset in -5..5 ticks. Probe arrays are in candidateOrder. Body correlations and facial contrast use the methods above. Collar probes specifically sample ArtMesh72. No mouth score. Compare every draw order, opacity and projected mesh vertex against the first alternative, at 30 Hz from contact onset to the end plus the allowed 5-tick alignment margin. Keep each tick separately in the per-frame evidence.",
+              "first18": {
+                "badge": [
+                  0.74882,
+                  0.74882,
+                  0.74882,
+                  0.74882,
+                  0.45095,
+                  0.37838,
+                  0.37838
+                ],
+                "zip": [
+                  0.48396,
+                  0.48396,
+                  0.48396,
+                  0.48396,
+                  0.28684,
+                  0.09232,
+                  0.09232
+                ],
+                "stripeRight": [
+                  0.93953,
+                  0.93953,
+                  0.93953,
+                  0.93953,
+                  0.84511,
+                  0.79439,
+                  0.79439
+                ],
+                "collar": [
+                  0.54155,
+                  0.54155,
+                  0.54155,
+                  0.54155,
+                  0.31971,
+                  0.20449,
+                  0.20449
+                ],
+                "face": [
+                  50.04002,
+                  50.04002,
+                  43.53743,
+                  3.55945,
+                  40.8368,
+                  4.66534,
+                  1.92484
+                ]
+              },
+              "all": {
+                "badge": [
+                  0.69545,
+                  0.69545,
+                  0.69545,
+                  0.69545,
+                  0.61534,
+                  0.05017,
+                  0.05017
+                ],
+                "zip": [
+                  0.4552,
+                  0.4552,
+                  0.4552,
+                  0.4552,
+                  0.40323,
+                  0.00223,
+                  0.00223
+                ],
+                "stripeRight": [
+                  0.92393,
+                  0.92393,
+                  0.92393,
+                  0.92393,
+                  0.88518,
+                  0.73432,
+                  0.73432
+                ],
+                "collar": [
+                  0.45588,
+                  0.45588,
+                  0.45588,
+                  0.45588,
+                  0.43337,
+                  0.10688,
+                  0.10688
+                ],
+                "face": [
+                  65.61528,
+                  65.61528,
+                  43.55787,
+                  -3.22109,
+                  43.33166,
+                  -2.12826,
+                  -0.20123
+                ]
+              },
+              "last25": {
+                "badge": [
+                  0.64876,
+                  0.64876,
+                  0.64876,
+                  0.64876,
+                  0.61608,
+                  -0.03654,
+                  -0.03654
+                ],
+                "zip": [
+                  0.40995,
+                  0.40995,
+                  0.40995,
+                  0.40995,
+                  0.42269,
+                  -0.01058,
+                  -0.01058
+                ],
+                "stripeRight": [
+                  0.9108,
+                  0.9108,
+                  0.9108,
+                  0.9108,
+                  0.88851,
+                  0.66478,
+                  0.66478
+                ],
+                "collar": [
+                  0.45835,
+                  0.45835,
+                  0.45835,
+                  0.45835,
+                  0.4644,
+                  0.11889,
+                  0.11889
+                ],
+                "face": [
+                  62.70417,
+                  62.70417,
+                  40.12798,
+                  -6.38743,
+                  48.08884,
+                  -5.22933,
+                  -4.08868
+                ]
+              },
+              "differences": {
+                "tickRange": [
+                  0,
+                  194
+                ],
+                "fps": 30,
+                "durationSeconds": 6.4667,
+                "meshCount": 135,
+                "vertexCount": 4574,
+                "reference": "act_normal,face_odoroku",
+                "versus": {
+                  "act_normal,face_odoroku2": {
+                    "maxOpacityDifference": 1.0,
+                    "maxOrderDifference": 0,
+                    "maxCoordinateDifferencePx": 0.000102,
+                    "maxVertexDistancePx": 0.000102,
+                    "peakTick": 11,
+                    "meshesAbove1eMinus5px": {
+                      "ArtMesh22": 0.000102,
+                      "ArtMesh24": 5.1e-05
+                    }
+                  },
+                  "act_normal,face_odoroku3": {
+                    "maxOpacityDifference": 1.0000499486923218,
+                    "maxOrderDifference": 0,
+                    "maxCoordinateDifferencePx": 13.996499,
+                    "maxVertexDistancePx": 14.997942,
+                    "peakTick": 60,
+                    "meshesAbove1eMinus5px": {
+                      "ArtMesh18": 9.962601,
+                      "ArtMesh19": 9.547617,
+                      "ArtMesh22": 0.000102,
+                      "ArtMesh24": 5.1e-05,
+                      "ArtMesh111": 5.1e-05,
+                      "ArtMesh112": 5.1e-05,
+                      "ArtMesh57": 4.267832,
+                      "ArtMesh56": 4.613874,
+                      "ArtMesh27": 2.904888,
+                      "ArtMesh28": 3.049891,
+                      "ArtMesh26": 1.721034,
+                      "ArtMesh25": 1.904788,
+                      "ArtMesh116": 13.996499,
+                      "ArtMesh65": 10.16927,
+                      "ArtMesh66": 10.440679,
+                      "ArtMesh115": 11.577126,
+                      "ArtMesh64": 10.488391,
+                      "ArtMesh2": 4.58286,
+                      "ArtMesh3": 8.017902,
+                      "ArtMesh4": 7.930897,
+                      "ArtMesh6": 11.528403,
+                      "ArtMesh5": 10.991631,
+                      "ArtMesh113": 0.000102,
+                      "ArtMesh63": 9.329292,
+                      "ArtMesh67": 8.562508,
+                      "ArtMesh106": 10.327196,
+                      "ArtMesh105": 8.902217,
+                      "ArtMesh101": 8.928252,
+                      "ArtMesh96": 2.997467,
+                      "ArtMesh49": 9.527999,
+                      "ArtMesh108": 9.28455,
+                      "ArtMesh110": 1.477763,
+                      "ArtMesh109": 1.367633,
+                      "ArtMesh118": 3.049789,
+                      "ArtMesh117": 2.904786,
+                      "ArtMesh120": 1.412787,
+                      "ArtMesh119": 1.72583
+                    }
+                  },
+                  "act_normal": {
+                    "maxOpacityDifference": 1.0,
+                    "maxOrderDifference": 0,
+                    "maxCoordinateDifferencePx": 31.933678,
+                    "maxVertexDistancePx": 35.077827,
+                    "peakTick": 9,
+                    "meshesAbove1eMinus5px": {
+                      "ArtMesh18": 20.397738,
+                      "ArtMesh19": 17.583464,
+                      "ArtMesh22": 11.942314,
+                      "ArtMesh23": 8.79316,
+                      "ArtMesh24": 11.736851,
+                      "ArtMesh69": 9.823184,
+                      "ArtMesh70": 7.666827,
+                      "ArtMesh68": 18.217865,
+                      "ArtMesh62": 12.779016,
+                      "ArtMesh73": 9.272917,
+                      "ArtMesh74": 16.984266,
+                      "ArtMesh29": 25.826611,
+                      "ArtMesh30": 13.044941,
+                      "ArtMesh31": 17.22514,
+                      "ArtMesh33": 26.615047,
+                      "ArtMesh34": 29.743641,
+                      "ArtMesh36": 22.948128,
+                      "ArtMesh37": 14.874142,
+                      "ArtMesh38": 9.22921,
+                      "ArtMesh39": 23.45467,
+                      "ArtMesh40": 23.517502,
+                      "ArtMesh41": 25.666862,
+                      "ArtMesh42": 26.380604,
+                      "ArtMesh11": 9.985331,
+                      "ArtMesh98": 12.158798,
+                      "ArtMesh99": 10.601059,
+                      "ArtMesh100": 11.926906,
+                      "ArtMesh111": 18.30677,
+                      "ArtMesh112": 15.170092,
+                      "ArtMesh57": 17.231287,
+                      "ArtMesh56": 20.295134,
+                      "ArtMesh54": 14.081011,
+                      "ArtMesh27": 12.870626,
+                      "ArtMesh28": 9.912724,
+                      "ArtMesh26": 18.012121,
+                      "ArtMesh25": 22.584496,
+                      "ArtMesh114": 11.87114,
+                      "ArtMesh59": 30.944077,
+                      "ArtMesh58": 25.756687,
+                      "ArtMesh32": 27.704792,
+                      "ArtMesh20": 20.512131,
+                      "ArtMesh21": 15.205986,
+                      "ArtMesh97": 15.076719,
+                      "ArtMesh126": 16.791296,
+                      "ArtMesh127": 13.22405,
+                      "ArtMesh128": 12.311337,
+                      "ArtMesh129": 22.79422,
+                      "ArtMesh130": 17.527288,
+                      "ArtMesh14": 15.374966,
+                      "ArtMesh15": 13.056201,
+                      "ArtMesh131": 15.047324,
+                      "ArtMesh132": 15.623955,
+                      "ArtMesh134": 13.382704,
+                      "ArtMesh136": 9.843082,
+                      "ArtMesh140": 25.077717,
+                      "ArtMesh141": 29.061584,
+                      "ArtMesh137": 31.933678,
+                      "ArtMesh138": 23.76313,
+                      "ArtMesh139": 27.586767,
+                      "ArtMesh12": 19.6395,
+                      "ArtMesh13": 14.501378,
+                      "ArtMesh116": 15.257276,
+                      "ArtMesh65": 16.080254,
+                      "ArtMesh66": 19.720106,
+                      "ArtMesh115": 16.296852,
+                      "ArtMesh64": 15.451186,
+                      "ArtMesh2": 12.002622,
+                      "ArtMesh3": 9.48736,
+                      "ArtMesh4": 13.289677,
+                      "ArtMesh135": 9.843082,
+                      "ArtMesh6": 16.903988,
+                      "ArtMesh5": 14.160018,
+                      "ArtMesh8": 26.918116,
+                      "ArtMesh9": 19.379116,
+                      "ArtMesh10": 5.70332,
+                      "ArtMesh16": 5.70332,
+                      "ArtMesh17": 22.613222,
+                      "ArtMesh43": 26.190216,
+                      "ArtMesh44": 23.494644,
+                      "ArtMesh45": 10.87632,
+                      "ArtMesh46": 13.004635,
+                      "ArtMesh113": 9.185287,
+                      "ArtMesh63": 15.968849,
+                      "ArtMesh67": 14.990853,
+                      "ArtMesh103": 6.463923,
+                      "ArtMesh102": 16.45525,
+                      "ArtMesh106": 19.845299,
+                      "ArtMesh105": 18.278208,
+                      "ArtMesh104": 11.807413,
+                      "ArtMesh101": 17.964493,
+                      "ArtMesh133": 13.382704,
+                      "ArtMesh107": 15.033099,
+                      "ArtMesh96": 12.465439,
+                      "ArtMesh61": 8.885509,
+                      "ArtMesh60": 7.898216,
+                      "ArtMesh55": 13.533932,
+                      "ArtMesh53": 11.331178,
+                      "ArtMesh52": 15.055421,
+                      "ArtMesh51": 9.817419,
+                      "ArtMesh50": 13.855267,
+                      "ArtMesh49": 17.347668,
+                      "ArtMesh108": 18.361109,
+                      "ArtMesh110": 9.157948,
+                      "ArtMesh109": 11.839378,
+                      "ArtMesh35": 29.476313,
+                      "ArtMesh118": 9.912766,
+                      "ArtMesh117": 12.870626,
+                      "ArtMesh120": 9.568357,
+                      "ArtMesh119": 12.76843
+                    }
+                  },
+                  "act_unazuku,face_odoroku": {
+                    "maxOpacityDifference": 2.384185791015625e-07,
+                    "maxOrderDifference": 0,
+                    "maxCoordinateDifferencePx": 59.630905,
+                    "maxVertexDistancePx": 61.91716,
+                    "peakTick": 13,
+                    "meshesAbove1eMinus5px": {
+                      "ArtMesh18": 8.856401,
+                      "ArtMesh19": 9.650373,
+                      "ArtMesh22": 8.493434,
+                      "ArtMesh23": 9.897369,
+                      "ArtMesh24": 8.433867,
+                      "ArtMesh69": 8.454097,
+                      "ArtMesh70": 10.362202,
+                      "ArtMesh77": 11.113571,
+                      "ArtMesh78": 10.48621,
+                      "ArtMesh68": 10.078572,
+                      "ArtMesh62": 9.314346,
+                      "ArtMesh73": 10.093598,
+                      "ArtMesh74": 10.544579,
+                      "ArtMesh71": 13.520015,
+                      "ArtMesh89": 6.680882,
+                      "ArtMesh93": 2.705368,
+                      "ArtMesh94": 2.230453,
+                      "ArtMesh29": 8.79413,
+                      "ArtMesh30": 8.72196,
+                      "ArtMesh31": 8.40805,
+                      "ArtMesh33": 8.80862,
+                      "ArtMesh34": 8.823519,
+                      "ArtMesh36": 9.529988,
+                      "ArtMesh37": 9.845608,
+                      "ArtMesh38": 9.678793,
+                      "ArtMesh39": 9.442691,
+                      "ArtMesh40": 9.813464,
+                      "ArtMesh41": 9.879844,
+                      "ArtMesh42": 9.815225,
+                      "ArtMesh11": 10.007704,
+                      "ArtMesh98": 8.714638,
+                      "ArtMesh99": 10.161533,
+                      "ArtMesh100": 8.835917,
+                      "ArtMesh111": 8.411927,
+                      "ArtMesh112": 9.863593,
+                      "ArtMesh57": 9.324423,
+                      "ArtMesh56": 8.917194,
+                      "ArtMesh54": 9.231972,
+                      "ArtMesh27": 8.68298,
+                      "ArtMesh28": 9.678537,
+                      "ArtMesh26": 9.562183,
+                      "ArtMesh25": 8.573283,
+                      "ArtMesh114": 8.862014,
+                      "ArtMesh59": 8.955843,
+                      "ArtMesh58": 9.913008,
+                      "ArtMesh32": 8.474607,
+                      "ArtMesh20": 9.830939,
+                      "ArtMesh21": 8.465194,
+                      "ArtMesh97": 10.20582,
+                      "ArtMesh126": 10.148115,
+                      "ArtMesh127": 10.440699,
+                      "ArtMesh128": 10.510266,
+                      "ArtMesh129": 8.654994,
+                      "ArtMesh130": 8.319476,
+                      "ArtMesh14": 10.397763,
+                      "ArtMesh15": 10.385952,
+                      "ArtMesh131": 8.744486,
+                      "ArtMesh132": 8.500322,
+                      "ArtMesh134": 9.049493,
+                      "ArtMesh136": 9.900941,
+                      "ArtMesh140": 9.780428,
+                      "ArtMesh141": 8.498128,
+                      "ArtMesh95": 0.046519,
+                      "ArtMesh90": 4.17595,
+                      "ArtMesh91": 2.164788,
+                      "ArtMesh92": 0.03384,
+                      "ArtMesh137": 9.152684,
+                      "ArtMesh138": 9.03138,
+                      "ArtMesh139": 9.623486,
+                      "ArtMesh12": 9.81076,
+                      "ArtMesh13": 8.44226,
+                      "ArtMesh81": 34.47797,
+                      "ArtMesh84": 35.093494,
+                      "ArtMesh83": 56.052673,
+                      "ArtMesh116": 9.30409,
+                      "ArtMesh65": 9.275416,
+                      "ArtMesh87": 59.630905,
+                      "ArtMesh88": 38.938507,
+                      "ArtMesh85": 36.966011,
+                      "ArtMesh66": 9.296591,
+                      "ArtMesh115": 9.309601,
+                      "ArtMesh79": 15.897251,
+                      "ArtMesh75": 10.187172,
+                      "ArtMesh72": 11.360107,
+                      "ArtMesh86": 20.131889,
+                      "ArtMesh82": 16.547421,
+                      "ArtMesh80": 17.926838,
+                      "ArtMesh76": 17.901175,
+                      "ArtMesh64": 9.277916,
+                      "ArtMesh2": 9.209088,
+                      "ArtMesh3": 9.039034,
+                      "ArtMesh4": 9.307203,
+                      "ArtMesh135": 9.866323,
+                      "ArtMesh6": 9.37001,
+                      "ArtMesh5": 9.039391,
+                      "ArtMesh7": 11.435312,
+                      "ArtMesh8": 11.103111,
+                      "ArtMesh9": 11.157246,
+                      "ArtMesh10": 11.439139,
+                      "ArtMesh16": 11.439139,
+                      "ArtMesh17": 9.930687,
+                      "ArtMesh43": 8.858876,
+                      "ArtMesh44": 8.822983,
+                      "ArtMesh45": 9.919334,
+                      "ArtMesh46": 9.328479,
+                      "ArtMesh113": 9.544428,
+                      "ArtMesh63": 9.298325,
+                      "ArtMesh67": 9.251385,
+                      "ArtMesh103": 9.897013,
+                      "ArtMesh102": 8.949644,
+                      "ArtMesh106": 9.289448,
+                      "ArtMesh105": 9.290009,
+                      "ArtMesh104": 8.449403,
+                      "ArtMesh101": 9.314193,
+                      "ArtMesh133": 8.851784,
+                      "ArtMesh107": 9.858363,
+                      "ArtMesh96": 9.344652,
+                      "ArtMesh61": 9.03286,
+                      "ArtMesh60": 9.996147,
+                      "ArtMesh55": 9.330826,
+                      "ArtMesh53": 9.966963,
+                      "ArtMesh52": 9.826653,
+                      "ArtMesh51": 9.858261,
+                      "ArtMesh50": 9.852777,
+                      "ArtMesh48": 19.916513,
+                      "ArtMesh47": 21.771662,
+                      "ArtMesh49": 9.278784,
+                      "ArtMesh108": 8.927475,
+                      "ArtMesh110": 9.667747,
+                      "ArtMesh109": 8.673285,
+                      "ArtMesh35": 8.804232,
+                      "ArtMesh118": 9.678461,
+                      "ArtMesh117": 8.68303,
+                      "ArtMesh120": 9.554657,
+                      "ArtMesh119": 8.565834
+                    }
+                  },
+                  "act_odoroku": {
+                    "maxOpacityDifference": 3.5762786865234375e-07,
+                    "maxOrderDifference": 0,
+                    "maxCoordinateDifferencePx": 31.961611,
+                    "maxVertexDistancePx": 32.612076,
+                    "peakTick": 29,
+                    "meshesAbove1eMinus5px": {
+                      "ArtMesh18": 26.604292,
+                      "ArtMesh19": 25.767717,
+                      "ArtMesh22": 24.235193,
+                      "ArtMesh23": 23.596666,
+                      "ArtMesh24": 24.808086,
+                      "ArtMesh69": 26.298567,
+                      "ArtMesh70": 24.645729,
+                      "ArtMesh77": 21.484957,
+                      "ArtMesh78": 21.691635,
+                      "ArtMesh68": 28.60025,
+                      "ArtMesh62": 24.257025,
+                      "ArtMesh73": 23.16651,
+                      "ArtMesh74": 31.110731,
+                      "ArtMesh71": 19.610678,
+                      "ArtMesh89": 10.378486,
+                      "ArtMesh93": 3.959673,
+                      "ArtMesh94": 2.678626,
+                      "ArtMesh29": 25.997007,
+                      "ArtMesh30": 25.082285,
+                      "ArtMesh31": 25.694864,
+                      "ArtMesh33": 25.783926,
+                      "ArtMesh34": 26.132668,
+                      "ArtMesh36": 25.360125,
+                      "ArtMesh37": 24.565155,
+                      "ArtMesh38": 24.390676,
+                      "ArtMesh39": 25.200497,
+                      "ArtMesh40": 24.958263,
+                      "ArtMesh41": 25.269382,
+                      "ArtMesh42": 25.220329,
+                      "ArtMesh11": 24.153866,
+                      "ArtMesh98": 25.018745,
+                      "ArtMesh99": 24.253109,
+                      "ArtMesh100": 25.226395,
+                      "ArtMesh111": 25.724617,
+                      "ArtMesh112": 24.523342,
+                      "ArtMesh57": 27.081411,
+                      "ArtMesh56": 27.550108,
+                      "ArtMesh54": 26.059738,
+                      "ArtMesh27": 25.926807,
+                      "ArtMesh28": 25.199211,
+                      "ArtMesh26": 25.023962,
+                      "ArtMesh25": 25.819063,
+                      "ArtMesh114": 24.919622,
+                      "ArtMesh59": 26.569836,
+                      "ArtMesh58": 25.711931,
+                      "ArtMesh32": 26.086929,
+                      "ArtMesh20": 27.272509,
+                      "ArtMesh21": 28.273304,
+                      "ArtMesh97": 28.645735,
+                      "ArtMesh126": 28.015516,
+                      "ArtMesh127": 27.398102,
+                      "ArtMesh128": 26.655764,
+                      "ArtMesh129": 29.163473,
+                      "ArtMesh130": 28.046095,
+                      "ArtMesh14": 27.704327,
+                      "ArtMesh15": 27.004234,
+                      "ArtMesh131": 29.775261,
+                      "ArtMesh132": 28.693575,
+                      "ArtMesh134": 25.567856,
+                      "ArtMesh136": 24.925135,
+                      "ArtMesh140": 25.13833,
+                      "ArtMesh141": 26.106216,
+                      "ArtMesh95": 0.132567,
+                      "ArtMesh90": 5.957732,
+                      "ArtMesh91": 2.692645,
+                      "ArtMesh92": 0.07143,
+                      "ArtMesh137": 29.964014,
+                      "ArtMesh138": 30.087671,
+                      "ArtMesh139": 29.155533,
+                      "ArtMesh12": 27.470198,
+                      "ArtMesh13": 28.120226,
+                      "ArtMesh81": 23.389004,
+                      "ArtMesh84": 22.60817,
+                      "ArtMesh83": 26.624512,
+                      "ArtMesh116": 22.88555,
+                      "ArtMesh65": 22.966246,
+                      "ArtMesh87": 23.579786,
+                      "ArtMesh88": 20.835987,
+                      "ArtMesh85": 26.628517,
+                      "ArtMesh66": 22.710903,
+                      "ArtMesh115": 22.873936,
+                      "ArtMesh79": 21.929379,
+                      "ArtMesh75": 23.759693,
+                      "ArtMesh72": 26.353186,
+                      "ArtMesh86": 25.863501,
+                      "ArtMesh82": 24.263208,
+                      "ArtMesh80": 21.442736,
+                      "ArtMesh76": 22.315409,
+                      "ArtMesh64": 22.761745,
+                      "ArtMesh2": 22.24264,
+                      "ArtMesh3": 22.761789,
+                      "ArtMesh4": 22.580048,
+                      "ArtMesh135": 24.925135,
+                      "ArtMesh6": 22.672409,
+                      "ArtMesh5": 22.914156,
+                      "ArtMesh7": 31.667479,
+                      "ArtMesh8": 31.81842,
+                      "ArtMesh9": 31.961611,
+                      "ArtMesh10": 31.656872,
+                      "ArtMesh16": 31.656872,
+                      "ArtMesh17": 24.922266,
+                      "ArtMesh43": 25.91378,
+                      "ArtMesh44": 26.104282,
+                      "ArtMesh45": 25.580593,
+                      "ArtMesh46": 25.350851,
+                      "ArtMesh113": 24.46991,
+                      "ArtMesh63": 22.600698,
+                      "ArtMesh67": 22.666904,
+                      "ArtMesh103": 22.972975,
+                      "ArtMesh102": 27.069197,
+                      "ArtMesh106": 22.698124,
+                      "ArtMesh105": 22.957327,
+                      "ArtMesh104": 24.930138,
+                      "ArtMesh101": 22.871193,
+                      "ArtMesh133": 25.567856,
+                      "ArtMesh107": 27.642603,
+                      "ArtMesh96": 23.63637,
+                      "ArtMesh61": 25.288359,
+                      "ArtMesh60": 24.045637,
+                      "ArtMesh55": 27.968201,
+                      "ArtMesh53": 26.006456,
+                      "ArtMesh52": 24.626698,
+                      "ArtMesh51": 24.656693,
+                      "ArtMesh50": 24.664324,
+                      "ArtMesh48": 25.763578,
+                      "ArtMesh47": 29.337919,
+                      "ArtMesh49": 26.096729,
+                      "ArtMesh108": 26.284979,
+                      "ArtMesh110": 24.52104,
+                      "ArtMesh109": 25.281982,
+                      "ArtMesh35": 26.106228,
+                      "ArtMesh118": 25.199247,
+                      "ArtMesh117": 25.926828,
+                      "ArtMesh120": 24.977848,
+                      "ArtMesh119": 25.792696
+                    }
+                  },
+                  "act_syosou": {
+                    "maxOpacityDifference": 1.0000499486923218,
+                    "maxOrderDifference": 0,
+                    "maxCoordinateDifferencePx": 42.287014,
+                    "maxVertexDistancePx": 42.939636,
+                    "peakTick": 8,
+                    "meshesAbove1eMinus5px": {
+                      "ArtMesh18": 37.086487,
+                      "ArtMesh19": 32.655136,
+                      "ArtMesh22": 23.090172,
+                      "ArtMesh23": 22.777081,
+                      "ArtMesh24": 22.865553,
+                      "ArtMesh69": 22.347702,
+                      "ArtMesh70": 22.30146,
+                      "ArtMesh77": 21.484957,
+                      "ArtMesh78": 21.691635,
+                      "ArtMesh68": 33.766769,
+                      "ArtMesh62": 30.817032,
+                      "ArtMesh73": 22.493361,
+                      "ArtMesh74": 24.716944,
+                      "ArtMesh71": 19.610678,
+                      "ArtMesh89": 10.378486,
+                      "ArtMesh93": 3.959673,
+                      "ArtMesh94": 2.678626,
+                      "ArtMesh29": 38.338837,
+                      "ArtMesh30": 23.053951,
+                      "ArtMesh31": 27.436674,
+                      "ArtMesh33": 40.599781,
+                      "ArtMesh34": 42.051369,
+                      "ArtMesh36": 35.649414,
+                      "ArtMesh37": 24.248131,
+                      "ArtMesh38": 23.09515,
+                      "ArtMesh39": 37.261185,
+                      "ArtMesh40": 34.521862,
+                      "ArtMesh41": 38.748516,
+                      "ArtMesh42": 40.156555,
+                      "ArtMesh11": 24.113333,
+                      "ArtMesh98": 25.283972,
+                      "ArtMesh99": 24.445789,
+                      "ArtMesh100": 25.196138,
+                      "ArtMesh111": 28.697086,
+                      "ArtMesh112": 24.521429,
+                      "ArtMesh57": 26.409048,
+                      "ArtMesh56": 27.448843,
+                      "ArtMesh54": 23.390402,
+                      "ArtMesh27": 26.779083,
+                      "ArtMesh28": 24.31995,
+                      "ArtMesh26": 29.186562,
+                      "ArtMesh25": 31.539677,
+                      "ArtMesh114": 23.26635,
+                      "ArtMesh59": 42.287014,
+                      "ArtMesh58": 35.986973,
+                      "ArtMesh32": 36.450886,
+                      "ArtMesh20": 23.208818,
+                      "ArtMesh21": 26.974163,
+                      "ArtMesh97": 23.114595,
+                      "ArtMesh126": 22.849831,
+                      "ArtMesh127": 25.311243,
+                      "ArtMesh128": 25.624241,
+                      "ArtMesh129": 23.701946,
+                      "ArtMesh130": 23.458815,
+                      "ArtMesh14": 23.091146,
+                      "ArtMesh15": 23.241838,
+                      "ArtMesh131": 23.625731,
+                      "ArtMesh132": 23.146347,
+                      "ArtMesh134": 24.664341,
+                      "ArtMesh136": 23.683792,
+                      "ArtMesh140": 37.81459,
+                      "ArtMesh141": 40.805626,
+                      "ArtMesh95": 0.132567,
+                      "ArtMesh90": 5.957732,
+                      "ArtMesh91": 2.692645,
+                      "ArtMesh92": 0.07143,
+                      "ArtMesh137": 28.134171,
+                      "ArtMesh138": 26.877094,
+                      "ArtMesh139": 23.59952,
+                      "ArtMesh12": 24.783628,
+                      "ArtMesh13": 25.584564,
+                      "ArtMesh81": 23.389004,
+                      "ArtMesh84": 22.60817,
+                      "ArtMesh83": 26.624512,
+                      "ArtMesh116": 41.397331,
+                      "ArtMesh65": 40.01799,
+                      "ArtMesh87": 23.579786,
+                      "ArtMesh88": 20.835987,
+                      "ArtMesh85": 26.628517,
+                      "ArtMesh66": 39.328667,
+                      "ArtMesh115": 38.733822,
+                      "ArtMesh79": 21.929379,
+                      "ArtMesh75": 23.759693,
+                      "ArtMesh72": 26.353186,
+                      "ArtMesh86": 25.863501,
+                      "ArtMesh82": 24.263208,
+                      "ArtMesh80": 21.442736,
+                      "ArtMesh76": 22.315409,
+                      "ArtMesh64": 40.53104,
+                      "ArtMesh2": 25.514359,
+                      "ArtMesh3": 25.155373,
+                      "ArtMesh4": 32.862099,
+                      "ArtMesh135": 23.529961,
+                      "ArtMesh6": 35.82729,
+                      "ArtMesh5": 30.42886,
+                      "ArtMesh7": 31.667479,
+                      "ArtMesh8": 24.130093,
+                      "ArtMesh9": 27.833595,
+                      "ArtMesh10": 30.164816,
+                      "ArtMesh16": 30.164816,
+                      "ArtMesh17": 31.677563,
+                      "ArtMesh43": 32.276222,
+                      "ArtMesh44": 35.304813,
+                      "ArtMesh45": 23.284563,
+                      "ArtMesh46": 30.935989,
+                      "ArtMesh113": 23.266256,
+                      "ArtMesh63": 39.374283,
+                      "ArtMesh67": 38.654228,
+                      "ArtMesh103": 22.742147,
+                      "ArtMesh102": 26.993576,
+                      "ArtMesh106": 39.927708,
+                      "ArtMesh105": 39.127766,
+                      "ArtMesh104": 22.941317,
+                      "ArtMesh101": 38.668591,
+                      "ArtMesh133": 24.664341,
+                      "ArtMesh107": 24.916744,
+                      "ArtMesh96": 31.033516,
+                      "ArtMesh61": 23.299433,
+                      "ArtMesh60": 23.546116,
+                      "ArtMesh55": 27.094549,
+                      "ArtMesh53": 23.832407,
+                      "ArtMesh52": 28.162788,
+                      "ArtMesh51": 23.205395,
+                      "ArtMesh50": 26.667933,
+                      "ArtMesh48": 25.763578,
+                      "ArtMesh47": 29.337919,
+                      "ArtMesh49": 31.108543,
+                      "ArtMesh108": 31.216837,
+                      "ArtMesh110": 22.522543,
+                      "ArtMesh109": 25.693138,
+                      "ArtMesh35": 41.795677,
+                      "ArtMesh118": 24.319941,
+                      "ArtMesh117": 26.77898,
+                      "ArtMesh120": 24.105991,
+                      "ArtMesh119": 24.265432
+                    }
+                  }
+                }
+              },
+              "referenceFilesSha256": {
+                "family-surprise-end-poses.f32": "550d035964dc1282475ec3d314cc287ee0e5715529ca4a44f1a21a69c1759f44",
+                "family-surprise-end-geometry.json": "d181a3fb9f44a32c948734449d8c03ef2d09046932371238af1187476ccb3961"
+              },
+              "perFrameEvidence": {
+                "p43-666-676/family-40-surprise-end-229.json": "e33b6a474ca5e084f198c3ba55074fd54027d414f69665a3c091e42ad1aee2fb"
+              }
+            },
+            "cheekSet": {
+              "settledFrames": 160,
+              "faceAlignmentTicks": 4,
+              "scores": {
+                "22": {
+                  "meanContrast": 9.65,
+                  "framesAboveFour": 157,
+                  "meanMeshOpacity": 1.0
+                },
+                "23": {
+                  "meanContrast": 9.031,
+                  "framesAboveFour": 157,
+                  "meanMeshOpacity": 1.0
+                },
+                "24": {
+                  "meanContrast": 10.2,
+                  "framesAboveFour": 157,
+                  "meanMeshOpacity": 1.0
+                },
+                "102": {
+                  "meanContrast": 0.0,
+                  "framesAboveFour": 0,
+                  "meanMeshOpacity": 0.0
+                },
+                "103": {
+                  "meanContrast": 1.619,
+                  "framesAboveFour": 2,
+                  "meanMeshOpacity": 0.0
+                },
+                "104": {
+                  "meanContrast": 8.762,
+                  "framesAboveFour": 158,
+                  "meanMeshOpacity": 0.0
+                }
+              },
+              "method": "Project original centers from the leading expression starting one second after onset. Score maximum central 3x3 minus local median of 11x11 in recorded luma. Ignore the flash. Mesh 104 overlaps 24, so do not count it independently. The locations at 22, 23 and 24 indicate ParamAse. A separate option02 requires the forehead (102) and lower opposite cheek (103).",
+              "file": "p43-666-676/settled-cheeks-40.json",
+              "sha256": "9ee0d94c09c9c0e74b6f1634d65eaf3a79cab121450188ef111d15f96a29cea9",
+              "excludedFlash": [],
+              "allProbesExcludingFlash": {
+                "badge": [
+                  0.69545,
+                  0.69545,
+                  0.69545,
+                  0.69545,
+                  0.61534,
+                  0.05017,
+                  0.05017
+                ],
+                "zip": [
+                  0.4552,
+                  0.4552,
+                  0.4552,
+                  0.4552,
+                  0.40323,
+                  0.00223,
+                  0.00223
+                ],
+                "stripeRight": [
+                  0.92393,
+                  0.92393,
+                  0.92393,
+                  0.92393,
+                  0.88518,
+                  0.73432,
+                  0.73432
+                ],
+                "collar": [
+                  0.45588,
+                  0.45588,
+                  0.45588,
+                  0.45588,
+                  0.43337,
+                  0.10688,
+                  0.10688
+                ],
+                "face": [
+                  65.61528,
+                  65.61528,
+                  43.55785,
+                  -3.22109,
+                  43.33166,
+                  -2.12826,
+                  -0.20123
+                ]
+              }
+            },
+            "observedPanels": [
+              {
+                "frame": "p43-666-676/00091.png",
+                "pts": 669.022,
+                "sha256": "5089a3317b0d7d0e81ff9d6009a54d08513e7195e58e687f9b4ea95c54643f8f",
+                "sourceText": "え……"
+              },
+              {
+                "frame": "p43-666-676/00211.png",
+                "pts": 673.022,
+                "sha256": "4fa55e711bac05dc9920722d8219f355b373f7eb658b52db2ae6422c9149133e",
+                "sourceText": "ヤバい、これ、俺にも先が読めた"
+              }
+            ],
+            "authoringExamples": {
+              "root": "data/localization/ja-originals",
+              "model": "live2d/AC_subaru01",
+              "sameModelRows": 1116,
+              "scannedFiles": 440,
+              "skippedFiles": [],
+              "inventorySha256": "5d35b54d9f1a0302e0049576e496ad2963716937c11d7b668a1d90f385a0e134",
+              "candidates": {
+                "act_normal,face_odoroku": {
+                  "bodyInFirstSlot": 133,
+                  "firstTwoSlots": 4,
+                  "exactCsv": 4,
+                  "examples": [
+                    {
+                      "file": "skits/10000/100261.json",
+                      "sha256": "bd4d73cf864fcdaf5299a69eccac7392ead9c977308d0c005bdca9148e474968",
+                      "scenarioId": 19,
+                      "uniqId": 30010026110019,
+                      "motion": "act_normal,face_odoroku"
+                    },
+                    {
+                      "file": "skits/13006/841001.json",
+                      "sha256": "9af0e41323e1957532fe6655d68c56005a94f6a6b405f84331dbf54d1108d663",
+                      "scenarioId": 99,
+                      "uniqId": 841084100110099,
+                      "motion": "act_normal,face_odoroku"
+                    }
+                  ]
+                },
+                "act_odoroku,face_odoroku": {
+                  "bodyInFirstSlot": 81,
+                  "firstTwoSlots": 18,
+                  "exactCsv": 16,
+                  "examples": [
+                    {
+                      "file": "main/rezelos-2020-intro.json",
+                      "sha256": "4aaf15c9a0627b32323bbb1e26dd406e384e21a2614a24132bea6a689a921fb8",
+                      "scenarioId": 10,
+                      "uniqId": 100010010,
+                      "motion": "act_odoroku,face_odoroku"
+                    },
+                    {
+                      "file": "main/rezelos-2020-intro.json",
+                      "sha256": "4aaf15c9a0627b32323bbb1e26dd406e384e21a2614a24132bea6a689a921fb8",
+                      "scenarioId": 34,
+                      "uniqId": 100010036,
+                      "motion": "act_odoroku,face_odoroku"
+                    }
+                  ]
+                }
+              },
+              "role": "The original rows establish a conventional representative only after the recording independently identifies a pair of visually equivalent actions. They cannot certify which CSV was authored for this line."
+            },
+            "panelControl": {
+              "frames": [
+                140,
+                229
+              ],
+              "restartAt": 136,
+              "columns": [
+                "continue from first panel",
+                "restart from this panel",
+                "act_normal"
+              ],
+              "measurements": {
+                "badge": {
+                  "all": [
+                    0.6872,
+                    0.60709,
+                    0.60709
+                  ],
+                  "first18": [
+                    0.72558,
+                    0.65954,
+                    0.65954
+                  ]
+                },
+                "zip": {
+                  "all": [
+                    0.44558,
+                    0.4549,
+                    0.4549
+                  ],
+                  "first18": [
+                    0.45895,
+                    0.46581,
+                    0.46581
+                  ]
+                },
+                "stripeRight": {
+                  "all": [
+                    0.9214,
+                    0.87055,
+                    0.87055
+                  ],
+                  "first18": [
+                    0.93603,
+                    0.88782,
+                    0.88782
+                  ]
+                },
+                "collar": {
+                  "all": [
+                    0.46234,
+                    0.40425,
+                    0.40425
+                  ],
+                  "first18": [
+                    0.50735,
+                    0.44997,
+                    0.44997
+                  ]
+                },
+                "face": {
+                  "all": [
+                    66.98861,
+                    22.10126,
+                    16.87529
+                  ],
+                  "first18": [
+                    82.31805,
+                    2.31166,
+                    11.74562
+                  ]
+                }
+              },
+              "restartEvidence": {
+                "p43-666-676/family-136-surprise-end-229.json": "52dad5024abc8f1a1f86f0799c85d91929706e404743f72cfb8d6eaa71af3cc7"
+              }
+            },
+            "stageMovement": {
+              "file": "quake-10490018.json",
+              "sha256": "f906b9a876151159a97743d7a18165609bf846fe39f2c64325e50ddd628e6d00",
+              "finding": "There is horizontal stage movement starting during the last displayed words of panel 28 around 673.55 s. Wall displacements are -3,-11,-13,+10 px, with a blurred stage reset at 231. A second independent horizontal impulse occurs from 674.14 s at the start of panel 29 over Emilia. It is zero again at 255. Neither movement is tied to Live2D deformation. The standard short CardQuake fits both. CardQuakeMiddle fails the short duration and vertical channel. The incomplete outgoing trace cannot select a scale. The incoming movement has a -45 px peak and the lowest error at M by a narrow margin over L. There are 25 same-project instances of an unscaled CardQuake in the last command slot and 462 in the middle slot."
+            },
+            "faceControl": "The bare act_odoroku would jerk the shoulders sharply. Here the torso remains central. face_odoroku2 ties on all five facial probes but lacks the three ordinary drops. These three sites are present on all 157 settled samples up to 226. From frame 227 the recorded stage shifts relative to the probe. The two responses at mesh 103 on 228 and 229 coincide with wall displacements of -11 and -13 px. The forehead site 102 is absent throughout."
+          }
+        },
+        "decision": "The steady torso and wide-eyed sweat pattern support act_normal,face_odoroku, as in four same-model examples. A neutral entrance might also be implicit. Panel 28 continues the gaze. No extra facial option. The two horizontal movements are stage effects documented separately.",
+        "originalCsvRecovered": false,
+        "clientPlaybackVerified": false,
+        "fullSceneAccepted": false
+      }
+    }
+  },
+  "scope": "Full entry and continuing expression checked against original frames. Equivalent visible motion is recorded when animation overrides make several body tokens indistinguishable.",
+  "originalCsvRecovered": false,
+  "tracks": {
+    "act_unazuku": {
+      "layer": "motion",
+      "trigger": "act_unazuku",
+      "state": "act_unazuku",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru01/ac/motions/AC_subaru01_act_unazuku.motion3.json",
+      "sha256": "3c8f42cae8dec7bedcd63be59de12bba057d2ea7578a6454a29663d8a1adf4a6"
+    },
+    "face_normal": {
+      "layer": "face",
+      "trigger": "face_normal_w",
+      "state": "face_normal_w",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru01/ac/motions/AC_subaru01_face_normal_w.motion3.json",
+      "sha256": "d1a3e475678dc9f55a95fd1f7f879fd94b809652eaaf64c814842d0ef024f02a"
+    },
+    "face_oioi": {
+      "layer": "face",
+      "trigger": "face_oioi",
+      "state": "face_oioi",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru01/ac/motions/AC_subaru01_face_oioi.motion3.json",
+      "sha256": "221ef2ef37a9d9b5b57bc42f1a8aa6f087c7a8edf771f2b87ded8fe2811ce7f6"
+    },
+    "act_normal": {
+      "layer": "motion",
+      "trigger": "act_normal_w",
+      "state": "act_normal_w",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru01/ac/motions/AC_subaru01_act_normal_w.motion3.json",
+      "sha256": "07376d34ec35ae991989ace5fcf258416949268cfd27f923414a3c66f6b289d5"
+    },
+    "face_odoroku": {
+      "layer": "face",
+      "trigger": "face_odoroku",
+      "state": "face_odoroku",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru01/ac/motions/AC_subaru01_face_odoroku.motion3.json",
+      "sha256": "6a49105ca1f4c9c54b32b4459f5aa4774f82eeec3d95c2586a50a8bcc68cbd41"
+    }
+  },
+  "sceneId": 10490018,
+  "dataHead": "55001775c036326c97e361f800782bb916c98152",
+  "batchId": "fe544a83cf501d31d2b1",
+  "fieldCounts": {
+    "motion": 4
+  },
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}

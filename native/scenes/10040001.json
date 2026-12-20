@@ -149,7 +149,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_shinken",
       "msg_character": "スバル",
       "msg_text": "身上的东西都好好的。挨了那一刀，居然连个伤口都没留下。",
       "position": "",
@@ -241,7 +241,7 @@
       ]
     },
     {
-      "bg_music": "",
+      "bg_music": "bgm_adv_fuon02_cd2_14",
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
@@ -293,14 +293,14 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_kangaeru",
       "msg_character": "スバル",
       "msg_text": "……难得有了时间跳跃能力，却非得死了才能发动。这种以失败为前提的设定，还真像我……",
       "position": "",
       "se": "",
       "talk_chara": "",
       "video": "",
-      "voice": "",
+      "voice": "vo_adv_subaru,advg_subaru_ando",
       "scenario_id": 7,
       "uniq_id": 1004000100007,
       "is_root": 0,
@@ -313,14 +313,7 @@
       ],
       "branch_list": [
         {
-          "transition_list": [
-            {
-              "uniq_id": 1004000110072,
-              "transition_id": 7201,
-              "next_scenario_id": 8,
-              "next_scenario_label": ""
-            }
-          ],
+          "transition_list": [],
           "uniq_id": 1004000110072,
           "branch_id": 72,
           "type": 2,
@@ -331,22 +324,29 @@
             0,
             0
           ],
-          "msg_quote": "要是能再往前回到菲鲁特偷走徽章之前，至少还来得及阻止她……",
+          "msg_quote": "不过，时间倒流了，她救我的那段经历也就消失了。也就是说，我也没什么恩情要还了。",
           "msg_quote_subject": "想报答她的恩情"
         },
         {
-          "transition_list": [],
+          "transition_list": [
+            {
+              "uniq_id": 1004000110073,
+              "transition_id": 7301,
+              "next_scenario_id": 8,
+              "next_scenario_label": ""
+            }
+          ],
           "uniq_id": 1004000110073,
           "branch_id": 73,
           "type": 3,
           "quote_voice": "",
           "gain_points": [
             0,
-            0,
+            4,
             0,
             0
           ],
-          "msg_quote": "",
+          "msg_quote": "要是能再往前回到菲鲁特偷走徽章之前，至少还来得及阻止她……",
           "msg_quote_subject": "徽章失窃"
         }
       ]
@@ -356,7 +356,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_kangaeru",
       "msg_character": "スバル",
       "msg_text": "不，就算我能保住徽章，又能怎么样？那女孩还是不记得我。再说，我自己都还没站稳脚跟呢。",
       "position": "",
@@ -404,7 +404,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_kangaeru",
       "msg_character": "スバル",
       "msg_text": "……可是，也有那种烂好人啊……明明自己都走投无路了，还是忍不住要去帮别人……",
       "position": "",
@@ -452,7 +452,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_normal,face_nayamu",
       "msg_character": "スバル",
       "msg_text": "明明丢了那么重要的东西，哪还顾得上别的？可她偏偏救了个素不相识、半点忙都帮不上的家伙，还给他治伤……",
       "position": "",
@@ -500,7 +500,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_nayamu",
       "msg_character": "スバル",
       "msg_text": "就算她没和我相遇，菲鲁特还是会偷走徽章，然后艾尔莎，就会把大家……",
       "position": "",
@@ -548,7 +548,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_shinken",
       "msg_character": "スバル",
       "msg_text": "果然，明知道认识的人会被杀，还是没法视而不见。",
       "position": "",
@@ -564,7 +564,7 @@
       "command": [
         "",
         "",
-        ""
+        "Tap\nWipeOut,\"wipe_side_L\",\"\",0\nCardOut"
       ],
       "branch_list": [
         {
@@ -593,7 +593,7 @@
     },
     {
       "bg_music": "",
-      "bg_picture": "",
+      "bg_picture": "bg/bg008a_fruitshop",
       "character": "",
       "character_image": "",
       "motion": "",
@@ -611,7 +611,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "WipeIn",
         ""
       ],
       "branch_list": [
@@ -644,7 +644,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_nayamu,face_shinken",
       "msg_character": "スバル",
       "msg_text": "喂，大叔。有点事想问问你。",
       "position": "",
@@ -740,7 +740,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_shinken",
       "msg_character": "スバル",
       "msg_text": "刚才这附近有没有人因为遭了扒手闹出什么动静？",
       "position": "",
@@ -822,8 +822,8 @@
           "quote_voice": "",
           "gain_points": [
             0,
-            0,
-            0,
+            10,
+            5,
             0
           ],
           "msg_quote": "可这里头总有件特别稀奇的事吧！不，肯定有！你好好想想，是不是发生过什么？",
@@ -947,14 +947,14 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_normal,face_shinken",
       "msg_character": "スバル",
       "msg_text": "唔，来晚了吗……还想着只要阻止徽章被偷，就能改变状况。",
       "position": "",
       "se": "",
       "talk_chara": "",
       "video": "",
-      "voice": "",
+      "voice": "vo_adv_subaru,advg_subaru_kuyasii",
       "scenario_id": 20,
       "uniq_id": 1004000100020,
       "is_root": 0,
@@ -995,14 +995,14 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_egao",
       "msg_character": "スバル",
       "msg_text": "好，谢谢了，大叔。明明什么都没买，你还告诉我这些。",
       "position": "",
       "se": "",
       "talk_chara": "",
       "video": "",
-      "voice": "",
+      "voice": "vo_adv_subaru,advk_subaru_kakugo",
       "scenario_id": 21,
       "uniq_id": 1004000100021,
       "is_root": 0,
@@ -1091,7 +1091,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_normal",
       "msg_character": "スバル",
       "msg_text": "那是……这样啊，是她啊。不管重复多少次，这件事都不会改变，是吧。",
       "position": "",
@@ -1203,7 +1203,7 @@
       "command": [
         "",
         "",
-        ""
+        "Tap\nWipeOut,\"wipe_side_L\",\"\",0\nCardOut"
       ],
       "branch_list": [
         {
@@ -1232,7 +1232,7 @@
     },
     {
       "bg_music": "",
-      "bg_picture": "",
+      "bg_picture": "bg/bg013a_street",
       "character": "",
       "character_image": "",
       "motion": "",
@@ -1250,7 +1250,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "WipeIn",
         ""
       ],
       "branch_list": [
@@ -1283,7 +1283,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_shinken",
       "msg_character": "スバル",
       "msg_text": "好，既然徽章已经被偷了，那就想办法夺回来，还给莎缇拉！",
       "position": "",
@@ -1386,7 +1386,7 @@
       "se": "",
       "talk_chara": "",
       "video": "",
-      "voice": "",
+      "voice": "vo_adv_subaru,advg_subaru_yorokobi",
       "scenario_id": 29,
       "uniq_id": 1004000100029,
       "is_root": 0,

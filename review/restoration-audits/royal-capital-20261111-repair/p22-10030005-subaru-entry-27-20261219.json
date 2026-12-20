@@ -1,0 +1,1420 @@
+{
+  "recordingId": "bili-capital-22",
+  "sourceFile": "22 8本篇「再会的魔女」Ver库珥修.mp4",
+  "sourceSha256": "83e08bb46ec70cead035935ff06bb12f67b84ca81e9ebc61d0a3c5df6d85d23d",
+  "findings": {
+    "27": {
+      "motion": {
+        "sceneId": 10030005,
+        "scenarioId": 27,
+        "uniqId": 1003000500027,
+        "stableKey": "s10030005-p22-after-12-recorded-card",
+        "model": "live2d/AC_subaru_gown01",
+        "sourceText": "あ……",
+        "motion": "act_normal,face_odoroku",
+        "file": "22 8本篇「再会的魔女」Ver库珥修.mp4",
+        "sha256": "83e08bb46ec70cead035935ff06bb12f67b84ca81e9ebc61d0a3c5df6d85d23d",
+        "recordingId": "bili-capital-22",
+        "recordingRange": [
+          101.323,
+          103.256
+        ],
+        "reviewer": "/root/subaru_motion",
+        "source": {
+          "timeBase": [
+            1,
+            16000
+          ],
+          "extract": "p22-99-105",
+          "indexSha256": "98bf9d15876d52e3f31fac9ea6617e40ce545bbd810602eac9affb916143474b",
+          "frames": 180,
+          "range": [
+            99.023,
+            104.99
+          ],
+          "reviewedEveryFrame": [
+            {
+              "first": 1,
+              "last": 180,
+              "fromPts": 99.023,
+              "toPts": 104.99
+            }
+          ],
+          "method": "FFmpeg -copyts, trim and showinfo. Every BGR24 frame included in ordered contacts. Full-resolution PNGs retain 8-bit luma per frame and RGB anchors every 15 frames. Continuous visual review from preceding speaker into the next speaker with full-resolution detail checks.",
+          "observations": [
+            "Crusch fades around frames 55–56. The cream bed and green drapes darken and blur. A pale gray crossing gown and dark hair emerge on frame 62. His eyes start open, close around 65–67, and reopen through 68–71. The chin rises as the brows arch. His mouth opens slightly, and three small pale spots appear near his cheeks.",
+            "His arms remain low, with the crossed lapels and head near center. There is no strong sideways shoulder lunge. あ…… persists above the gown, then the balloon and actor fade at 123–125. Crusch reappears around 130–134.",
+            "Full native images and face details checked at 61, 62, 63, 64, 66, 68, 69, 71, 76, 81, 91, 106, 121, 123 and 124."
+          ]
+        },
+        "rig": {
+          "bindings": {
+            "act_normal": {
+              "layer": "motion",
+              "trigger": "act_normal_w",
+              "state": "act_normal_w",
+              "next": null
+            },
+            "face_odoroku": {
+              "layer": "face",
+              "trigger": "face_odoroku",
+              "state": "face_odoroku",
+              "next": "face_odoroku_w"
+            }
+          },
+          "controller": "AC_subaru_gown01_ver2",
+          "controllerSha256": "4562a325540b001471501645d97d95b8e71175909f039161c5a8e37754a3a835",
+          "clipSha256": {
+            "ac_subaru_gown01_act_normal_w.anim": "38f2f3c5976d94c47f5aa2549631fad8443774749abd4070b717d42959053121",
+            "ac_subaru_gown01_face_odoroku.anim": "44515b1761b6b4e4d1fc641d9573178dd673a69f1eb8a19f318c17f9934fb8e9",
+            "ac_subaru_gown01_face_odoroku_w.anim": "9aacce6cabd05fb283d2a719eec3da828a7fec783435e9c6dc66e8f8633964da"
+          },
+          "validatedInputCount": 461,
+          "mocSha256": "5f4411811bac35d76219dcb2781971b4f2ba998b4b531186f5cc4ba83224a577",
+          "textureSha256": "87aa8a63582eaf8ed51d975d822fdd737846e9a34b986a7fc9d439fefe4413b1",
+          "detailSha256": "278ecf29f74cfdbe8d9fd28f428117297c555554eabee520fa9c083ebf63f22c",
+          "manifestSha256": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+          "nativeTracksSha256": "1fc36fcf0bab4844b28a78f4c90444574a62bc76c1ee04b089644e2c7edc968b",
+          "rigModel": "The actual costume, original Unity track coefficients, native controller transitions and actor projection, installed Cubism Core 5.1.0. Approximate linear entry blends. No lip driver, idle blink, dynamic physics or tint inferred."
+        },
+        "measurements": {
+          "method": "Each body uses only its actual garment silhouette and texture. 30 bodies and 44 non-accessory faces are screened against 22 sparse projections per token. For the shortlist, project every tick at 30 Hz including all draw orders, opacities and mesh vertices from onset to exit plus a five-tick alignment margin. Maximize each probe mean over one fixed onset offset from -5 to +5 ticks. Use only transparent-frame exclusion of the first four ticks. Keep per-frame arrays. Torso values are normalized texture correlations on original opaque UV probes. The face score is a weighted sum of signed contrast between Gaussian widths of 0.75 and 3.5 px at the brows, eyelashes, sclera, pupils and nose. No mouth score.",
+          "bodyProbes": {
+            "lapels": [
+              78
+            ],
+            "coat": [
+              76
+            ],
+            "neck": [
+              75
+            ],
+            "sleeveL": [
+              79
+            ],
+            "sleeveR": [
+              80
+            ]
+          },
+          "faceProbes": {
+            "brows": [
+              18,
+              19
+            ],
+            "pupil": [
+              27,
+              28
+            ],
+            "white": [
+              35,
+              42
+            ],
+            "nose": [
+              62
+            ],
+            "lash": [
+              34,
+              41
+            ]
+          },
+          "bodyFrameRange": [
+            66,
+            123
+          ],
+          "faceFrameRange": [
+            66,
+            123
+          ],
+          "screen": {
+            "lapels": {
+              "act_normal": 0.25044,
+              "act_uru": 0.18535,
+              "act_unazuku": 0.18169,
+              "act_uru_kuzu": 0.18162,
+              "act_odoroku": 0.16989
+            },
+            "coat": {
+              "act_uru": 0.41523,
+              "act_suneru": 0.41304,
+              "act_odoroku": 0.40111,
+              "act_syosou": 0.40111,
+              "act_odoroku2": 0.40111
+            },
+            "neck": {
+              "act_unazuku": 0.04679,
+              "act_uru_kuzu": 0.04678,
+              "act_ikaru": 0.045,
+              "act_ikaru_hai": 0.045,
+              "act_unazuku02": 0.04086
+            },
+            "sleeveL": {
+              "act_bikkuri": 0.26149,
+              "act_suneru": 0.21164,
+              "act_uru": 0.17809,
+              "act_uru_kuzu": 0.17609,
+              "act_unazuku": 0.17604
+            },
+            "sleeveR": {
+              "act_bikkuri": 0.20956,
+              "act_uru": 0.07497,
+              "act_unazuku02": -0.01263,
+              "act_tameiki02": -0.0726,
+              "act_egao_kuzu": -0.12092
+            },
+            "brows": {
+              "act_oioi": 7.6419,
+              "act_kyodatsu": 7.35948,
+              "act_shinken": 4.41079,
+              "act_egao": 3.8211,
+              "act_suneru": 3.69629
+            },
+            "pupil": {
+              "act_uru_kuzu": 12.04455,
+              "act_normal": 10.08429,
+              "act_zuboshi": 7.99899,
+              "act_suneru": 6.7695,
+              "act_syosou": 6.05781
+            },
+            "white": {
+              "act_nayamu": 6.10852,
+              "act_normal": 3.16949,
+              "act_odoroku": 2.78214,
+              "act_odoroku2": 2.78214,
+              "act_suneru": 2.1611
+            },
+            "nose": {
+              "act_ikaru": 13.5505,
+              "act_unazuku": 9.05003,
+              "act_kanashimu": 5.14631,
+              "act_tameiki": 4.76676,
+              "act_unazuku02": 2.93711
+            },
+            "lash": {
+              "act_normal": 7.67471,
+              "act_normal_hai": 6.25931,
+              "act_suneru": 6.24591,
+              "act_kessin": 5.37557,
+              "act_tameiki": 5.2448
+            },
+            "face": {
+              "face_odoroku": 91.70425,
+              "face_odoroku2": 91.70425,
+              "face_odoroku3": 65.46953,
+              "face_konwaku": 56.8595,
+              "face_egao": 35.28127
+            },
+            "torso": {
+              "act_uru": 0.1517,
+              "act_uru_kuzu": 0.11692,
+              "act_unazuku": 0.11691,
+              "act_normal": 0.11531,
+              "act_unazuku02": 0.11045
+            }
+          },
+          "scoreFileSha256": {
+            "outfit-screen.json": "071916f06c04b406c0aaca27bafab5cb944a2ab79cacfc993030d43bec46a96c",
+            "outfit-gown-joint.json": "55865f0e0b85f8a99164410f15ae89b6bc33c76c7463b902d53b5139aa735b8a",
+            "gown-cheeks.json": "a051d8931fb93b4c0912978b4921b637b9c00fa7de4bc4189f17ae649d2d776f",
+            "gown-seams-v1.json": "ac704052e2b0112b992540fa6c301abba8e605be930ff86cdba019f2dbf63352"
+          },
+          "independentProbes": {
+            "fullTrajectory": {
+              "sourceFrames": [
+                66,
+                123
+              ],
+              "candidateOrder": [
+                "act_normal,face_odoroku",
+                "act_normal,face_odoroku2",
+                "act_normal,face_odoroku3",
+                "act_normal,face_konwaku",
+                "act_normal",
+                "act_uru,face_odoroku",
+                "act_unazuku,face_odoroku",
+                "act_uru_kuzu,face_odoroku",
+                "act_odoroku",
+                "act_odoroku2",
+                "act_syosou",
+                "act_bikkuri,face_odoroku",
+                "act_unazuku02,face_odoroku",
+                "act_odoroku,face_odoroku"
+              ],
+              "first18": {
+                "lapels": [
+                  0.33079,
+                  0.33079,
+                  0.33079,
+                  0.33079,
+                  0.33079,
+                  0.22927,
+                  0.271,
+                  0.271,
+                  0.17774,
+                  0.17774,
+                  0.17774,
+                  0.08845,
+                  0.19916,
+                  0.17774
+                ],
+                "coat": [
+                  0.36495,
+                  0.36495,
+                  0.36495,
+                  0.36495,
+                  0.36495,
+                  0.41188,
+                  0.40556,
+                  0.40556,
+                  0.40664,
+                  0.40664,
+                  0.40664,
+                  0.33455,
+                  0.40573,
+                  0.40664
+                ],
+                "neck": [
+                  0.10479,
+                  0.10479,
+                  0.10479,
+                  0.10479,
+                  0.10479,
+                  0.01281,
+                  0.03472,
+                  0.03472,
+                  -0.00102,
+                  -0.00102,
+                  -0.00102,
+                  -0.08946,
+                  -0.01076,
+                  -0.00102
+                ],
+                "sleeveL": [
+                  0.17331,
+                  0.17331,
+                  0.17331,
+                  0.17331,
+                  0.17331,
+                  0.03227,
+                  0.18196,
+                  0.18196,
+                  0.09971,
+                  0.09971,
+                  0.09971,
+                  0.05403,
+                  0.21456,
+                  0.09971
+                ],
+                "sleeveR": [
+                  -0.1427,
+                  -0.1427,
+                  -0.1427,
+                  -0.1427,
+                  -0.1427,
+                  -0.23182,
+                  -0.29072,
+                  -0.29072,
+                  -0.24862,
+                  -0.24862,
+                  -0.24862,
+                  0.07245,
+                  -0.0022,
+                  -0.24862
+                ],
+                "brows": [
+                  27.39565,
+                  27.39565,
+                  20.31174,
+                  4.42919,
+                  4.60672,
+                  8.03339,
+                  22.44066,
+                  22.44066,
+                  4.68789,
+                  4.68789,
+                  -0.53286,
+                  3.26915,
+                  5.48328,
+                  4.68789
+                ],
+                "pupil": [
+                  30.92267,
+                  30.92267,
+                  31.3718,
+                  31.22397,
+                  9.57815,
+                  4.53194,
+                  21.41781,
+                  21.41781,
+                  4.80161,
+                  4.80161,
+                  12.64087,
+                  2.10785,
+                  1.75531,
+                  4.80161
+                ],
+                "white": [
+                  5.79367,
+                  5.79367,
+                  5.79367,
+                  2.85965,
+                  1.15004,
+                  1.31272,
+                  6.23041,
+                  6.23041,
+                  2.26605,
+                  2.26605,
+                  0.86987,
+                  1.52709,
+                  2.5188,
+                  2.26605
+                ],
+                "nose": [
+                  22.5808,
+                  22.5808,
+                  22.5808,
+                  13.36281,
+                  -1.49498,
+                  -0.37672,
+                  9.28617,
+                  9.28617,
+                  3.19581,
+                  3.19581,
+                  1.64416,
+                  1.88694,
+                  3.92887,
+                  3.19581
+                ],
+                "lash": [
+                  39.26617,
+                  39.26617,
+                  39.26617,
+                  22.57187,
+                  3.08964,
+                  9.7618,
+                  30.9998,
+                  30.9998,
+                  6.85382,
+                  6.85382,
+                  0.5733,
+                  1.97508,
+                  4.15585,
+                  6.85382
+                ],
+                "face": [
+                  75.81968,
+                  75.81968,
+                  69.00658,
+                  37.40088,
+                  7.68096,
+                  10.58107,
+                  59.7006,
+                  59.7006,
+                  10.2392,
+                  10.2392,
+                  0.2363,
+                  2.24081,
+                  11.5625,
+                  10.2392
+                ],
+                "torso": [
+                  0.13802,
+                  0.13802,
+                  0.13802,
+                  0.13802,
+                  0.13802,
+                  0.08375,
+                  0.10338,
+                  0.10338,
+                  0.08401,
+                  0.08401,
+                  0.08401,
+                  0.03446,
+                  0.1106,
+                  0.08401
+                ]
+              },
+              "all": {
+                "lapels": [
+                  0.25072,
+                  0.25072,
+                  0.25072,
+                  0.25072,
+                  0.25072,
+                  0.18377,
+                  0.18064,
+                  0.18052,
+                  0.16895,
+                  0.16895,
+                  0.16895,
+                  -0.02454,
+                  0.03266,
+                  0.16895
+                ],
+                "coat": [
+                  0.36005,
+                  0.36005,
+                  0.36005,
+                  0.36005,
+                  0.36005,
+                  0.41465,
+                  0.39583,
+                  0.39584,
+                  0.40054,
+                  0.40054,
+                  0.40054,
+                  0.33134,
+                  0.38546,
+                  0.40054
+                ],
+                "neck": [
+                  0.03185,
+                  0.03185,
+                  0.03185,
+                  0.03185,
+                  0.03185,
+                  -0.03936,
+                  0.04137,
+                  0.04137,
+                  0.03765,
+                  0.03765,
+                  0.03765,
+                  -0.1441,
+                  0.03749,
+                  0.03765
+                ],
+                "sleeveL": [
+                  0.14683,
+                  0.14683,
+                  0.14683,
+                  0.14683,
+                  0.14683,
+                  0.17686,
+                  0.17695,
+                  0.17697,
+                  0.12912,
+                  0.12912,
+                  0.12912,
+                  0.25723,
+                  0.14036,
+                  0.12912
+                ],
+                "sleeveR": [
+                  -0.19952,
+                  -0.19952,
+                  -0.19952,
+                  -0.19952,
+                  -0.19952,
+                  0.069,
+                  -0.17789,
+                  -0.17778,
+                  -0.21792,
+                  -0.21792,
+                  -0.21792,
+                  0.21153,
+                  -0.01869,
+                  -0.21792
+                ],
+                "brows": [
+                  29.95954,
+                  29.95954,
+                  2.75471,
+                  -2.89279,
+                  -9.43219,
+                  0.29668,
+                  7.45018,
+                  7.43079,
+                  0.37922,
+                  0.37922,
+                  -1.47253,
+                  -0.26723,
+                  1.74324,
+                  0.37922
+                ],
+                "pupil": [
+                  33.24565,
+                  33.24565,
+                  39.24805,
+                  42.42894,
+                  10.10078,
+                  2.04468,
+                  20.93694,
+                  20.9217,
+                  0.25611,
+                  0.25611,
+                  6.3405,
+                  -0.88999,
+                  -0.53329,
+                  0.25611
+                ],
+                "white": [
+                  5.44552,
+                  5.44552,
+                  5.44552,
+                  5.12648,
+                  3.17221,
+                  1.12959,
+                  3.50898,
+                  3.50096,
+                  2.56783,
+                  2.56783,
+                  0.25247,
+                  -0.3228,
+                  1.06843,
+                  2.56783
+                ],
+                "nose": [
+                  21.33877,
+                  21.33877,
+                  21.33877,
+                  18.47802,
+                  2.45996,
+                  -2.84245,
+                  9.37117,
+                  9.35457,
+                  0.94657,
+                  0.94657,
+                  0.65945,
+                  0.88643,
+                  -2.38238,
+                  0.94657
+                ],
+                "lash": [
+                  43.33978,
+                  43.33978,
+                  43.33978,
+                  41.99131,
+                  7.75595,
+                  15.41038,
+                  11.77116,
+                  11.73506,
+                  -1.53536,
+                  -1.53536,
+                  -0.5037,
+                  1.6696,
+                  0.66547,
+                  -1.53536
+                ],
+                "face": [
+                  92.73903,
+                  92.73903,
+                  66.12593,
+                  57.77059,
+                  2.08586,
+                  8.07224,
+                  31.03913,
+                  30.93722,
+                  -0.47544,
+                  -0.47544,
+                  -0.51488,
+                  -0.24463,
+                  0.15613,
+                  -0.47544
+                ],
+                "torso": [
+                  0.11518,
+                  0.11518,
+                  0.11518,
+                  0.11518,
+                  0.11518,
+                  0.1502,
+                  0.11722,
+                  0.11723,
+                  0.09976,
+                  0.09976,
+                  0.09976,
+                  0.10946,
+                  0.10899,
+                  0.09976
+                ]
+              },
+              "last25": {
+                "lapels": [
+                  0.23122,
+                  0.23122,
+                  0.23122,
+                  0.23122,
+                  0.23122,
+                  0.21633,
+                  0.21103,
+                  0.21072,
+                  0.15074,
+                  0.15074,
+                  0.15074,
+                  -0.07541,
+                  -0.0309,
+                  0.15074
+                ],
+                "coat": [
+                  0.36627,
+                  0.36627,
+                  0.36627,
+                  0.36627,
+                  0.36627,
+                  0.42186,
+                  0.40434,
+                  0.4044,
+                  0.39333,
+                  0.39333,
+                  0.39333,
+                  0.33053,
+                  0.37071,
+                  0.39333
+                ],
+                "neck": [
+                  0.03846,
+                  0.03846,
+                  0.03846,
+                  0.03846,
+                  0.03846,
+                  -0.03011,
+                  0.0425,
+                  0.04249,
+                  0.00101,
+                  0.00101,
+                  0.00101,
+                  -0.14732,
+                  0.07487,
+                  0.00101
+                ],
+                "sleeveL": [
+                  0.2629,
+                  0.2629,
+                  0.2629,
+                  0.2629,
+                  0.2629,
+                  0.26634,
+                  0.20174,
+                  0.20175,
+                  0.10898,
+                  0.10898,
+                  0.10898,
+                  0.37173,
+                  0.11201,
+                  0.10898
+                ],
+                "sleeveR": [
+                  -0.22955,
+                  -0.22955,
+                  -0.22955,
+                  -0.22955,
+                  -0.22955,
+                  0.19748,
+                  -0.08091,
+                  -0.08065,
+                  -0.26377,
+                  -0.26377,
+                  -0.26377,
+                  0.22913,
+                  -0.04239,
+                  -0.26377
+                ],
+                "brows": [
+                  34.74315,
+                  34.74315,
+                  -4.30986,
+                  -6.20944,
+                  -16.42941,
+                  2.94791,
+                  10.87427,
+                  10.79202,
+                  -2.70837,
+                  -2.70837,
+                  -8.0412,
+                  -0.76365,
+                  2.08125,
+                  -2.70837
+                ],
+                "pupil": [
+                  34.98478,
+                  34.98478,
+                  43.13011,
+                  47.57814,
+                  10.43753,
+                  9.20905,
+                  30.55524,
+                  30.52228,
+                  -0.8983,
+                  -0.8983,
+                  2.50644,
+                  -2.10063,
+                  -1.09132,
+                  -0.8983
+                ],
+                "white": [
+                  6.08971,
+                  6.08971,
+                  6.08971,
+                  6.08971,
+                  4.14763,
+                  1.97889,
+                  5.03706,
+                  5.02624,
+                  2.48258,
+                  2.48258,
+                  -1.46178,
+                  -1.27449,
+                  0.72349,
+                  2.48258
+                ],
+                "nose": [
+                  21.80002,
+                  21.80002,
+                  21.80002,
+                  21.80002,
+                  7.79997,
+                  -4.68572,
+                  15.77444,
+                  15.73819,
+                  0.4339,
+                  0.4339,
+                  0.14366,
+                  0.50168,
+                  -3.23087,
+                  0.4339
+                ],
+                "lash": [
+                  50.94304,
+                  50.94304,
+                  50.94304,
+                  50.94304,
+                  12.83183,
+                  23.7343,
+                  17.06329,
+                  16.97955,
+                  -4.99211,
+                  -4.99211,
+                  -1.43924,
+                  1.66821,
+                  -0.69911,
+                  -4.99211
+                ],
+                "face": [
+                  104.76651,
+                  104.76651,
+                  68.56437,
+                  67.96461,
+                  3.53899,
+                  20.03271,
+                  45.08426,
+                  44.94428,
+                  -5.57478,
+                  -5.57478,
+                  -8.79098,
+                  -0.45544,
+                  -2.522,
+                  -5.57478
+                ],
+                "torso": [
+                  0.10577,
+                  0.10577,
+                  0.10577,
+                  0.10577,
+                  0.10577,
+                  0.20371,
+                  0.13392,
+                  0.13395,
+                  0.07806,
+                  0.07806,
+                  0.07806,
+                  0.13804,
+                  0.08843,
+                  0.07806
+                ]
+              },
+              "reference": "act_normal,face_odoroku",
+              "referenceFilesSha256": {
+                "family-gown-joint-poses.f32": "c41342cf8b7fc10c44fb386abc2e79630d3aeace8701d8d3d26e0a2599687ff9",
+                "family-gown-joint-geometry.json": "a7669f3e7f43b1290beb934067c647bb1486ac570588563fd32797cee844fb56"
+              },
+              "perFrameEvidence": {
+                "p22-99-105/outfit-gown-joint.json": "55865f0e0b85f8a99164410f15ae89b6bc33c76c7463b902d53b5139aa735b8a"
+              },
+              "differences": {
+                "act_normal,face_odoroku2": {
+                  "maxOpacityDifference": 1.0,
+                  "maxOrderDifference": 0,
+                  "maxCoordinateDifferencePx": 5.1e-05,
+                  "maxVertexDistancePx": 5.1e-05,
+                  "peakTick": 11
+                },
+                "act_normal,face_odoroku3": {
+                  "maxOpacityDifference": 1.0000499486923218,
+                  "maxOrderDifference": 0,
+                  "maxCoordinateDifferencePx": 13.996533,
+                  "maxVertexDistancePx": 14.997953,
+                  "peakTick": 60
+                },
+                "act_normal,face_konwaku": {
+                  "maxOpacityDifference": 1.0000500679016113,
+                  "maxOrderDifference": 0,
+                  "maxCoordinateDifferencePx": 18.156639,
+                  "maxVertexDistancePx": 18.158024,
+                  "peakTick": 13
+                },
+                "act_normal": {
+                  "maxOpacityDifference": 1.0,
+                  "maxOrderDifference": 0,
+                  "maxCoordinateDifferencePx": 31.933744,
+                  "maxVertexDistancePx": 35.077816,
+                  "peakTick": 9
+                },
+                "act_uru,face_odoroku": {
+                  "maxOpacityDifference": 0.22418862581253052,
+                  "maxOrderDifference": 0,
+                  "maxCoordinateDifferencePx": 70.057228,
+                  "maxVertexDistancePx": 72.581451,
+                  "peakTick": 13
+                },
+                "act_unazuku,face_odoroku": {
+                  "maxOpacityDifference": 0.00034350156784057617,
+                  "maxOrderDifference": 0,
+                  "maxCoordinateDifferencePx": 66.345757,
+                  "maxVertexDistancePx": 68.426147,
+                  "peakTick": 13
+                },
+                "act_uru_kuzu,face_odoroku": {
+                  "maxOpacityDifference": 0.00034350156784057617,
+                  "maxOrderDifference": 0,
+                  "maxCoordinateDifferencePx": 66.345757,
+                  "maxVertexDistancePx": 68.426147,
+                  "peakTick": 13
+                },
+                "act_odoroku": {
+                  "maxOpacityDifference": 0.09999507665634155,
+                  "maxOrderDifference": 0,
+                  "maxCoordinateDifferencePx": 28.424049,
+                  "maxVertexDistancePx": 29.261295,
+                  "peakTick": 29
+                },
+                "act_odoroku2": {
+                  "maxOpacityDifference": 1.0,
+                  "maxOrderDifference": 0,
+                  "maxCoordinateDifferencePx": 28.424049,
+                  "maxVertexDistancePx": 29.261295,
+                  "peakTick": 29
+                },
+                "act_syosou": {
+                  "maxOpacityDifference": 1.0000499486923218,
+                  "maxOrderDifference": 0,
+                  "maxCoordinateDifferencePx": 42.394592,
+                  "maxVertexDistancePx": 42.406784,
+                  "peakTick": 8
+                },
+                "act_bikkuri,face_odoroku": {
+                  "maxOpacityDifference": 0.9999499917030334,
+                  "maxOrderDifference": 0,
+                  "maxCoordinateDifferencePx": 176.958679,
+                  "maxVertexDistancePx": 199.653885,
+                  "peakTick": 54
+                },
+                "act_unazuku02,face_odoroku": {
+                  "maxOpacityDifference": 0.9399529695510864,
+                  "maxOrderDifference": 0,
+                  "maxCoordinateDifferencePx": 117.370796,
+                  "maxVertexDistancePx": 144.836258,
+                  "peakTick": 48
+                },
+                "act_odoroku,face_odoroku": {
+                  "maxOpacityDifference": 0.09999507665634155,
+                  "maxOrderDifference": 0,
+                  "maxCoordinateDifferencePx": 28.424049,
+                  "maxVertexDistancePx": 29.261295,
+                  "peakTick": 29
+                }
+              }
+            },
+            "cheekSet": {
+              "sourceFrames": [
+                92,
+                123
+              ],
+              "faceAlignmentTicks": 5,
+              "method": "Over the settled hold beginning one second after entry, compare the maximum central 3x3 luma to the surrounding 11x11 median at the projected mesh centers. The first three sites are intrinsic drops and the last three are option02. The last optional site overlaps 24, so only the two separate optional sites count against an accessory.",
+              "scores": {
+                "22": {
+                  "meanContrast": 9.125,
+                  "above4": 32,
+                  "above2": 32,
+                  "nativeMeanOpacity": [
+                    1.0,
+                    0.0,
+                    0.0,
+                    1.0,
+                    0.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.0,
+                    0.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                },
+                "23": {
+                  "meanContrast": 9.375,
+                  "above4": 32,
+                  "above2": 32,
+                  "nativeMeanOpacity": [
+                    1.0,
+                    0.0,
+                    0.0,
+                    1.0,
+                    0.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.0,
+                    0.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                },
+                "24": {
+                  "meanContrast": 5.0625,
+                  "above4": 29,
+                  "above2": 32,
+                  "nativeMeanOpacity": [
+                    1.0,
+                    0.0,
+                    0.0,
+                    1.0,
+                    0.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.0,
+                    0.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                },
+                "102": {
+                  "meanContrast": 0.1875,
+                  "above4": 0,
+                  "above2": 0,
+                  "nativeMeanOpacity": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "103": {
+                  "meanContrast": 1.5,
+                  "above4": 0,
+                  "above2": 0,
+                  "nativeMeanOpacity": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "104": {
+                  "meanContrast": 7.75,
+                  "above4": 32,
+                  "above2": 32,
+                  "nativeMeanOpacity": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "authoringExamples": {
+              "root": "data/localization/ja-originals",
+              "files": 440,
+              "skipped": [],
+              "sameModelRows": 0,
+              "inventorySha256": "f19237ccb6cc13beb5c06267b940428e0a619868f825cf9568e0582476b5f17a",
+              "exactCsvCounts": {
+                "act_normal,face_odoroku": 0,
+                "act_normal,face_odoroku2": 0,
+                "act_normal,face_odoroku3": 0,
+                "act_normal,face_konwaku": 0,
+                "act_normal": 0,
+                "act_uru,face_odoroku": 0,
+                "act_unazuku,face_odoroku": 0,
+                "act_uru_kuzu,face_odoroku": 0,
+                "act_odoroku": 0,
+                "act_odoroku2": 0,
+                "act_syosou": 0,
+                "act_bikkuri,face_odoroku": 0,
+                "act_unazuku02,face_odoroku": 0,
+                "act_odoroku,face_odoroku": 0
+              },
+              "examples": {},
+              "role": "Use a documented representative after the independent visual comparison. Absence in the local Japanese inventory does not rule out a supported controller token."
+            },
+            "observedPanel": {
+              "frame": "p22-99-105/00091.png",
+              "pts": 102.023,
+              "sha256": "3275887cbc2a2379446c5bb9d23713efe3e127d78c83c2b798740c383aeb279b",
+              "sourceText": "あ……"
+            },
+            "seamCheck": {
+              "screened": {
+                "left": {
+                  "act_normal": 24.58134,
+                  "act_unazuku": 6.5184,
+                  "act_uru_kuzu": 6.50571,
+                  "act_oioi": 6.18032,
+                  "act_kangaeru": 6.18032
+                },
+                "right": {
+                  "act_uru_kuzu": 8.84842,
+                  "act_unazuku": 8.84089,
+                  "act_suneru": 3.46585,
+                  "act_punpun": 2.2017,
+                  "act_normal": 2.12518
+                },
+                "fold": {
+                  "act_normal": 8.12965,
+                  "act_uru_kuzu": 7.17431,
+                  "act_unazuku": 7.16791,
+                  "act_suneru": 3.11275,
+                  "act_punpun": 2.14648
+                },
+                "neck": {
+                  "act_normal": 8.88363,
+                  "act_suneru": 5.41669,
+                  "act_unazuku": 4.60884,
+                  "act_uru_kuzu": 4.60269,
+                  "act_zuboshi": 4.0389
+                },
+                "lapels": {
+                  "act_normal": 11.52351,
+                  "act_unazuku": 7.35303,
+                  "act_uru_kuzu": 7.35161,
+                  "act_oioi": 2.30093,
+                  "act_kangaeru": 2.30093
+                }
+              },
+              "full": {
+                "left": [
+                  24.51612,
+                  24.51612,
+                  24.51612,
+                  24.51612,
+                  24.51612,
+                  0.47885,
+                  6.81855,
+                  6.8104,
+                  0.21212,
+                  0.21212,
+                  0.21212,
+                  -0.07859,
+                  1.6306,
+                  0.21212
+                ],
+                "right": [
+                  2.124,
+                  2.124,
+                  2.124,
+                  2.124,
+                  2.124,
+                  0.47524,
+                  8.54401,
+                  8.54938,
+                  -0.21057,
+                  -0.21057,
+                  -0.21057,
+                  0.84682,
+                  0.12556,
+                  -0.21057
+                ],
+                "fold": [
+                  8.15086,
+                  8.15086,
+                  8.15086,
+                  8.15086,
+                  8.15086,
+                  0.71607,
+                  7.21821,
+                  7.22305,
+                  -0.2443,
+                  -0.2443,
+                  -0.2443,
+                  0.14158,
+                  1.43521,
+                  -0.2443
+                ],
+                "neck": [
+                  8.97242,
+                  8.97242,
+                  8.97242,
+                  8.97242,
+                  8.97242,
+                  3.26089,
+                  4.77199,
+                  4.763,
+                  2.13341,
+                  2.13341,
+                  2.13341,
+                  0.37444,
+                  1.63982,
+                  2.13341
+                ],
+                "lapels": [
+                  11.51809,
+                  11.51809,
+                  11.51809,
+                  11.51809,
+                  11.51809,
+                  0.55672,
+                  7.36871,
+                  7.36764,
+                  -0.22846,
+                  -0.22846,
+                  -0.22846,
+                  0.30327,
+                  0.91136,
+                  -0.22846
+                ]
+              },
+              "first18": {
+                "left": [
+                  25.34116,
+                  25.34116,
+                  25.34116,
+                  25.34116,
+                  25.34116,
+                  5.05085,
+                  4.72748,
+                  4.72748,
+                  1.84194,
+                  1.84194,
+                  1.84194,
+                  2.96831,
+                  5.72063,
+                  1.84194
+                ],
+                "right": [
+                  5.76073,
+                  5.76073,
+                  5.76073,
+                  5.76073,
+                  5.76073,
+                  3.02151,
+                  11.69339,
+                  11.69339,
+                  0.83455,
+                  0.83455,
+                  0.83455,
+                  3.87963,
+                  -0.05388,
+                  0.83455
+                ],
+                "fold": [
+                  9.82589,
+                  9.82589,
+                  9.82589,
+                  9.82589,
+                  9.82589,
+                  3.2097,
+                  8.69784,
+                  8.69784,
+                  0.32498,
+                  0.32498,
+                  0.32498,
+                  3.391,
+                  5.19681,
+                  0.32498
+                ],
+                "neck": [
+                  15.8053,
+                  15.8053,
+                  15.8053,
+                  15.8053,
+                  15.8053,
+                  5.61513,
+                  6.79609,
+                  6.79609,
+                  3.34955,
+                  3.34955,
+                  3.34955,
+                  3.13942,
+                  5.25672,
+                  3.34955
+                ],
+                "lapels": [
+                  11.49522,
+                  11.49522,
+                  11.49522,
+                  11.49522,
+                  11.49522,
+                  3.76069,
+                  8.24981,
+                  8.24981,
+                  0.53083,
+                  0.53083,
+                  0.53083,
+                  3.41298,
+                  3.35512,
+                  0.53083
+                ]
+              },
+              "last25": {
+                "left": [
+                  26.8332,
+                  26.8332,
+                  26.8332,
+                  26.8332,
+                  26.8332,
+                  -1.57934,
+                  17.46699,
+                  17.44855,
+                  -0.50857,
+                  -0.50857,
+                  -0.50857,
+                  -1.87597,
+                  -0.28993,
+                  -0.50857
+                ],
+                "right": [
+                  2.15561,
+                  2.15561,
+                  2.15561,
+                  2.15561,
+                  2.15561,
+                  -0.86784,
+                  12.42155,
+                  12.43403,
+                  -0.72553,
+                  -0.72553,
+                  -0.72553,
+                  -0.50139,
+                  1.42729,
+                  -0.72553
+                ],
+                "fold": [
+                  8.25685,
+                  8.25685,
+                  8.25685,
+                  8.25685,
+                  8.25685,
+                  -0.58863,
+                  8.74266,
+                  8.75234,
+                  -0.56915,
+                  -0.56915,
+                  -0.56915,
+                  -1.31556,
+                  -0.05372,
+                  -0.56915
+                ],
+                "neck": [
+                  10.17506,
+                  10.17506,
+                  10.17506,
+                  10.17506,
+                  10.17506,
+                  5.89311,
+                  3.98157,
+                  3.96395,
+                  0.47263,
+                  0.47263,
+                  0.47263,
+                  0.9328,
+                  0.44642,
+                  0.47263
+                ],
+                "lapels": [
+                  11.5073,
+                  11.5073,
+                  11.5073,
+                  11.5073,
+                  11.5073,
+                  -1.02904,
+                  10.7149,
+                  10.7124,
+                  -0.60295,
+                  -0.60295,
+                  -0.60295,
+                  -1.242,
+                  0.19259,
+                  -0.60295
+                ]
+              },
+              "samples": {
+                "left": 116,
+                "right": 247,
+                "fold": 130,
+                "neck": 59
+              },
+              "method": "Broad pale sleeve probes include overlap and low contrast, and their unweighted mean favors act_uru. Separately sample dark lines with native intensity under 115 on ArtMesh76 for the left and right lapels and fold, plus ArtMesh78 at the upper chest. Score the difference of Gaussian luma blur at 3.5 and 0.65 px. The individual right seam favors a nod. The left, fold, neckline and combined seams favor the normal body, as do the views before and after the hold. Check eye and brow trajectories for all leading alternatives under one common expression."
+            }
+          }
+        },
+        "decision": "The left lapel, crossing fold and upper chest independently support act_normal. The face with this body decisively outperforms act_uru and either nod under the same expression. face_odoroku and face_odoroku2 have indistinguishable eyebrows but only the first includes the three measured cheek drops. No optional set is visible. The body could have been implicit on entry. The same-model original sample inventory has no rows, so this is a visual and controller match only.",
+        "originalCsvRecovered": false,
+        "clientPlaybackVerified": false,
+        "fullSceneAccepted": false
+      }
+    }
+  },
+  "scope": "Full entry and continuing expression checked against original frames. Equivalent visible motion is recorded when animation overrides make several body tokens indistinguishable.",
+  "originalCsvRecovered": false,
+  "tracks": {
+    "act_normal": {
+      "layer": "motion",
+      "trigger": "act_normal_w",
+      "state": "act_normal_w",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru_gown01/ac/motions/AC_subaru_gown01_act_normal_w.motion3.json",
+      "sha256": "98fc0af64ab3181789e8241d0a86236d2105052abdb29338ecdb24152782ba11"
+    },
+    "face_odoroku": {
+      "layer": "face",
+      "trigger": "face_odoroku",
+      "state": "face_odoroku",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru_gown01/ac/motions/AC_subaru_gown01_face_odoroku.motion3.json",
+      "sha256": "4b66a20fdd12626d8d90188e1dac9fae95554c7c15fdf6211ea1f923232d8fba"
+    }
+  },
+  "sceneId": 10030005,
+  "dataHead": "8c37c9e90578cfd0a43be0029f46d320a2e231bb",
+  "batchId": "1c80f620c9db79b6f187",
+  "fieldCounts": {
+    "motion": 1
+  },
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}

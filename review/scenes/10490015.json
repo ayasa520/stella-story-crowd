@@ -141,7 +141,6 @@
         }
       ],
       "unknownFields": [
-        "bg_music",
         "character",
         "character_image",
         "command",
@@ -161,7 +160,6 @@
           "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
           "scenarioId": 2,
           "fields": [
-            "bg_music",
             "character",
             "character_image",
             "command",
@@ -249,6 +247,17 @@
                 "time": 19.85
               },
               "decision": "Original recording and native background visually match."
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490015-bgm-entry-20261219/fields.json",
+            "fields": [
+              "bg_music"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-bgm-entry-20261219.json",
+              "node": 2
             }
           }
         ]
@@ -501,9 +510,31 @@
               "recordingId": "bili-capital-43"
             }
           ],
-          "gainPointsRecovered": false,
+          "gainPointsRecovered": true,
           "sourceQuote": "ラインハルト……か！？",
-          "sourceLabel": "思い出す"
+          "sourceLabel": "思い出す",
+          "gainPointsSource": "recorded_hud",
+          "gainPointsEvidence": {
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-choice-points-20261219.json",
+            "recordingId": "bili-capital-43",
+            "at": 36.023,
+            "originalServerResponseRecovered": false
+          },
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_int_up",
+            "normal": "ADV_SEL_subaru_int_up_02",
+            "selected": "ADV_SEL_subaru_int_up_01",
+            "recordingId": "bili-capital-43",
+            "at": 26.523,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-choice-portraits-20261219.json"
+          },
+          "choicePreviewSlots": [
+            1
+          ],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-43",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-memory-points-20261219.json"
+          }
         },
         {
           "branchId": 43,
@@ -545,7 +576,14 @@
           ],
           "gainPointsRecovered": false,
           "sourceQuote": "",
-          "sourceLabel": "安心する"
+          "sourceLabel": "安心する",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_nori_up",
+            "normal": "ADV_SEL_subaru_nori_up_02",
+            "recordingId": "bili-capital-43",
+            "at": 26.523,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-choice-portraits-20261219.json"
+          }
         }
       ],
       "repairEvidence": {
@@ -910,7 +948,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -1017,6 +1055,17 @@
               "geometryOrTimingAccepted": false,
               "limitation": "Static full original frames confirm model identity only. No body, face, extra layer, placement or timing is inferred."
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490015-felt43-appearances-20261219/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-felt43-appearances-20261219.json",
+              "node": 7
+            }
           }
         ]
       }
@@ -1050,7 +1099,8 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
+        "motion.face",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -1148,6 +1198,17 @@
               "geometryOrTimingAccepted": false,
               "limitation": "Static full original frames confirm model identity only. No body, face, extra layer, placement or timing is inferred."
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490015-subaru-entry-8-20261219/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-subaru-entry-8-20261219.json",
+              "node": 8
+            }
           }
         ]
       }
@@ -1181,7 +1242,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -1288,6 +1349,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-voices-20261217.json",
               "node": 9
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490015-felt43-appearances-20261219/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-felt43-appearances-20261219.json",
+              "node": 9
+            }
           }
         ]
       }
@@ -1321,7 +1393,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -1426,6 +1498,17 @@
             "evidence": {
               "recordingId": "bili-capital-43",
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-voices-20261217.json",
+              "node": 10
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490015-subaru-entry-8-20261219/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-subaru-entry-8-20261219.json",
               "node": 10
             }
           }
@@ -1542,9 +1625,31 @@
               "recordingId": "bili-capital-43"
             }
           ],
-          "gainPointsRecovered": false,
+          "gainPointsRecovered": true,
           "sourceQuote": "実はさっき、助けてもらったんだ",
-          "sourceLabel": "率直に話す"
+          "sourceLabel": "率直に話す",
+          "gainPointsSource": "recorded_hud",
+          "gainPointsEvidence": {
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-choice-points-20261219.json",
+            "recordingId": "bili-capital-43",
+            "at": 76.023,
+            "originalServerResponseRecovered": false
+          },
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_courage_up",
+            "normal": "ADV_SEL_subaru_courage_up_02",
+            "selected": "ADV_SEL_subaru_courage_up_01",
+            "recordingId": "bili-capital-43",
+            "at": 65.023,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-choice-portraits-20261219.json"
+          },
+          "choicePreviewSlots": [
+            2
+          ],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-43",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-memory-points-20261219.json"
+          }
         },
         {
           "branchId": 113,
@@ -1586,7 +1691,14 @@
           ],
           "gainPointsRecovered": false,
           "sourceQuote": "",
-          "sourceLabel": "アピールする"
+          "sourceLabel": "アピールする",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_nori_up",
+            "normal": "ADV_SEL_subaru_nori_up_02",
+            "recordingId": "bili-capital-43",
+            "at": 65.023,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-choice-portraits-20261219.json"
+          }
         }
       ],
       "repairEvidence": {
@@ -1805,7 +1917,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -1910,6 +2022,17 @@
             "evidence": {
               "recordingId": "bili-capital-43",
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-voices-20261217.json",
+              "node": 13
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490015-subaru-entry-8-20261219/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-subaru-entry-8-20261219.json",
               "node": 13
             }
           }
@@ -2310,7 +2433,14 @@
           ],
           "gainPointsRecovered": false,
           "sourceQuote": "",
-          "sourceLabel": "ヤバい？"
+          "sourceLabel": "ヤバい？",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_nori_up",
+            "normal": "ADV_SEL_subaru_nori_up_02",
+            "recordingId": "bili-capital-43",
+            "at": 97.523,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-choice-portraits-20261219.json"
+          }
         },
         {
           "branchId": 163,
@@ -2350,9 +2480,31 @@
               "recordingId": "bili-capital-43"
             }
           ],
-          "gainPointsRecovered": false,
+          "gainPointsRecovered": true,
           "sourceQuote": "ヤバいヤバいとは思ってたけど、\nやっぱりこいつって有名人？",
-          "sourceLabel": "有名人？"
+          "sourceLabel": "有名人？",
+          "gainPointsSource": "recorded_hud",
+          "gainPointsEvidence": {
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-choice-points-20261219.json",
+            "recordingId": "bili-capital-43",
+            "at": 110.523,
+            "originalServerResponseRecovered": false
+          },
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_int_up",
+            "normal": "ADV_SEL_subaru_int_up_02",
+            "selected": "ADV_SEL_subaru_int_up_01",
+            "recordingId": "bili-capital-43",
+            "at": 97.523,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-choice-portraits-20261219.json"
+          },
+          "choicePreviewSlots": [
+            1
+          ],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-43",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-memory-points-20261219.json"
+          }
         }
       ],
       "repairEvidence": {
@@ -2560,7 +2712,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -2657,6 +2809,17 @@
               "expressionAccepted": false,
               "geometryOrTimingAccepted": false,
               "limitation": "Static full original frames confirm model identity only. No body, face, extra layer, placement or timing is inferred."
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490015-subaru-entry-8-20261219/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-subaru-entry-8-20261219.json",
+              "node": 18
             }
           }
         ]
@@ -3404,7 +3567,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -3509,6 +3672,17 @@
             "evidence": {
               "recordingId": "bili-capital-43",
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-voices-20261217.json",
+              "node": 24
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490015-subaru-entry-24-20261219/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490015-subaru-entry-24-20261219.json",
               "node": 24
             }
           }
@@ -3697,7 +3871,6 @@
       "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
       "scenarioId": 2,
       "fields": [
-        "bg_music",
         "character",
         "character_image",
         "command",

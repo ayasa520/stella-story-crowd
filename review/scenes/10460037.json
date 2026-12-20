@@ -141,7 +141,6 @@
         }
       ],
       "unknownFields": [
-        "bg_music",
         "character",
         "character_image",
         "command",
@@ -161,7 +160,6 @@
           "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
           "scenarioId": 2,
           "fields": [
-            "bg_music",
             "character",
             "character_image",
             "command",
@@ -249,6 +247,17 @@
                 "time": 21.85
               },
               "decision": "Original recording and native background visually match."
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p34-10460037-bgm-entry-20261219/fields.json",
+            "fields": [
+              "bg_music"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-34",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p34-10460037-bgm-entry-20261219.json",
+              "node": 2
             }
           }
         ]
@@ -1363,6 +1372,18 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p34-10460037-cast-20261217.json",
               "node": 11
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p34-10460037-item-presentations-20261219/fields.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-34",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p34-10460037-item-presentations-20261219.json",
+              "node": 11,
+              "originalCommandPhaseRecovered": false
+            }
           }
         ]
       }
@@ -2255,7 +2276,14 @@
           ],
           "gainPointsRecovered": false,
           "sourceQuote": "",
-          "sourceLabel": "論証する"
+          "sourceLabel": "論証する",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_int_up",
+            "normal": "ADV_SEL_subaru_int_up_02",
+            "recordingId": "bili-capital-34",
+            "at": 107.656,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p34-10460037-memory-points-20261219.json"
+          }
         },
         {
           "branchId": 183,
@@ -2295,9 +2323,43 @@
               "recordingId": "bili-capital-34"
             }
           ],
-          "gainPointsRecovered": false,
+          "gainPointsRecovered": true,
           "sourceQuote": "店側も客は選んだ方がいいってことだな",
-          "sourceLabel": "断言する"
+          "sourceLabel": "断言する",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_courage_up",
+            "normal": "ADV_SEL_subaru_courage_up_02",
+            "selected": "ADV_SEL_subaru_courage_up_01",
+            "recordingId": "bili-capital-34",
+            "at": 107.656,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p34-10460037-memory-points-20261219.json"
+          },
+          "choicePreviewSlots": [
+            2
+          ],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-34",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p34-10460037-memory-points-20261219.json"
+          },
+          "gainPointsSource": "recorded_hud",
+          "gainPointsEvidence": {
+            "recordingId": "bili-capital-34",
+            "at": 118.956,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p34-10460037-memory-points-20261219.json",
+            "originalServerResponseRecovered": false
+          },
+          "recordedCrystalBonus": {
+            "recordingId": "bili-capital-34",
+            "at": 120.289,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p34-10460037-choice-observations-20261219.json",
+            "values": [
+              0,
+              10,
+              0,
+              0
+            ],
+            "accountSpecific": true
+          }
         }
       ],
       "repairEvidence": {
@@ -3090,9 +3152,44 @@
               "recordingId": "bili-capital-34"
             }
           ],
-          "gainPointsRecovered": false,
+          "gainPointsRecovered": true,
           "sourceQuote": "そういうことだ。\n頼りにしてるぜ、お二人さん",
-          "sourceLabel": "相違ない"
+          "sourceLabel": "相違ない",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_nori_up",
+            "normal": "ADV_SEL_subaru_nori_up_02",
+            "selected": "ADV_SEL_subaru_nori_up_01",
+            "recordingId": "bili-capital-34",
+            "at": 151.856,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p34-10460037-memory-points-20261219.json"
+          },
+          "choicePreviewSlots": [
+            3,
+            4
+          ],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-34",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p34-10460037-memory-points-20261219.json"
+          },
+          "gainPointsSource": "recorded_hud",
+          "gainPointsEvidence": {
+            "recordingId": "bili-capital-34",
+            "at": 165.023,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p34-10460037-memory-points-20261219.json",
+            "originalServerResponseRecovered": false
+          },
+          "recordedCrystalBonus": {
+            "recordingId": "bili-capital-34",
+            "at": 166.356,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p34-10460037-choice-observations-20261219.json",
+            "values": [
+              0,
+              0,
+              20,
+              0
+            ],
+            "accountSpecific": true
+          }
         },
         {
           "branchId": 243,
@@ -3134,7 +3231,14 @@
           ],
           "gainPointsRecovered": false,
           "sourceQuote": "",
-          "sourceLabel": "面目ない"
+          "sourceLabel": "面目ない",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_int_up",
+            "normal": "ADV_SEL_subaru_int_up_02",
+            "recordingId": "bili-capital-34",
+            "at": 151.856,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p34-10460037-memory-points-20261219.json"
+          }
         }
       ],
       "repairEvidence": {
@@ -3622,7 +3726,6 @@
         }
       ],
       "unknownFields": [
-        "bg_music",
         "bg_picture",
         "character_image",
         "command",
@@ -3641,7 +3744,6 @@
           "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
           "scenarioId": 28,
           "fields": [
-            "bg_music",
             "bg_picture",
             "character_image",
             "command",
@@ -3716,6 +3818,17 @@
             "evidence": {
               "recordingId": "bili-capital-34",
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p34-10460037-voices-20261217.json",
+              "node": 28
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p34-10460037-bgm-entry-20261219/fields.json",
+            "fields": [
+              "bg_music"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-34",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p34-10460037-bgm-entry-20261219.json",
               "node": 28
             }
           }
@@ -4268,7 +4381,6 @@
       "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
       "scenarioId": 2,
       "fields": [
-        "bg_music",
         "character",
         "character_image",
         "command",
@@ -4895,7 +5007,6 @@
       "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
       "scenarioId": 28,
       "fields": [
-        "bg_music",
         "bg_picture",
         "character_image",
         "command",

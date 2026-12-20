@@ -1,0 +1,790 @@
+{
+  "recordingId": "bili-capital-40",
+  "sourceFile": "40-remote-qn32.mp4",
+  "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+  "findings": {
+    "18": {
+      "motion": {
+        "sceneId": 10130002,
+        "scenarioId": 18,
+        "uniqId": 1013000200018,
+        "stableKey": "s10130002-p40-at0193",
+        "sourceText": "はい!",
+        "model": "live2d/AC_otto01",
+        "motion": "act_egao",
+        "reviewer": "/root/otto_motion",
+        "recordingId": "bili-capital-40",
+        "sourceFile": "40-remote-qn32.mp4",
+        "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+        "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/40-2-18",
+        "ptsSeconds": [
+          191.356,
+          195.623
+        ],
+        "frameCount": 129,
+        "observationMethod": "Review of consecutive source frames at recorded PTS, including approach, entry, action, hold, exit and following character. Zero-based indices. All clock comparisons are measurements, not script timing.",
+        "timeline": [
+          {
+            "frames": [
+              0,
+              34
+            ],
+            "ptsSeconds": [
+              191.356,
+              192.489
+            ],
+            "event": "Subaru winks, asks Otto to show the goods and fades."
+          },
+          {
+            "frames": [
+              35,
+              38
+            ],
+            "ptsSeconds": [
+              192.523,
+              192.623
+            ],
+            "event": "No actor."
+          },
+          {
+            "frames": [
+              39,
+              49
+            ],
+            "ptsSeconds": [
+              192.656,
+              192.989
+            ],
+            "event": "Otto arrives open-eyed, faint smile. Hat and bow first move to screen right."
+          },
+          {
+            "frames": [
+              50,
+              59
+            ],
+            "ptsSeconds": [
+              193.023,
+              193.323
+            ],
+            "event": "はい！ appears. His eyes narrow and close while the head swings to screen left and the bow drops."
+          },
+          {
+            "frames": [
+              60,
+              99
+            ],
+            "ptsSeconds": [
+              193.356,
+              194.656
+            ],
+            "event": "Held arched closed eyes, wide laughing mouth. Hat returns partway, keeping a slight tilt. Bow rises and the cape breathes."
+          },
+          {
+            "frames": [
+              100,
+              108
+            ],
+            "ptsSeconds": [
+              194.689,
+              194.956
+            ],
+            "event": "Otto fades out."
+          },
+          {
+            "frames": [
+              109,
+              128
+            ],
+            "ptsSeconds": [
+              194.989,
+              195.623
+            ],
+            "event": "Rom enters with む？."
+          }
+        ],
+        "csvReason": "act_egao alone contains all 37 face_egao channels in both its entry and controller wait state. The paired act_egao02 has the same bodily excursion but stays open-eyed (ParamEyeLOpen 1.1 vs 0 in the observed closed-eye hold). A face-only smile on a default body misses the cape and bow motion. No redundant face override or separate hold was inferred.",
+        "rig": {
+          "controller": "AC_otto01_ver2",
+          "nativeClipCount": 45,
+          "bodyCandidates": 13,
+          "faceCandidates": 15,
+          "hashes": {
+            "ac.moc3": "665ab1e67b41439de73f6e379f2a78221826c57cb32ca69c9b8ef174fc1ed633",
+            "native-tracks.json": "2903d7310ad87f2644373a4f4f692920ff86452ad1d6158941fa77be092c8ab4",
+            "detail.json": "cf76c1c987dfe1735743b973a4410c586d89d8d8d3ddee5ebb1506f44f987213",
+            "animation.json": "a8d4ff6b24b9a545a0d20d5a234c7f4ed59afbee815fb3fafab81e3d1c74bd40",
+            "manifest.json": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+            "texture_00.png": "447494d470149cadc51feb57ee98b55b5a4d326da71b48ac0fa8657bba7cb0a1",
+            "ac_otto01_act_egao.anim": "0fb37fac2fd6fa28bb8ac72fdd39a100fe789cb3d736692e930680a7f2e8b8b0",
+            "ac_otto01_act_egao02.anim": "f1a806750ec68d7d588a4a2a7e78643bb55d83056bcfb07c730279dd4ec92121",
+            "ac_otto01_act_egao02_w.anim": "6f1c87e19b2fa9579856ba03299c2561d8ed3fdc56fc3b6762973c4f8bfde8ad",
+            "ac_otto01_act_egao_w.anim": "abec0f8b9d19cbcf9fffea3b1783634b1530b172404ca42dfb09add825980ad7",
+            "ac_otto01_face_egao.anim": "8e0c5323211fe93b06e58c4014390ad71b1abdb58639e13522a1f80ec3e346a3",
+            "ac_otto01_face_egao_w.anim": "d7141ab5359ca38c0dd19523b0fa9774c6a116b73cbab39eeb59004581b8669c"
+          }
+        },
+        "analysis": {
+          "method": "Five source patches tracked from a clear reference by normalized template correlation, with a subpixel peak estimate. Relative XY paths compared against barycentric projections of the original Unity clips through the packaged MOC. One time offset per candidate. No per-point or per-frame registration. RMS is 2D distance in recording pixels.",
+          "probes": [
+            "bow knot",
+            "left cape chevron",
+            "right cape chevron",
+            "hat emblem",
+            "feather base"
+          ],
+          "clearFrames": [
+            42,
+            99
+          ],
+          "ptsSeconds": [
+            192.756,
+            194.656
+          ],
+          "sampleCount": 58,
+          "usableByProbe": [
+            58,
+            58,
+            58,
+            58,
+            58
+          ],
+          "minimumCorrelation": 0.7,
+          "alternatives": {
+            "body": {
+              "act_egao": 0.468,
+              "act_egao02": 0.468,
+              "act_bikkuri": 4.768,
+              "act_kyouhu": 4.768,
+              "act_unazuku": 5.497
+            },
+            "head": {
+              "act_egao": 0.789,
+              "act_egao02": 0.789,
+              "face_egao02": 3.603,
+              "face_egao": 3.603,
+              "act_nayamu": 12.373
+            },
+            "all": {
+              "act_egao": 0.617,
+              "act_egao02": 0.617,
+              "face_egao02": 6.377,
+              "face_egao": 6.377,
+              "act_nayamu": 9.323
+            }
+          }
+        },
+        "hashes": {
+          "index.json": "622f23c164b525e5731c07f84c70f05b95ad9cfb0b9ed04f18e3a6fa545f70a9",
+          "tracking.json": "64062bf8834b3b3a38487fc0feafc9b5bc8cc4b21ef4a5089952e3daa590b9de"
+        },
+        "limits": {
+          "originalCsvRecovered": false,
+          "authoredAliasUnique": false,
+          "extraLayerProven": false,
+          "lipDriverProven": false,
+          "clientPlaybackVerified": false,
+          "fullSceneAccepted": false
+        },
+        "sourceBasis": "Checked alternate encoding of the same P40 recording. File + original hashes agree with the stored replacement record; source hash matches this node’s review."
+      }
+    },
+    "49": {
+      "motion": {
+        "sceneId": 10130002,
+        "scenarioId": 49,
+        "uniqId": 1013000200049,
+        "stableKey": "s10130002-p40-at0336",
+        "sourceText": "はい!",
+        "model": "live2d/AC_otto01",
+        "motion": "act_unazuku,face_egao",
+        "reviewer": "/root/otto_motion",
+        "recordingId": "bili-capital-40",
+        "sourceFile": "40-remote-qn32.mp4",
+        "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+        "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/40-2-49",
+        "ptsSeconds": [
+          334.356,
+          338.623
+        ],
+        "frameCount": 129,
+        "observationMethod": "Review of consecutive source frames at recorded PTS, including approach, entry, action, hold, exit and following character. Zero-based indices. All clock comparisons are measurements, not script timing.",
+        "timeline": [
+          {
+            "frames": [
+              0,
+              2
+            ],
+            "ptsSeconds": [
+              334.356,
+              334.423
+            ],
+            "event": "Subaru’s panel has faded. No Otto yet."
+          },
+          {
+            "frames": [
+              3,
+              13
+            ],
+            "ptsSeconds": [
+              334.456,
+              334.789
+            ],
+            "event": "Otto appears open-eyed and smiling. His bow rises with almost no lateral drift."
+          },
+          {
+            "frames": [
+              14,
+              23
+            ],
+            "ptsSeconds": [
+              334.823,
+              335.123
+            ],
+            "event": "Hat swings toward screen left. Torso nods down, eyes narrow and close into high arcs."
+          },
+          {
+            "frames": [
+              24,
+              43
+            ],
+            "ptsSeconds": [
+              335.156,
+              335.789
+            ],
+            "event": "Open laugh. At 335.323 s the bow is 17.2 px down and the hat emblem 22.5 px left of their frame 7 positions. The bow then rebounds."
+          },
+          {
+            "frames": [
+              44,
+              95
+            ],
+            "ptsSeconds": [
+              335.823,
+              337.523
+            ],
+            "event": "The はい！ speech panel appears after the nod. Tilt, closed eyes and broad smile hold with gentle body motion."
+          },
+          {
+            "frames": [
+              96,
+              102
+            ],
+            "ptsSeconds": [
+              337.556,
+              337.756
+            ],
+            "event": "Otto fades and leaves the background."
+          },
+          {
+            "frames": [
+              103,
+              128
+            ],
+            "ptsSeconds": [
+              337.789,
+              338.623
+            ],
+            "event": "Rom enters with the line on the sum of money."
+          }
+        ],
+        "csvReason": "The bow and cape follow act_unazuku (0.475 px body RMS). The hat swing and closed smiling eyes require face_egao. RMS across all five probes is 0.490 px vs act_unazuku alone 8.818, act_egao alone 5.611 and act_normal,face_egao 7.881. The tied face_egao02 keeps both eyes at 1.1 and lacks the observed closed-eye hold. This はい！ is distinct from n18. The measured text delay is not a recovered Wait.",
+        "rig": {
+          "controller": "AC_otto01_ver2",
+          "nativeClipCount": 45,
+          "bodyCandidates": 13,
+          "faceCandidates": 15,
+          "hashes": {
+            "ac.moc3": "665ab1e67b41439de73f6e379f2a78221826c57cb32ca69c9b8ef174fc1ed633",
+            "native-tracks.json": "2903d7310ad87f2644373a4f4f692920ff86452ad1d6158941fa77be092c8ab4",
+            "detail.json": "cf76c1c987dfe1735743b973a4410c586d89d8d8d3ddee5ebb1506f44f987213",
+            "animation.json": "a8d4ff6b24b9a545a0d20d5a234c7f4ed59afbee815fb3fafab81e3d1c74bd40",
+            "manifest.json": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+            "texture_00.png": "447494d470149cadc51feb57ee98b55b5a4d326da71b48ac0fa8657bba7cb0a1",
+            "ac_otto01_act_egao.anim": "0fb37fac2fd6fa28bb8ac72fdd39a100fe789cb3d736692e930680a7f2e8b8b0",
+            "ac_otto01_act_egao_w.anim": "abec0f8b9d19cbcf9fffea3b1783634b1530b172404ca42dfb09add825980ad7",
+            "ac_otto01_act_normal_w.anim": "7f048068429e91a9c24fe7de7537a32ebb71b816c4451e395929d8c00548e818",
+            "ac_otto01_act_unazuku.anim": "fd82e6280d69ea43a6f6f78834178614b5249bc0ba7ec4a3b017eaaa5a4cf5fc",
+            "ac_otto01_face_egao.anim": "8e0c5323211fe93b06e58c4014390ad71b1abdb58639e13522a1f80ec3e346a3",
+            "ac_otto01_face_egao02.anim": "07ee25461f97ea1593ead62c754feec1120f40808b61927d7c4ecdf08c5c6757",
+            "ac_otto01_face_egao02_w.anim": "fb76c4203331da6b3ed41671085cbdaa47d5b31f4a48903c7223ff0e500703d3",
+            "ac_otto01_face_egao_w.anim": "d7141ab5359ca38c0dd19523b0fa9774c6a116b73cbab39eeb59004581b8669c"
+          }
+        },
+        "analysis": {
+          "method": "Five source patches tracked from a clear reference by normalized template correlation, with a subpixel peak estimate. Relative XY paths compared against barycentric projections of the original Unity clips through the packaged MOC. One time offset per candidate. No per-point or per-frame registration. RMS is 2D distance in recording pixels.",
+          "probes": [
+            "bow knot",
+            "left cape chevron",
+            "right cape chevron",
+            "hat emblem",
+            "feather base"
+          ],
+          "clearFrames": [
+            7,
+            95
+          ],
+          "ptsSeconds": [
+            334.589,
+            337.523
+          ],
+          "sampleCount": 89,
+          "usableByProbe": [
+            89,
+            89,
+            89,
+            82,
+            89
+          ],
+          "minimumCorrelation": 0.7,
+          "alternatives": {
+            "body": {
+              "act_unazuku": 0.475,
+              "act_ikaru": 3.149,
+              "act_kyouhu": 5.139,
+              "act_bikkuri": 5.139,
+              "act_egao": 6.904
+            },
+            "head": {
+              "act_unazuku,face_egao02": 0.485,
+              "act_unazuku,face_egao": 0.485,
+              "act_nayamu,face_egao02": 1.86,
+              "act_nayamu,face_egao": 1.86,
+              "act_bikkuri,face_egao": 2.042
+            },
+            "all": {
+              "act_unazuku,face_egao02": 0.49,
+              "act_unazuku,face_egao": 0.49,
+              "act_kyouhu,face_egao": 4.24,
+              "act_bikkuri,face_egao": 4.24,
+              "act_bikkuri,face_egao02": 4.24
+            }
+          }
+        },
+        "hashes": {
+          "index.json": "548184507b64c6a19fee713ebeeec7ebeb60672673b4d72568f4062cc98c64e9",
+          "pair.json": "1566a6eabc7d276e8936661f58635b5022cbd837e241f846e5ecef7379a94f39"
+        },
+        "limits": {
+          "originalCsvRecovered": false,
+          "authoredAliasUnique": false,
+          "extraLayerProven": false,
+          "lipDriverProven": false,
+          "clientPlaybackVerified": false,
+          "fullSceneAccepted": false
+        },
+        "sourceBasis": "Checked alternate encoding of the same P40 recording. File + original hashes agree with the stored replacement record; source hash matches this node’s review.",
+        "pairing": {
+          "pairCount": 208,
+          "sourceMotionCount": 13,
+          "faceOverrides": 15,
+          "includesBodyOnly": true,
+          "hz": 30,
+          "parameterBasis": "Face parameters override the same-named channels on the body. The controller selects the wait state. No forced hold, added layer, artificial timing or talk driver is inferred.",
+          "projectionSha256": "f738077e99da30bf33c7f58b3e3b40d3ad1912c723d32e4d02876f8f671b02fd",
+          "generatorSha256": "0b82a7bedf973ee9b8d5431a089da71584c6b3ac351fa6e166d55a1ac392979d"
+        },
+        "precedingReview": {
+          "ptsSeconds": [
+            333.556,
+            334.323
+          ],
+          "frameCount": 24,
+          "event": "Subaru calls Otto. The outgoing figure fades before the next entry.",
+          "sha256": "d559008f1a009f1a8f8369e05d4e3b0b7510bfc2fe74fcad617e5454f6bce7c5"
+        }
+      }
+    }
+  },
+  "sourceBasis": "Verified alternate encoding for the same recording, matching the imported dialogue timeline.",
+  "blindReview": {
+    "reviewer": "/root/other_visual",
+    "recordingId": "bili-capital-40",
+    "file": "40-remote-qn32.mp4",
+    "sha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+    "sceneId": 10130002,
+    "model": "live2d/AC_otto01",
+    "method": "Blind visual reading of consecutive unannotated source portraits plus full-stage overviews. Separate FFmpeg copyts decode of wider windows for both adjacent panels, complete eye closure sequence and consecutive lower cape checks. Source observations fixed before consulting any controller interpretation. All positions are screen coordinates, +x right and +y down. No wall-clock timing is asserted as authored.",
+    "shared": "Same green feathered hat, loop motif on the hat, gray curls, red ribbon, green triangular cape and warehouse. Both enter frontally, irises visible, then close both eyes into smiling arcs and keep them closed through the last visible frame. The nose and hat travel slightly toward screen right, then further left and down, settling back part way. At the deepest tilt the left side of the hat and eye line is lower than the right. No full turn or sustained deep bow. Both hands stay out of view. No forearm, open palm, raised finger, presented object, sweat drop, tears, added cheek stripes, injury, anger mark or added effect is visible. There is slight cape/sleeve motion on both sides below the contrasting hem. The absence of a visible hand cannot recover hidden joints or layer flags.",
+    "landmarks": "Independent image-space check only. NCC in gray against the hat motif and knot in n18 at 193.023. Rectangles [228,281,278,332] and [217,550,267,592], translated over +/-55 by +/-40 px. Arrays x, y, NCC. Lower scores during tilt reflect deformation. No model or clip label used.",
+    "cards": [
+      {
+        "scenarioId": 18,
+        "stableKey": "s10130002-p40-at0193",
+        "sourceText": "はい！",
+        "comparisonPTS": [
+          191.356,
+          195.623
+        ],
+        "indexSha256": "622f23c164b525e5731c07f84c70f05b95ad9cfb0b9ed04f18e3a6fa545f70a9",
+        "fullSequenceFrames": 129,
+        "originalSheets": {
+          "all0.jpg": "f6c227a19d7289dc407b9d8c68a3ef101cfea24647fe7c970cf44a7c27a716e6",
+          "m0.jpg": "960f6335245c79879c6eb437b1648f09184df6b3420c2949a69e3ec00045f081",
+          "m54.jpg": "2f58c60f3378337417a68be5007433c59d51a55fffc1a5673644f95058c6d7d2",
+          "m108.jpg": "8b4aa33329477209ff33061f2d551d6887273e0666154dbb9169e7902c1de62e"
+        },
+        "independentDecodePTS": [
+          190.023,
+          196.989
+        ],
+        "independentDecodeFrames": 210,
+        "boundaries": {
+          "previous": "n17 Subaru winks, asking Otto to produce the goods.",
+          "previousGone": 192.523,
+          "firstVisibleOtto": 192.656,
+          "clearBy": 192.823,
+          "balloonIn": 192.923,
+          "firstGlyph": 192.989,
+          "fullLineBy": 193.223,
+          "eyesClosedBy": 193.323,
+          "lastOtto": 194.723,
+          "absentBy": 194.756,
+          "following": "Rom begins to fade in by 194.956, replying む？"
+        },
+        "expression": "A small closed smile at entry. Slight lip movements before and with the text. Both eyes still open at 193.123, narrow at 193.156–193.289, shut as upward arcs at 193.323. Eyebrows angle in as the smile opens wide with visible pink mouth interior. Both eyes stay shut and smile open into fade-out. This is sustained smiling closure, not an isolated blink.",
+        "body": "The hat motif is near x245 at 192.756, x253 around 192.956, then reaches x220 near 193.556. The red knot moves right a few pixels and then to the left, from x242,y570 to x235,y580. By 194.056 the hat partially returns to x232 and the knot comes up. No visible hand action.",
+        "landmarkSamples": [
+          {
+            "frame": 42,
+            "pts": 192.756,
+            "hat": [
+              245,
+              306,
+              0.876
+            ],
+            "knot": [
+              239,
+              572,
+              0.979
+            ]
+          },
+          {
+            "frame": 48,
+            "pts": 192.956,
+            "hat": [
+              253,
+              306,
+              0.969
+            ],
+            "knot": [
+              242,
+              570,
+              0.978
+            ]
+          },
+          {
+            "frame": 54,
+            "pts": 193.156,
+            "hat": [
+              244,
+              307,
+              0.9
+            ],
+            "knot": [
+              239,
+              575,
+              0.942
+            ]
+          },
+          {
+            "frame": 60,
+            "pts": 193.356,
+            "hat": [
+              224,
+              312,
+              0.628
+            ],
+            "knot": [
+              235,
+              579,
+              0.769
+            ]
+          },
+          {
+            "frame": 66,
+            "pts": 193.556,
+            "hat": [
+              220,
+              313,
+              0.585
+            ],
+            "knot": [
+              235,
+              580,
+              0.774
+            ]
+          },
+          {
+            "frame": 78,
+            "pts": 193.956,
+            "hat": [
+              231,
+              308,
+              0.756
+            ],
+            "knot": [
+              237,
+              575,
+              0.804
+            ]
+          },
+          {
+            "frame": 87,
+            "pts": 194.256,
+            "hat": [
+              232,
+              307,
+              0.77
+            ],
+            "knot": [
+              237,
+              574,
+              0.802
+            ]
+          },
+          {
+            "frame": 99,
+            "pts": 194.656,
+            "hat": [
+              232,
+              305,
+              0.791
+            ],
+            "knot": [
+              237,
+              572,
+              0.801
+            ]
+          }
+        ]
+      },
+      {
+        "scenarioId": 49,
+        "stableKey": "s10130002-p40-at0336",
+        "sourceText": "はい！",
+        "comparisonPTS": [
+          334.356,
+          338.623
+        ],
+        "indexSha256": "548184507b64c6a19fee713ebeeec7ebeb60672673b4d72568f4062cc98c64e9",
+        "fullSequenceFrames": 129,
+        "originalSheets": {
+          "all0.jpg": "4f337a280f955d199040740ed8e7522ef462b315a3a8166efe133a57ec2473df",
+          "m0.jpg": "c4630368b3640dcc63efe9a1be61f8ec60c1dbd77185502366d6ec6a6918cd5e",
+          "m54.jpg": "b8f4a937dd87559fd0c223bbfb379b591237f4951a7986b2d0f76500214ed01c",
+          "m108.jpg": "a37954bd81f77e13028306abc71824a7d67f535db8a1a095aecc7eeb4f0c49e3"
+        },
+        "independentDecodePTS": [
+          332.023,
+          339.989
+        ],
+        "independentDecodeFrames": 240,
+        "boundaries": {
+          "previous": "n48 Subaru calls オットー after ああ、ある！",
+          "previousGoneBy": 334.356,
+          "firstVisibleOtto": 334.456,
+          "clearBy": 334.623,
+          "eyesClosedBy": 335.123,
+          "balloonIn": 335.789,
+          "firstGlyph": 335.856,
+          "fullLineBy": 336.089,
+          "lastOtto": 337.589,
+          "absentBy": 337.623,
+          "following": "Rom appears by 337.789 and asks about the amount of money."
+        },
+        "expression": "Both irises visible on entry with a small smile. Lids lower around 334.956, narrow to slits by 335.056 and meet in upward smiling arcs at 335.123. Wide open smile is already present before the balloon. Lips close to a smiling line near 335.789, reopen during the line, but neither eye reopens through exit.",
+        "body": "The hat motif reaches x248 near 334.756, dips to x222 near 335.289, then recovers to x232 by 335.756. The knot stays near x237 while rising to y562, dropping to y584, and rising again to y572. The visible torso therefore bobs more vertically than in n18. Afterward only a small sway remains. No visible hand action.",
+        "landmarkSamples": [
+          {
+            "frame": 6,
+            "pts": 334.556,
+            "hat": [
+              244,
+              306,
+              0.921
+            ],
+            "knot": [
+              237,
+              569,
+              0.962
+            ]
+          },
+          {
+            "frame": 12,
+            "pts": 334.756,
+            "hat": [
+              248,
+              306,
+              0.888
+            ],
+            "knot": [
+              237,
+              562,
+              0.981
+            ]
+          },
+          {
+            "frame": 18,
+            "pts": 334.956,
+            "hat": [
+              241,
+              306,
+              0.906
+            ],
+            "knot": [
+              237,
+              568,
+              0.969
+            ]
+          },
+          {
+            "frame": 22,
+            "pts": 335.089,
+            "hat": [
+              228,
+              310,
+              0.691
+            ],
+            "knot": [
+              237,
+              579,
+              0.983
+            ]
+          },
+          {
+            "frame": 28,
+            "pts": 335.289,
+            "hat": [
+              222,
+              313,
+              0.563
+            ],
+            "knot": [
+              237,
+              584,
+              0.967
+            ]
+          },
+          {
+            "frame": 35,
+            "pts": 335.523,
+            "hat": [
+              223,
+              311,
+              0.6
+            ],
+            "knot": [
+              237,
+              578,
+              0.924
+            ]
+          },
+          {
+            "frame": 42,
+            "pts": 335.756,
+            "hat": [
+              232,
+              308,
+              0.736
+            ],
+            "knot": [
+              237,
+              572,
+              0.921
+            ]
+          },
+          {
+            "frame": 50,
+            "pts": 336.023,
+            "hat": [
+              232,
+              307,
+              0.758
+            ],
+            "knot": [
+              237,
+              573,
+              0.981
+            ]
+          },
+          {
+            "frame": 69,
+            "pts": 336.656,
+            "hat": [
+              233,
+              306,
+              0.793
+            ],
+            "knot": [
+              237,
+              573,
+              0.982
+            ]
+          },
+          {
+            "frame": 87,
+            "pts": 337.256,
+            "hat": [
+              233,
+              304,
+              0.78
+            ],
+            "knot": [
+              237,
+              571,
+              0.969
+            ]
+          },
+          {
+            "frame": 96,
+            "pts": 337.556,
+            "hat": [
+              232,
+              306,
+              0.751
+            ],
+            "knot": [
+              237,
+              572,
+              0.979
+            ]
+          }
+        ]
+      }
+    ],
+    "scope": "Source observations for a separate native motion comparison only. The face trajectory is shared. The text timings and knot paths differ. Original clip names, extra-layer IDs and script CSV are not inferred from these images."
+  },
+  "scope": "Body trajectory and smile. A closed smiling expression is embedded in the first clip, and a separate expression overrides the nod on the second. Unseen layers remain open.",
+  "tracks": {
+    "act_egao": {
+      "layer": "motion",
+      "trigger": "act_egao",
+      "state": "act_egao",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_otto01/ac/motions/AC_otto01_act_egao.motion3.json",
+      "sha256": "3b862cea227b77d4c4264f318af967b29ab4a365c4dd12fd07cb1283a97b1d71"
+    },
+    "act_unazuku": {
+      "layer": "motion",
+      "trigger": "act_unazuku",
+      "state": "act_unazuku",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_otto01/ac/motions/AC_otto01_act_unazuku.motion3.json",
+      "sha256": "c96fcb437a966ec4116a5156759115b74995cc8601e676e26604192f29f10ad7"
+    },
+    "face_egao": {
+      "layer": "face",
+      "trigger": "face_egao",
+      "state": "face_egao",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_otto01/ac/motions/AC_otto01_face_egao.motion3.json",
+      "sha256": "74a11986d6b6a602942f8180b78fc73bf8d4ffd0c5ae1e7427cf4914abda8fd5"
+    }
+  },
+  "sceneId": 10130002,
+  "dataHead": "6a6d3a2e8e68bc872bc5f41f011d4040863be742",
+  "batchId": "cd11efc1c42e798154a4",
+  "fieldCounts": {
+    "motion": 2
+  },
+  "originalCsvRecovered": false,
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}

@@ -142,7 +142,6 @@
         }
       ],
       "unknownFields": [
-        "bg_music",
         "character",
         "character_image",
         "command",
@@ -162,7 +161,6 @@
           "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
           "scenarioId": 2,
           "fields": [
-            "bg_music",
             "character",
             "character_image",
             "command",
@@ -243,6 +241,17 @@
                 "time": 221.35
               },
               "decision": "Original recording and native background visually match."
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p28-10040002-bgm-entry-20261219/fields.json",
+            "fields": [
+              "bg_music"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-28",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-bgm-entry-20261219.json",
+              "node": 2
             }
           }
         ]
@@ -412,7 +421,8 @@
         "bg_music",
         "bg_picture",
         "character_image",
-        "motion",
+        "motion.extra",
+        "motion.face",
         "native_array_order",
         "original_command_phase",
         "original_scenario_id",
@@ -523,7 +533,34 @@
           ],
           "gainPointsRecovered": false,
           "sourceQuote": "どのみち、丸腰じゃ何もできねぇ\n衛兵に頼めば、武器ぐらい手に入るか？",
-          "sourceLabel": "とにかく武器"
+          "sourceLabel": "とにかく武器",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_int_down",
+            "normal": "ADV_SEL_subaru_int_down_02",
+            "recordingId": "bili-capital-28",
+            "at": 229.456,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-memory-points-20261219.json",
+            "selected": "ADV_SEL_subaru_int_down_01",
+            "additionalEvidence": [
+              {
+                "audit": "review/restoration-audits/royal-capital-20261111-repair/p29-10040002-memory-points-20261219.json",
+                "at": 0.423,
+                "variant": "selected"
+              }
+            ]
+          },
+          "recordedLockVisible": true,
+          "choicePreviewSlots": [],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-29",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p29-10040002-memory-points-20261219.json"
+          },
+          "gainPointsSource": "no_visible_delta",
+          "gainPointsEvidence": {
+            "recordingId": "bili-capital-29",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p29-10040002-memory-points-20261219.json",
+            "originalServerResponseRecovered": false
+          }
         },
         {
           "branchId": 43,
@@ -597,7 +634,26 @@
           ],
           "gainPointsRecovered": false,
           "sourceQuote": "まずは冷静に、\n今までの状況を振り返ってみるか",
-          "sourceLabel": "まず情報整理"
+          "sourceLabel": "まず情報整理",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_int_down",
+            "normal": "ADV_SEL_subaru_int_down_02",
+            "selected": "ADV_SEL_subaru_int_down_01",
+            "recordingId": "bili-capital-28",
+            "at": 229.456,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-memory-points-20261219.json"
+          },
+          "choicePreviewSlots": [],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-28",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-memory-points-20261219.json"
+          },
+          "gainPointsSource": "no_visible_delta",
+          "gainPointsEvidence": {
+            "recordingId": "bili-capital-28",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-memory-points-20261219.json",
+            "originalServerResponseRecovered": false
+          }
         }
       ],
       "repairEvidence": {
@@ -962,6 +1018,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-voices-20261217.json",
               "node": 4
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p28-10040002-subaru-entry-4-20261219/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-28",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-subaru-entry-4-20261219.json",
+              "node": 4
+            }
           }
         ]
       }
@@ -995,7 +1062,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -1274,6 +1341,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-voices-20261217.json",
               "node": 5
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p28-10040002-subaru-entry-4-20261219/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-28",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-subaru-entry-4-20261219.json",
+              "node": 5
+            }
           }
         ]
       }
@@ -1448,7 +1526,34 @@
           ],
           "gainPointsRecovered": false,
           "sourceQuote": "今まで何回か、\nこいつの袋を開けてるわけだが……",
-          "sourceLabel": "記憶の確認"
+          "sourceLabel": "記憶の確認",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_int_down",
+            "normal": "ADV_SEL_subaru_int_down_02",
+            "recordingId": "bili-capital-28",
+            "at": 251.056,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-memory-points-20261219.json",
+            "selected": "ADV_SEL_subaru_int_down_01",
+            "additionalEvidence": [
+              {
+                "audit": "review/restoration-audits/royal-capital-20261111-repair/p31-10040002-memory-points-20261219.json",
+                "at": 2.423,
+                "variant": "selected"
+              }
+            ]
+          },
+          "recordedLockVisible": true,
+          "choicePreviewSlots": [],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-31",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p31-10040002-memory-points-20261219.json"
+          },
+          "gainPointsSource": "no_visible_delta",
+          "gainPointsEvidence": {
+            "recordingId": "bili-capital-31",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p31-10040002-memory-points-20261219.json",
+            "originalServerResponseRecovered": false
+          }
         },
         {
           "branchId": 63,
@@ -1519,8 +1624,32 @@
             }
           ],
           "gainPointsRecovered": false,
-          "sourceQuote": "まあ、こいつは関係ないか。\nひとまず置いとこう",
-          "sourceLabel": "時間がない"
+          "sourceQuote": "まぁ、こいつは関係ないか。\nひとまず置いとこう",
+          "sourceLabel": "時間がない",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_int_down",
+            "normal": "ADV_SEL_subaru_int_down_02",
+            "selected": "ADV_SEL_subaru_int_down_01",
+            "recordingId": "bili-capital-28",
+            "at": 251.056,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-memory-points-20261219.json"
+          },
+          "choicePreviewSlots": [],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-28",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-memory-points-20261219.json"
+          },
+          "gainPointsSource": "no_visible_delta",
+          "gainPointsEvidence": {
+            "recordingId": "bili-capital-28",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-memory-points-20261219.json",
+            "originalServerResponseRecovered": false
+          },
+          "sourceQuoteEvidence": {
+            "recordingId": "bili-capital-28",
+            "at": 263.823,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-choice-observations-20261219.json"
+          }
         }
       ],
       "repairEvidence": {
@@ -1895,7 +2024,8 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
+        "motion.face",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -2165,6 +2295,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p28-10040002-subaru-entry-4-20261219/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-28",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-subaru-entry-4-20261219.json",
+              "node": 7
+            }
           }
         ]
       }
@@ -2228,7 +2369,7 @@
         "bg_music",
         "bg_picture",
         "character_image",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_command_phase",
         "original_scenario_id",
@@ -2340,7 +2481,34 @@
           ],
           "gainPointsRecovered": false,
           "sourceQuote": "荷物を広げて、袋の中身をあらためてた。\nで、その音を聞きつけて……",
-          "sourceLabel": "コンビニ袋"
+          "sourceLabel": "コンビニ袋",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_int_down",
+            "normal": "ADV_SEL_subaru_int_down_02",
+            "recordingId": "bili-capital-28",
+            "at": 272.656,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-memory-points-20261219.json",
+            "selected": "ADV_SEL_subaru_int_down_01",
+            "additionalEvidence": [
+              {
+                "audit": "review/restoration-audits/royal-capital-20261111-repair/p33-10040002-memory-points-20261219.json",
+                "at": 0.823,
+                "variant": "selected"
+              }
+            ]
+          },
+          "recordedLockVisible": true,
+          "choicePreviewSlots": [],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-33",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p33-10040002-memory-points-20261219.json"
+          },
+          "gainPointsSource": "no_visible_delta",
+          "gainPointsEvidence": {
+            "recordingId": "bili-capital-33",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p33-10040002-memory-points-20261219.json",
+            "originalServerResponseRecovered": false
+          }
         },
         {
           "branchId": 83,
@@ -2413,7 +2581,26 @@
           ],
           "gainPointsRecovered": false,
           "sourceQuote": "そこの路地に入った。\nそうすると、俺はたぶん、\nまたあのトンチンカンに絡まれる",
-          "sourceLabel": "チンピラに遭う"
+          "sourceLabel": "チンピラに遭う",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_int_down",
+            "normal": "ADV_SEL_subaru_int_down_02",
+            "selected": "ADV_SEL_subaru_int_down_01",
+            "recordingId": "bili-capital-28",
+            "at": 272.656,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-memory-points-20261219.json"
+          },
+          "choicePreviewSlots": [],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-28",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-memory-points-20261219.json"
+          },
+          "gainPointsSource": "no_visible_delta",
+          "gainPointsEvidence": {
+            "recordingId": "bili-capital-28",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-memory-points-20261219.json",
+            "originalServerResponseRecovered": false
+          }
         }
       ],
       "repairEvidence": {
@@ -2767,6 +2954,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p28-10040002-subaru-entry-4-20261219/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-28",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-subaru-entry-4-20261219.json",
+              "node": 8
+            }
           }
         ]
       }
@@ -2800,7 +2998,8 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
+        "motion.face",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -3079,6 +3278,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-voices-20261217.json",
               "node": 9
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p28-10040002-subaru-entry-4-20261219/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-28",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-subaru-entry-4-20261219.json",
+              "node": 9
+            }
           }
         ]
       }
@@ -3142,7 +3352,8 @@
         "bg_music",
         "bg_picture",
         "character_image",
-        "motion",
+        "motion.extra",
+        "motion.face",
         "native_array_order",
         "original_command_phase",
         "original_scenario_id",
@@ -3254,7 +3465,34 @@
           ],
           "gainPointsRecovered": false,
           "sourceQuote": "その前にあの子を捜すと……",
-          "sourceLabel": "あの子を捜す"
+          "sourceLabel": "あの子を捜す",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_int_down",
+            "normal": "ADV_SEL_subaru_int_down_02",
+            "recordingId": "bili-capital-28",
+            "at": 300.656,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-memory-points-20261219.json",
+            "selected": "ADV_SEL_subaru_int_down_01",
+            "additionalEvidence": [
+              {
+                "audit": "review/restoration-audits/royal-capital-20261111-repair/p35-10040002-memory-points-20261219.json",
+                "at": 0.823,
+                "variant": "selected"
+              }
+            ]
+          },
+          "recordedLockVisible": true,
+          "choicePreviewSlots": [],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-35",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p35-10040002-memory-points-20261219.json"
+          },
+          "gainPointsSource": "no_visible_delta",
+          "gainPointsEvidence": {
+            "recordingId": "bili-capital-35",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p35-10040002-memory-points-20261219.json",
+            "originalServerResponseRecovered": false
+          }
         },
         {
           "branchId": 103,
@@ -3327,7 +3565,26 @@
           ],
           "gainPointsRecovered": false,
           "sourceQuote": "考え事に気を取られて、\nチンピラを適当にあしらうと……",
-          "sourceLabel": "同じ道をたどる"
+          "sourceLabel": "同じ道をたどる",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_int_down",
+            "normal": "ADV_SEL_subaru_int_down_02",
+            "selected": "ADV_SEL_subaru_int_down_01",
+            "recordingId": "bili-capital-28",
+            "at": 300.656,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-memory-points-20261219.json"
+          },
+          "choicePreviewSlots": [],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-28",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-memory-points-20261219.json"
+          },
+          "gainPointsSource": "no_visible_delta",
+          "gainPointsEvidence": {
+            "recordingId": "bili-capital-28",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-memory-points-20261219.json",
+            "originalServerResponseRecovered": false
+          }
         }
       ],
       "repairEvidence": {
@@ -3742,6 +3999,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p28-10040002-subaru-entry-4-20261219/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-28",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-subaru-entry-4-20261219.json",
+              "node": 10
+            }
           }
         ]
       }
@@ -3775,7 +4043,8 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
+        "motion.face",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -4105,6 +4374,17 @@
                   "character"
                 ]
               }
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p28-10040002-subaru-entry-4-20261219/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-28",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-subaru-entry-4-20261219.json",
+              "node": 11
             }
           }
         ]
@@ -4521,14 +4801,13 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -4547,8 +4826,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         },
         {
@@ -4855,6 +5133,28 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p28-10040002-subaru-entry-4-20261219/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-28",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-subaru-entry-4-20261219.json",
+              "node": 13
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p28-10040002-separated-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-28",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040002-separated-voices-20261219.json",
+              "node": 13
+            }
           }
         ]
       }
@@ -4907,8 +5207,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -4927,8 +5226,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         }
       ],
@@ -5230,6 +5528,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p29-10040002-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-29",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p29-10040002-voices-20261219.json",
+              "node": 14
+            }
           }
         ]
       }
@@ -5274,7 +5583,6 @@
       "unknownFields": [
         "bg_music",
         "bg_picture",
-        "character",
         "character_image",
         "command",
         "motion",
@@ -5283,8 +5591,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -5295,7 +5602,6 @@
           "fields": [
             "bg_music",
             "bg_picture",
-            "character",
             "character_image",
             "command",
             "motion",
@@ -5304,8 +5610,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         }
       ],
@@ -5359,7 +5664,31 @@
           "packet": "/home/rikka/Projects/stella/artifacts/zh-dialogue-20261214/common/packet-10040002.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
-        }
+        },
+        "performance": [
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p31-10040002-cast-20261219/fields.json",
+            "fields": [
+              "character"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-31",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p31-10040002-cast-20261219.json",
+              "node": 15
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p31-10040002-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-31",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p31-10040002-voices-20261219.json",
+              "node": 15
+            }
+          }
+        ]
       }
     },
     "16": {
@@ -5405,7 +5734,6 @@
       "unknownFields": [
         "bg_music",
         "bg_picture",
-        "character",
         "character_image",
         "command",
         "motion",
@@ -5426,7 +5754,6 @@
           "fields": [
             "bg_music",
             "bg_picture",
-            "character",
             "character_image",
             "command",
             "motion",
@@ -5493,7 +5820,20 @@
           "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/graphs/translations-21-31/10040002.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
-        }
+        },
+        "performance": [
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p33-10040002-cast-20261219/fields.json",
+            "fields": [
+              "character"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-33",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p33-10040002-cast-20261219.json",
+              "node": 16
+            }
+          }
+        ]
       }
     },
     "17": {
@@ -5819,7 +6159,6 @@
       "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
       "scenarioId": 2,
       "fields": [
-        "bg_music",
         "character",
         "character_image",
         "command",
@@ -6117,8 +6456,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -6143,8 +6481,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -6155,7 +6492,6 @@
       "fields": [
         "bg_music",
         "bg_picture",
-        "character",
         "character_image",
         "command",
         "motion",
@@ -6164,8 +6500,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -6176,7 +6511,6 @@
       "fields": [
         "bg_music",
         "bg_picture",
-        "character",
         "character_image",
         "command",
         "motion",

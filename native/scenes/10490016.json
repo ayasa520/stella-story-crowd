@@ -49,7 +49,7 @@
       ]
     },
     {
-      "bg_music": "",
+      "bg_music": "bgm_adv_every06_cd3_10",
       "bg_picture": "bg/bg031c_stealshop",
       "character": "",
       "character_image": "",
@@ -197,7 +197,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_egao",
       "msg_character": "スバル",
       "msg_text": "罗姆爷，还活着啊！",
       "position": "",
@@ -281,7 +281,7 @@
             0,
             0,
             0,
-            0
+            5
           ],
           "msg_quote": "这样好吗？这老爷子也是偷你徽章的同伙啊。",
           "msg_quote_subject": "提醒"
@@ -315,7 +315,7 @@
       "se": "",
       "talk_chara": "",
       "video": "",
-      "voice": "",
+      "voice": "vo_adv_emilia,advg_emilia_aiduchi",
       "scenario_id": 7,
       "uniq_id": 1049001600007,
       "is_root": 0,
@@ -323,7 +323,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "PlayFX,\"adv_ef_recovery01\"\nSE,\"magic_heal01\"",
         ""
       ],
       "branch_list": [
@@ -404,7 +404,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_tameiki,face_oioi",
       "msg_character": "スバル",
       "msg_text": "哈哈……",
       "position": "",
@@ -420,7 +420,7 @@
       "command": [
         "",
         "",
-        ""
+        "Tap\nWipeOut,\"wipe_side_L\",\"\",0\nCardOut"
       ],
       "branch_list": [
         {
@@ -448,7 +448,7 @@
       ]
     },
     {
-      "bg_music": "",
+      "bg_music": "bgm_adv_only01_cd2_24",
       "bg_picture": "",
       "character": "",
       "character_image": "",
@@ -467,7 +467,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "WipeIn",
         ""
       ],
       "branch_list": [
@@ -524,12 +524,60 @@
             {
               "uniq_id": 1049001610111,
               "transition_id": 11101,
-              "next_scenario_id": 12,
+              "next_scenario_id": 37,
               "next_scenario_label": ""
             }
           ],
           "uniq_id": 1049001610111,
           "branch_id": 111,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
+      "bg_picture": "",
+      "character": "",
+      "character_image": "",
+      "motion": "",
+      "msg_character": "",
+      "msg_text": "",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "adv_movie_10306",
+      "voice": "",
+      "scenario_id": 37,
+      "uniq_id": 1049001600037,
+      "is_root": 0,
+      "scenario_type": 3,
+      "battle_stage_id": 0,
+      "command": [
+        "",
+        "",
+        ""
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1049001610371,
+              "transition_id": 37101,
+              "next_scenario_id": 12,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1049001610371,
+          "branch_id": 371,
           "type": 1,
           "quote_voice": "",
           "gain_points": [
@@ -747,7 +795,7 @@
       "se": "",
       "talk_chara": "",
       "video": "",
-      "voice": "",
+      "voice": "vo_adv_reinhard,advk_reinhard_kakugo",
       "scenario_id": 16,
       "uniq_id": 1049001600016,
       "is_root": 0,
@@ -899,7 +947,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "SE,\"wilhelm_attack01\"\nPlayFX,\"adv_ef_zangeki02\"\nWait,800",
         ""
       ],
       "branch_list": [
@@ -980,7 +1028,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_normal,face_bikkuri",
       "msg_character": "スバル",
       "msg_text": "还有第二把刀，莱因哈鲁特！",
       "position": "",
@@ -1042,7 +1090,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "PlayFX,\"adv_ef_zangeki02\"\nSE,\"wilhelm_attack01\"",
         "",
         ""
       ],
@@ -1110,8 +1158,8 @@
           "quote_voice": "",
           "gain_points": [
             0,
-            0,
-            0,
+            5,
+            5,
             0
           ],
           "msg_quote": "因为有过亲身经历！",
@@ -1251,7 +1299,7 @@
       "command": [
         "",
         "",
-        ""
+        "SE,\"wilhelm_attack01\"\nPlayFX,\"adv_ef_flash02\""
       ],
       "branch_list": [
         {
@@ -1283,7 +1331,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_odoroku",
       "msg_character": "スバル",
       "msg_text": "难道连莱因哈鲁特，也没有能定胜负的招数……",
       "position": "",
@@ -1297,9 +1345,9 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
+        "PlayFX,\"adv_ef_zangeki02\"\nSE,\"weapon_clash01\"",
         "",
-        "",
-        ""
+        "SE,\"wilhelm_attack01\"\nPlayFX,\"adv_ef_flash02\""
       ],
       "branch_list": [
         {
@@ -1345,9 +1393,9 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
-        "",
-        ""
+        "PlayFX,\"adv_ef_zangeki02\"\nSE,\"weapon_clash01\"",
+        "PlayFX,\"adv_ef_recovery01\"\nSE,\"magic_heal01\"",
+        "SE,\"wilhelm_attack01\"\nPlayFX,\"adv_ef_flash02\""
       ],
       "branch_list": [
         {
@@ -1379,7 +1427,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_normal,face_odoroku",
       "msg_character": "スバル",
       "msg_text": "这两件事有什么关系？",
       "position": "",
@@ -1393,9 +1441,9 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
+        "PlayFX,\"adv_ef_zangeki02\"\nSE,\"weapon_clash01\"",
         "",
-        "",
-        ""
+        "SE,\"wilhelm_attack01\"\nPlayFX,\"adv_ef_flash02\""
       ],
       "branch_list": [
         {
@@ -1441,7 +1489,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "PlayFX,\"adv_ef_zangeki02\"\nSE,\"weapon_clash01\"",
         "",
         ""
       ],
@@ -1482,7 +1530,7 @@
       "se": "",
       "talk_chara": "",
       "video": "",
-      "voice": "",
+      "voice": "vo_adv_emilia,advg_emilia_ando",
       "scenario_id": 31,
       "uniq_id": 1049001600031,
       "is_root": 0,
@@ -1490,7 +1538,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "PlayFX,\"adv_ef_recovery01\"\nSE,\"magic_heal01\"\nWait,3000",
         ""
       ],
       "branch_list": [
@@ -1523,7 +1571,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_normal,face_odoroku",
       "msg_character": "スバル",
       "msg_text": "啊，嗯。",
       "position": "",
@@ -1620,9 +1668,9 @@
           "quote_voice": "",
           "gain_points": [
             0,
+            10,
             0,
-            0,
-            0
+            10
           ],
           "msg_quote": "现在可以全力出手了，莱因哈鲁特！",
           "msg_quote_subject": "详细地说"

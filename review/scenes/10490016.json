@@ -142,7 +142,6 @@
         }
       ],
       "unknownFields": [
-        "bg_music",
         "character",
         "character_image",
         "command",
@@ -162,7 +161,6 @@
           "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
           "scenarioId": 2,
           "fields": [
-            "bg_music",
             "character",
             "character_image",
             "command",
@@ -251,6 +249,17 @@
                 "time": 164.35
               },
               "decision": "Original recording and native background visually match."
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490016-bgm-entry-20261219/fields.json",
+            "fields": [
+              "bg_music"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-bgm-entry-20261219.json",
+              "node": 2
             }
           }
         ]
@@ -598,7 +607,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -715,6 +724,17 @@
                 "data/native_recovery/royal-capital-20261110/repair-20261111/episode13-scene-identities-20261121-v1/character_decisions.json": "57657051b0bdaaf570e00f5e59bf00692947291dc5543e48d5adf849731dba49",
                 "data/native_recovery/royal-capital-20261110/repair-20261111/episode13-scene-identities-20261121-v1/s10490016-frame-index.json": "482c1fa8cd65c3ce4d57eb9a85fd6471b74d70cb78906836e079fd1f2c9b599c"
               }
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490016-subaru-entry-5-20261219/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-subaru-entry-5-20261219.json",
+              "node": 5
             }
           }
         ]
@@ -835,9 +855,43 @@
               "recordingId": "bili-capital-43"
             }
           ],
-          "gainPointsRecovered": false,
+          "gainPointsRecovered": true,
           "sourceQuote": "いいのか？\nこの爺さん、お前の徽章を盗んだ一味だぜ？",
-          "sourceLabel": "忠告する"
+          "sourceLabel": "忠告する",
+          "gainPointsSource": "recorded_hud",
+          "gainPointsEvidence": {
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-choice-points-20261219.json",
+            "recordingId": "bili-capital-43",
+            "at": 186.523,
+            "originalServerResponseRecovered": false
+          },
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_charm_up",
+            "normal": "ADV_SEL_subaru_charm_up_02",
+            "selected": "ADV_SEL_subaru_charm_up_01",
+            "recordingId": "bili-capital-43",
+            "at": 176.523,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-choice-portraits-20261219.json"
+          },
+          "choicePreviewSlots": [
+            4
+          ],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-43",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-memory-points-20261219.json"
+          },
+          "recordedCrystalBonus": {
+            "recordingId": "bili-capital-43",
+            "at": 187.789,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-choice-observations-20261219.json",
+            "values": [
+              0,
+              0,
+              0,
+              10
+            ],
+            "accountSpecific": true
+          }
         },
         {
           "branchId": 63,
@@ -878,7 +932,14 @@
           ],
           "gainPointsRecovered": false,
           "sourceQuote": "",
-          "sourceLabel": "呆れる"
+          "sourceLabel": "呆れる",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_nori_up",
+            "normal": "ADV_SEL_subaru_nori_up_02",
+            "recordingId": "bili-capital-43",
+            "at": 176.523,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-choice-portraits-20261219.json"
+          }
         }
       ],
       "repairEvidence": {
@@ -975,8 +1036,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -995,8 +1055,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         },
         {
@@ -1078,6 +1137,29 @@
                 "data/native_recovery/royal-capital-20261110/repair-20261111/episode13-scene-identities-20261121-v1/character_decisions.json": "57657051b0bdaaf570e00f5e59bf00692947291dc5543e48d5adf849731dba49",
                 "data/native_recovery/royal-capital-20261110/repair-20261111/episode13-scene-identities-20261121-v1/s10490016-frame-index.json": "482c1fa8cd65c3ce4d57eb9a85fd6471b74d70cb78906836e079fd1f2c9b599c"
               }
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490016-separated-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-separated-voices-20261219.json",
+              "node": 7
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490016-adjacent-impacts-20261219/fields.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-adjacent-impacts-20261219.json",
+              "node": 7,
+              "originalCommandPhaseRecovered": false
             }
           }
         ]
@@ -1269,7 +1351,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -1370,6 +1452,29 @@
               "originalCommandPhaseRecovered": false,
               "rootDecision": "Accept only this resource/character field from the independently reviewed full entry/current-panel/exit sequence; original motion/FX/command phase/timing remain unknown."
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490016-subaru-entry-5-20261219/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-subaru-entry-5-20261219.json",
+              "node": 9
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490016-horizontal-wipes-20261219/fields.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-horizontal-wipes-20261219.json",
+              "node": 9,
+              "originalCommandPhaseRecovered": false
+            }
           }
         ]
       }
@@ -1412,7 +1517,6 @@
         }
       ],
       "unknownFields": [
-        "bg_music",
         "bg_picture",
         "character",
         "character_image",
@@ -1433,7 +1537,6 @@
           "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
           "scenarioId": 10,
           "fields": [
-            "bg_music",
             "bg_picture",
             "character",
             "character_image",
@@ -1496,7 +1599,32 @@
           "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-high/10490016.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
-        }
+        },
+        "performance": [
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490016-bgm-entry-20261219/fields.json",
+            "fields": [
+              "bg_music"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-bgm-entry-20261219.json",
+              "node": 10
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490016-horizontal-wipes-20261219/fields.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-horizontal-wipes-20261219.json",
+              "node": 10,
+              "originalCommandPhaseRecovered": false
+            }
+          }
+        ]
       }
     },
     "11": {
@@ -1604,9 +1732,10 @@
                 "witnessTime": 208
               },
               "rootReviewWitnessTime": 208,
-              "nextStableKey": "s10490016-p43-at0221",
-              "basis": "Consecutive fixed recording anchors inside one manually identified scene.",
-              "recordingId": "bili-capital-43"
+              "nextStableKey": "s10490016-p43-after-11-recorded-card",
+              "basis": "Separate square movie, with no dialogue card, in the recorded interval.",
+              "recordingId": "bili-capital-43",
+              "visualProof": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-after-11-20261219.json"
             }
           ],
           "gainPointsRecovered": false
@@ -2328,8 +2457,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -2348,8 +2476,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         }
       ],
@@ -2437,6 +2564,17 @@
                 "data/native_recovery/royal-capital-20261110/repair-20261111/episode13-scene-identities-20261121-v1/character_decisions.json": "57657051b0bdaaf570e00f5e59bf00692947291dc5543e48d5adf849731dba49",
                 "data/native_recovery/royal-capital-20261110/repair-20261111/episode13-scene-identities-20261121-v1/s10490016-frame-index.json": "482c1fa8cd65c3ce4d57eb9a85fd6471b74d70cb78906836e079fd1f2c9b599c"
               }
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490016-additional-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-additional-voices-20261219.json",
+              "node": 16
             }
           }
         ]
@@ -2881,6 +3019,18 @@
                 "data/native_recovery/royal-capital-20261110/repair-20261111/episode13-scene-identities-20261121-v1/s10490016-frame-index.json": "482c1fa8cd65c3ce4d57eb9a85fd6471b74d70cb78906836e079fd1f2c9b599c"
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490016-blue-arcs-20261219/fields.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-blue-arcs-20261219.json",
+              "node": 19,
+              "originalCommandPhaseRecovered": false
+            }
           }
         ]
       }
@@ -3057,7 +3207,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -3174,6 +3324,17 @@
             "evidence": {
               "recordingId": "bili-capital-43",
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-voices-20261217.json",
+              "node": 21
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490016-subaru-entry-21-20261219/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-subaru-entry-21-20261219.json",
               "node": 21
             }
           }
@@ -3341,6 +3502,18 @@
                 "data/native_recovery/royal-capital-20261110/repair-20261111/episode13-scene-identities-20261121-v1/s10490016-frame-index.json": "482c1fa8cd65c3ce4d57eb9a85fd6471b74d70cb78906836e079fd1f2c9b599c"
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490016-adjacent-impacts-20261219/fields.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-adjacent-impacts-20261219.json",
+              "node": 22,
+              "originalCommandPhaseRecovered": false
+            }
           }
         ]
       }
@@ -3454,9 +3627,32 @@
               "recordingId": "bili-capital-43"
             }
           ],
-          "gainPointsRecovered": false,
+          "gainPointsRecovered": true,
           "sourceQuote": "実体験があったんでな！",
-          "sourceLabel": "誇る"
+          "sourceLabel": "誇る",
+          "gainPointsSource": "recorded_hud",
+          "gainPointsEvidence": {
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-choice-points-20261219.json",
+            "recordingId": "bili-capital-43",
+            "at": 285.523,
+            "originalServerResponseRecovered": false
+          },
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_courage_up",
+            "normal": "ADV_SEL_subaru_courage_up_02",
+            "selected": "ADV_SEL_subaru_courage_up_01",
+            "recordingId": "bili-capital-43",
+            "at": 272.523,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-choice-portraits-20261219.json"
+          },
+          "choicePreviewSlots": [
+            2,
+            3
+          ],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-43",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-memory-points-20261219.json"
+          }
         },
         {
           "branchId": 233,
@@ -3497,7 +3693,14 @@
           ],
           "gainPointsRecovered": false,
           "sourceQuote": "",
-          "sourceLabel": "濁す"
+          "sourceLabel": "濁す",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_int_up",
+            "normal": "ADV_SEL_subaru_int_up_02",
+            "recordingId": "bili-capital-43",
+            "at": 272.523,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-choice-portraits-20261219.json"
+          }
         }
       ],
       "repairEvidence": {
@@ -4011,6 +4214,18 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-voices-20261217.json",
               "node": 26
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490016-blue-arcs-20261219/fields.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-blue-arcs-20261219.json",
+              "node": 26,
+              "originalCommandPhaseRecovered": false
+            }
           }
         ]
       }
@@ -4044,7 +4259,8 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
+        "motion.face",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -4145,6 +4361,29 @@
               "recordingId": "bili-capital-43",
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-voices-20261217.json",
               "node": 27
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490016-subaru-entry-27-20261219/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-subaru-entry-27-20261219.json",
+              "node": 27
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490016-blue-arcs-20261219/fields.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-blue-arcs-20261219.json",
+              "node": 27,
+              "originalCommandPhaseRecovered": false
             }
           }
         ]
@@ -4289,6 +4528,18 @@
                 "data/native_recovery/royal-capital-20261110/repair-20261111/episode13-scene-identities-20261121-v1/s10490016-frame-index.json": "482c1fa8cd65c3ce4d57eb9a85fd6471b74d70cb78906836e079fd1f2c9b599c"
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490016-blue-arcs-20261219/fields.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-blue-arcs-20261219.json",
+              "node": 28,
+              "originalCommandPhaseRecovered": false
+            }
           }
         ]
       }
@@ -4322,7 +4573,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -4414,6 +4665,29 @@
               "fxAccepted": false,
               "originalCommandPhaseRecovered": false,
               "rootDecision": "Accept only this resource/character field from the independently reviewed full entry/current-panel/exit sequence; original motion/FX/command phase/timing remain unknown."
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490016-subaru-entry-27-20261219/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-subaru-entry-27-20261219.json",
+              "node": 29
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490016-blue-arcs-20261219/fields.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-blue-arcs-20261219.json",
+              "node": 29,
+              "originalCommandPhaseRecovered": false
             }
           }
         ]
@@ -4558,6 +4832,18 @@
                 "data/native_recovery/royal-capital-20261110/repair-20261111/episode13-scene-identities-20261121-v1/s10490016-frame-index.json": "482c1fa8cd65c3ce4d57eb9a85fd6471b74d70cb78906836e079fd1f2c9b599c"
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490016-blue-arcs-20261219/fields.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-blue-arcs-20261219.json",
+              "node": 30,
+              "originalCommandPhaseRecovered": false
+            }
           }
         ]
       }
@@ -4597,8 +4883,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ],
       "issues": [
         {
@@ -4617,8 +4902,7 @@
             "position",
             "se",
             "talk_chara",
-            "video",
-            "voice"
+            "video"
           ]
         },
         {
@@ -4701,6 +4985,29 @@
                 "data/native_recovery/royal-capital-20261110/repair-20261111/episode13-scene-identities-20261121-v1/s10490016-frame-index.json": "482c1fa8cd65c3ce4d57eb9a85fd6471b74d70cb78906836e079fd1f2c9b599c"
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490016-separated-voices-20261219/fields.json",
+            "fields": [
+              "voice"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-separated-voices-20261219.json",
+              "node": 31
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490016-blue-arcs-20261219/fields.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-blue-arcs-20261219.json",
+              "node": 31,
+              "originalCommandPhaseRecovered": false
+            }
           }
         ]
       }
@@ -4734,7 +5041,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -4843,6 +5150,17 @@
                 "data/native_recovery/royal-capital-20261110/repair-20261111/episode13-scene-identities-20261121-v1/character_decisions.json": "57657051b0bdaaf570e00f5e59bf00692947291dc5543e48d5adf849731dba49",
                 "data/native_recovery/royal-capital-20261110/repair-20261111/episode13-scene-identities-20261121-v1/s10490016-frame-index.json": "482c1fa8cd65c3ce4d57eb9a85fd6471b74d70cb78906836e079fd1f2c9b599c"
               }
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p43-10490016-subaru-entry-27-20261219/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-43",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-subaru-entry-27-20261219.json",
+              "node": 32
             }
           }
         ]
@@ -4962,7 +5280,14 @@
           ],
           "gainPointsRecovered": false,
           "sourceQuote": "",
-          "sourceLabel": "ざっくり"
+          "sourceLabel": "ざっくり",
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_nori_up",
+            "normal": "ADV_SEL_subaru_nori_up_02",
+            "recordingId": "bili-capital-43",
+            "at": 336.023,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-choice-portraits-20261219.json"
+          }
         },
         {
           "branchId": 333,
@@ -5002,9 +5327,44 @@
               "recordingId": "bili-capital-43"
             }
           ],
-          "gainPointsRecovered": false,
+          "gainPointsRecovered": true,
           "sourceQuote": "今から全力を出していいぞ、ラインハルト！",
-          "sourceLabel": "細かく"
+          "sourceLabel": "細かく",
+          "gainPointsSource": "recorded_hud",
+          "gainPointsEvidence": {
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-choice-points-20261219.json",
+            "recordingId": "bili-capital-43",
+            "at": 346.523,
+            "originalServerResponseRecovered": false
+          },
+          "choicePortrait": {
+            "family": "ADV_SEL_subaru_courage_up",
+            "normal": "ADV_SEL_subaru_courage_up_02",
+            "selected": "ADV_SEL_subaru_courage_up_01",
+            "recordingId": "bili-capital-43",
+            "at": 336.023,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-choice-portraits-20261219.json"
+          },
+          "choicePreviewSlots": [
+            2,
+            4
+          ],
+          "choicePreviewEvidence": {
+            "recordingId": "bili-capital-43",
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-memory-points-20261219.json"
+          },
+          "recordedCrystalBonus": {
+            "recordingId": "bili-capital-43",
+            "at": 347.789,
+            "audit": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-choice-observations-20261219.json",
+            "values": [
+              0,
+              0,
+              0,
+              10
+            ],
+            "accountSpecific": true
+          }
         }
       ],
       "repairEvidence": {
@@ -5504,6 +5864,92 @@
           }
         ]
       }
+    },
+    "37": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10490016-p43-after-11-recorded-card",
+      "sourceText": "",
+      "translation": "",
+      "sourceSpeaker": "",
+      "recordings": [
+        {
+          "segmentId": "p43-s10490016",
+          "recordingId": "bili-capital-43",
+          "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/43 13本篇「从零开始的异世界生活」.mp4",
+          "sourceSha256": "4298a77de3b84ce064e38eb121583579d472112fcdfb6c0fe3e36c7b44441b79",
+          "start": 210.889,
+          "end": 218.289,
+          "sourceAnchorSeconds": 212.056,
+          "visualTime": 212.056,
+          "visualReviewer": "Independent source reviews",
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-after-11-20261219.json"
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "voice"
+      ],
+      "issues": [
+        {
+          "code": "performance_unrecovered",
+          "severity": "warning",
+          "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+          "scenarioId": 37,
+          "fields": [
+            "bg_music",
+            "bg_picture",
+            "character",
+            "character_image",
+            "command",
+            "motion",
+            "native_array_order",
+            "original_command_phase",
+            "original_scenario_id",
+            "position",
+            "se",
+            "talk_chara",
+            "voice"
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "branchId": 371,
+          "stableKey": "s10490016-p43-after-11-recorded-card-next",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "gainPointsRecovered": false,
+          "evidence": [
+            {
+              "segmentId": "p43-s10490016",
+              "recordingId": "bili-capital-43",
+              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/43 13本篇「从零开始的异世界生活」.mp4",
+              "sourceSha256": "4298a77de3b84ce064e38eb121583579d472112fcdfb6c0fe3e36c7b44441b79",
+              "start": 210.889,
+              "end": 218.289,
+              "sourceAnchorSeconds": 212.056,
+              "visualTime": 212.056,
+              "visualReviewer": "Independent source reviews",
+              "evidence": "review/restoration-audits/royal-capital-20261111-repair/p43-10490016-after-11-20261219.json",
+              "nextStableKey": "s10490016-p43-at0221",
+              "basis": "Separate square movie, with no dialogue card, in the recorded interval."
+            }
+          ]
+        }
+      ]
     }
   },
   "issues": [
@@ -5544,7 +5990,6 @@
       "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
       "scenarioId": 2,
       "fields": [
-        "bg_music",
         "character",
         "character_image",
         "command",
@@ -5660,8 +6105,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -5722,7 +6166,6 @@
       "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
       "scenarioId": 10,
       "fields": [
-        "bg_music",
         "bg_picture",
         "character",
         "character_image",
@@ -5754,6 +6197,27 @@
         "se",
         "talk_chara",
         "video",
+        "voice"
+      ]
+    },
+    {
+      "code": "performance_unrecovered",
+      "severity": "warning",
+      "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+      "scenarioId": 37,
+      "fields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
         "voice"
       ]
     },
@@ -5868,8 +6332,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -6240,8 +6703,7 @@
         "position",
         "se",
         "talk_chara",
-        "video",
-        "voice"
+        "video"
       ]
     },
     {
@@ -6464,6 +6926,11 @@
       "stableKey": "s10490016-p43-at0208",
       "scenarioId": 11,
       "order": 2180.0
+    },
+    {
+      "stableKey": "s10490016-p43-after-11-recorded-card",
+      "scenarioId": 37,
+      "order": 2245.0
     },
     {
       "stableKey": "s10490016-p43-at0221",
