@@ -1,0 +1,4160 @@
+{
+  "recordingId": "bili-capital-14",
+  "sourceFile": "14 7本篇Ver蜜蜜·后篇「蜜蜜的报恩」.mp4",
+  "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1",
+  "findings": {
+    "35": {
+      "command": {
+        "previous": [
+          "",
+          "Quake,\"CardQuake\"\nPlayFX,\"adv_ef_flash01\"\nSE,\"bump01\"\nWait,600",
+          ""
+        ],
+        "scope": "Correct only the measured vertical position. No second flash. Retain the validated quake, sound and delay."
+      }
+    }
+  },
+  "voiceMethod": "Independent continuous recording and resource decoding at 32 kHz, after a separate 8/16 kHz shortlist. Calibrate sub-millisecond source-clock drift by native sample rate (ppm is diagnostic only). Check full raw and first-difference peaks, four raw-energy and five first-difference energy partitions. Each pair is signed NCC and linear gain. The preview FLAC and original clip decode identically. A waveform shared with a second cue is tested jointly. Never replay a shared transient twice.",
+  "method": "Observed command equivalents. Phase 0 runs on the emptied stage, phase 1 follows actor entry and precedes the panel, phase 2 follows the last glyph. Keep normal user advance unless the transition has its own documented exit. Measured inter-effect delays are authored timing equivalents, not literal recovered command strings. Do not translate a device audio/video offset into a per-cue wait.",
+  "originalCsvRecovered": false,
+  "originalCommandPhaseRecovered": false,
+  "sound": {},
+  "effects": {
+    "adv_ef_flash01": {
+      "original": {
+        "path": "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/adv_ef_flash01.prefab",
+        "sha256": "d05e8fe375d7667081e93ae20891a33f2765a2325ce847b437408c63d666a117"
+      },
+      "systems": [
+        "ef",
+        "suji"
+      ],
+      "keepTime": 2.0,
+      "autoDestroyEnabled": true
+    }
+  },
+  "visual": [],
+  "scriptTimingRecovered": false,
+  "verticalOffset": {
+    "reviewer": "/root/otto_motion",
+    "sources": {
+      "artifacts/story-resume-20261219/otto-motion/impact_offsets.py": "bc3612fd568ad6d7899b7015431a0ce6870855a534424b0e3689d2259b3b2511",
+      "artifacts/story-resume-20261219/otto-motion/impact_offset_pack.py": "24015dc02c38a28b33080d32ca348a3191dceda7ffd1eef099b697d3b84ea1d2",
+      "artifacts/story-resume-20261219/otto-motion/trajectory_role.py": "623f3fd67ab122b9f0124bf38eca819456a3df04b4636a41326802dbfc072bbc",
+      "artifacts/story-resume-20261219/otto-motion/quake.py": "401b930cfac43bfeb17481cb49ba0a19919c353ccf38e338cefdf99559fcee65",
+      "artifacts/story-resume-20261219/otto-motion/source_roles.py": "035ad03acf9d05c256f13534dbceb487228752d5abd220c37bdb3576cf9e1f7d",
+      "artifacts/story-resume-20261219/otto-motion/record.py": "0db4362b0d9d5fa6f83efc1b9fc1f3a118c7aee770ed9bb331ac3ee28d689d35",
+      "story_crowd_data/assets/player/effects.json": "83b1cab930aed70f06fa54ef90ea16eac3b2403c4aa807446dc1b62ccef9a4b8",
+      "story_crowd_data/assets/player/manifest.json": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+      "story_crowd_data/assets/player/quake_clips.json": "c7b8a7d2c0df2587204003fda085d5021c3eb97cf6ccaeb7d0691ff103258d1f",
+      "story_crowd_data/assets/player/commands.json": "423603508f08963ba51c9b5ed9fcdd05f925ef453d3554594cc3d47215abba12"
+    },
+    "native": {
+      "camera": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -10.0
+      },
+      "fovDegrees": 30.0,
+      "verticalPixels": 856,
+      "pixelsPerUnitAtZ0": 159.73177456394794,
+      "axis": "Image index y increases down. Native Y increases up. Relative offset is -deltaY * 2 * (z - cameraZ) * tan(fov/2) / 856. Projection uses a common Z=0 and a raw 480x856 recording.",
+      "prefabs": {
+        "adv_ef_flash01": {
+          "source": "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/adv_ef_flash01.prefab",
+          "sha256": "d05e8fe375d7667081e93ae20891a33f2765a2325ce847b437408c63d666a117",
+          "transforms": [
+            {
+              "name": "suji",
+              "id": "-1901878064275528051",
+              "parent": "6108469077163531459",
+              "localPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "localRotation": {
+                "x": -0.0,
+                "y": -0.0,
+                "z": -0.0,
+                "w": 1.0
+              }
+            },
+            {
+              "name": "ef",
+              "id": "4643141986016642104",
+              "parent": "6108469077163531459",
+              "localPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+              }
+            },
+            {
+              "name": "top",
+              "id": "6108469077163531459",
+              "parent": "8254726534801115673",
+              "localPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+              }
+            },
+            {
+              "name": "ADV_ef_flash01",
+              "id": "8254726534801115673",
+              "parent": "0",
+              "localPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "localRotation": {
+                "x": -0.0,
+                "y": -0.0,
+                "z": -0.0,
+                "w": 1.0
+              }
+            }
+          ],
+          "pivots": [
+            {
+              "name": "ef",
+              "id": "-8840631913594732044",
+              "pivot": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            {
+              "name": "top",
+              "id": "-5531107023304174167",
+              "pivot": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            {
+              "name": "suji",
+              "id": "-2624443370558263410",
+              "pivot": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            }
+          ]
+        },
+        "adv_ef_flash03": {
+          "source": "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/adv_ef_flash03.prefab",
+          "sha256": "ddd143693ad9146ed033c90d1bf37880ea425a5b878249dabcfe77169dd5c082",
+          "transforms": [
+            {
+              "name": "ef",
+              "id": "-8150823947236536605",
+              "parent": "-735900911949426886",
+              "localPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+              }
+            },
+            {
+              "name": "tubu",
+              "id": "-7974156419471266172",
+              "parent": "-8150823947236536605",
+              "localPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+              }
+            },
+            {
+              "name": "top",
+              "id": "-735900911949426886",
+              "parent": "753745339744481527",
+              "localPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+              }
+            },
+            {
+              "name": "ADV_ef_flash03",
+              "id": "753745339744481527",
+              "parent": "0",
+              "localPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "localRotation": {
+                "x": -0.0,
+                "y": -0.0,
+                "z": -0.0,
+                "w": 1.0
+              }
+            },
+            {
+              "name": "suji",
+              "id": "2637803486754443618",
+              "parent": "-735900911949426886",
+              "localPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "localScale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "localRotation": {
+                "x": -0.0,
+                "y": -0.0,
+                "z": -0.0,
+                "w": 1.0
+              }
+            }
+          ],
+          "pivots": [
+            {
+              "name": "tubu",
+              "id": "-2409462225176677402",
+              "pivot": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            {
+              "name": "ef",
+              "id": "2319858409379914413",
+              "pivot": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            {
+              "name": "suji",
+              "id": "4655006991678161435",
+              "pivot": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            {
+              "name": "top",
+              "id": "8178703411185372876",
+              "pivot": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            }
+          ]
+        }
+      },
+      "sharedSystems": {
+        "ef": {
+          "fieldsDiffer": [
+            "id",
+            "sub"
+          ],
+          "texture": "fx-texture-6509005618617200518.png",
+          "UV": {
+            "enabled": true,
+            "mode": 0,
+            "timeMode": 0,
+            "fps": 30.0,
+            "frameOverTime": {
+              "mode": 0,
+              "min": 0.9998999834060669,
+              "max": 0.0,
+              "low": [],
+              "high": []
+            },
+            "startFrame": {
+              "mode": 0,
+              "min": 0.0,
+              "max": 0.0,
+              "low": [],
+              "high": []
+            },
+            "speedRange": {
+              "x": 0.0,
+              "y": 1.0
+            },
+            "tilesX": 4,
+            "tilesY": 4,
+            "animationType": 1,
+            "rowIndex": 2,
+            "cycles": 1.0,
+            "uvChannelMask": -1,
+            "rowMode": 0,
+            "sprites": [
+              {
+                "sprite": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                }
+              }
+            ],
+            "flipU": 0.0,
+            "flipV": 0.0
+          },
+          "speed": 0.0,
+          "shapeEnabled": false,
+          "delay": 0.10000000149011612,
+          "lifetime": 0.15000000596046448,
+          "bursts": [
+            {
+              "time": 0.0,
+              "countCurve": {
+                "mode": 0,
+                "min": 0.0,
+                "max": 2.0,
+                "low": [],
+                "high": []
+              },
+              "cycleCount": 1,
+              "repeatInterval": 0.10999999940395355,
+              "probability": 1.0
+            }
+          ],
+          "sub01": [],
+          "sub03": [
+            {
+              "target": "7158257997906546254",
+              "event": 0,
+              "inherit": 0,
+              "probability": 1.0
+            }
+          ]
+        },
+        "suji": {
+          "fieldsDiffer": [
+            "id"
+          ],
+          "texture": "fx-texture-6509005618617200518.png",
+          "UV": {
+            "enabled": true,
+            "mode": 0,
+            "timeMode": 0,
+            "fps": 30.0,
+            "frameOverTime": {
+              "mode": 0,
+              "min": 0.9998999834060669,
+              "max": 0.25,
+              "low": [],
+              "high": []
+            },
+            "startFrame": {
+              "mode": 0,
+              "min": 0.0,
+              "max": 0.0,
+              "low": [],
+              "high": []
+            },
+            "speedRange": {
+              "x": 0.0,
+              "y": 1.0
+            },
+            "tilesX": 8,
+            "tilesY": 8,
+            "animationType": 1,
+            "rowIndex": 0,
+            "cycles": 1.0,
+            "uvChannelMask": -1,
+            "rowMode": 0,
+            "sprites": [
+              {
+                "sprite": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                }
+              }
+            ],
+            "flipU": 0.0,
+            "flipV": 0.0
+          },
+          "speed": 0.0,
+          "shapeEnabled": false,
+          "delay": 0.0,
+          "lifetime": 0.20000000298023224,
+          "bursts": [
+            {
+              "time": 0.0,
+              "countCurve": {
+                "mode": 0,
+                "min": 0.0,
+                "max": 2.0,
+                "low": [],
+                "high": []
+              },
+              "cycleCount": 1,
+              "repeatInterval": 0.10999999940395355,
+              "probability": 1.0
+            }
+          ],
+          "sub01": [],
+          "sub03": []
+        }
+      },
+      "extra03": {
+        "texture": "story_crowd_data/assets/player/fx-texture-6509005618617200518.png",
+        "sha256": "a1f0ae851257b11d1d5b130ab776c2017dc650a4e8e51a2f6fb68dce3cc18dab",
+        "row": 1,
+        "column": 1,
+        "tileSize": 64,
+        "subOnly": true,
+        "tint": [
+          0.4397446811199188,
+          0.4632353186607361,
+          0.29292821884155273
+        ],
+        "bursts": [
+          {
+            "time": 0.0,
+            "countCurve": {
+              "mode": 0,
+              "min": 0.0,
+              "max": 3.0,
+              "low": [],
+              "high": []
+            },
+            "cycleCount": 2,
+            "repeatInterval": 0.10000000149011612,
+            "probability": 1.0
+          }
+        ],
+        "sizeSpeedLife": {
+          "startSize": [
+            0.10000000149011612,
+            0.20000000298023224
+          ],
+          "startSpeed": [
+            10.0,
+            20.0
+          ],
+          "startLifetime": [
+            0.10000000149011612,
+            0.5
+          ]
+        },
+        "opaqueCount": 1573,
+        "opaqueMedianRGB": [
+          65.9617,
+          67.6324,
+          46.5756
+        ],
+        "matchingRawTexels": 1373
+      },
+      "nativeForm": {
+        "file": "data/localization/ja-originals/skits/13004/822604.json",
+        "sha256": "d9b24844ce04b16eed959e649b0994c3fce452b500f09e8dfccadd4a332dbc84",
+        "samples": [
+          {
+            "scenarioId": 18,
+            "slot": 1,
+            "lines": [
+              "PlayFX,\"adv_ef_flash01\""
+            ]
+          },
+          {
+            "scenarioId": 25,
+            "slot": 1,
+            "lines": [
+              "PlayFX,\"adv_ef_flash01\",0,-1,0"
+            ]
+          },
+          {
+            "scenarioId": 26,
+            "slot": 1,
+            "lines": [
+              "PlayFX,\"adv_ef_flash01\""
+            ]
+          }
+        ]
+      }
+    },
+    "clips": [
+      {
+        "part": 14,
+        "sceneId": 10240044,
+        "scenarioId": 35,
+        "file": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/14 7本篇Ver蜜蜜·后篇「蜜蜜的报恩」.mp4",
+        "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1",
+        "referenceIndex": "artifacts/story-resume-20261219/subaru-motion/p14-162-174/index.json",
+        "referenceSha256": "f857df966d83aaf60ebea8ffb6f30223a7ca6e1d0950da1ff956c9ddae8e87ac",
+        "clockDenominator": 16000,
+        "referenceNumbering": "P14 one-based in subaru-motion/p14-162-174. P32 zero-based in otto-motion/felt01-32-45-18.",
+        "frames": [
+          {
+            "frame": 83,
+            "pts": 164.733,
+            "ticks": 2635728,
+            "bgrSha256": "0bb9799758fa8543403aead9c6ec6cd50b8a52c9f26777c2e49eb175472f92f0",
+            "over215": 0
+          },
+          {
+            "frame": 84,
+            "pts": 164.767,
+            "ticks": 2636272,
+            "bgrSha256": "2fc7d63a79935a25e37daf3358a116b9c73649dfa07d99152b7d10e8d3858126",
+            "over215": 0
+          },
+          {
+            "frame": 85,
+            "pts": 164.8,
+            "ticks": 2636800,
+            "bgrSha256": "c8b13b8153822098f84e1861a17ee8576d9ff82d9650202d15dce2400f2c8528",
+            "over215": 0
+          },
+          {
+            "frame": 86,
+            "pts": 164.833,
+            "ticks": 2637328,
+            "bgrSha256": "c1f4f94cbfad1daf5c56e90b6f37c7d5c7b3fead74c0935a200d148da1de9566",
+            "over215": 0
+          },
+          {
+            "frame": 87,
+            "pts": 164.867,
+            "ticks": 2637872,
+            "bgrSha256": "69275c36209e8aa8871618d653e592ffe7bc6df4bfdeaed91be3cfb18da6422b",
+            "over215": 0
+          },
+          {
+            "frame": 88,
+            "pts": 164.9,
+            "ticks": 2638400,
+            "bgrSha256": "c2ce76a94508e12b0635b18f86d1e7004305c7a1faa81cfa2cf99a82ce1c81e4",
+            "over215": 0
+          },
+          {
+            "frame": 89,
+            "pts": 164.933,
+            "ticks": 2638928,
+            "bgrSha256": "e9627f6d9ad1c5298694e23de2bb97b9483fa9dc41d8c8f7298809d1974fe7fe",
+            "over215": 0,
+            "tintCount": 0,
+            "largestTintArea": 0
+          },
+          {
+            "frame": 90,
+            "pts": 164.967,
+            "ticks": 2639472,
+            "bgrSha256": "eee0eeeb94189352a94b515928f92ca4f08c0782e347d8682d6d49634b4de890",
+            "over215": 0,
+            "tintCount": 8,
+            "largestTintArea": 8,
+            "image": {
+              "path": "artifacts/story-resume-20261219/otto-motion/offset14-32/p14-090.png",
+              "sha256": "794809c42bf5c96c768b00cdd3c7f91bb99d18fd21832d935480406d3c659b70"
+            }
+          },
+          {
+            "frame": 91,
+            "pts": 165.0,
+            "ticks": 2640000,
+            "bgrSha256": "5dec7f8d0ec841387e48941c5fc773a06b081ca088dc9dfefe6e69d7b9cdea9b",
+            "over215": 30600,
+            "tintCount": 72,
+            "largestTintArea": 26,
+            "image": {
+              "path": "artifacts/story-resume-20261219/otto-motion/offset14-32/p14-091.png",
+              "sha256": "0943752902cf2292e26bc1ae12e20481834894a72938eb4713682f51b7f4fcf8"
+            }
+          },
+          {
+            "frame": 92,
+            "pts": 165.033,
+            "ticks": 2640528,
+            "bgrSha256": "f3aaadb32f41748bd76b2ec60b251feefca795f036689003493d597ca3741884",
+            "over215": 40030,
+            "tintCount": 399,
+            "largestTintArea": 389,
+            "image": {
+              "path": "artifacts/story-resume-20261219/otto-motion/offset14-32/p14-092.png",
+              "sha256": "8f2394871841e4916454774e67d1a4b7aed293faf2a882127a2d81255bdcb386"
+            }
+          },
+          {
+            "frame": 93,
+            "pts": 165.067,
+            "ticks": 2641072,
+            "bgrSha256": "10d2f6e478b34b17408d3badb33c9039921535c87e1189d244c0ca4295dc99da",
+            "over215": 21048,
+            "tintCount": 359,
+            "largestTintArea": 340,
+            "image": {
+              "path": "artifacts/story-resume-20261219/otto-motion/offset14-32/p14-093.png",
+              "sha256": "599bde9f85211d20371a39fcf99307cc714123c5bf495ba417015877b0ae88c1"
+            }
+          },
+          {
+            "frame": 94,
+            "pts": 165.1,
+            "ticks": 2641600,
+            "bgrSha256": "3976c52bb2871fd51dc5752dc553c7288238dead0205542f4e466a3878c851bc",
+            "over215": 29228,
+            "tintCount": 7,
+            "largestTintArea": 4,
+            "image": {
+              "path": "artifacts/story-resume-20261219/otto-motion/offset14-32/p14-094.png",
+              "sha256": "4dd11df57c93775e68b743afffefeeaf33f22ae394d2484e3acca785c62f3fab"
+            }
+          },
+          {
+            "frame": 95,
+            "pts": 165.133,
+            "ticks": 2642128,
+            "bgrSha256": "45df2b6281b66195adb3806cd9ada7115a47e7d36a7d72f48bdfae71715d4259",
+            "over215": 46828,
+            "tintCount": 2,
+            "largestTintArea": 2,
+            "image": {
+              "path": "artifacts/story-resume-20261219/otto-motion/offset14-32/p14-095.png",
+              "sha256": "f54dd6b97f94e380808f7a2104ce4a9aa5af31f56c83c2744cd955ed98cf4be4"
+            }
+          },
+          {
+            "frame": 96,
+            "pts": 165.167,
+            "ticks": 2642672,
+            "bgrSha256": "fff00558e0584fa86dac5e80e9a168ef92e241062f57d04772474176d6216a45",
+            "over215": 19850,
+            "tintCount": 6,
+            "largestTintArea": 4,
+            "image": {
+              "path": "artifacts/story-resume-20261219/otto-motion/offset14-32/p14-096.png",
+              "sha256": "d9ac5a3385c8505b43830195eb5dafcb8b0f30906b9b78537145ffc271bba96e"
+            }
+          },
+          {
+            "frame": 97,
+            "pts": 165.2,
+            "ticks": 2643200,
+            "bgrSha256": "7344d7dfcc0bd4fcd7a651065c79b470f55f78a1c8ba3fbfb0656a8647a8c266",
+            "over215": 0,
+            "tintCount": 0,
+            "largestTintArea": 0,
+            "image": {
+              "path": "artifacts/story-resume-20261219/otto-motion/offset14-32/p14-097.png",
+              "sha256": "7fe4c6c32c6e12d0cc0853ad4d6e9d30cf8ff14275f494301de34a946e6db2a0"
+            }
+          },
+          {
+            "frame": 98,
+            "pts": 165.233,
+            "ticks": 2643728,
+            "bgrSha256": "3716ae0a56542e49ba4a594dda1295a49566c93fb93438d1f7f2d1c58ace000e",
+            "over215": 0,
+            "tintCount": 0,
+            "largestTintArea": 0,
+            "image": {
+              "path": "artifacts/story-resume-20261219/otto-motion/offset14-32/p14-098.png",
+              "sha256": "b89e21074e9c11a3d273a312f81e634c749e9c914e65ec2a781dda4d5e54eedc"
+            }
+          },
+          {
+            "frame": 99,
+            "pts": 165.267,
+            "ticks": 2644272,
+            "bgrSha256": "1e9ace5e170be12936316827ec8880e944633d235f6cbb5d669dd5455564b567",
+            "over215": 0,
+            "tintCount": 0,
+            "largestTintArea": 0
+          },
+          {
+            "frame": 100,
+            "pts": 165.3,
+            "ticks": 2644800,
+            "bgrSha256": "bde3dce9f94c1930028b26a741966c7540cbafea5c22ef7a1ddd38a8d3168be3",
+            "over215": 0,
+            "tintCount": 0,
+            "largestTintArea": 0
+          },
+          {
+            "frame": 101,
+            "pts": 165.333,
+            "ticks": 2645328,
+            "bgrSha256": "253d9f6cfbe4c0c52db2867b2e98db2e5c8c4dfee77272300c810460203edd04",
+            "over215": 0,
+            "tintCount": 0,
+            "largestTintArea": 0
+          },
+          {
+            "frame": 102,
+            "pts": 165.367,
+            "ticks": 2645872,
+            "bgrSha256": "263f9e0403661a65f559144b98c386d301456c21d947553aa3f684673211dee1",
+            "over215": 0,
+            "tintCount": 0,
+            "largestTintArea": 0
+          },
+          {
+            "frame": 103,
+            "pts": 165.4,
+            "ticks": 2646400,
+            "bgrSha256": "55e70ec4797e2add134323b80a887f41a4efe2b7e66dc74c5b9b468ae82ed79c",
+            "over215": 0,
+            "tintCount": 0,
+            "largestTintArea": 0
+          },
+          {
+            "frame": 104,
+            "pts": 165.433,
+            "ticks": 2646928,
+            "bgrSha256": "f786bb8ad08138011007a0a4098cd966d7184a86fa25e6ffa5a7558afeee578f",
+            "over215": 0,
+            "tintCount": 0,
+            "largestTintArea": 0
+          },
+          {
+            "frame": 105,
+            "pts": 165.467,
+            "ticks": 2647472,
+            "bgrSha256": "063b5f0a1ec1163741fdba579f3bf6c6a725639f8b78248903f75e3916b535c1",
+            "over215": 0,
+            "tintCount": 0,
+            "largestTintArea": 0
+          },
+          {
+            "frame": 106,
+            "pts": 165.5,
+            "ticks": 2648000,
+            "bgrSha256": "d686521c37c66a298cae826bd9207c3d1fee327a0a4388fd8df835842e80cefe",
+            "over215": 0,
+            "tintCount": 0,
+            "largestTintArea": 0
+          },
+          {
+            "frame": 107,
+            "pts": 165.533,
+            "ticks": 2648528,
+            "bgrSha256": "30dd5a9c764343fbccf4c09f907420aded5ca16ff092143b81cb68abc984cd1a",
+            "over215": 0
+          }
+        ],
+        "wall": {
+          "probes": [
+            {
+              "neutral": [
+                98,
+                103
+              ],
+              "radius": 25,
+              "reach": 45
+            },
+            {
+              "neutral": [
+                260,
+                110
+              ],
+              "radius": 25,
+              "reach": 45
+            },
+            {
+              "neutral": [
+                364,
+                198
+              ],
+              "radius": 25,
+              "reach": 45
+            },
+            {
+              "neutral": [
+                81,
+                310
+              ],
+              "radius": 25,
+              "reach": 45
+            },
+            {
+              "neutral": [
+                392,
+                325
+              ],
+              "radius": 25,
+              "reach": 45
+            },
+            {
+              "neutral": [
+                401,
+                449
+              ],
+              "radius": 25,
+              "reach": 45
+            },
+            {
+              "neutral": [
+                81,
+                470
+              ],
+              "radius": 25,
+              "reach": 45
+            }
+          ],
+          "template": 87,
+          "minNCC": 0.6,
+          "fallbackNCC": 0.4,
+          "xyNCC": [
+            [
+              [
+                -19.0368,
+                -1.1097,
+                0.3135
+              ],
+              [
+                0.2695,
+                -0.3202,
+                0.5837
+              ],
+              [
+                -0.1391,
+                -0.3692,
+                0.3129
+              ],
+              [
+                -0.0118,
+                -0.0153,
+                0.7577
+              ],
+              [
+                0.0168,
+                -0.6567,
+                0.3562
+              ],
+              [
+                -0.0333,
+                0.2869,
+                0.6294
+              ],
+              [
+                44.1582,
+                22.642,
+                0.2254
+              ]
+            ],
+            [
+              [
+                0.0336,
+                0.0111,
+                0.3717
+              ],
+              [
+                0.0698,
+                0.0558,
+                0.8328
+              ],
+              [
+                0.0222,
+                -0.2025,
+                0.3873
+              ],
+              [
+                -0.0105,
+                -0.0293,
+                0.8464
+              ],
+              [
+                0.0914,
+                -0.0018,
+                0.4837
+              ],
+              [
+                -0.0444,
+                -0.0196,
+                0.8156
+              ],
+              [
+                -0.0979,
+                0.1845,
+                0.2624
+              ]
+            ],
+            [
+              [
+                0.0316,
+                -0.0098,
+                0.6266
+              ],
+              [
+                0.0298,
+                0.1005,
+                0.9126
+              ],
+              [
+                0.02,
+                0.0611,
+                0.6246
+              ],
+              [
+                -0.0091,
+                -0.0794,
+                0.9172
+              ],
+              [
+                0.0271,
+                0.0428,
+                0.7447
+              ],
+              [
+                -0.0299,
+                -0.0063,
+                0.9106
+              ],
+              [
+                0.054,
+                -0.0906,
+                0.6209
+              ]
+            ],
+            [
+              [
+                0.0028,
+                -0.0648,
+                0.7699
+              ],
+              [
+                0.0512,
+                -0.0165,
+                0.9497
+              ],
+              [
+                0.0199,
+                -0.0175,
+                0.7673
+              ],
+              [
+                0.0027,
+                -0.116,
+                0.9539
+              ],
+              [
+                0.0422,
+                -0.0375,
+                0.8268
+              ],
+              [
+                -0.002,
+                -0.0309,
+                0.9449
+              ],
+              [
+                0.0911,
+                -0.2258,
+                0.7761
+              ]
+            ],
+            [
+              [
+                0.0011,
+                -0.02,
+                1.0
+              ],
+              [
+                0.0005,
+                -0.004,
+                1.0
+              ],
+              [
+                0.0021,
+                0.0012,
+                1.0
+              ],
+              [
+                0.0003,
+                0.0012,
+                1.0
+              ],
+              [
+                -0.008,
+                -0.006,
+                1.0
+              ],
+              [
+                0.005,
+                0.0034,
+                1.0
+              ],
+              [
+                -0.0039,
+                -0.0138,
+                1.0
+              ]
+            ],
+            [
+              [
+                0.0099,
+                -0.0485,
+                0.8178
+              ],
+              [
+                0.0027,
+                -0.0712,
+                0.9637
+              ],
+              [
+                0.0118,
+                -0.0193,
+                0.8862
+              ],
+              [
+                -0.0247,
+                -0.0513,
+                0.9615
+              ],
+              [
+                -0.0626,
+                0.0169,
+                0.9273
+              ],
+              [
+                0.0111,
+                -0.0196,
+                0.9777
+              ],
+              [
+                -0.036,
+                -0.0236,
+                0.8459
+              ]
+            ],
+            [
+              [
+                -6.6872,
+                0.0863,
+                0.744
+              ],
+              [
+                -6.6043,
+                -0.0256,
+                0.8964
+              ],
+              [
+                -6.5055,
+                0.1498,
+                0.7325
+              ],
+              [
+                -6.8295,
+                0.0379,
+                0.9226
+              ],
+              [
+                -7.0023,
+                0.0194,
+                0.9009
+              ],
+              [
+                -6.7998,
+                0.0658,
+                0.9327
+              ],
+              [
+                -7.0297,
+                -0.0653,
+                0.8322
+              ]
+            ],
+            [
+              [
+                -17.4728,
+                -0.0639,
+                0.68
+              ],
+              [
+                -17.4544,
+                -0.191,
+                0.8715
+              ],
+              [
+                -17.3969,
+                -0.0693,
+                0.7517
+              ],
+              [
+                -17.5438,
+                0.1088,
+                0.8683
+              ],
+              [
+                -17.6653,
+                -0.0754,
+                0.819
+              ],
+              [
+                -17.5114,
+                0.2747,
+                0.8265
+              ],
+              [
+                -17.4398,
+                0.0112,
+                0.6668
+              ]
+            ],
+            [
+              [
+                -18.7878,
+                0.0196,
+                0.7495
+              ],
+              [
+                -18.8411,
+                -0.0407,
+                0.9179
+              ],
+              [
+                -19.1027,
+                0.0032,
+                0.8033
+              ],
+              [
+                -18.9183,
+                0.0342,
+                0.9322
+              ],
+              [
+                -19.1473,
+                0.1295,
+                0.7058
+              ],
+              [
+                -18.9716,
+                0.566,
+                0.3842
+              ],
+              [
+                6.6639,
+                -12.7387,
+                0.3867
+              ]
+            ],
+            [
+              [
+                24.0652,
+                -0.0236,
+                0.7558
+              ],
+              [
+                24.2466,
+                -0.1264,
+                0.9094
+              ],
+              [
+                23.8759,
+                0.0767,
+                0.7244
+              ],
+              [
+                24.0756,
+                0.0962,
+                0.8706
+              ],
+              [
+                23.8884,
+                0.379,
+                0.3533
+              ],
+              [
+                24.1082,
+                0.0221,
+                0.79
+              ],
+              [
+                -41.5819,
+                -7.3621,
+                0.2331
+              ]
+            ],
+            [
+              [
+                39.0786,
+                -0.0045,
+                0.7628
+              ],
+              [
+                39.2942,
+                -0.1835,
+                0.9121
+              ],
+              [
+                39.0769,
+                0.1028,
+                0.575
+              ],
+              [
+                39.2012,
+                0.0059,
+                0.8719
+              ],
+              [
+                -34.71,
+                40.1484,
+                0.2039
+              ],
+              [
+                39.2149,
+                -0.1022,
+                0.7194
+              ],
+              [
+                39.1277,
+                35.1898,
+                0.2818
+              ]
+            ],
+            [
+              [
+                -18.8612,
+                0.2252,
+                0.6486
+              ],
+              [
+                -18.5336,
+                0.2713,
+                0.8186
+              ],
+              [
+                -18.7425,
+                0.223,
+                0.5935
+              ],
+              [
+                -18.7158,
+                0.102,
+                0.8548
+              ],
+              [
+                -1.9731,
+                43.0914,
+                0.2448
+              ],
+              [
+                -18.7824,
+                0.2901,
+                0.824
+              ],
+              [
+                -18.7005,
+                42.5742,
+                0.1572
+              ]
+            ],
+            [
+              [
+                -41.3126,
+                -0.0886,
+                0.6044
+              ],
+              [
+                -41.2825,
+                0.1593,
+                0.858
+              ],
+              [
+                -41.4962,
+                -0.1373,
+                0.6164
+              ],
+              [
+                -41.2543,
+                -0.1247,
+                0.8624
+              ],
+              [
+                -41.6305,
+                -1.4356,
+                0.3085
+              ],
+              [
+                -41.1785,
+                0.0098,
+                0.7588
+              ],
+              [
+                -15.1884,
+                37.211,
+                0.1633
+              ]
+            ],
+            [
+              [
+                1.8148,
+                -0.0294,
+                0.5989
+              ],
+              [
+                1.8209,
+                0.2945,
+                0.8628
+              ],
+              [
+                1.5183,
+                -0.1844,
+                0.5925
+              ],
+              [
+                1.8057,
+                -0.0108,
+                0.8656
+              ],
+              [
+                1.4644,
+                -0.1368,
+                0.6763
+              ],
+              [
+                1.9371,
+                0.1485,
+                0.7151
+              ],
+              [
+                -25.0345,
+                25.1706,
+                0.2275
+              ]
+            ],
+            [
+              [
+                14.5288,
+                -0.1691,
+                0.5524
+              ],
+              [
+                14.5774,
+                0.1543,
+                0.8174
+              ],
+              [
+                14.0994,
+                0.2609,
+                0.6496
+              ],
+              [
+                14.5007,
+                -0.0767,
+                0.799
+              ],
+              [
+                14.2029,
+                0.0005,
+                0.7242
+              ],
+              [
+                14.5972,
+                0.0619,
+                0.7625
+              ],
+              [
+                40.3044,
+                12.9999,
+                0.5366
+              ]
+            ],
+            [
+              [
+                4.0771,
+                0.1571,
+                0.5851
+              ],
+              [
+                4.197,
+                0.2287,
+                0.864
+              ],
+              [
+                3.9337,
+                0.0467,
+                0.6817
+              ],
+              [
+                4.022,
+                0.0379,
+                0.8797
+              ],
+              [
+                3.8039,
+                -0.0555,
+                0.7106
+              ],
+              [
+                4.1064,
+                0.2564,
+                0.8459
+              ],
+              [
+                3.9496,
+                -3.1114,
+                0.5956
+              ]
+            ],
+            [
+              [
+                -0.0468,
+                -0.0096,
+                0.5698
+              ],
+              [
+                0.1192,
+                0.2779,
+                0.8671
+              ],
+              [
+                -0.0768,
+                0.0465,
+                0.6653
+              ],
+              [
+                -0.0978,
+                0.0015,
+                0.8768
+              ],
+              [
+                -0.173,
+                0.0087,
+                0.7318
+              ],
+              [
+                0.0418,
+                0.2178,
+                0.8553
+              ],
+              [
+                -0.07,
+                -2.8811,
+                0.5925
+              ]
+            ],
+            [
+              [
+                -0.0168,
+                0.0739,
+                0.5677
+              ],
+              [
+                0.1192,
+                0.2779,
+                0.8671
+              ],
+              [
+                -0.078,
+                0.0354,
+                0.6634
+              ],
+              [
+                -0.0977,
+                0.0011,
+                0.8753
+              ],
+              [
+                -0.1857,
+                0.0194,
+                0.7315
+              ],
+              [
+                0.0136,
+                0.2434,
+                0.8486
+              ],
+              [
+                -0.1105,
+                -2.9916,
+                0.5936
+              ]
+            ],
+            [
+              [
+                -0.0254,
+                0.0904,
+                0.5834
+              ],
+              [
+                0.1256,
+                0.328,
+                0.8641
+              ],
+              [
+                -0.0632,
+                0.0473,
+                0.6638
+              ],
+              [
+                -0.0968,
+                -0.0065,
+                0.8751
+              ],
+              [
+                -0.2386,
+                0.0077,
+                0.7134
+              ],
+              [
+                0.0135,
+                0.2152,
+                0.8515
+              ],
+              [
+                -0.094,
+                -0.6377,
+                0.6061
+              ]
+            ],
+            [
+              [
+                -0.0079,
+                0.0981,
+                0.5749
+              ],
+              [
+                0.1262,
+                0.3296,
+                0.8639
+              ],
+              [
+                -0.0801,
+                0.0849,
+                0.6538
+              ],
+              [
+                -0.0771,
+                -0.0087,
+                0.8689
+              ],
+              [
+                -0.24,
+                0.0439,
+                0.7198
+              ],
+              [
+                0.0081,
+                0.194,
+                0.8519
+              ],
+              [
+                -0.1093,
+                -2.9471,
+                0.6002
+              ]
+            ],
+            [
+              [
+                0.0096,
+                0.0987,
+                0.5673
+              ],
+              [
+                0.1262,
+                0.3296,
+                0.8639
+              ],
+              [
+                -0.0591,
+                0.0752,
+                0.6519
+              ],
+              [
+                -0.0939,
+                -0.0102,
+                0.8611
+              ],
+              [
+                -0.2401,
+                0.0524,
+                0.7156
+              ],
+              [
+                0.0121,
+                0.2005,
+                0.8489
+              ],
+              [
+                -0.0928,
+                -0.981,
+                0.6002
+              ]
+            ],
+            [
+              [
+                0.0105,
+                0.0958,
+                0.5679
+              ],
+              [
+                0.1262,
+                0.3296,
+                0.8639
+              ],
+              [
+                -0.0591,
+                0.0752,
+                0.6519
+              ],
+              [
+                -0.0827,
+                -0.0173,
+                0.8575
+              ],
+              [
+                -0.2402,
+                0.0524,
+                0.7154
+              ],
+              [
+                0.0104,
+                0.1826,
+                0.8479
+              ],
+              [
+                -0.0929,
+                -1.013,
+                0.6004
+              ]
+            ],
+            [
+              [
+                0.0001,
+                0.0963,
+                0.5687
+              ],
+              [
+                0.1262,
+                0.3296,
+                0.8639
+              ],
+              [
+                -0.0591,
+                0.0752,
+                0.6519
+              ],
+              [
+                -0.0853,
+                -0.0142,
+                0.8566
+              ],
+              [
+                -0.2402,
+                0.0502,
+                0.7155
+              ],
+              [
+                0.009,
+                0.1863,
+                0.8464
+              ],
+              [
+                -0.0965,
+                -0.4034,
+                0.5958
+              ]
+            ],
+            [
+              [
+                -0.0063,
+                0.0927,
+                0.5637
+              ],
+              [
+                0.1262,
+                0.3296,
+                0.8639
+              ],
+              [
+                -0.0614,
+                0.0665,
+                0.6535
+              ],
+              [
+                -0.0947,
+                -0.004,
+                0.8535
+              ],
+              [
+                -0.2394,
+                0.056,
+                0.7163
+              ],
+              [
+                0.0109,
+                0.1554,
+                0.8485
+              ],
+              [
+                -0.129,
+                4.5793,
+                0.5941
+              ]
+            ],
+            [
+              [
+                0.0763,
+                0.1853,
+                0.5656
+              ],
+              [
+                0.0218,
+                -0.1248,
+                0.8857
+              ],
+              [
+                -0.045,
+                0.0161,
+                0.6554
+              ],
+              [
+                -0.0833,
+                -0.0043,
+                0.8533
+              ],
+              [
+                -0.2396,
+                0.061,
+                0.7164
+              ],
+              [
+                0.0121,
+                0.1521,
+                0.8515
+              ],
+              [
+                -0.1082,
+                0.0048,
+                0.6128
+              ]
+            ]
+          ],
+          "dx": [
+            -0.0226,
+            -0.0105,
+            0.0271,
+            0.0199,
+            0.0005,
+            0.0027,
+            -6.7998,
+            -17.4728,
+            -18.9183,
+            24.0756,
+            39.2081,
+            -18.7491,
+            -41.2825,
+            1.8133,
+            14.5007,
+            4.022,
+            -0.0768,
+            -0.078,
+            -0.0786,
+            -0.0786,
+            -0.0759,
+            -0.0709,
+            -0.0591,
+            -0.0614,
+            -0.0642
+          ],
+          "dy": [
+            0.1358,
+            -0.0196,
+            -0.0063,
+            -0.0375,
+            -0.004,
+            -0.0236,
+            0.0379,
+            -0.0639,
+            0.0196,
+            0.0221,
+            -0.0534,
+            0.2482,
+            -0.0886,
+            0.0689,
+            0.0619,
+            0.0467,
+            0.0465,
+            0.0354,
+            0.0275,
+            0.0644,
+            0.0638,
+            0.0638,
+            0.0752,
+            0.0665,
+            0.0104
+          ],
+          "fits": {
+            "CardQuake:H:S": {
+              "rms": 3.1648,
+              "onsetSec": 164.9238,
+              "predicted": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -0.922,
+                -12.72,
+                -14.818,
+                19.649,
+                31.344,
+                -14.837,
+                -32.789,
+                2.605,
+                16.791,
+                5.302,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "CardQuake:H:M": {
+              "rms": 1.8489,
+              "onsetSec": 164.9236,
+              "predicted": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -1.201,
+                -15.991,
+                -18.374,
+                24.837,
+                38.976,
+                -18.913,
+                -40.842,
+                3.53,
+                20.939,
+                6.536,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "CardQuake:H:L": {
+              "rms": 3.6858,
+              "onsetSec": 164.92337,
+              "predicted": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -1.51,
+                -19.317,
+                -21.837,
+                30.191,
+                46.482,
+                -23.207,
+                -48.805,
+                4.617,
+                25.057,
+                7.714,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "CardQuakeMiddle:H:S": {
+              "rms": 17.544,
+              "onsetSec": 164.88303,
+              "predicted": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                3.653,
+                9.889,
+                6.192,
+                -13.373,
+                -9.42,
+                27.794,
+                24.369,
+                -22.905,
+                -23.272,
+                19.597,
+                20.521,
+                -18.001,
+                -17.819,
+                16.903,
+                16.572,
+                -17.362,
+                -17.761,
+                14.225,
+                14.054,
+                -14.861
+              ]
+            },
+            "CardQuakeMiddle:H:M": {
+              "rms": 20.2435,
+              "onsetSec": 164.88303,
+              "predicted": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                4.566,
+                12.361,
+                7.74,
+                -16.716,
+                -11.774,
+                34.743,
+                30.461,
+                -28.632,
+                -29.09,
+                24.496,
+                25.652,
+                -22.501,
+                -22.273,
+                21.129,
+                20.716,
+                -21.702,
+                -22.201,
+                17.782,
+                17.568,
+                -18.576
+              ]
+            },
+            "CardQuakeMiddle:H:L": {
+              "rms": 23.1004,
+              "onsetSec": 164.983,
+              "predicted": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                5.49,
+                14.84,
+                9.263,
+                -20.083,
+                -14.084,
+                41.735,
+                36.494,
+                -34.417,
+                -34.853,
+                29.448,
+                30.735,
+                -27.046,
+                -26.684,
+                25.398,
+                24.816,
+                -26.084,
+                -26.602
+              ]
+            }
+          }
+        },
+        "axes": {
+          "ordinal": 3,
+          "frame": 93,
+          "seconds": 165.067,
+          "measured": {
+            "startXY": [
+              276.0,
+              598.0
+            ],
+            "axes": [
+              {
+                "xy": [
+                  283.9474,
+                  595.3983
+                ],
+                "dir": [
+                  -0.742664,
+                  -0.669665
+                ],
+                "angle": 42.0412,
+                "support": [
+                  844,
+                  1040
+                ]
+              },
+              {
+                "xy": [
+                  316.8074,
+                  515.107
+                ],
+                "dir": [
+                  -0.472868,
+                  0.881133
+                ],
+                "angle": 118.2206,
+                "support": [
+                  1134,
+                  409
+                ]
+              }
+            ],
+            "xy": [
+              277.0541,
+              589.1825
+            ]
+          },
+          "unshakenX": 237.846,
+          "wallDx": 39.2081,
+          "wallDy": -0.0534,
+          "radiusSensitivity": {
+            "120": {
+              "startXY": [
+                276.0,
+                598.0
+              ],
+              "axes": [
+                {
+                  "xy": [
+                    282.8312,
+                    594.2887
+                  ],
+                  "dir": [
+                    -0.742298,
+                    -0.67007
+                  ],
+                  "angle": 42.0725,
+                  "support": [
+                    1141,
+                    1334
+                  ]
+                },
+                {
+                  "xy": [
+                    298.9363,
+                    548.3999
+                  ],
+                  "dir": [
+                    -0.47293,
+                    0.8811
+                  ],
+                  "angle": 118.2246,
+                  "support": [
+                    1414,
+                    809
+                  ]
+                }
+              ],
+              "xy": [
+                277.0882,
+                589.1044
+              ]
+            },
+            "130": {
+              "startXY": [
+                276.0,
+                598.0
+              ],
+              "axes": [
+                {
+                  "xy": [
+                    282.8698,
+                    594.4095
+                  ],
+                  "dir": [
+                    -0.742581,
+                    -0.669757
+                  ],
+                  "angle": 42.0483,
+                  "support": [
+                    1000,
+                    1203
+                  ]
+                },
+                {
+                  "xy": [
+                    304.5028,
+                    538.0395
+                  ],
+                  "dir": [
+                    -0.472909,
+                    0.881111
+                  ],
+                  "angle": 118.2233,
+                  "support": [
+                    1300,
+                    650
+                  ]
+                }
+              ],
+              "xy": [
+                277.0603,
+                589.1697
+              ]
+            },
+            "140": {
+              "startXY": [
+                276.0,
+                598.0
+              ],
+              "axes": [
+                {
+                  "xy": [
+                    283.272,
+                    594.7799
+                  ],
+                  "dir": [
+                    -0.742649,
+                    -0.669681
+                  ],
+                  "angle": 42.0425,
+                  "support": [
+                    890,
+                    1094
+                  ]
+                },
+                {
+                  "xy": [
+                    312.123,
+                    523.8655
+                  ],
+                  "dir": [
+                    -0.472826,
+                    0.881156
+                  ],
+                  "angle": 118.2179,
+                  "support": [
+                    1188,
+                    490
+                  ]
+                }
+              ],
+              "xy": [
+                277.071,
+                589.1882
+              ]
+            },
+            "145": {
+              "startXY": [
+                276.0,
+                598.0
+              ],
+              "axes": [
+                {
+                  "xy": [
+                    283.9474,
+                    595.3983
+                  ],
+                  "dir": [
+                    -0.742664,
+                    -0.669665
+                  ],
+                  "angle": 42.0412,
+                  "support": [
+                    844,
+                    1040
+                  ]
+                },
+                {
+                  "xy": [
+                    316.8074,
+                    515.107
+                  ],
+                  "dir": [
+                    -0.472868,
+                    0.881133
+                  ],
+                  "angle": 118.2206,
+                  "support": [
+                    1134,
+                    409
+                  ]
+                }
+              ],
+              "xy": [
+                277.0541,
+                589.1825
+              ]
+            },
+            "150": {
+              "startXY": [
+                276.0,
+                598.0
+              ],
+              "axes": [
+                {
+                  "xy": [
+                    284.3173,
+                    595.7352
+                  ],
+                  "dir": [
+                    -0.742681,
+                    -0.669646
+                  ],
+                  "angle": 42.0397,
+                  "support": [
+                    799,
+                    991
+                  ]
+                },
+                {
+                  "xy": [
+                    322.3917,
+                    504.6379
+                  ],
+                  "dir": [
+                    -0.472979,
+                    0.881074
+                  ],
+                  "angle": 118.2279,
+                  "support": [
+                    1084,
+                    332
+                  ]
+                }
+              ],
+              "xy": [
+                277.0205,
+                589.156
+              ]
+            },
+            "155": {
+              "startXY": [
+                276.0,
+                598.0
+              ],
+              "axes": [
+                {
+                  "xy": [
+                    284.8384,
+                    596.2096
+                  ],
+                  "dir": [
+                    -0.742693,
+                    -0.669632
+                  ],
+                  "angle": 42.0387,
+                  "support": [
+                    756,
+                    948
+                  ]
+                },
+                {
+                  "xy": [
+                    328.5583,
+                    493.0889
+                  ],
+                  "dir": [
+                    -0.473102,
+                    0.881008
+                  ],
+                  "angle": 118.2358,
+                  "support": [
+                    1034,
+                    263
+                  ]
+                }
+              ],
+              "xy": [
+                276.9849,
+                589.1286
+              ]
+            }
+          }
+        }
+      },
+      {
+        "part": 32,
+        "sceneId": 10470045,
+        "scenarioId": 19,
+        "file": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/32 10本篇Ver蜜蜜 「二对一」.mp4",
+        "sourceSha256": "9a64e803dfc47845e8518379a972ed73cdf76aa4fd9443058197dcf967462375",
+        "referenceIndex": "artifacts/story-resume-20261219/otto-motion/felt01-32-45-18/index.json",
+        "referenceSha256": "9f8ca67dcf0978bfbefb923775cc7f6329e4363e435ffa1aba8ff56b1665c7f4",
+        "clockDenominator": 16000,
+        "referenceNumbering": "P14 one-based in subaru-motion/p14-162-174. P32 zero-based in otto-motion/felt01-32-45-18.",
+        "frames": [
+          {
+            "frame": 149,
+            "pts": 239.489,
+            "ticks": 3831824,
+            "bgrSha256": "0121bc7b2d5926a74cf2ef65dcbed7f2ebdc6d1f373c5f7f3f0eadeec15e65d9",
+            "over215": 0
+          },
+          {
+            "frame": 150,
+            "pts": 239.523,
+            "ticks": 3832368,
+            "bgrSha256": "9f41e56e1966409ff1d2928251e0b7cfc84511da1aff74a82ac9940e0b87f3e5",
+            "over215": 0
+          },
+          {
+            "frame": 151,
+            "pts": 239.556,
+            "ticks": 3832896,
+            "bgrSha256": "761374deebe9084015d95e3ed5b6458b9ab1b8b54fb81c1f3ca66d95555cee08",
+            "over215": 0
+          },
+          {
+            "frame": 152,
+            "pts": 239.589,
+            "ticks": 3833424,
+            "bgrSha256": "f23a93d37c093b9e53180a0060e3a65a9c1eeaa997235dcd79d2f5bbabaf77e3",
+            "over215": 0,
+            "tintCount": 0,
+            "largestTintArea": 0
+          },
+          {
+            "frame": 153,
+            "pts": 239.623,
+            "ticks": 3833968,
+            "bgrSha256": "ef601669d379b612df574d07f62f6d9735a7f226adab501b35cdfeb5bf36ea7e",
+            "over215": 0,
+            "tintCount": 1,
+            "largestTintArea": 1,
+            "image": {
+              "path": "artifacts/story-resume-20261219/otto-motion/felt01-32-45-18/frame-153.jpg",
+              "sha256": "7bc2b6655b116addb7060778ba9511d3defd7807398149693bff1298a8adc1ad"
+            }
+          },
+          {
+            "frame": 154,
+            "pts": 239.656,
+            "ticks": 3834496,
+            "bgrSha256": "83975bdeac8224a93eac850c97d6419ea9413178b19fc1fad90eff785902da96",
+            "over215": 30118,
+            "tintCount": 1494,
+            "largestTintArea": 669,
+            "image": {
+              "path": "artifacts/story-resume-20261219/otto-motion/felt01-32-45-18/frame-154.jpg",
+              "sha256": "cd51322ca81f59c229727b3db43355908ff4dc74f7f1dc0f70619318385edda8"
+            }
+          },
+          {
+            "frame": 155,
+            "pts": 239.689,
+            "ticks": 3835024,
+            "bgrSha256": "a8e7158f82e584171b2fbdc5a86bb587d55cbb03c79353d481bfd2b6b1a9f532",
+            "over215": 34319,
+            "tintCount": 1686,
+            "largestTintArea": 811,
+            "image": {
+              "path": "artifacts/story-resume-20261219/otto-motion/felt01-32-45-18/frame-155.jpg",
+              "sha256": "4e5461ea406a3d1e52b94d0654491973b5731f67970eeb4cf6bfa72b264035bf"
+            }
+          },
+          {
+            "frame": 156,
+            "pts": 239.723,
+            "ticks": 3835568,
+            "bgrSha256": "17fb4d1a48d079141c87b9291c288bdf8e7ca6978753096504a4a3bc6fa225ec",
+            "over215": 26797,
+            "tintCount": 1278,
+            "largestTintArea": 534,
+            "image": {
+              "path": "artifacts/story-resume-20261219/otto-motion/felt01-32-45-18/frame-156.jpg",
+              "sha256": "29ff50ebf5d76932869b0563145d15a3dfffd64f0fcdc2536dedb5d9d93e40cf"
+            }
+          },
+          {
+            "frame": 157,
+            "pts": 239.756,
+            "ticks": 3836096,
+            "bgrSha256": "2914acb0a564d5d68aefafdf48aa85a2c78bd63024429f50eb077976537b19f3",
+            "over215": 53366,
+            "tintCount": 330,
+            "largestTintArea": 87,
+            "image": {
+              "path": "artifacts/story-resume-20261219/otto-motion/felt01-32-45-18/frame-157.jpg",
+              "sha256": "cf81e90cc89e701d904f998351036b7544e4525fdf2e9806c645733732930877"
+            }
+          },
+          {
+            "frame": 158,
+            "pts": 239.789,
+            "ticks": 3836624,
+            "bgrSha256": "d52604148b9f91e68ab1839d5a5443c83c865a5283d23dbe677c3e4fe55ddb6e",
+            "over215": 45938,
+            "tintCount": 137,
+            "largestTintArea": 17,
+            "image": {
+              "path": "artifacts/story-resume-20261219/otto-motion/felt01-32-45-18/frame-158.jpg",
+              "sha256": "888c30250263750cf08c37a271b6b3140d01d965dfe0f4a864bb367d3286832f"
+            }
+          },
+          {
+            "frame": 159,
+            "pts": 239.823,
+            "ticks": 3837168,
+            "bgrSha256": "89895a5e8a2889d1669c5f6021d0bcf115e9c826b4443d6f99752e600e8a8083",
+            "over215": 9080,
+            "tintCount": 369,
+            "largestTintArea": 91,
+            "image": {
+              "path": "artifacts/story-resume-20261219/otto-motion/felt01-32-45-18/frame-159.jpg",
+              "sha256": "0beacdf48574456049f14fb5cd04a7cc08649a992a08c55aeee4b96bc674fd95"
+            }
+          },
+          {
+            "frame": 160,
+            "pts": 239.856,
+            "ticks": 3837696,
+            "bgrSha256": "3033823b455a1542ec109a9b99cde1c816bc0c2616073bd0d3c43d0a5bab784a",
+            "over215": 0,
+            "tintCount": 0,
+            "largestTintArea": 0,
+            "image": {
+              "path": "artifacts/story-resume-20261219/otto-motion/felt01-32-45-18/frame-160.jpg",
+              "sha256": "918edac619dd0fa606d5cadab9477c0b5069605b613d4e824fb0ad3015bd352d"
+            }
+          },
+          {
+            "frame": 161,
+            "pts": 239.889,
+            "ticks": 3838224,
+            "bgrSha256": "882e6261453061202bf4bb543557f5312f344c349bf967d5680a5a9977a1fe99",
+            "over215": 0,
+            "tintCount": 1,
+            "largestTintArea": 1,
+            "image": {
+              "path": "artifacts/story-resume-20261219/otto-motion/felt01-32-45-18/frame-161.jpg",
+              "sha256": "70112ec0936fba83c5d56b3adbaaef3bd22a08dff2591cbe1d793725d7d8bb86"
+            }
+          },
+          {
+            "frame": 162,
+            "pts": 239.923,
+            "ticks": 3838768,
+            "bgrSha256": "9f90de6175fe3e52f674092443e58cfe4e8c795654fce71b794893609cfead14",
+            "over215": 0,
+            "tintCount": 3,
+            "largestTintArea": 2
+          },
+          {
+            "frame": 163,
+            "pts": 239.956,
+            "ticks": 3839296,
+            "bgrSha256": "0bf02a30a865b3efc5faa9854a28820d95351ec0bb0596550aa18b2ca1330ab7",
+            "over215": 0,
+            "tintCount": 3,
+            "largestTintArea": 2
+          },
+          {
+            "frame": 164,
+            "pts": 239.989,
+            "ticks": 3839824,
+            "bgrSha256": "dea9771b6aa902e936a20671578c0c0d6633c47c11f5c5bebff73e61139cf2d1",
+            "over215": 0,
+            "tintCount": 0,
+            "largestTintArea": 0
+          },
+          {
+            "frame": 165,
+            "pts": 240.023,
+            "ticks": 3840368,
+            "bgrSha256": "cd4dc7186a16cca3ef1ff7cdb2cccf47f52c94bdfdcd04b0c5d72af34e0875e1",
+            "over215": 0,
+            "tintCount": 0,
+            "largestTintArea": 0
+          },
+          {
+            "frame": 166,
+            "pts": 240.056,
+            "ticks": 3840896,
+            "bgrSha256": "1bbeb2b4d7f53adcee79f3a48db4b346d64b69255d4a1c3d4f12e44a1f9cc295",
+            "over215": 0,
+            "tintCount": 0,
+            "largestTintArea": 0
+          },
+          {
+            "frame": 167,
+            "pts": 240.089,
+            "ticks": 3841424,
+            "bgrSha256": "3cffc8e6590a560551e465183386360a759d29bdf1ea46f14d26d9843272022e",
+            "over215": 0,
+            "tintCount": 0,
+            "largestTintArea": 0
+          },
+          {
+            "frame": 168,
+            "pts": 240.123,
+            "ticks": 3841968,
+            "bgrSha256": "3972aad55237be0fad61c5c0f119f9db0d105438b8194346a4e4bcea97d960aa",
+            "over215": 0,
+            "tintCount": 0,
+            "largestTintArea": 0
+          },
+          {
+            "frame": 169,
+            "pts": 240.156,
+            "ticks": 3842496,
+            "bgrSha256": "0de1eb721e78683eb3463e37a89d896320e255815844507d0c372afa0f165758",
+            "over215": 0,
+            "tintCount": 0,
+            "largestTintArea": 0
+          },
+          {
+            "frame": 170,
+            "pts": 240.189,
+            "ticks": 3843024,
+            "bgrSha256": "f3b1701177db30bb82a4fa339ac45e401778a7cf9def36ba77eb2a98d140a0d9",
+            "over215": 0
+          },
+          {
+            "frame": 171,
+            "pts": 240.223,
+            "ticks": 3843568,
+            "bgrSha256": "1a981fcc0ec8c6f8d7a085232297db30fc4f7f1b129141344ebf986d4c19a486",
+            "over215": 0
+          },
+          {
+            "frame": 172,
+            "pts": 240.256,
+            "ticks": 3844096,
+            "bgrSha256": "4db2c0041536b50109585e4ca354b5547aee4379b4096a601208de319d2c62d3",
+            "over215": 0
+          }
+        ],
+        "wall": {
+          "probes": [
+            {
+              "neutral": [
+                98,
+                103
+              ],
+              "radius": 25,
+              "reach": 45
+            },
+            {
+              "neutral": [
+                260,
+                110
+              ],
+              "radius": 25,
+              "reach": 45
+            },
+            {
+              "neutral": [
+                364,
+                198
+              ],
+              "radius": 25,
+              "reach": 45
+            },
+            {
+              "neutral": [
+                81,
+                310
+              ],
+              "radius": 25,
+              "reach": 45
+            },
+            {
+              "neutral": [
+                392,
+                325
+              ],
+              "radius": 25,
+              "reach": 45
+            },
+            {
+              "neutral": [
+                401,
+                449
+              ],
+              "radius": 25,
+              "reach": 45
+            },
+            {
+              "neutral": [
+                81,
+                470
+              ],
+              "radius": 25,
+              "reach": 45
+            }
+          ],
+          "template": 151,
+          "minNCC": 0.6,
+          "fallbackNCC": 0.4,
+          "xyNCC": [
+            [
+              [
+                -0.0094,
+                -0.04,
+                0.7516
+              ],
+              [
+                -0.0167,
+                0.0015,
+                0.9703
+              ],
+              [
+                -0.0171,
+                0.0386,
+                0.8458
+              ],
+              [
+                -0.1273,
+                0.0724,
+                0.8926
+              ],
+              [
+                0.0368,
+                0.013,
+                0.7921
+              ],
+              [
+                0.0091,
+                0.0127,
+                0.9548
+              ],
+              [
+                -0.0321,
+                0.1357,
+                0.8449
+              ]
+            ],
+            [
+              [
+                -0.0028,
+                -0.0163,
+                0.9876
+              ],
+              [
+                -0.0136,
+                0.0017,
+                0.9965
+              ],
+              [
+                0.0057,
+                0.004,
+                0.9854
+              ],
+              [
+                -0.0158,
+                0.0212,
+                0.9832
+              ],
+              [
+                -0.0129,
+                0.002,
+                1.0
+              ],
+              [
+                0.0156,
+                -0.0068,
+                0.9872
+              ],
+              [
+                -0.0507,
+                0.0057,
+                0.9481
+              ]
+            ],
+            [
+              [
+                -0.0041,
+                -0.0191,
+                1.0
+              ],
+              [
+                0.0001,
+                -0.0007,
+                1.0
+              ],
+              [
+                0.0018,
+                -0.0004,
+                1.0
+              ],
+              [
+                -0.0007,
+                0.0021,
+                1.0
+              ],
+              [
+                -0.0129,
+                0.002,
+                1.0
+              ],
+              [
+                0.0061,
+                0.002,
+                1.0
+              ],
+              [
+                -0.001,
+                -0.0063,
+                1.0
+              ]
+            ],
+            [
+              [
+                -3.0801,
+                -0.0877,
+                0.9325
+              ],
+              [
+                -2.881,
+                -0.0503,
+                0.9684
+              ],
+              [
+                -2.985,
+                0.0099,
+                0.98
+              ],
+              [
+                -2.9855,
+                0.0026,
+                0.983
+              ],
+              [
+                -2.9579,
+                -0.0022,
+                0.9699
+              ],
+              [
+                -2.9807,
+                0.0011,
+                0.992
+              ],
+              [
+                -3.0212,
+                0.0206,
+                0.9746
+              ]
+            ],
+            [
+              [
+                -18.679,
+                -0.0402,
+                0.8763
+              ],
+              [
+                -18.7587,
+                -0.0678,
+                0.9342
+              ],
+              [
+                -18.4029,
+                0.1566,
+                0.8768
+              ],
+              [
+                -18.7683,
+                0.0361,
+                0.9266
+              ],
+              [
+                -18.9217,
+                0.0003,
+                0.9323
+              ],
+              [
+                -18.8148,
+                0.0014,
+                0.9547
+              ],
+              [
+                -18.8429,
+                0.0504,
+                0.9306
+              ]
+            ],
+            [
+              [
+                -13.1422,
+                -0.1465,
+                0.8736
+              ],
+              [
+                -12.9777,
+                0.1213,
+                0.9571
+              ],
+              [
+                -12.9359,
+                0.1378,
+                0.5702
+              ],
+              [
+                -12.9973,
+                -0.0123,
+                0.564
+              ],
+              [
+                -13.0928,
+                0.7327,
+                0.3571
+              ],
+              [
+                -13.0949,
+                -0.0189,
+                0.7833
+              ],
+              [
+                -13.2364,
+                -0.2687,
+                0.4784
+              ]
+            ],
+            [
+              [
+                33.4058,
+                -0.0509,
+                0.7122
+              ],
+              [
+                33.387,
+                0.1775,
+                0.821
+              ],
+              [
+                -31.1962,
+                -3.8578,
+                0.2237
+              ],
+              [
+                33.4092,
+                0.211,
+                0.3165
+              ],
+              [
+                33.5935,
+                0.2623,
+                0.3807
+              ],
+              [
+                33.2995,
+                0.1193,
+                0.7302
+              ],
+              [
+                33.6906,
+                -6.2481,
+                0.3497
+              ]
+            ],
+            [
+              [
+                30.1804,
+                0.0122,
+                0.7066
+              ],
+              [
+                30.3961,
+                0.1374,
+                0.7939
+              ],
+              [
+                -30.7071,
+                5.689,
+                0.1679
+              ],
+              [
+                30.465,
+                0.1126,
+                0.3367
+              ],
+              [
+                30.6076,
+                0.8202,
+                0.3859
+              ],
+              [
+                30.2727,
+                0.2185,
+                0.7665
+              ],
+              [
+                30.6901,
+                1.7712,
+                0.3782
+              ]
+            ],
+            [
+              [
+                -30.934,
+                0.0362,
+                0.6993
+              ],
+              [
+                -30.5533,
+                0.2113,
+                0.7915
+              ],
+              [
+                40.9603,
+                -44.225,
+                0.1787
+              ],
+              [
+                35.5388,
+                -24.4126,
+                0.2601
+              ],
+              [
+                -30.4589,
+                0.621,
+                0.609
+              ],
+              [
+                -30.6959,
+                0.3731,
+                0.7499
+              ],
+              [
+                -30.7752,
+                14.4487,
+                0.3126
+              ]
+            ],
+            [
+              [
+                -34.3552,
+                0.0346,
+                0.6704
+              ],
+              [
+                -34.1515,
+                0.5458,
+                0.8388
+              ],
+              [
+                39.975,
+                45.0,
+                0.1534
+              ],
+              [
+                31.2505,
+                -23.148,
+                0.2602
+              ],
+              [
+                -34.3115,
+                0.5772,
+                0.7026
+              ],
+              [
+                -34.0805,
+                0.3389,
+                0.6708
+              ],
+              [
+                -34.0347,
+                -30.4675,
+                0.1422
+              ]
+            ],
+            [
+              [
+                11.6505,
+                -0.0608,
+                0.6754
+              ],
+              [
+                11.6003,
+                0.4781,
+                0.8064
+              ],
+              [
+                26.8762,
+                -45.0,
+                0.1608
+              ],
+              [
+                11.8127,
+                -0.0907,
+                0.2617
+              ],
+              [
+                11.619,
+                0.5936,
+                0.6553
+              ],
+              [
+                11.6348,
+                0.1547,
+                0.657
+              ],
+              [
+                -22.2544,
+                14.384,
+                0.2254
+              ]
+            ],
+            [
+              [
+                17.8582,
+                0.003,
+                0.6992
+              ],
+              [
+                18.0959,
+                0.3608,
+                0.844
+              ],
+              [
+                17.9358,
+                0.1104,
+                0.7202
+              ],
+              [
+                18.1298,
+                0.0753,
+                0.8173
+              ],
+              [
+                17.977,
+                0.3863,
+                0.7505
+              ],
+              [
+                17.9152,
+                0.1051,
+                0.8149
+              ],
+              [
+                17.9425,
+                2.3761,
+                0.5981
+              ]
+            ],
+            [
+              [
+                3.0122,
+                0.1121,
+                0.675
+              ],
+              [
+                3.228,
+                0.1748,
+                0.8307
+              ],
+              [
+                3.1883,
+                0.0641,
+                0.7149
+              ],
+              [
+                3.3585,
+                0.1628,
+                0.778
+              ],
+              [
+                3.091,
+                0.2582,
+                0.7255
+              ],
+              [
+                3.2565,
+                0.154,
+                0.7793
+              ],
+              [
+                3.0993,
+                1.2299,
+                0.5982
+              ]
+            ],
+            [
+              [
+                -0.1893,
+                0.0551,
+                0.6797
+              ],
+              [
+                -0.0397,
+                0.3041,
+                0.8456
+              ],
+              [
+                -0.0821,
+                0.0828,
+                0.7684
+              ],
+              [
+                0.044,
+                0.0242,
+                0.8162
+              ],
+              [
+                -0.0332,
+                0.4108,
+                0.7707
+              ],
+              [
+                0.0229,
+                0.0865,
+                0.8176
+              ],
+              [
+                -0.0657,
+                0.5287,
+                0.6152
+              ]
+            ],
+            [
+              [
+                -0.1569,
+                0.0828,
+                0.6819
+              ],
+              [
+                -0.0322,
+                0.3007,
+                0.8452
+              ],
+              [
+                -0.0909,
+                0.1001,
+                0.7653
+              ],
+              [
+                0.0256,
+                0.0238,
+                0.8031
+              ],
+              [
+                -0.0342,
+                0.3171,
+                0.7875
+              ],
+              [
+                0.0042,
+                0.088,
+                0.8207
+              ],
+              [
+                -0.0657,
+                0.5287,
+                0.6152
+              ]
+            ],
+            [
+              [
+                -0.1521,
+                0.0922,
+                0.678
+              ],
+              [
+                -0.0325,
+                0.3017,
+                0.845
+              ],
+              [
+                -0.096,
+                0.1533,
+                0.7646
+              ],
+              [
+                0.0149,
+                0.0263,
+                0.7993
+              ],
+              [
+                -0.0466,
+                0.3041,
+                0.789
+              ],
+              [
+                -0.0412,
+                0.0869,
+                0.8215
+              ],
+              [
+                -0.0657,
+                0.5287,
+                0.6152
+              ]
+            ],
+            [
+              [
+                -0.1924,
+                -0.0135,
+                0.6114
+              ],
+              [
+                -0.0073,
+                0.1948,
+                0.8298
+              ],
+              [
+                0.0311,
+                0.104,
+                0.6362
+              ],
+              [
+                0.0223,
+                0.0598,
+                0.7686
+              ],
+              [
+                -0.0298,
+                0.2147,
+                0.7638
+              ],
+              [
+                0.0058,
+                0.0406,
+                0.7955
+              ],
+              [
+                -0.0713,
+                1.9311,
+                0.6033
+              ]
+            ],
+            [
+              [
+                -0.1942,
+                -0.0135,
+                0.6114
+              ],
+              [
+                -0.0177,
+                0.1584,
+                0.8272
+              ],
+              [
+                0.0311,
+                0.104,
+                0.6362
+              ],
+              [
+                0.0255,
+                0.0647,
+                0.7656
+              ],
+              [
+                -0.0297,
+                0.2167,
+                0.7636
+              ],
+              [
+                0.0135,
+                0.0399,
+                0.7925
+              ],
+              [
+                -0.0714,
+                1.9524,
+                0.6032
+              ]
+            ],
+            [
+              [
+                -0.1967,
+                -0.0134,
+                0.6159
+              ],
+              [
+                -0.0299,
+                0.1565,
+                0.8273
+              ],
+              [
+                0.0311,
+                0.104,
+                0.6362
+              ],
+              [
+                -0.0049,
+                0.0625,
+                0.7767
+              ],
+              [
+                -0.0293,
+                0.2072,
+                0.7639
+              ],
+              [
+                0.0211,
+                0.0107,
+                0.7876
+              ],
+              [
+                -0.0714,
+                1.9524,
+                0.6032
+              ]
+            ],
+            [
+              [
+                -0.1967,
+                -0.0134,
+                0.6159
+              ],
+              [
+                -0.0297,
+                0.1623,
+                0.8272
+              ],
+              [
+                0.0311,
+                0.104,
+                0.6362
+              ],
+              [
+                -0.0016,
+                0.0586,
+                0.7672
+              ],
+              [
+                -0.0289,
+                0.1991,
+                0.7636
+              ],
+              [
+                0.0231,
+                0.0225,
+                0.7884
+              ],
+              [
+                -0.0714,
+                1.9524,
+                0.6032
+              ]
+            ],
+            [
+              [
+                -0.1967,
+                -0.0134,
+                0.6159
+              ],
+              [
+                -0.0322,
+                0.1621,
+                0.8276
+              ],
+              [
+                0.0311,
+                0.104,
+                0.6362
+              ],
+              [
+                0.0079,
+                0.0599,
+                0.7704
+              ],
+              [
+                -0.0296,
+                0.2151,
+                0.764
+              ],
+              [
+                0.0212,
+                0.0546,
+                0.7911
+              ],
+              [
+                -0.0709,
+                1.9703,
+                0.6053
+              ]
+            ],
+            [
+              [
+                -0.1967,
+                -0.0134,
+                0.6159
+              ],
+              [
+                -0.0322,
+                0.1621,
+                0.8276
+              ],
+              [
+                0.0311,
+                0.104,
+                0.6362
+              ],
+              [
+                0.0137,
+                0.0581,
+                0.7612
+              ],
+              [
+                -0.0295,
+                0.2151,
+                0.764
+              ],
+              [
+                0.0234,
+                0.0802,
+                0.7866
+              ],
+              [
+                -0.0709,
+                1.9703,
+                0.6053
+              ]
+            ],
+            [
+              [
+                -0.1154,
+                -0.0573,
+                0.5643
+              ],
+              [
+                -0.0255,
+                -0.0569,
+                0.8409
+              ],
+              [
+                -0.0589,
+                0.0897,
+                0.6856
+              ],
+              [
+                0.0164,
+                0.039,
+                0.7762
+              ],
+              [
+                0.0374,
+                -0.0782,
+                0.7972
+              ],
+              [
+                -0.013,
+                -0.0037,
+                0.7945
+              ],
+              [
+                0.0063,
+                0.0201,
+                0.6944
+              ]
+            ],
+            [
+              [
+                -0.1576,
+                0.0442,
+                0.268
+              ],
+              [
+                0.0806,
+                0.0322,
+                0.764
+              ],
+              [
+                -0.1065,
+                0.0057,
+                0.6882
+              ],
+              [
+                0.0206,
+                0.0439,
+                0.7654
+              ],
+              [
+                0.0374,
+                -0.0782,
+                0.7972
+              ],
+              [
+                -0.0117,
+                0.0544,
+                0.7982
+              ],
+              [
+                0.0052,
+                0.0813,
+                0.6935
+              ]
+            ]
+          ],
+          "dx": [
+            -0.0167,
+            -0.0129,
+            -0.0007,
+            -2.985,
+            -18.7683,
+            -13.0949,
+            33.387,
+            30.2727,
+            -30.6246,
+            -34.2315,
+            11.6269,
+            17.9564,
+            3.2081,
+            -0.0397,
+            -0.0342,
+            -0.0466,
+            -0.0073,
+            -0.0177,
+            -0.0293,
+            -0.0289,
+            -0.0296,
+            -0.0295,
+            -0.0033,
+            0.0129
+          ],
+          "dy": [
+            0.013,
+            0.002,
+            -0.0004,
+            0.0011,
+            0.0014,
+            -0.0189,
+            0.1193,
+            0.1374,
+            0.2922,
+            0.4424,
+            0.3164,
+            0.1077,
+            0.1584,
+            0.0865,
+            0.1001,
+            0.1533,
+            0.104,
+            0.104,
+            0.104,
+            0.104,
+            0.104,
+            0.104,
+            0.0082,
+            0.0381
+          ],
+          "fits": {
+            "CardQuake:H:S": {
+              "rms": 2.9071,
+              "onsetSec": 239.57287,
+              "predicted": [
+                0.0,
+                0.0,
+                0.0,
+                -2.62,
+                -15.04,
+                -9.624,
+                26.737,
+                24.284,
+                -24.203,
+                -27.697,
+                9.564,
+                15.06,
+                2.939,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "CardQuake:H:M": {
+              "rms": 0.3294,
+              "onsetSec": 239.57287,
+              "predicted": [
+                0.0,
+                0.0,
+                0.0,
+                -3.274,
+                -18.8,
+                -12.03,
+                33.421,
+                30.355,
+                -30.254,
+                -34.621,
+                11.955,
+                18.825,
+                3.674,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "CardQuake:H:L": {
+              "rms": 3.001,
+              "onsetSec": 239.57287,
+              "predicted": [
+                0.0,
+                0.0,
+                0.0,
+                -3.929,
+                -22.56,
+                -14.436,
+                40.106,
+                36.426,
+                -36.305,
+                -41.546,
+                14.346,
+                22.59,
+                4.409,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "CardQuakeMiddle:H:S": {
+              "rms": 17.3682,
+              "onsetSec": 239.639,
+              "predicted": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                3.66,
+                9.893,
+                6.175,
+                -13.389,
+                -9.39,
+                27.824,
+                24.33,
+                -22.944,
+                -23.235,
+                19.632,
+                20.49,
+                -18.031,
+                -17.79,
+                16.932,
+                16.544,
+                -17.389,
+                -17.735,
+                14.25,
+                14.03
+              ]
+            },
+            "CardQuakeMiddle:H:M": {
+              "rms": 19.9997,
+              "onsetSec": 239.639,
+              "predicted": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                4.575,
+                12.366,
+                7.719,
+                -16.736,
+                -11.737,
+                34.779,
+                30.412,
+                -28.681,
+                -29.044,
+                24.54,
+                25.613,
+                -22.539,
+                -22.237,
+                21.165,
+                20.68,
+                -21.737,
+                -22.169,
+                17.813,
+                17.538
+              ]
+            },
+            "CardQuakeMiddle:H:L": {
+              "rms": 22.9981,
+              "onsetSec": 239.639,
+              "predicted": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                5.49,
+                14.84,
+                9.263,
+                -20.083,
+                -14.084,
+                41.735,
+                36.494,
+                -34.417,
+                -34.853,
+                29.448,
+                30.735,
+                -27.046,
+                -26.684,
+                25.398,
+                24.816,
+                -26.084,
+                -26.602,
+                21.376,
+                21.045
+              ]
+            }
+          }
+        },
+        "axes": {
+          "ordinal": 3,
+          "frame": 156,
+          "seconds": 239.723,
+          "measured": {
+            "startXY": [
+              252.0,
+              424.0
+            ],
+            "axes": [
+              {
+                "xy": [
+                  243.288,
+                  476.4213
+                ],
+                "dir": [
+                  -0.472484,
+                  0.881339
+                ],
+                "angle": 118.1957,
+                "support": [
+                  1128,
+                  1698
+                ]
+              },
+              {
+                "xy": [
+                  273.4594,
+                  433.91
+                ],
+                "dir": [
+                  -0.742587,
+                  -0.66975
+                ],
+                "angle": 42.0478,
+                "support": [
+                  1284,
+                  1226
+                ]
+              }
+            ],
+            "xy": [
+              268.4839,
+              429.4226
+            ]
+          },
+          "unshakenX": 238.2112,
+          "wallDx": 30.2727,
+          "wallDy": 0.1374,
+          "radiusSensitivity": {
+            "120": {
+              "startXY": [
+                252.0,
+                424.0
+              ],
+              "axes": [
+                {
+                  "xy": [
+                    247.3879,
+                    468.9039
+                  ],
+                  "dir": [
+                    -0.472795,
+                    0.881172
+                  ],
+                  "angle": 118.2159,
+                  "support": [
+                    1441,
+                    2038
+                  ]
+                },
+                {
+                  "xy": [
+                    266.4413,
+                    427.5016
+                  ],
+                  "dir": [
+                    -0.742453,
+                    -0.669899
+                  ],
+                  "angle": 42.0592,
+                  "support": [
+                    1560,
+                    1597
+                  ]
+                }
+              ],
+              "xy": [
+                268.5713,
+                429.4233
+              ]
+            },
+            "130": {
+              "startXY": [
+                252.0,
+                424.0
+              ],
+              "axes": [
+                {
+                  "xy": [
+                    245.8363,
+                    471.7444
+                  ],
+                  "dir": [
+                    -0.472611,
+                    0.881271
+                  ],
+                  "angle": 118.2039,
+                  "support": [
+                    1307,
+                    1877
+                  ]
+                },
+                {
+                  "xy": [
+                    268.9126,
+                    429.7793
+                  ],
+                  "dir": [
+                    -0.742477,
+                    -0.669872
+                  ],
+                  "angle": 42.0572,
+                  "support": [
+                    1453,
+                    1439
+                  ]
+                }
+              ],
+              "xy": [
+                268.5277,
+                429.432
+              ]
+            },
+            "140": {
+              "startXY": [
+                252.0,
+                424.0
+              ],
+              "axes": [
+                {
+                  "xy": [
+                    244.1875,
+                    474.7331
+                  ],
+                  "dir": [
+                    -0.472551,
+                    0.881303
+                  ],
+                  "angle": 118.2,
+                  "support": [
+                    1184,
+                    1749
+                  ]
+                },
+                {
+                  "xy": [
+                    272.2954,
+                    432.8597
+                  ],
+                  "dir": [
+                    -0.742527,
+                    -0.669816
+                  ],
+                  "angle": 42.0529,
+                  "support": [
+                    1340,
+                    1284
+                  ]
+                }
+              ],
+              "xy": [
+                268.4836,
+                429.4212
+              ]
+            },
+            "145": {
+              "startXY": [
+                252.0,
+                424.0
+              ],
+              "axes": [
+                {
+                  "xy": [
+                    243.288,
+                    476.4213
+                  ],
+                  "dir": [
+                    -0.472484,
+                    0.881339
+                  ],
+                  "angle": 118.1957,
+                  "support": [
+                    1128,
+                    1698
+                  ]
+                },
+                {
+                  "xy": [
+                    273.4594,
+                    433.91
+                  ],
+                  "dir": [
+                    -0.742587,
+                    -0.66975
+                  ],
+                  "angle": 42.0478,
+                  "support": [
+                    1284,
+                    1226
+                  ]
+                }
+              ],
+              "xy": [
+                268.4839,
+                429.4226
+              ]
+            },
+            "150": {
+              "startXY": [
+                252.0,
+                424.0
+              ],
+              "axes": [
+                {
+                  "xy": [
+                    242.3641,
+                    478.1554
+                  ],
+                  "dir": [
+                    -0.472415,
+                    0.881376
+                  ],
+                  "angle": 118.1912,
+                  "support": [
+                    1074,
+                    1645
+                  ]
+                },
+                {
+                  "xy": [
+                    274.1245,
+                    434.5105
+                  ],
+                  "dir": [
+                    -0.742607,
+                    -0.669727
+                  ],
+                  "angle": 42.046,
+                  "support": [
+                    1230,
+                    1166
+                  ]
+                }
+              ],
+              "xy": [
+                268.4841,
+                429.4237
+              ]
+            },
+            "155": {
+              "startXY": [
+                252.0,
+                424.0
+              ],
+              "axes": [
+                {
+                  "xy": [
+                    241.4354,
+                    479.8991
+                  ],
+                  "dir": [
+                    -0.472365,
+                    0.881403
+                  ],
+                  "angle": 118.1879,
+                  "support": [
+                    1023,
+                    1595
+                  ]
+                },
+                {
+                  "xy": [
+                    274.6305,
+                    434.9943
+                  ],
+                  "dir": [
+                    -0.742616,
+                    -0.669718
+                  ],
+                  "angle": 42.0453,
+                  "support": [
+                    1174,
+                    1113
+                  ]
+                }
+              ],
+              "xy": [
+                268.4757,
+                429.4437
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "comparison": {
+      "deltaXAfterWallRemovalPx": -0.3652,
+      "rawDeltaYPx": 159.7599,
+      "deltaYAfterWallRemovalPx": 159.9507,
+      "expectedOneUnit": 159.731775,
+      "estimatedWorldYRaw": -1.000176,
+      "rawRadiusSensitivityPx": [
+        159.6811,
+        159.7377,
+        159.767,
+        159.7599,
+        159.7323,
+        159.6849
+      ],
+      "estimatedWorldYWithWall": -1.001371,
+      "suggestion14": "PlayFX,\"adv_ef_flash01\",0,-1,0",
+      "suggestion32": "PlayFX,\"adv_ef_flash01\""
+    },
+    "wallMethod": "Per-frame median displacement of original side and upper wall gradients with seven fixed 51x51 patches, search +/-45. Clip Sobel X at 40 gray units to reduce broad additive flare. NCC >0.60, fallback >0.40 if fewer than two. Measure X and Y separately. The score scans one timing offset per clip and native scale, without free gain. Y is never inferred from the actor.",
+    "centerMethod": "Third consecutive bright frame per event. Compute the median point of grayscale >222 after excluding HUD. Ignore the central 145px. Find the two dominant orientations modulo 180 degrees in pixels >150 and refine each intensity ridge with robust weighted total least squares. Intersect their complete opposing rays, not the centroid of a clipped or saturated star. Vary the radial cutoff from 120 to 155px. The shared texture and orientation leave a small optical-center offset, so report both raw and differential Y.",
+    "debrisMethod": "Original RGB upper half above the impact center, y62:588 for P14 and y62:428 for P32. Detect 42<R<=120, G<=129, G-R>=-3 and G-B>=10, matching 1373/1573 opaque texels in the alpha-blended tubu sprite after tint. This is corroboration only, since transmittance, compression, and unknown particle trajectories can affect visibility.",
+    "decision": "Both clips have the same broad cross, then thin crossed rays and an expanding hollow star. No independent rising debris cluster survives the six-frame gold flash. The source supports the common two-emitter construction of adv_ef_flash01. The shared light alone cannot prove that an invisible or occluded sub-emitter was absent. Both prefabs have zero local positions and renderer pivots, and no initial velocity or shape shift on the main emitters. Changing between them cannot account for a 160px rigid translation. P14 #35 has one native unit down compared with P32 #19. The horizontal quake moves the actor and rays together. The measured Y difference is consistent with the original optional PlayFX parameters 0,-1,0 in the skit example. The command slot, wait and audio order are separate questions."
+  },
+  "originalPositions": [
+    {
+      "script": "data/localization/ja-originals/skits/13004/822604.json",
+      "sha256": "d9b24844ce04b16eed959e649b0994c3fce452b500f09e8dfccadd4a332dbc84",
+      "row": 18,
+      "commands": [
+        "",
+        "PlayFX,\"adv_ef_invisible_arm_right\"\nQuake,\"CardQuake\"\nPlayFX,\"adv_ef_flash01\"\nSE,\"invisible_hand02\"",
+        ""
+      ]
+    },
+    {
+      "script": "data/localization/ja-originals/skits/13004/822604.json",
+      "sha256": "d9b24844ce04b16eed959e649b0994c3fce452b500f09e8dfccadd4a332dbc84",
+      "row": 25,
+      "commands": [
+        "",
+        "PlayFX,\"adv_ef_invisible_arm_left\",0,-1,0\nQuake,\"CardQuake\"\nPlayFX,\"adv_ef_flash01\",0,-1,0\nSE,\"invisible_hand02\"",
+        "CardOut"
+      ]
+    },
+    {
+      "script": "data/localization/ja-originals/skits/13004/822604.json",
+      "sha256": "d9b24844ce04b16eed959e649b0994c3fce452b500f09e8dfccadd4a332dbc84",
+      "row": 26,
+      "commands": [
+        "",
+        "PlayFX,\"adv_ef_invisible_arm_right\"\nQuake,\"CardQuake\"\nPlayFX,\"adv_ef_flash01\"\nSE,\"invisible_hand02\"",
+        ""
+      ]
+    }
+  ],
+  "sceneId": 10240044,
+  "dataHead": "34b1398e22d758784fdfbabd0858082ef384e54d",
+  "batchId": "ab71642ea8b9e0b62461",
+  "fieldCounts": {
+    "command": 1
+  },
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}
