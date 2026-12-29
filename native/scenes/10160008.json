@@ -103,7 +103,7 @@
       "character_image": "",
       "motion": "",
       "msg_character": "",
-      "msg_text": "赃物库·白天",
+      "msg_text": "——赃物库·白天",
       "position": "",
       "se": "",
       "talk_chara": "",
@@ -149,7 +149,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_tameiki,face_odoroku",
       "msg_character": "スバル",
       "msg_text": "好不容易才找到这里……这到底是怎么回事啊……！",
       "position": "",
@@ -163,7 +163,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"walk01\"",
         "",
         ""
       ],
@@ -197,9 +197,9 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_odoroku,face_nayamu",
       "msg_character": "スバル",
-      "msg_text": "店里乱七八糟的……这里发生了什么？",
+      "msg_text": "店里乱七八糟的……这里发生了什么——",
       "position": "",
       "se": "",
       "talk_chara": "",
@@ -245,9 +245,9 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_odoroku,face_odoroku",
       "msg_character": "スバル",
-      "msg_text": "难道……",
+      "msg_text": "——难道……",
       "position": "",
       "se": "",
       "talk_chara": "",
@@ -293,7 +293,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_odoroku,face_bikkuri",
       "msg_character": "スバル",
       "msg_text": "————。",
       "position": "",
@@ -341,7 +341,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_bikkuri",
       "msg_character": "スバル",
       "msg_text": "那些都是真的？不是梦……如果是这样，会不会还有他们的尸体……",
       "position": "",
@@ -365,7 +365,7 @@
             {
               "uniq_id": 1016000810071,
               "transition_id": 7101,
-              "next_scenario_id": 8,
+              "next_scenario_id": 35,
               "next_scenario_label": ""
             }
           ],
@@ -387,9 +387,57 @@
     {
       "bg_music": "",
       "bg_picture": "",
-      "character": "live2d/AC_subaru_butler01",
+      "character": "",
       "character_image": "",
       "motion": "",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 35,
+      "uniq_id": 1016000800035,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "SE,\"break_pot01\"",
+        "Quake,\"CardQuake\"",
+        ""
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1016000810351,
+              "transition_id": 35101,
+              "next_scenario_id": 8,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1016000810351,
+          "branch_id": 351,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
+      "bg_picture": "",
+      "character": "live2d/AC_subaru_butler01",
+      "character_image": "",
+      "motion": "act_bikkuri,face_bikkuri",
       "msg_character": "スバル",
       "msg_text": "——！？",
       "position": "",
@@ -452,7 +500,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_tameiki,face_odoroku,option02_on",
       "msg_character": "スバル",
       "msg_text": "……没有人？只是有什么东西倒了吗……？",
       "position": "",
@@ -500,7 +548,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_kangaeru,option02_on",
       "msg_character": "スバル",
       "msg_text": "是啊，当然了。也不想想，已经过去几天了。那些果然只是一场梦。",
       "position": "",
@@ -548,7 +596,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_tameiki,face_oioi,option02_on",
       "msg_character": "スバル",
       "msg_text": "这里被翻得乱七八糟，也是因为来了个没素质的小偷吧。赃物库被偷，真是太讽刺了。哈哈。",
       "position": "",
@@ -596,7 +644,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_nayamu,face_zityou,option02_on",
       "msg_character": "スバル",
       "msg_text": "哈哈，哈……",
       "position": "",
@@ -644,7 +692,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_nayamu,face_nayamu,option02_on",
       "msg_character": "スバル",
       "msg_text": "————。",
       "position": "",
@@ -659,7 +707,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "Wait,1000",
         ""
       ],
       "branch_list": [
@@ -692,7 +740,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_shinken,option02_on",
       "msg_character": "スバル",
       "msg_text": "什么都没有。谁都不在。既然如此，心里的疙瘩不就该解开了吗？可为什么，还一直这么烦躁？",
       "position": "",
@@ -740,7 +788,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_ikaru,face_ikaru,option02_on",
       "msg_character": "スバル",
       "msg_text": "可恶！到底怎么回事！",
       "position": "",
@@ -764,7 +812,7 @@
             {
               "uniq_id": 1016000810141,
               "transition_id": 14101,
-              "next_scenario_id": 15,
+              "next_scenario_id": 36,
               "next_scenario_label": ""
             }
           ],
@@ -786,9 +834,57 @@
     {
       "bg_music": "",
       "bg_picture": "",
-      "character": "live2d/AC_subaru_butler01",
+      "character": "",
       "character_image": "",
       "motion": "",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 36,
+      "uniq_id": 1016000800036,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "SE,\"thump01\"",
+        "Quake,\"CardQuake\"",
+        ""
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1016000810361,
+              "transition_id": 36101,
+              "next_scenario_id": 15,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1016000810361,
+          "branch_id": 361,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
+      "bg_picture": "",
+      "character": "live2d/AC_subaru_butler01",
+      "character_image": "",
+      "motion": "act_odoroku,face_odoroku",
       "msg_character": "スバル",
       "msg_text": "——怎么回事？刚才这块地板发出了怪声……咦？这块地板能掀开？",
       "position": "",
@@ -803,7 +899,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "Wait,1000",
         ""
       ],
       "branch_list": [
@@ -836,7 +932,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_tameiki,face_shinken",
       "msg_character": "スバル",
       "msg_text": "……别动，快住手。我还是别碰它了。现在收手，一切就都结束了。",
       "position": "",
@@ -884,9 +980,9 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_tameiki,face_kanashimu",
       "msg_character": "スバル",
-      "msg_text": "明明这样，就能结束了。",
+      "msg_text": "明明这样就能结束了……！",
       "position": "",
       "se": "",
       "talk_chara": "",
@@ -932,7 +1028,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_tameiki,face_ikaru",
       "msg_character": "スバル",
       "msg_text": "啊，可恶！我是白痴吗！不，我就是白痴！混蛋，我知道了！",
       "position": "",
@@ -980,7 +1076,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_ikaru,face_ikaru",
       "msg_character": "スバル",
       "msg_text": "做就做，行了吧！",
       "position": "",
@@ -1004,7 +1100,7 @@
             {
               "uniq_id": 1016000810191,
               "transition_id": 19101,
-              "next_scenario_id": 20,
+              "next_scenario_id": 37,
               "next_scenario_label": ""
             }
           ],
@@ -1024,11 +1120,59 @@
       ]
     },
     {
+      "bg_music": "",
+      "bg_picture": "",
+      "character": "",
+      "character_image": "",
+      "motion": "",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 37,
+      "uniq_id": 1016000800037,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "SE,\"weapon_attack01\"",
+        "Quake,\"CardQuake\"",
+        ""
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1016000810371,
+              "transition_id": 37101,
+              "next_scenario_id": 20,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1016000810371,
+          "branch_id": 371,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
       "bg_music": "bgm_adv_battle02_cd2_17",
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_odoroku,face_syosou",
       "msg_character": "スバル",
       "msg_text": "这、这是……",
       "position": "",
@@ -1043,7 +1187,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "Wait,1000",
         ""
       ],
       "branch_list": [
@@ -1076,7 +1220,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_odoroku,face_syosou,option02_on",
       "msg_character": "スバル",
       "msg_text": "是菲鲁特手里那枚徽章……怎么会在这儿……",
       "position": "",
@@ -1556,7 +1700,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_tameiki,face_kanashimu,option02_on",
       "msg_character": "スバル",
       "msg_text": "……为什么到了现在，这东西却在我手里啊。",
       "position": "",

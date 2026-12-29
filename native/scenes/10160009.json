@@ -149,7 +149,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_shinken",
       "msg_character": "スバル",
       "msg_text": "……再待下去天就黑了。总之，先去和威尔海姆先生会合。",
       "position": "",
@@ -163,7 +163,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"walk01\"",
         "",
         ""
       ],
@@ -197,7 +197,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_normal,face_nayamu",
       "msg_character": "スバル",
       "msg_text": "满脑子都是搞不懂的事，再这样下去，脑袋都要炸了……",
       "position": "",
@@ -247,7 +247,7 @@
       "character_image": "",
       "motion": "",
       "msg_character": "???",
-      "msg_text": "喂，那边的你。",
+      "msg_text": "——喂，那边的你。",
       "position": "",
       "se": "",
       "talk_chara": "",
@@ -293,7 +293,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_odoroku,face_odoroku",
       "msg_character": "スバル",
       "msg_text": "——！？",
       "position": "",
@@ -389,7 +389,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_odoroku,face_bikkuri",
       "msg_character": "スバル",
       "msg_text": "什、啊……！？",
       "position": "",
@@ -485,7 +485,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_odoroku,face_syosou,option02_on",
       "msg_character": "スバル",
       "msg_text": "（怎么了？她居然问我怎么了？这个女人，到底在说什么？）",
       "position": "",
@@ -581,7 +581,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_odoroku,face_bikkuri,option02_on",
       "msg_character": "スバル",
       "msg_text": "（这根本就不是梦。我曾经被这个女人一刀剖开了肚子……！）",
       "position": "",
@@ -884,7 +884,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_normal,face_bikkuri",
       "msg_character": "スバル",
       "msg_text": "——。",
       "position": "",
@@ -947,7 +947,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "Wait,3000",
         ""
       ],
       "branch_list": [
@@ -980,7 +980,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_zuboshi",
       "msg_character": "スバル",
       "msg_text": "不、不认识！完全不认识！我只是进空屋看看！什么老爷子和女孩子，我都不知道！",
       "position": "",
@@ -1028,9 +1028,9 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_oioi,option02_on",
       "msg_character": "スバル",
-      "msg_text": "抱歉，我还赶时间。那、那我先走了……",
+      "msg_text": "抱歉，我还赶时间。那、那我先走了……！",
       "position": "",
       "se": "",
       "talk_chara": "",
@@ -1052,12 +1052,60 @@
             {
               "uniq_id": 1016000910221,
               "transition_id": 22101,
-              "next_scenario_id": 23,
+              "next_scenario_id": 25,
               "next_scenario_label": ""
             }
           ],
           "uniq_id": 1016000910221,
           "branch_id": 221,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
+      "bg_picture": "",
+      "character": "",
+      "character_image": "",
+      "motion": "",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 25,
+      "uniq_id": 1016000900025,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "SE,\"run01\"",
+        "",
+        ""
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1016000910251,
+              "transition_id": 25101,
+              "next_scenario_id": 23,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1016000910251,
+          "branch_id": 251,
           "type": 1,
           "quote_voice": "",
           "gain_points": [
@@ -1091,7 +1139,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "Wait,1000",
         ""
       ],
       "branch_list": [
@@ -1139,7 +1187,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "Wait,1000",
         ""
       ],
       "branch_list": [

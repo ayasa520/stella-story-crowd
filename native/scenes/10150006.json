@@ -103,7 +103,7 @@
       "character_image": "",
       "motion": "",
       "msg_character": "",
-      "msg_text": "库珥修宅邸花园·清晨",
+      "msg_text": "——库珥修宅邸花园·清晨",
       "position": "",
       "se": "",
       "talk_chara": "",
@@ -149,7 +149,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_egao,face_egao",
       "msg_character": "スバル",
       "msg_text": "哦哦！快看，威尔海姆先生！发芽了！",
       "position": "",
@@ -245,7 +245,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_hohoemu,face_hohoemu",
       "msg_character": "スバル",
       "msg_text": "哎呀，看到实实在在的成果，总觉得努力没有白费啊！",
       "position": "",
@@ -389,7 +389,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_odoroku,face_odoroku",
       "msg_character": "スバル",
       "msg_text": "威尔海姆先生？怎么了？",
       "position": "",
@@ -485,7 +485,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_odoroku",
       "msg_character": "スバル",
       "msg_text": "啊，哦，好的。那我也回房间了……",
       "position": "",
@@ -499,7 +499,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"walk01\"",
         "",
         "Tap\nWipeOut,\"wipe_side_L\",\"\",0\nCardOut"
       ],
@@ -547,7 +547,7 @@
       "scenario_type": 1,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "Wait,1000",
         "WipeIn",
         ""
       ],
@@ -595,7 +595,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"walk01\"",
         "",
         ""
       ],
@@ -629,7 +629,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_nayamu,face_egao",
       "msg_character": "スバル",
       "msg_text": "哦，早上好，库珥修小姐。对了！听我说，今天早上，终于发芽了！",
       "position": "",
@@ -725,7 +725,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_normal",
       "msg_character": "スバル",
       "msg_text": "威尔海姆先生也很开心。一开始好像不太乐意，不过最近似乎也挺有兴致的？",
       "position": "",
@@ -773,7 +773,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_hohoemu,face_hohoemu",
       "msg_character": "スバル",
       "msg_text": "昨天他可比我还早到花坛呢。说不定他也开始觉得养花有意思了……我瞎猜的啦。",
       "position": "",
@@ -869,7 +869,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_odoroku,face_odoroku",
       "msg_character": "スバル",
       "msg_text": "啊？",
       "position": "",
@@ -1172,7 +1172,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_kangaeru,face_doya",
       "msg_character": "スバル",
       "msg_text": "嗯，明白。虽然有点夸张，不过真有种被托付了生命的感觉。就好好期待吧！",
       "position": "",
@@ -1244,7 +1244,7 @@
             {
               "uniq_id": 1015000610261,
               "transition_id": 26101,
-              "next_scenario_id": 27,
+              "next_scenario_id": 32,
               "next_scenario_label": ""
             }
           ],
@@ -1266,9 +1266,57 @@
     {
       "bg_music": "",
       "bg_picture": "",
-      "character": "live2d/AC_subaru_butler01",
+      "character": "",
       "character_image": "",
       "motion": "",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 32,
+      "uniq_id": 1015000600032,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "SE,\"walk01\"",
+        "",
+        ""
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1015000610321,
+              "transition_id": 32101,
+              "next_scenario_id": 27,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1015000610321,
+          "branch_id": 321,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
+      "bg_picture": "",
+      "character": "live2d/AC_subaru_butler01",
+      "character_image": "",
+      "motion": "act_tameiki,face_normal",
       "msg_character": "スバル",
       "msg_text": "——。",
       "position": "",
@@ -1316,7 +1364,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_kangaeru,face_kangaeru",
       "msg_character": "スバル",
       "msg_text": "不过，园丁啊……在异世界能有份不愁吃饭的工作，我当然很感激她这番好意，可是……",
       "position": "",
@@ -1364,7 +1412,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru_butler01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_nayamu,face_nayamu",
       "msg_character": "スバル",
       "msg_text": "……我到底该怎么办呢。在这个异世界，我应该做些什么？",
       "position": "",

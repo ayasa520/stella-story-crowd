@@ -12725,7 +12725,6 @@
         }
       ],
       "unknownFields": [
-        "bg_music",
         "character_image",
         "command",
         "motion.extra",
@@ -12743,7 +12742,6 @@
           "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
           "scenarioId": 72,
           "fields": [
-            "bg_music",
             "character_image",
             "command",
             "motion",
@@ -12894,6 +12892,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p11-10280017-first-sight-20261229.json",
               "node": 72,
               "originalCommandPhaseRecovered": false
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p11-10280017-market-music-20261229/fields.json",
+            "fields": [
+              "bg_music"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-11",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p11-10280017-market-music-20261229.json",
+              "node": 72
             }
           }
         ],
@@ -16848,7 +16857,23 @@
             }
           ]
         }
-      ]
+      ],
+      "repairEvidence": {
+        "performance": [
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p11-10280017-market-music-20261229/fields.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-11",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p11-10280017-market-music-20261229.json",
+              "node": 97,
+              "originalCommandPhaseRecovered": false
+            }
+          }
+        ]
+      }
     }
   },
   "issues": [
@@ -18653,7 +18678,6 @@
       "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
       "scenarioId": 72,
       "fields": [
-        "bg_music",
         "character_image",
         "command",
         "motion",

@@ -1588,6 +1588,18 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p22-10030006-voices-20261219.json",
               "node": 9
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p22-10030006-night-knock-20261229/fields.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-22",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p22-10030006-night-knock-20261229.json",
+              "node": 9,
+              "originalCommandPhaseRecovered": false
+            }
           }
         ],
         "sourceCorrections": [
@@ -1707,9 +1719,10 @@
               "originalOCRText": "お、フェリスか。ああ、起きてるぜ",
               "ocrConfidence": 0.99977,
               "ocrReviewReasons": [],
-              "nextStableKey": "s10030006-p22-at0273",
-              "basis": "Consecutive fixed recording anchors inside one manually identified scene.",
-              "recordingId": "bili-capital-22"
+              "nextStableKey": "s10030006-p22-stage-after-10",
+              "basis": "The room brightens between the two models. The open cue starts in this empty interval on the first advance. The second brings in Ferris and closes the door. The remaining recorded click falls during the same visible question and does not advance a separate blank scene.",
+              "recordingId": "bili-capital-22",
+              "visualProof": "review/restoration-audits/royal-capital-20261111-repair/p22-10030006-room-door-20261229.json"
             }
           ],
           "gainPointsRecovered": false
@@ -2014,6 +2027,18 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p22-10030006-bedroom-20261229.json",
               "node": 11
             }
+          },
+          {
+            "packet": "review/restoration-audits/royal-capital-20261111-repair/p22-10030006-room-door-20261229.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-22",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p22-10030006-room-door-20261229.json",
+              "node": 11,
+              "originalCommandPhaseRecovered": false
+            }
           }
         ],
         "sourceCorrections": [
@@ -2240,6 +2265,18 @@
               "recordingId": "bili-capital-22",
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p22-10030006-guest-room-20261229.json",
               "node": 12
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p22-10030006-visitors-20261229/fields.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-22",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p22-10030006-visitors-20261229.json",
+              "node": 12,
+              "originalCommandPhaseRecovered": false
             }
           }
         ]
@@ -3044,6 +3081,18 @@
               "recordingId": "bili-capital-22",
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p22-10030006-bedroom-20261229.json",
               "node": 16
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p22-10030006-visitors-20261229/fields.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-22",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p22-10030006-visitors-20261229.json",
+              "node": 16,
+              "originalCommandPhaseRecovered": false
             }
           }
         ]
@@ -5105,6 +5154,94 @@
           "originalScenarioIdRecovered": false
         }
       }
+    },
+    "27": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10030006-p22-stage-after-10",
+      "sourceText": "",
+      "translation": "未設定",
+      "sourceSpeaker": "未設定",
+      "recordings": [
+        {
+          "segmentId": "p22-s10030006",
+          "recordingId": "bili-capital-22",
+          "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/22 8本篇「再会的魔女」Ver库珥修.mp4",
+          "sourceSha256": "83e08bb46ec70cead035935ff06bb12f67b84ca81e9ebc61d0a3c5df6d85d23d",
+          "start": 271.19,
+          "end": 272.323,
+          "sourceAnchorSeconds": 271.472,
+          "visualTime": 271.472,
+          "visualReviewer": "Independent source reviews",
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p22-10030006-room-door-20261229.json"
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [
+        {
+          "code": "performance_unrecovered",
+          "severity": "warning",
+          "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+          "scenarioId": 27,
+          "fields": [
+            "bg_music",
+            "bg_picture",
+            "character",
+            "character_image",
+            "command",
+            "motion",
+            "native_array_order",
+            "original_command_phase",
+            "original_scenario_id",
+            "position",
+            "se",
+            "talk_chara",
+            "video",
+            "voice"
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "branchId": 271,
+          "stableKey": "s10030006-p22-stage-after-10-next",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "gainPointsRecovered": false,
+          "evidence": [
+            {
+              "segmentId": "p22-s10030006",
+              "recordingId": "bili-capital-22",
+              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/22 8本篇「再会的魔女」Ver库珥修.mp4",
+              "sourceSha256": "83e08bb46ec70cead035935ff06bb12f67b84ca81e9ebc61d0a3c5df6d85d23d",
+              "start": 271.19,
+              "end": 272.323,
+              "sourceAnchorSeconds": 271.472,
+              "visualTime": 271.472,
+              "visualReviewer": "Independent source reviews",
+              "evidence": "review/restoration-audits/royal-capital-20261111-repair/p22-10030006-room-door-20261229.json",
+              "nextStableKey": "s10030006-p22-at0273",
+              "basis": "The room brightens between the two models. The open cue starts in this empty interval on the first advance. The second brings in Ferris and closes the door. The remaining recorded click falls during the same visible question and does not advance a separate blank scene."
+            }
+          ]
+        }
+      ]
     }
   },
   "issues": [
@@ -5371,6 +5508,28 @@
       "severity": "warning",
       "message": "Some text evidence still needs visual review.",
       "scenarioId": 10
+    },
+    {
+      "code": "performance_unrecovered",
+      "severity": "warning",
+      "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+      "scenarioId": 27,
+      "fields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ]
     },
     {
       "code": "performance_unrecovered",
@@ -5770,6 +5929,11 @@
       "stableKey": "s10030006-p22-at0268",
       "scenarioId": 10,
       "order": 2780.0
+    },
+    {
+      "stableKey": "s10030006-p22-stage-after-10",
+      "scenarioId": 27,
+      "order": 2805.0
     },
     {
       "stableKey": "s10030006-p22-at0273",
