@@ -6350,7 +6350,7 @@
       "status": "draft",
       "nativeIdOrigin": "authored",
       "stableKey": "s10290010-p20-at0509",
-      "sourceText": "ああ、今さらだよ。けどな、お前は許せねえ",
+      "sourceText": "ああ、今さらだよ。けどな、\nお前は許せねぇ",
       "sourceSpeaker": "スバル",
       "translation": "嗯，是太迟了。可我绝对饶不了你。",
       "recordings": [
@@ -6441,7 +6441,7 @@
       ],
       "repairEvidence": {
         "translation": {
-          "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-low/10290010.json",
+          "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p20-10290010-recorded-panels-20261229/panels.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
         },
@@ -6554,6 +6554,28 @@
               "recordingId": "bili-capital-20",
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p20-10290010-audio-frames-20261219.json",
               "node": 31
+            }
+          }
+        ],
+        "sourceCorrections": [
+          {
+            "previousSourceText": "ああ、今さらだよ。けどな、お前は許せねえ",
+            "correctedSourceText": "ああ、今さらだよ。けどな、\nお前は許せねぇ",
+            "evidence": {
+              "node": 31,
+              "key": "s10290010-p20-at0509",
+              "reader": "/root/effects20",
+              "pts": 8181680,
+              "timeBase": [
+                1,
+                16000
+              ],
+              "frameSha256Bgr24": "b69acc27eb7d5df6a953994a9d0c9d00dc35e002bf2b30db514f0c4b2a371ba5",
+              "panelSha256": "0a9eae6b1daf52f057dffcf9eb9a99d0c167b862243ec53b0d5e73bf25e949cf",
+              "reviewSha256": "015a47cef2061a819ecf5246fc7158574dd2b955058748069abfd8abc73cc232",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p20-10290010-recorded-panels-20261229.json",
+              "recordingId": "bili-capital-20",
+              "sourceSha256": "d80adcb3669d16b440a2863b439b35abbabc8400a701defbda07993b6b490c0c"
             }
           }
         ]
@@ -6971,6 +6993,18 @@
                   "character"
                 ]
               }
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p20-10290010-subaru-impact-20261229/fields.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-20",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p20-10290010-subaru-impact-20261229.json",
+              "node": 33,
+              "originalCommandPhaseRecovered": false
             }
           }
         ]
@@ -14127,9 +14161,10 @@
                 "witnessTime": 693.999
               },
               "rootReviewWitnessTime": 693.999,
-              "nextStableKey": "s10290010-p20-at0698",
-              "basis": "Consecutive fixed recording anchors inside one manually identified scene.",
-              "recordingId": "bili-capital-20"
+              "nextStableKey": "s10290010-p20-silent-actor-after-65",
+              "basis": "The street is visible before the silver-haired woman appears on her own. Both shoulders and hair continue the neutral breath. There is no nameplate, line, portrait still or video in this interval. The first sound accompanies her walk. The following sound is on Subaru’s pursuit.",
+              "recordingId": "bili-capital-20",
+              "visualProof": "review/restoration-audits/royal-capital-20261111-repair/p20-10290010-street-crossing-20261229.json"
             }
           ],
           "gainPointsRecovered": false
@@ -14617,6 +14652,18 @@
                   "bg_picture"
                 ]
               }
+            }
+          },
+          {
+            "packet": "review/restoration-audits/royal-capital-20261111-repair/p20-10290010-street-crossing-20261229.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-20",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p20-10290010-street-crossing-20261229.json",
+              "node": 66,
+              "originalCommandPhaseRecovered": false
             }
           }
         ]
@@ -16558,6 +16605,90 @@
           ]
         }
       ]
+    },
+    "77": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10290010-p20-silent-actor-after-65",
+      "sourceText": "",
+      "translation": "未設定",
+      "sourceSpeaker": "未設定",
+      "recordings": [
+        {
+          "segmentId": "p20-s10290010",
+          "recordingId": "bili-capital-20",
+          "sourceVideo": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/20-remote-qn32.mp4",
+          "sourceSha256": "d80adcb3669d16b440a2863b439b35abbabc8400a701defbda07993b6b490c0c",
+          "start": 695.588,
+          "end": 697.488,
+          "sourceAnchorSeconds": 695.988,
+          "visualTime": 695.988,
+          "visualReviewer": "Independent source reviews",
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p20-10290010-street-crossing-20261229.json"
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [
+        {
+          "code": "performance_unrecovered",
+          "severity": "warning",
+          "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+          "scenarioId": 77,
+          "fields": [
+            "bg_music",
+            "character_image",
+            "command",
+            "motion",
+            "native_array_order",
+            "original_command_phase",
+            "original_scenario_id",
+            "position",
+            "se",
+            "talk_chara",
+            "video",
+            "voice"
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "branchId": 771,
+          "stableKey": "s10290010-p20-silent-actor-after-65-next",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "gainPointsRecovered": false,
+          "evidence": [
+            {
+              "segmentId": "p20-s10290010",
+              "recordingId": "bili-capital-20",
+              "sourceVideo": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/20-remote-qn32.mp4",
+              "sourceSha256": "d80adcb3669d16b440a2863b439b35abbabc8400a701defbda07993b6b490c0c",
+              "start": 695.588,
+              "end": 697.488,
+              "sourceAnchorSeconds": 695.988,
+              "visualTime": 695.988,
+              "visualReviewer": "Independent source reviews",
+              "evidence": "review/restoration-audits/royal-capital-20261111-repair/p20-10290010-street-crossing-20261229.json",
+              "nextStableKey": "s10290010-p20-at0698",
+              "basis": "The street is visible before the silver-haired woman appears on her own. Both shoulders and hair continue the neutral breath. There is no nameplate, line, portrait still or video in this interval. The first sound accompanies her walk. The following sound is on Subaru’s pursuit."
+            }
+          ]
+        }
+      ]
     }
   },
   "issues": [
@@ -18158,6 +18289,26 @@
       "code": "performance_unrecovered",
       "severity": "warning",
       "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+      "scenarioId": 77,
+      "fields": [
+        "bg_music",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ]
+    },
+    {
+      "code": "performance_unrecovered",
+      "severity": "warning",
+      "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
       "scenarioId": 66,
       "fields": [
         "bg_music",
@@ -18744,6 +18895,11 @@
       "stableKey": "s10290010-p20-at0691p5",
       "scenarioId": 65,
       "order": 7015.0
+    },
+    {
+      "stableKey": "s10290010-p20-silent-actor-after-65",
+      "scenarioId": 77,
+      "order": 7047.5
     },
     {
       "stableKey": "s10290010-p20-at0698",

@@ -5834,9 +5834,10 @@
                 "witnessTime": 155
               },
               "rootReviewWitnessTime": 155,
-              "nextStableKey": "s10450054-p30-at0158p5",
-              "basis": "Consecutive fixed recording anchors inside one manually identified scene.",
-              "recordingId": "bili-capital-30"
+              "nextStableKey": "s10450054-p30-stage-after-25",
+              "basis": "An upright golden stroke precedes the dark rim, crossed shafts and falling sparks. Both the knight and his text have left the warehouse. Subaru appears only after the full tail and next advance.",
+              "recordingId": "bili-capital-30",
+              "visualProof": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-separate-parry-20261229.json"
             }
           ],
           "gainPointsRecovered": false
@@ -6006,9 +6007,10 @@
                 "witnessTime": 159
               },
               "rootReviewWitnessTime": 159,
-              "nextStableKey": "s10450054-p30-at0167",
-              "basis": "Consecutive fixed recording anchors inside one manually identified scene.",
-              "recordingId": "bili-capital-30"
+              "nextStableKey": "s10450054-p30-stage-after-26",
+              "basis": "The first advance exposes the clear warehouse. Steps play here while the room is still empty. The second advance brings the new figure and music into view.",
+              "recordingId": "bili-capital-30",
+              "visualProof": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-elsa-steps-20261229.json"
             }
           ],
           "gainPointsRecovered": false
@@ -6100,7 +6102,7 @@
       "status": "draft",
       "nativeIdOrigin": "authored",
       "stableKey": "s10450054-p30-at0167",
-      "sourceText": "話し声がすると思ったら、ずいぶんとたくさん先客がいたのね",
+      "sourceText": "話し声がすると思ったら、\nずいぶんとたくさん先客がいたのね",
       "sourceSpeaker": "エルザ",
       "translation": "听见这里有人说话，没想到，竟有这么多先来的客人。",
       "recordings": [
@@ -6121,7 +6123,6 @@
         }
       ],
       "unknownFields": [
-        "bg_music",
         "bg_picture",
         "character_image",
         "command",
@@ -6140,7 +6141,6 @@
           "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
           "scenarioId": 27,
           "fields": [
-            "bg_music",
             "bg_picture",
             "character_image",
             "command",
@@ -6191,7 +6191,7 @@
       ],
       "repairEvidence": {
         "translation": {
-          "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/graphs/translations-21-31/10450054.json",
+          "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p30-10450054-recorded-panels-20261229/panels.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
         },
@@ -6266,6 +6266,51 @@
               "textReviewPendingAndExistingVoicePreserved": true,
               "listeningOrSavedGameplayAccepted": false,
               "wholeSceneOrEpisodeAccepted": false
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p30-10450054-music-on-entry-20261229/fields.json",
+            "fields": [
+              "bg_music"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-30",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-music-on-entry-20261229.json",
+              "node": 27
+            }
+          },
+          {
+            "packet": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-elsa-steps-20261229.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-30",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-elsa-steps-20261229.json",
+              "node": 27,
+              "originalCommandPhaseRecovered": false
+            }
+          }
+        ],
+        "sourceCorrections": [
+          {
+            "previousSourceText": "話し声がすると思ったら、ずいぶんとたくさん先客がいたのね",
+            "correctedSourceText": "話し声がすると思ったら、\nずいぶんとたくさん先客がいたのね",
+            "evidence": {
+              "node": 27,
+              "key": "s10450054-p30-at0167",
+              "reader": "/root/source30",
+              "pts": 2733696,
+              "timeBase": [
+                1,
+                16000
+              ],
+              "frameSha256Bgr24": "52a80e548b564bc4dff82dd3fe1af919761dbdb2c61a1ffe2149e73a60697487",
+              "panelSha256": "00fbac7576ae0ea16228c6c16ab4de0ee6bbcc24f3276e41620489372060910a",
+              "reviewSha256": "ca54c94f4fc71c5a17c244d5df9d69c279ba2ea272aab97a26cf517f4c136cde",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-recorded-panels-20261229.json",
+              "recordingId": "bili-capital-30",
+              "sourceSha256": "d7d29c63dc09f0e4942aa6c89e7ee2f9badc5d6f53757e587993ce46d301c3ee"
             }
           }
         ]
@@ -7672,7 +7717,7 @@
       "status": "draft",
       "nativeIdOrigin": "authored",
       "stableKey": "s10450054-p30-at0199",
-      "sourceText": "その通り、ここから先は、私の仕事だ。下がっていてくれ",
+      "sourceText": "その通り、ここから先は、\n私の仕事だ。下がっていてくれ",
       "sourceSpeaker": "ユリウス",
       "translation": "没错，接下来，便是我的工作了。请退后。",
       "recordings": [
@@ -7697,7 +7742,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -7763,7 +7808,7 @@
       ],
       "repairEvidence": {
         "translation": {
-          "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/graphs/translations-21-31/10450054.json",
+          "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p30-10450054-recorded-panels-20261229/panels.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
         },
@@ -7823,6 +7868,39 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-voices-20261217.json",
               "node": 34
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p30-10450054-julius-wardrobe-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-30",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-julius-wardrobe-20261229.json",
+              "node": 34
+            }
+          }
+        ],
+        "sourceCorrections": [
+          {
+            "previousSourceText": "その通り、ここから先は、私の仕事だ。下がっていてくれ",
+            "correctedSourceText": "その通り、ここから先は、\n私の仕事だ。下がっていてくれ",
+            "evidence": {
+              "node": 34,
+              "key": "s10450054-p30-at0199",
+              "reader": "/root/source30",
+              "pts": 3237696,
+              "timeBase": [
+                1,
+                16000
+              ],
+              "frameSha256Bgr24": "ca574ed9dab52f0f33b1abeff677537b4f2408b5407b79691206213f5f373737",
+              "panelSha256": "ff7d187a90af3e24790b86af3ba5200b95b8fbbb7b8a670fab07e460abb7e54a",
+              "reviewSha256": "088f0db688af0043ca2ac2b7e884c11fbec3c8e1bc804d12637105ea09e6fc77",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-recorded-panels-20261229.json",
+              "recordingId": "bili-capital-30",
+              "sourceSha256": "d7d29c63dc09f0e4942aa6c89e7ee2f9badc5d6f53757e587993ce46d301c3ee"
+            }
           }
         ]
       }
@@ -7831,7 +7909,7 @@
       "status": "draft",
       "nativeIdOrigin": "authored",
       "stableKey": "s10450054-p30-at0204",
-      "sourceText": "そう。あなた、腕に覚えがありそうね。退屈な仕事になるかと思っていたけれど、これならずいぶん楽しめそう……",
+      "sourceText": "そう。あなた、腕に覚えがありそうね。\n退屈な仕事になるかと思っていたけれど、\nこれならずいぶん楽しめそう……！",
       "sourceSpeaker": "エルザ",
       "translation": "这样啊。看来，你对自己的身手很有自信。本以为是份无聊的工作，不过这样，似乎能好好享受一番……",
       "recordings": [
@@ -7912,9 +7990,10 @@
               "originalOCRText": "そう。あなた、腕に覚えがありそうね。退屈な仕事になるかと思っていたけれど、これならずいぶん楽しめそう……",
               "ocrConfidence": 0.99962,
               "ocrReviewReasons": [],
-              "nextStableKey": "s10450054-p30-at0214",
-              "basis": "Consecutive fixed recording anchors inside one manually identified scene.",
-              "recordingId": "bili-capital-30"
+              "nextStableKey": "s10450054-p30-silent-actor-after-35",
+              "basis": "The returned jersey and the white uniform are separate appearances. The jersey wearer drops his chin as the collar moves with the fringe. His eyes stay open and there is no speech panel. The garment sound is on this short appearance. A new tap brings the knight in white.",
+              "recordingId": "bili-capital-30",
+              "visualProof": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-jersey-cutaway-20261229.json"
             }
           ],
           "gainPointsRecovered": false
@@ -7922,7 +8001,7 @@
       ],
       "repairEvidence": {
         "translation": {
-          "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/graphs/translations-21-31/10450054.json",
+          "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p30-10450054-recorded-panels-20261229/panels.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
         },
@@ -7983,6 +8062,28 @@
               "node": 35
             }
           }
+        ],
+        "sourceCorrections": [
+          {
+            "previousSourceText": "そう。あなた、腕に覚えがありそうね。退屈な仕事になるかと思っていたけれど、これならずいぶん楽しめそう……",
+            "correctedSourceText": "そう。あなた、腕に覚えがありそうね。\n退屈な仕事になるかと思っていたけれど、\nこれならずいぶん楽しめそう……！",
+            "evidence": {
+              "node": 35,
+              "key": "s10450054-p30-at0204",
+              "reader": "/root/source30",
+              "pts": 3365696,
+              "timeBase": [
+                1,
+                16000
+              ],
+              "frameSha256Bgr24": "f5e22dfd44cec845243af159355b3d8f4b75a9ce5ecec7569be463fffcea3076",
+              "panelSha256": "913e3aa4d05a6e064f5232afa84365e185ec248f32311dcafeb6f3c602a1b070",
+              "reviewSha256": "088f0db688af0043ca2ac2b7e884c11fbec3c8e1bc804d12637105ea09e6fc77",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-recorded-panels-20261229.json",
+              "recordingId": "bili-capital-30",
+              "sourceSha256": "d7d29c63dc09f0e4942aa6c89e7ee2f9badc5d6f53757e587993ce46d301c3ee"
+            }
+          }
         ]
       }
     },
@@ -7990,7 +8091,7 @@
       "status": "draft",
       "nativeIdOrigin": "authored",
       "stableKey": "s10450054-p30-at0214",
-      "sourceText": "残念だが……あなたに楽しむ余裕は与えない！",
+      "sourceText": "残念だが……\nあなたに楽しむ余裕は与えない！",
       "sourceSpeaker": "ユリウス",
       "translation": "遗憾的是……我不会给你享受的余地！",
       "recordings": [
@@ -8015,7 +8116,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -8083,7 +8184,7 @@
       ],
       "repairEvidence": {
         "translation": {
-          "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/graphs/translations-21-31/10450054.json",
+          "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p30-10450054-recorded-panels-20261229/panels.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
         },
@@ -8132,6 +8233,51 @@
               },
               "rootAcceptedScope": "Visible static model/costume identity only. No body, face, phase, timing, audio or saved-gameplay acceptance."
             }
+          },
+          {
+            "packet": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-jersey-cutaway-20261229.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-30",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-jersey-cutaway-20261229.json",
+              "node": 36,
+              "originalCommandPhaseRecovered": false
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p30-10450054-julius-wardrobe-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-30",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-julius-wardrobe-20261229.json",
+              "node": 36
+            }
+          }
+        ],
+        "sourceCorrections": [
+          {
+            "previousSourceText": "残念だが……あなたに楽しむ余裕は与えない！",
+            "correctedSourceText": "残念だが……\nあなたに楽しむ余裕は与えない！",
+            "evidence": {
+              "node": 36,
+              "key": "s10450054-p30-at0214",
+              "reader": "/root/source30",
+              "pts": 3469696,
+              "timeBase": [
+                1,
+                16000
+              ],
+              "frameSha256Bgr24": "440858dfa86e22ff301f8b18d3bfba760afb38db51407b76d506f94137ecfc69",
+              "panelSha256": "df931c8abdd7e9442959c1513e0598420695d650b3c4dedae2de03806ae4ac11",
+              "reviewSha256": "088f0db688af0043ca2ac2b7e884c11fbec3c8e1bc804d12637105ea09e6fc77",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-recorded-panels-20261229.json",
+              "recordingId": "bili-capital-30",
+              "sourceSha256": "d7d29c63dc09f0e4942aa6c89e7ee2f9badc5d6f53757e587993ce46d301c3ee"
+            }
           }
         ]
       }
@@ -8140,7 +8286,7 @@
       "status": "draft",
       "nativeIdOrigin": "authored",
       "stableKey": "s10450054-p30-at0218",
-      "sourceText": "目くらまし……!？",
+      "sourceText": "目くらまし……！？",
       "sourceSpeaker": "エルザ",
       "translation": "障眼法……！？",
       "recordings": [
@@ -8162,7 +8308,6 @@
       ],
       "unknownFields": [
         "bg_music",
-        "bg_picture",
         "character_image",
         "command",
         "motion",
@@ -8182,7 +8327,6 @@
           "scenarioId": 37,
           "fields": [
             "bg_music",
-            "bg_picture",
             "character_image",
             "command",
             "motion",
@@ -8233,7 +8377,7 @@
       ],
       "repairEvidence": {
         "translation": {
-          "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/graphs/translations-21-31/10450054.json",
+          "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p30-10450054-recorded-panels-20261229/panels.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
         },
@@ -8282,6 +8426,39 @@
               },
               "rootAcceptedScope": "Visible static model/costume identity only. No body, face, phase, timing, audio or saved-gameplay acceptance."
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p30-10450054-decoy-20261229/fields.json",
+            "fields": [
+              "bg_picture"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-30",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-decoy-20261229.json",
+              "node": 37
+            }
+          }
+        ],
+        "sourceCorrections": [
+          {
+            "previousSourceText": "目くらまし……!？",
+            "correctedSourceText": "目くらまし……！？",
+            "evidence": {
+              "node": 37,
+              "key": "s10450054-p30-at0218",
+              "reader": "/root/source30",
+              "pts": 3517696,
+              "timeBase": [
+                1,
+                16000
+              ],
+              "frameSha256Bgr24": "00cc2ccbcda7d22ff32c915ac35e8c1f087259c00d311776aee101e3ae2d3b7b",
+              "panelSha256": "904b2791d81eb5b3fd3d3dfc4b8249ba80fd0f8f20a01283639fc6c6e7c17ccf",
+              "reviewSha256": "088f0db688af0043ca2ac2b7e884c11fbec3c8e1bc804d12637105ea09e6fc77",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-recorded-panels-20261229.json",
+              "recordingId": "bili-capital-30",
+              "sourceSha256": "d7d29c63dc09f0e4942aa6c89e7ee2f9badc5d6f53757e587993ce46d301c3ee"
+            }
           }
         ]
       }
@@ -8327,7 +8504,6 @@
       ],
       "unknownFields": [
         "bg_music",
-        "bg_picture",
         "character_image",
         "command",
         "motion",
@@ -8347,7 +8523,6 @@
           "scenarioId": 38,
           "fields": [
             "bg_music",
-            "bg_picture",
             "character_image",
             "command",
             "motion",
@@ -8455,6 +8630,19 @@
                 "sha256": "eb3f83e52481b533a2c6adf2022e6d077dcd2f198cd4a85b33a40e464af09f42"
               },
               "rootAcceptedScope": "Visible static model/costume identity only. No body, face, phase, timing, audio or saved-gameplay acceptance."
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p30-10450054-decoy-20261229/fields.json",
+            "fields": [
+              "bg_picture",
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-30",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-decoy-20261229.json",
+              "node": 38,
+              "originalCommandPhaseRecovered": false
             }
           }
         ]
@@ -8630,6 +8818,18 @@
               },
               "rootAcceptedScope": "Visible static model/costume identity only. No body, face, phase, timing, audio or saved-gameplay acceptance."
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p30-10450054-decoy-20261229/fields.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-30",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-decoy-20261229.json",
+              "node": 39,
+              "originalCommandPhaseRecovered": false
+            }
           }
         ]
       }
@@ -8638,7 +8838,7 @@
       "status": "draft",
       "nativeIdOrigin": "authored",
       "stableKey": "s10450054-p30-at0226",
-      "sourceText": "今だ！全員、ここから離れろ！",
+      "sourceText": "今だ！\n全員、ここから離れろ！",
       "sourceSpeaker": "ユリウス",
       "translation": "就是现在！所有人，离开这里！",
       "recordings": [
@@ -8731,7 +8931,7 @@
       ],
       "repairEvidence": {
         "translation": {
-          "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/graphs/translations-21-31/10450054.json",
+          "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p30-10450054-recorded-panels-20261229/panels.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
         },
@@ -8779,6 +8979,28 @@
                 "sha256": "eb3f83e52481b533a2c6adf2022e6d077dcd2f198cd4a85b33a40e464af09f42"
               },
               "rootAcceptedScope": "Visible static model/costume identity only. No body, face, phase, timing, audio or saved-gameplay acceptance."
+            }
+          }
+        ],
+        "sourceCorrections": [
+          {
+            "previousSourceText": "今だ！全員、ここから離れろ！",
+            "correctedSourceText": "今だ！\n全員、ここから離れろ！",
+            "evidence": {
+              "node": 40,
+              "key": "s10450054-p30-at0226",
+              "reader": "/root/source30",
+              "pts": 3645696,
+              "timeBase": [
+                1,
+                16000
+              ],
+              "frameSha256Bgr24": "3f04982bc9a7b04bc7569f0355fd6d99b3de1756f1a82fdddfeace6c229a5d01",
+              "panelSha256": "cfd47ba9ea01e15f150d1b94696f301ef5c5325f9d8c9b999c9eb5d80fa611df",
+              "reviewSha256": "088f0db688af0043ca2ac2b7e884c11fbec3c8e1bc804d12637105ea09e6fc77",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-recorded-panels-20261229.json",
+              "recordingId": "bili-capital-30",
+              "sourceSha256": "d7d29c63dc09f0e4942aa6c89e7ee2f9badc5d6f53757e587993ce46d301c3ee"
             }
           }
         ]
@@ -9899,7 +10121,7 @@
       "status": "draft",
       "nativeIdOrigin": "authored",
       "stableKey": "s10450054-p30-at0245",
-      "sourceText": "いや、まだだ!俺にはまだ、やれることがある",
+      "sourceText": "いや、まだだ！\n俺にはまだ、やれることがある……！",
       "sourceSpeaker": "スバル",
       "translation": "不，还不行！我还有能做的事！",
       "recordings": [
@@ -9992,7 +10214,7 @@
       ],
       "repairEvidence": {
         "translation": {
-          "packet": "/home/rikka/Projects/stella/artifacts/zh-dialogue-20261214/common/packet-10450054.json",
+          "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p30-10450054-recorded-panels-20261229/panels.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
         },
@@ -10040,6 +10262,28 @@
                 "sha256": "eb3f83e52481b533a2c6adf2022e6d077dcd2f198cd4a85b33a40e464af09f42"
               },
               "rootAcceptedScope": "Visible static model/costume identity only. No body, face, phase, timing, audio or saved-gameplay acceptance."
+            }
+          }
+        ],
+        "sourceCorrections": [
+          {
+            "previousSourceText": "いや、まだだ!俺にはまだ、やれることがある",
+            "correctedSourceText": "いや、まだだ！\n俺にはまだ、やれることがある……！",
+            "evidence": {
+              "node": 45,
+              "key": "s10450054-p30-at0245",
+              "reader": "/root/source30",
+              "pts": 3965696,
+              "timeBase": [
+                1,
+                16000
+              ],
+              "frameSha256Bgr24": "15da87d249bd6ea9092c8fac8b4b9c4946415be06b3fa6f0a66cd6d025b54d5b",
+              "panelSha256": "97767083ae175c9767973b61714996abad30ec508bc6f9ff753ba1c2dc24ed78",
+              "reviewSha256": "7380e90f2cfbdb763fc0cfc1fc3df7fd8574fbd983ec9d78fe01f57a8767bf19",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-recorded-panels-20261229.json",
+              "recordingId": "bili-capital-30",
+              "sourceSha256": "d7d29c63dc09f0e4942aa6c89e7ee2f9badc5d6f53757e587993ce46d301c3ee"
             }
           }
         ]
@@ -10208,7 +10452,7 @@
       "status": "draft",
       "nativeIdOrigin": "authored",
       "stableKey": "s10450054-p30-at0253",
-      "sourceText": "ぐあっ!？",
+      "sourceText": "ぐあっ！？",
       "sourceSpeaker": "スバル",
       "translation": "呜啊！？",
       "recordings": [
@@ -10301,7 +10545,7 @@
       ],
       "repairEvidence": {
         "translation": {
-          "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/graphs/translations-21-31/10450054.json",
+          "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p30-10450054-recorded-panels-20261229/panels.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
         },
@@ -10351,6 +10595,28 @@
               "rootAcceptedScope": "Visible static model/costume identity only. No body, face, phase, timing, audio or saved-gameplay acceptance."
             }
           }
+        ],
+        "sourceCorrections": [
+          {
+            "previousSourceText": "ぐあっ!？",
+            "correctedSourceText": "ぐあっ！？",
+            "evidence": {
+              "node": 47,
+              "key": "s10450054-p30-at0253",
+              "reader": "/root/source30",
+              "pts": 4077696,
+              "timeBase": [
+                1,
+                16000
+              ],
+              "frameSha256Bgr24": "1f2a3b8ae6c2145dafe6a7b7290599f9ab4d020389aece52679af4631f890da3",
+              "panelSha256": "5eee62967da3ea6d9dfac745aa501bb72df6cc73334ea31c418a6f08892b7fff",
+              "reviewSha256": "7380e90f2cfbdb763fc0cfc1fc3df7fd8574fbd983ec9d78fe01f57a8767bf19",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-recorded-panels-20261229.json",
+              "recordingId": "bili-capital-30",
+              "sourceSha256": "d7d29c63dc09f0e4942aa6c89e7ee2f9badc5d6f53757e587993ce46d301c3ee"
+            }
+          }
         ]
       }
     },
@@ -10358,7 +10624,7 @@
       "status": "draft",
       "nativeIdOrigin": "authored",
       "stableKey": "s10450054-p30-at0256",
-      "sourceText": "スバル!?",
+      "sourceText": "スバル！？",
       "sourceSpeaker": "ユリウス",
       "translation": "昴！？",
       "recordings": [
@@ -10451,7 +10717,7 @@
       ],
       "repairEvidence": {
         "translation": {
-          "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/graphs/translations-21-31/10450054.json",
+          "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p30-10450054-recorded-panels-20261229/panels.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
         },
@@ -10501,6 +10767,28 @@
               "rootAcceptedScope": "Visible static model/costume identity only. No body, face, phase, timing, audio or saved-gameplay acceptance."
             }
           }
+        ],
+        "sourceCorrections": [
+          {
+            "previousSourceText": "スバル!?",
+            "correctedSourceText": "スバル！？",
+            "evidence": {
+              "node": 48,
+              "key": "s10450054-p30-at0256",
+              "reader": "/root/source30",
+              "pts": 4117696,
+              "timeBase": [
+                1,
+                16000
+              ],
+              "frameSha256Bgr24": "001cacf6618e9eb858bf863e65e345eefea5b2ef5a3f8834b9b5a2ea1d80b1c0",
+              "panelSha256": "6751995148521fe556b6b23e04dd08281e9883031b39f59f9b151ed4afb56216",
+              "reviewSha256": "7380e90f2cfbdb763fc0cfc1fc3df7fd8574fbd983ec9d78fe01f57a8767bf19",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-recorded-panels-20261229.json",
+              "recordingId": "bili-capital-30",
+              "sourceSha256": "d7d29c63dc09f0e4942aa6c89e7ee2f9badc5d6f53757e587993ce46d301c3ee"
+            }
+          }
         ]
       }
     },
@@ -10508,7 +10796,7 @@
       "status": "draft",
       "nativeIdOrigin": "authored",
       "stableKey": "s10450054-p30-at0259",
-      "sourceText": "残念、時間切れ。その足じゃ逃げられないわよ",
+      "sourceText": "残念、時間切れ。\nその足じゃ逃げられないわよ",
       "sourceSpeaker": "エルザ",
       "translation": "可惜，时间到了。你这腿都伤成这样了，可逃不掉了哦。",
       "recordings": [
@@ -10599,7 +10887,7 @@
       ],
       "repairEvidence": {
         "translation": {
-          "packet": "/home/rikka/Projects/stella/artifacts/zh-dialogue-20261214/zh-10450054.json",
+          "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p30-10450054-recorded-panels-20261229/panels.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
         },
@@ -10658,6 +10946,28 @@
               "recordingId": "bili-capital-30",
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-voices-20261217.json",
               "node": 49
+            }
+          }
+        ],
+        "sourceCorrections": [
+          {
+            "previousSourceText": "残念、時間切れ。その足じゃ逃げられないわよ",
+            "correctedSourceText": "残念、時間切れ。\nその足じゃ逃げられないわよ",
+            "evidence": {
+              "node": 49,
+              "key": "s10450054-p30-at0259",
+              "reader": "/root/source30",
+              "pts": 4181696,
+              "timeBase": [
+                1,
+                16000
+              ],
+              "frameSha256Bgr24": "a5df8105d59981ff6b41f08debbd2156ddb87aa993b2a9fe587eef3c0079b2e4",
+              "panelSha256": "917ec1d91b8657ef2e9a2e5f1d89700793af8973b137a368648f119ae9caa76a",
+              "reviewSha256": "7380e90f2cfbdb763fc0cfc1fc3df7fd8574fbd983ec9d78fe01f57a8767bf19",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-recorded-panels-20261229.json",
+              "recordingId": "bili-capital-30",
+              "sourceSha256": "d7d29c63dc09f0e4942aa6c89e7ee2f9badc5d6f53757e587993ce46d301c3ee"
             }
           }
         ]
@@ -11097,6 +11407,268 @@
           "originalSourcePreserved": true
         }
       }
+    },
+    "53": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10450054-p30-stage-after-25",
+      "sourceText": "",
+      "translation": "未設定",
+      "sourceSpeaker": "未設定",
+      "recordings": [
+        {
+          "segmentId": "p30-s10450054",
+          "recordingId": "bili-capital-30",
+          "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/30 10本篇Ver尤里乌斯 「『最优』的义务」.mp4",
+          "sourceSha256": "d7d29c63dc09f0e4942aa6c89e7ee2f9badc5d6f53757e587993ce46d301c3ee",
+          "start": 156.023,
+          "end": 157.389,
+          "sourceAnchorSeconds": 156.623,
+          "visualTime": 156.623,
+          "visualReviewer": "Independent source reviews",
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-separate-parry-20261229.json"
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [
+        {
+          "code": "performance_unrecovered",
+          "severity": "warning",
+          "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+          "scenarioId": 53,
+          "fields": [
+            "bg_music",
+            "bg_picture",
+            "character",
+            "character_image",
+            "command",
+            "motion",
+            "native_array_order",
+            "original_command_phase",
+            "original_scenario_id",
+            "position",
+            "se",
+            "talk_chara",
+            "video",
+            "voice"
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "branchId": 531,
+          "stableKey": "s10450054-p30-stage-after-25-next",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "gainPointsRecovered": false,
+          "evidence": [
+            {
+              "segmentId": "p30-s10450054",
+              "recordingId": "bili-capital-30",
+              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/30 10本篇Ver尤里乌斯 「『最优』的义务」.mp4",
+              "sourceSha256": "d7d29c63dc09f0e4942aa6c89e7ee2f9badc5d6f53757e587993ce46d301c3ee",
+              "start": 156.023,
+              "end": 157.389,
+              "sourceAnchorSeconds": 156.623,
+              "visualTime": 156.623,
+              "visualReviewer": "Independent source reviews",
+              "evidence": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-separate-parry-20261229.json",
+              "nextStableKey": "s10450054-p30-at0158p5",
+              "basis": "An upright golden stroke precedes the dark rim, crossed shafts and falling sparks. Both the knight and his text have left the warehouse. Subaru appears only after the full tail and next advance."
+            }
+          ]
+        }
+      ]
+    },
+    "54": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10450054-p30-stage-after-26",
+      "sourceText": "",
+      "translation": "未設定",
+      "sourceSpeaker": "未設定",
+      "recordings": [
+        {
+          "segmentId": "p30-s10450054",
+          "recordingId": "bili-capital-30",
+          "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/30 10本篇Ver尤里乌斯 「『最优』的义务」.mp4",
+          "sourceSha256": "d7d29c63dc09f0e4942aa6c89e7ee2f9badc5d6f53757e587993ce46d301c3ee",
+          "start": 159.823,
+          "end": 163.256,
+          "sourceAnchorSeconds": 160.231,
+          "visualTime": 160.231,
+          "visualReviewer": "Independent source reviews",
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-elsa-steps-20261229.json"
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [
+        {
+          "code": "performance_unrecovered",
+          "severity": "warning",
+          "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+          "scenarioId": 54,
+          "fields": [
+            "bg_music",
+            "bg_picture",
+            "character",
+            "character_image",
+            "command",
+            "motion",
+            "native_array_order",
+            "original_command_phase",
+            "original_scenario_id",
+            "position",
+            "se",
+            "talk_chara",
+            "video",
+            "voice"
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "branchId": 541,
+          "stableKey": "s10450054-p30-stage-after-26-next",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "gainPointsRecovered": false,
+          "evidence": [
+            {
+              "segmentId": "p30-s10450054",
+              "recordingId": "bili-capital-30",
+              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/30 10本篇Ver尤里乌斯 「『最优』的义务」.mp4",
+              "sourceSha256": "d7d29c63dc09f0e4942aa6c89e7ee2f9badc5d6f53757e587993ce46d301c3ee",
+              "start": 159.823,
+              "end": 163.256,
+              "sourceAnchorSeconds": 160.231,
+              "visualTime": 160.231,
+              "visualReviewer": "Independent source reviews",
+              "evidence": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-elsa-steps-20261229.json",
+              "nextStableKey": "s10450054-p30-at0167",
+              "basis": "The first advance exposes the clear warehouse. Steps play here while the room is still empty. The second advance brings the new figure and music into view."
+            }
+          ]
+        }
+      ]
+    },
+    "55": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10450054-p30-silent-actor-after-35",
+      "sourceText": "",
+      "translation": "未設定",
+      "sourceSpeaker": "未設定",
+      "recordings": [
+        {
+          "segmentId": "p30-s10450054",
+          "recordingId": "bili-capital-30",
+          "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/30 10本篇Ver尤里乌斯 「『最优』的义务」.mp4",
+          "sourceSha256": "d7d29c63dc09f0e4942aa6c89e7ee2f9badc5d6f53757e587993ce46d301c3ee",
+          "start": 210.823,
+          "end": 211.723,
+          "sourceAnchorSeconds": 211.189,
+          "visualTime": 211.189,
+          "visualReviewer": "Independent source reviews",
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-jersey-cutaway-20261229.json"
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character_image",
+        "command",
+        "motion.extra",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [
+        {
+          "code": "performance_unrecovered",
+          "severity": "warning",
+          "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+          "scenarioId": 55,
+          "fields": [
+            "bg_music",
+            "bg_picture",
+            "character_image",
+            "command",
+            "motion.extra",
+            "native_array_order",
+            "original_command_phase",
+            "original_scenario_id",
+            "position",
+            "se",
+            "talk_chara",
+            "video",
+            "voice"
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "branchId": 551,
+          "stableKey": "s10450054-p30-silent-actor-after-35-next",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "gainPointsRecovered": false,
+          "evidence": [
+            {
+              "segmentId": "p30-s10450054",
+              "recordingId": "bili-capital-30",
+              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/30 10本篇Ver尤里乌斯 「『最优』的义务」.mp4",
+              "sourceSha256": "d7d29c63dc09f0e4942aa6c89e7ee2f9badc5d6f53757e587993ce46d301c3ee",
+              "start": 210.823,
+              "end": 211.723,
+              "sourceAnchorSeconds": 211.189,
+              "visualTime": 211.189,
+              "visualReviewer": "Independent source reviews",
+              "evidence": "review/restoration-audits/royal-capital-20261111-repair/p30-10450054-jersey-cutaway-20261229.json",
+              "nextStableKey": "s10450054-p30-at0214",
+              "basis": "The returned jersey and the white uniform are separate appearances. The jersey wearer drops his chin as the collar moves with the fringe. His eyes stay open and there is no speech panel. The garment sound is on this short appearance. A new tap brings the knight in white."
+            }
+          ]
+        }
+      ]
     }
   },
   "issues": [
@@ -11710,6 +12282,28 @@
       "code": "performance_unrecovered",
       "severity": "warning",
       "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+      "scenarioId": 53,
+      "fields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ]
+    },
+    {
+      "code": "performance_unrecovered",
+      "severity": "warning",
+      "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
       "scenarioId": 26,
       "fields": [
         "bg_music",
@@ -11729,9 +12323,30 @@
       "code": "performance_unrecovered",
       "severity": "warning",
       "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
-      "scenarioId": 27,
+      "scenarioId": 54,
       "fields": [
         "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ]
+    },
+    {
+      "code": "performance_unrecovered",
+      "severity": "warning",
+      "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+      "scenarioId": 27,
+      "fields": [
         "bg_picture",
         "character_image",
         "command",
@@ -11944,6 +12559,27 @@
       "code": "performance_unrecovered",
       "severity": "warning",
       "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+      "scenarioId": 55,
+      "fields": [
+        "bg_music",
+        "bg_picture",
+        "character_image",
+        "command",
+        "motion.extra",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ]
+    },
+    {
+      "code": "performance_unrecovered",
+      "severity": "warning",
+      "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
       "scenarioId": 36,
       "fields": [
         "bg_music",
@@ -11973,7 +12609,6 @@
       "scenarioId": 37,
       "fields": [
         "bg_music",
-        "bg_picture",
         "character_image",
         "command",
         "motion",
@@ -11999,7 +12634,6 @@
       "scenarioId": 38,
       "fields": [
         "bg_music",
-        "bg_picture",
         "character_image",
         "command",
         "motion",
@@ -12480,9 +13114,19 @@
       "order": 1640.0
     },
     {
+      "stableKey": "s10450054-p30-stage-after-25",
+      "scenarioId": 53,
+      "order": 1662.5
+    },
+    {
       "stableKey": "s10450054-p30-at0158p5",
       "scenarioId": 26,
       "order": 1685.0
+    },
+    {
+      "stableKey": "s10450054-p30-stage-after-26",
+      "scenarioId": 54,
+      "order": 1727.5
     },
     {
       "stableKey": "s10450054-p30-at0167",
@@ -12528,6 +13172,11 @@
       "stableKey": "s10450054-p30-at0204",
       "scenarioId": 35,
       "order": 2140.0
+    },
+    {
+      "stableKey": "s10450054-p30-silent-actor-after-35",
+      "scenarioId": 55,
+      "order": 2190.0
     },
     {
       "stableKey": "s10450054-p30-at0214",

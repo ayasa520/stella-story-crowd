@@ -157,7 +157,6 @@
         }
       ],
       "unknownFields": [
-        "bg_music",
         "character",
         "character_image",
         "command",
@@ -177,7 +176,6 @@
           "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
           "scenarioId": 2,
           "fields": [
-            "bg_music",
             "character",
             "character_image",
             "command",
@@ -267,6 +265,17 @@
                 "time": 296.35
               },
               "decision": "Original recording and native background visually match."
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-music-on-entry-20261229/fields.json",
+            "fields": [
+              "bg_music"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-music-on-entry-20261229.json",
+              "node": 2
             }
           }
         ]
@@ -407,7 +416,7 @@
       "status": "draft",
       "nativeIdOrigin": "authored",
       "stableKey": "s10240045-p14-at0300",
-      "sourceText": "フェルト！ 何をしとる！\n早く逃げるんじゃ！",
+      "sourceText": "フェルト！　何をしとる！\n早く逃げるんじゃ！",
       "sourceSpeaker": "ロム爺",
       "translation": "菲鲁特！还愣着干什么！快跑！",
       "recordings": [
@@ -445,7 +454,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -518,7 +527,7 @@
       ],
       "repairEvidence": {
         "translation": {
-          "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-low/10240045.json",
+          "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-dialogue-readings-20261229/panels.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
         },
@@ -762,6 +771,51 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-voices-20261219.json",
               "node": 4
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-escape-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-escape-20261229.json",
+              "node": 4
+            }
+          }
+        ],
+        "sourceCorrections": [
+          {
+            "previousSourceText": "フェルト！ 何をしとる！\n早く逃げるんじゃ！",
+            "correctedSourceText": "フェルト！　何をしとる！\n早く逃げるんじゃ！",
+            "evidence": {
+              "node": 4,
+              "key": "s10240045-p14-at0300",
+              "witnesses": [
+                {
+                  "reviewer": "shop",
+                  "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1",
+                  "reportSha256": "e53481d2a3f24dda1ebb3f44b55324ce25d62780520885d3d6cb8dd5a3c726f7",
+                  "pts": 4848000,
+                  "denominator": 16000,
+                  "cropYSha256": "d7cb257b96f93111c8ab45d6acbfe548131f8d9d199a1dd6a7fce8f170c782ad",
+                  "panelSha256": "b377f5769fb4b14ba2a307df42f889b7aa699370346c20a4221856f3a54c8c90",
+                  "cropXYWH": [
+                    0,
+                    68,
+                    480,
+                    192
+                  ],
+                  "indexSha256": "ffcc5448821f0bd6692d65f678ce6c6e6272df13ca7f1f3ac12affcfb03ff7f9",
+                  "full": "フェルト！　何をしとる！\n早く逃げるんじゃ！",
+                  "note": "第一行第一处叹号后有全角空格。",
+                  "seconds": 303.0
+                }
+              ],
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-dialogue-readings-20261229.json",
+              "recordingId": "bili-capital-14",
+              "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1"
+            }
           }
         ]
       }
@@ -810,7 +864,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -1129,6 +1183,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-voices-20261219.json",
               "node": 5
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-escape-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-escape-20261229.json",
+              "node": 5
+            }
           }
         ]
       }
@@ -1173,7 +1238,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -1478,6 +1543,17 @@
                   "character"
                 ]
               }
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-escape-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-escape-20261229.json",
+              "node": 6
             }
           }
         ]
@@ -1837,7 +1913,7 @@
       "status": "draft",
       "nativeIdOrigin": "authored",
       "stableKey": "s10240045-p14-at0319",
-      "sourceText": "ぐ……!クソッたれ!テメー、黒女！絶対許さねーからな！",
+      "sourceText": "ぐ……！　クソッたれ！\nテメー、黒女！　絶対許さねーからな！",
       "sourceSpeaker": "フェルト",
       "translation": "唔……！混账！你这黑衣女！我绝对饶不了你！",
       "recordings": [
@@ -1862,7 +1938,8 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
+        "motion.face",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -1928,7 +2005,7 @@
       ],
       "repairEvidence": {
         "translation": {
-          "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-low/10240045.json",
+          "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-dialogue-readings-20261229/panels.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
         },
@@ -2171,6 +2248,51 @@
               "recordingId": "bili-capital-14",
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-voices-20261219.json",
               "node": 8
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-escape-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-escape-20261229.json",
+              "node": 8
+            }
+          }
+        ],
+        "sourceCorrections": [
+          {
+            "previousSourceText": "ぐ……!クソッたれ!テメー、黒女！絶対許さねーからな！",
+            "correctedSourceText": "ぐ……！　クソッたれ！\nテメー、黒女！　絶対許さねーからな！",
+            "evidence": {
+              "node": 8,
+              "key": "s10240045-p14-at0319",
+              "witnesses": [
+                {
+                  "reviewer": "shop",
+                  "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1",
+                  "reportSha256": "e53481d2a3f24dda1ebb3f44b55324ce25d62780520885d3d6cb8dd5a3c726f7",
+                  "pts": 5159472,
+                  "denominator": 16000,
+                  "cropYSha256": "2f04cd074c91dfb4fda32a4eb88ce66e7003455d1aaeb0edd61c27bdbc8803cd",
+                  "panelSha256": "b47aa1ed558ac5fdad5c1e7bd9fe065b61a5e494db4dc6ded6ec45f6af612e9f",
+                  "cropXYWH": [
+                    0,
+                    68,
+                    480,
+                    192
+                  ],
+                  "indexSha256": "17a383b34eff267a9b27264ad565cf35371e2cab22e9a36714e4278070de0475",
+                  "full": "ぐ……！　クソッたれ！\nテメー、黒女！　絶対許さねーからな！",
+                  "note": "第一行是全角叹号，两行各有一处停顿。",
+                  "seconds": 322.467
+                }
+              ],
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-dialogue-readings-20261229.json",
+              "recordingId": "bili-capital-14",
+              "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1"
             }
           }
         ]
@@ -2574,7 +2696,7 @@
       "status": "draft",
       "nativeIdOrigin": "authored",
       "stableKey": "s10240045-p14-at0327",
-      "sourceText": "おう!遠慮せんと、さっさと逃げや！",
+      "sourceText": "おう！遠慮せんと、さっさと逃げや！",
       "sourceSpeaker": "リカード",
       "translation": "好！别客气，快跑吧！",
       "recordings": [
@@ -2599,7 +2721,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -2665,7 +2787,7 @@
       ],
       "repairEvidence": {
         "translation": {
-          "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-low/10240045.json",
+          "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-dialogue-readings-20261229/panels.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
         },
@@ -2909,6 +3031,46 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-voices-20261219.json",
               "node": 10
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-mercenary-attack-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-mercenary-attack-20261229.json",
+              "node": 10
+            }
+          }
+        ],
+        "sourceCorrections": [
+          {
+            "previousSourceText": "おう!遠慮せんと、さっさと逃げや！",
+            "correctedSourceText": "おう！遠慮せんと、さっさと逃げや！",
+            "evidence": {
+              "node": 10,
+              "key": "s10240045-p14-at0327",
+              "witnesses": [
+                {
+                  "reviewer": "routes",
+                  "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1",
+                  "reportSha256": "5dc8936ee64be56b2ad26f516abd109f205a070453bbe16db5cf243a6b826297",
+                  "pts": 5269328,
+                  "denominator": 16000,
+                  "bgrSha256": "9f3887af17633a29e1a12a4138e1b1b84982b0b4fdbd565b2861801a4a35664e",
+                  "panelSha256": "f55c44473e2b718aaf283667f26a5d6386a888a8e5a860c1a4e390c1ac043c4e",
+                  "sequenceSha256": "32cffcdec5107f3e1f9720b8b8ebfac422713eb5d26a395c832f804f919b1984",
+                  "old": "おう!遠慮せんと、さっさと逃げや！",
+                  "replacement": "おう！遠慮せんと、さっさと逃げや！",
+                  "reason": "Fullwidth mark at end of first printed line.",
+                  "seconds": 329.333
+                }
+              ],
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-dialogue-readings-20261229.json",
+              "recordingId": "bili-capital-14",
+              "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1"
+            }
           }
         ]
       }
@@ -2942,7 +3104,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -3334,6 +3496,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-voices-20261219.json",
               "node": 11
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-escape-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-escape-20261229.json",
+              "node": 11
+            }
           }
         ]
       }
@@ -3367,7 +3540,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -3742,6 +3915,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-mercenary-attack-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-mercenary-attack-20261229.json",
+              "node": 12
+            }
           }
         ]
       }
@@ -3775,7 +3959,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -4167,6 +4351,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-voices-20261219.json",
               "node": 13
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-escape-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-escape-20261229.json",
+              "node": 13
+            }
           }
         ]
       }
@@ -4200,7 +4395,8 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
+        "motion.face",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -4510,6 +4706,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-voices-20261219.json",
               "node": 14
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-mercenary-attack-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-mercenary-attack-20261229.json",
+              "node": 14
+            }
           }
         ]
       }
@@ -4543,7 +4750,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -4843,6 +5050,17 @@
                   "character"
                 ]
               }
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-subaru-duel-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-subaru-duel-20261229.json",
+              "node": 15
             }
           }
         ]
@@ -5253,7 +5471,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -5692,6 +5910,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-voices-20261219.json",
               "node": 17
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-escape-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-escape-20261229.json",
+              "node": 17
+            }
           }
         ]
       }
@@ -5740,7 +5969,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -6050,6 +6279,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-subaru-duel-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-subaru-duel-20261229.json",
+              "node": 18
+            }
           }
         ]
       }
@@ -6094,7 +6334,8 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
+        "motion.face",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -6447,6 +6688,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-voices-20261219.json",
               "node": 19
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-mercenary-attack-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-mercenary-attack-20261229.json",
+              "node": 19
+            }
           }
         ]
       }
@@ -6495,7 +6747,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -6805,6 +7057,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-subaru-duel-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-subaru-duel-20261229.json",
+              "node": 20
+            }
           }
         ]
       }
@@ -6813,7 +7076,7 @@
       "status": "draft",
       "nativeIdOrigin": "authored",
       "stableKey": "s10240045-p14-at0371",
-      "sourceText": "悪運の強さで助かったわな。せやけどー",
+      "sourceText": "悪運の強さで助かったわな。せやけど――、",
       "sourceSpeaker": "リカード",
       "translation": "靠运气捡了条命啊。不过——",
       "recordings": [
@@ -6838,7 +7101,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -6906,7 +7169,7 @@
       ],
       "repairEvidence": {
         "translation": {
-          "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-low/10240045.json",
+          "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-dialogue-readings-20261229/panels.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
         },
@@ -7215,6 +7478,46 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-mercenary-attack-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-mercenary-attack-20261229.json",
+              "node": 21
+            }
+          }
+        ],
+        "sourceCorrections": [
+          {
+            "previousSourceText": "悪運の強さで助かったわな。せやけどー",
+            "correctedSourceText": "悪運の強さで助かったわな。せやけど――、",
+            "evidence": {
+              "node": 21,
+              "key": "s10240045-p14-at0371",
+              "witnesses": [
+                {
+                  "reviewer": "routes",
+                  "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1",
+                  "reportSha256": "d6fa6ea627427aec37ffa526bbdd062dfb2723c5d26bbf2cd846a911e717f252",
+                  "pts": 5967472,
+                  "denominator": 16000,
+                  "bgrSha256": "f80fcbd52ab915dc16c25a89c7e7e3f90d4a5f7f5fd6d762474f28cb4bc91a9a",
+                  "panelSha256": "f3098ba7f9a74262c3472d59627f7c734d5996eed761065de683a664a29ad776",
+                  "sequenceSha256": "afb3661f39836e58468816ca109621fdbbca46c9d0325ab1b8262e05dc396ba0",
+                  "old": "悪運の強さで助かったわな。せやけどー",
+                  "replacement": "悪運の強さで助かったわな。せやけど――、",
+                  "reason": "Second line ends with a two-cell horizontal and Japanese comma.",
+                  "seconds": 372.967
+                }
+              ],
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-dialogue-readings-20261229.json",
+              "recordingId": "bili-capital-14",
+              "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1"
+            }
           }
         ]
       }
@@ -7248,7 +7551,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -7640,6 +7943,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-voices-20261219.json",
               "node": 22
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-escape-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-escape-20261229.json",
+              "node": 22
+            }
           }
         ]
       }
@@ -7673,7 +7987,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -7974,6 +8288,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-mercenary-attack-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-mercenary-attack-20261229.json",
+              "node": 23
+            }
           }
         ]
       }
@@ -7982,7 +8307,7 @@
       "status": "draft",
       "nativeIdOrigin": "authored",
       "stableKey": "s10240045-p14-at0383",
-      "sourceText": "ダンチョー!連携して、ドカーンってする？",
+      "sourceText": "ダンチョー！連携して、ドカーンってする？",
       "sourceSpeaker": "ミミ",
       "translation": "团长！咱俩要不要一起给她来个『轰隆』？",
       "recordings": [
@@ -8018,7 +8343,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -8089,7 +8414,7 @@
       ],
       "repairEvidence": {
         "translation": {
-          "packet": "/home/rikka/Projects/stella/artifacts/zh-dialogue-20261214/seven/packet-10240045.json",
+          "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-dialogue-readings-20261229/panels.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
         },
@@ -8333,6 +8658,46 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-voices-20261219.json",
               "node": 24
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-mercenary-attack-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-mercenary-attack-20261229.json",
+              "node": 24
+            }
+          }
+        ],
+        "sourceCorrections": [
+          {
+            "previousSourceText": "ダンチョー!連携して、ドカーンってする？",
+            "correctedSourceText": "ダンチョー！連携して、ドカーンってする？",
+            "evidence": {
+              "node": 24,
+              "key": "s10240045-p14-at0383",
+              "witnesses": [
+                {
+                  "reviewer": "routes",
+                  "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1",
+                  "reportSha256": "5dc8936ee64be56b2ad26f516abd109f205a070453bbe16db5cf243a6b826297",
+                  "pts": 6165328,
+                  "denominator": 16000,
+                  "bgrSha256": "faef52319e0eecb99289f7da44224c88d4aa81c4cdbdd437a87cb68a649c6790",
+                  "panelSha256": "b73d16397c446a164c636cb65da87f3fbd11fba14445ccbcc7d6725379cd6db5",
+                  "sequenceSha256": "87ed8c7e06da1d005e6a2833ed3408227f0f3fc7f3a86108c0e81b735db04dd4",
+                  "old": "ダンチョー!連携して、ドカーンってする？",
+                  "replacement": "ダンチョー！連携して、ドカーンってする？",
+                  "reason": "Fullwidth mark before the line break.",
+                  "seconds": 385.333
+                }
+              ],
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-dialogue-readings-20261229.json",
+              "recordingId": "bili-capital-14",
+              "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1"
+            }
           }
         ]
       }
@@ -8379,7 +8744,8 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
+        "motion.face",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -8724,6 +9090,17 @@
                   "character"
                 ]
               }
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-mercenary-attack-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-mercenary-attack-20261229.json",
+              "node": 25
             }
           }
         ]
@@ -9101,7 +9478,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -9402,6 +9779,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-subaru-duel-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-subaru-duel-20261229.json",
+              "node": 27
+            }
           }
         ]
       }
@@ -9435,7 +9823,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -9774,6 +10162,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-mercenary-attack-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-mercenary-attack-20261229.json",
+              "node": 28
+            }
           }
         ]
       }
@@ -9782,7 +10181,7 @@
       "status": "draft",
       "nativeIdOrigin": "authored",
       "stableKey": "s10240045-p14-at0403",
-      "sourceText": "あいさー!",
+      "sourceText": "あいさー！",
       "sourceSpeaker": "ミミ",
       "translation": "收到！",
       "recordings": [
@@ -9818,7 +10217,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -9891,7 +10290,7 @@
       ],
       "repairEvidence": {
         "translation": {
-          "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-low/10240045.json",
+          "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-dialogue-readings-20261229/panels.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
         },
@@ -10162,6 +10561,46 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-mercenary-attack-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-mercenary-attack-20261229.json",
+              "node": 29
+            }
+          }
+        ],
+        "sourceCorrections": [
+          {
+            "previousSourceText": "あいさー!",
+            "correctedSourceText": "あいさー！",
+            "evidence": {
+              "node": 29,
+              "key": "s10240045-p14-at0403",
+              "witnesses": [
+                {
+                  "reviewer": "routes",
+                  "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1",
+                  "reportSha256": "5dc8936ee64be56b2ad26f516abd109f205a070453bbe16db5cf243a6b826297",
+                  "pts": 6461328,
+                  "denominator": 16000,
+                  "bgrSha256": "05dc16c65d7b4de0d733ca5ca66848efac12188b989e4ea32ebebe3c171bb253",
+                  "panelSha256": "4da9cd78293fc05baeac984016fc6913538783f4f9e4e393f020ed23d8a83453",
+                  "sequenceSha256": "40abf3048ec5092dc0f437d64b17c35cf3ade618ffa1d2e9baf3a4632d57d0c0",
+                  "old": "あいさー!",
+                  "replacement": "あいさー！",
+                  "reason": "Fullwidth mark.",
+                  "seconds": 403.833
+                }
+              ],
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-dialogue-readings-20261229.json",
+              "recordingId": "bili-capital-14",
+              "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1"
+            }
           }
         ]
       }
@@ -10170,7 +10609,7 @@
       "status": "draft",
       "nativeIdOrigin": "authored",
       "stableKey": "s10240045-p14-at0405",
-      "sourceText": "うおおおぉぉぉっ!!",
+      "sourceText": "うおおおぉぉぉ――っ！！",
       "sourceSpeaker": "リカード",
       "translation": "呜哦哦哦！！",
       "recordings": [
@@ -10195,7 +10634,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -10261,7 +10700,7 @@
       ],
       "repairEvidence": {
         "translation": {
-          "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-low/10240045.json",
+          "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-dialogue-readings-20261229/panels.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
         },
@@ -10505,6 +10944,46 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-voices-20261219.json",
               "node": 30
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-mercenary-attack-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-mercenary-attack-20261229.json",
+              "node": 30
+            }
+          }
+        ],
+        "sourceCorrections": [
+          {
+            "previousSourceText": "うおおおぉぉぉっ!!",
+            "correctedSourceText": "うおおおぉぉぉ――っ！！",
+            "evidence": {
+              "node": 30,
+              "key": "s10240045-p14-at0405",
+              "witnesses": [
+                {
+                  "reviewer": "routes",
+                  "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1",
+                  "reportSha256": "d6fa6ea627427aec37ffa526bbdd062dfb2723c5d26bbf2cd846a911e717f252",
+                  "pts": 6511472,
+                  "denominator": 16000,
+                  "bgrSha256": "38928ee2bfdfb30dc0f4df6455df7f73f7b624f9526a4431f670c314a274a11d",
+                  "panelSha256": "15bd74dd57d9ffe63ac041edcfe1561c93675a17b3b3a1d73d679700dd48f518",
+                  "sequenceSha256": "908bf3e4959be632cf3b0f9650b1a1bd21bcc359b3c99b093142ea05efcc875b",
+                  "old": "うおおおぉぉぉっ!!",
+                  "replacement": "うおおおぉぉぉ――っ！！",
+                  "reason": "Two-cell rule before the small っ and two full-width exclamations.",
+                  "seconds": 406.967
+                }
+              ],
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-dialogue-readings-20261229.json",
+              "recordingId": "bili-capital-14",
+              "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1"
+            }
           }
         ]
       }
@@ -10551,7 +11030,6 @@
         "bg_music",
         "bg_picture",
         "character",
-        "character_image",
         "command",
         "motion",
         "native_array_order",
@@ -10572,7 +11050,6 @@
             "bg_music",
             "bg_picture",
             "character",
-            "character_image",
             "command",
             "motion",
             "native_array_order",
@@ -10625,7 +11102,20 @@
           "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-low/10240045.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
-        }
+        },
+        "performance": [
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p14-10240045-visible-cast-and-art-20261219/fields.json",
+            "fields": [
+              "character_image"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-visible-cast-and-art-20261219.json",
+              "node": 31
+            }
+          }
+        ]
       }
     },
     "32": {
@@ -10656,7 +11146,6 @@
         "bg_music",
         "bg_picture",
         "character",
-        "character_image",
         "command",
         "motion",
         "native_array_order",
@@ -10677,7 +11166,6 @@
             "bg_music",
             "bg_picture",
             "character",
-            "character_image",
             "command",
             "motion",
             "native_array_order",
@@ -10730,7 +11218,20 @@
           "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-low/10240045.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
-        }
+        },
+        "performance": [
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p14-10240045-visible-cast-and-art-20261219/fields.json",
+            "fields": [
+              "character_image"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-visible-cast-and-art-20261219.json",
+              "node": 32
+            }
+          }
+        ]
       }
     },
     "33": {
@@ -10761,7 +11262,6 @@
         "bg_music",
         "bg_picture",
         "character",
-        "character_image",
         "command",
         "motion",
         "native_array_order",
@@ -10782,7 +11282,6 @@
             "bg_music",
             "bg_picture",
             "character",
-            "character_image",
             "command",
             "motion",
             "native_array_order",
@@ -10835,7 +11334,20 @@
           "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-low/10240045.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
-        }
+        },
+        "performance": [
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p14-10240045-visible-cast-and-art-20261219/fields.json",
+            "fields": [
+              "character_image"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-visible-cast-and-art-20261219.json",
+              "node": 33
+            }
+          }
+        ]
       }
     },
     "34": {
@@ -10866,7 +11378,6 @@
         "bg_music",
         "bg_picture",
         "character",
-        "character_image",
         "command",
         "motion",
         "native_array_order",
@@ -10887,7 +11398,6 @@
             "bg_music",
             "bg_picture",
             "character",
-            "character_image",
             "command",
             "motion",
             "native_array_order",
@@ -10940,7 +11450,20 @@
           "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-low/10240045.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
-        }
+        },
+        "performance": [
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p14-10240045-visible-cast-and-art-20261219/fields.json",
+            "fields": [
+              "character_image"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-visible-cast-and-art-20261219.json",
+              "node": 34
+            }
+          }
+        ]
       }
     },
     "35": {
@@ -10971,7 +11494,6 @@
         "bg_music",
         "bg_picture",
         "character",
-        "character_image",
         "command",
         "motion",
         "native_array_order",
@@ -10992,7 +11514,6 @@
             "bg_music",
             "bg_picture",
             "character",
-            "character_image",
             "command",
             "motion",
             "native_array_order",
@@ -11045,7 +11566,20 @@
           "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-low/10240045.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
-        }
+        },
+        "performance": [
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p14-10240045-visible-cast-and-art-20261219/fields.json",
+            "fields": [
+              "character_image"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-visible-cast-and-art-20261219.json",
+              "node": 35
+            }
+          }
+        ]
       }
     },
     "36": {
@@ -11090,7 +11624,6 @@
         "bg_music",
         "bg_picture",
         "character",
-        "character_image",
         "command",
         "motion",
         "native_array_order",
@@ -11111,7 +11644,6 @@
             "bg_music",
             "bg_picture",
             "character",
-            "character_image",
             "command",
             "motion",
             "native_array_order",
@@ -11164,7 +11696,20 @@
           "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-low/10240045.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
-        }
+        },
+        "performance": [
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/story-resume-20261219/p14-10240045-visible-cast-and-art-20261219/fields.json",
+            "fields": [
+              "character_image"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-visible-cast-and-art-20261219.json",
+              "node": 36
+            }
+          }
+        ]
       }
     },
     "37": {
@@ -11196,7 +11741,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -11544,6 +12089,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-voices-20261219.json",
               "node": 37
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-subaru-duel-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-subaru-duel-20261229.json",
+              "node": 37
+            }
           }
         ]
       }
@@ -11588,7 +12144,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -11941,6 +12497,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-voices-20261219.json",
               "node": 38
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-mercenary-attack-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-mercenary-attack-20261229.json",
+              "node": 38
+            }
           }
         ]
       }
@@ -11974,7 +12541,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -12275,6 +12842,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-subaru-duel-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-subaru-duel-20261229.json",
+              "node": 39
+            }
           }
         ]
       }
@@ -12319,7 +12897,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -12663,6 +13241,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-mercenary-attack-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-mercenary-attack-20261229.json",
+              "node": 40
+            }
           }
         ]
       }
@@ -12671,7 +13260,7 @@
       "status": "draft",
       "nativeIdOrigin": "authored",
       "stableKey": "s10240045-p14-at0455",
-      "sourceText": "でも、そろそろ…むむ……",
+      "sourceText": "でも、そろそろ……！むむ……",
       "sourceSpeaker": "ミミ",
       "translation": "不过，也差不多了……唔唔……",
       "recordings": [
@@ -12707,7 +13296,8 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
+        "motion.face",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -12778,7 +13368,7 @@
       ],
       "repairEvidence": {
         "translation": {
-          "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-low/10240045.json",
+          "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-dialogue-readings-20261229/panels.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
         },
@@ -13021,6 +13611,46 @@
               "recordingId": "bili-capital-14",
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-separated-voices-20261219.json",
               "node": 41
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-mercenary-attack-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-mercenary-attack-20261229.json",
+              "node": 41
+            }
+          }
+        ],
+        "sourceCorrections": [
+          {
+            "previousSourceText": "でも、そろそろ…むむ……",
+            "correctedSourceText": "でも、そろそろ……！むむ……",
+            "evidence": {
+              "node": 41,
+              "key": "s10240045-p14-at0455",
+              "witnesses": [
+                {
+                  "reviewer": "routes",
+                  "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1",
+                  "reportSha256": "d6fa6ea627427aec37ffa526bbdd062dfb2723c5d26bbf2cd846a911e717f252",
+                  "pts": 7311472,
+                  "denominator": 16000,
+                  "bgrSha256": "84bf3452dc0522f7c8751d23180bb98a2132acebb44884661f69ad50455e7a50",
+                  "panelSha256": "ea31bb5a6eeed1fe29c33998f520a4f4473531e296437dfe1d729009375b7e8c",
+                  "sequenceSha256": "df3097ae81b9bc29282aba1e886264f00f4de7dc624b772fb647a6787630dc46",
+                  "old": "でも、そろそろ…むむ……",
+                  "replacement": "でも、そろそろ……！むむ……",
+                  "reason": "First line has six dots and an exclamation before むむ.",
+                  "seconds": 456.967
+                }
+              ],
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-dialogue-readings-20261229.json",
+              "recordingId": "bili-capital-14",
+              "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1"
             }
           }
         ]
@@ -13268,7 +13898,7 @@
       "status": "draft",
       "nativeIdOrigin": "authored",
       "stableKey": "s10240045-p14-at0469",
-      "sourceText": "今や、ミミ！ かましたれ！！",
+      "sourceText": "今や、ミミ！　かましたれ！！",
       "sourceSpeaker": "リカード",
       "translation": "就是现在，蜜蜜！给她来一下！！",
       "recordings": [
@@ -13293,7 +13923,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -13359,7 +13989,7 @@
       ],
       "repairEvidence": {
         "translation": {
-          "packet": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/repair-20261111/translations-low/10240045.json",
+          "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-dialogue-readings-20261229/panels.json",
           "language": "zh-CN",
           "originalSourcePreserved": true
         },
@@ -13603,6 +14233,46 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-voices-20261219.json",
               "node": 44
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-mercenary-attack-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-mercenary-attack-20261229.json",
+              "node": 44
+            }
+          }
+        ],
+        "sourceCorrections": [
+          {
+            "previousSourceText": "今や、ミミ！ かましたれ！！",
+            "correctedSourceText": "今や、ミミ！　かましたれ！！",
+            "evidence": {
+              "node": 44,
+              "key": "s10240045-p14-at0469",
+              "witnesses": [
+                {
+                  "reviewer": "routes",
+                  "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1",
+                  "reportSha256": "5dc8936ee64be56b2ad26f516abd109f205a070453bbe16db5cf243a6b826297",
+                  "pts": 7533328,
+                  "denominator": 16000,
+                  "bgrSha256": "923d0a786be7cb781b4095bc71a996f5a1fb030c4dd8f7e3b755402b76a590ee",
+                  "panelSha256": "bb867303bc1f0c33a346ef1e2b73daf8816be85fdee5900c3f8c6f4723ce20d5",
+                  "sequenceSha256": "868de64d911dfe6ee93ccd0242e9f05dcea2723bfe6083c74b0dd07a6dc9b4d1",
+                  "old": "今や、ミミ！ かましたれ！！",
+                  "replacement": "今や、ミミ！　かましたれ！！",
+                  "reason": "A full character separates the exclamations.",
+                  "seconds": 470.833
+                }
+              ],
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-dialogue-readings-20261229.json",
+              "recordingId": "bili-capital-14",
+              "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1"
+            }
           }
         ]
       }
@@ -13649,7 +14319,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -13955,6 +14625,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-mercenary-attack-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-mercenary-attack-20261229.json",
+              "node": 45
+            }
           }
         ]
       }
@@ -14122,7 +14803,8 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
+        "motion.face",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -14552,6 +15234,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p14-10240045-escape-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-14",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p14-10240045-escape-20261229.json",
+              "node": 47
+            }
           }
         ]
       }
@@ -14717,7 +15410,6 @@
       "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
       "scenarioId": 2,
       "fields": [
-        "bg_music",
         "character",
         "character_image",
         "command",
@@ -15377,7 +16069,6 @@
         "bg_music",
         "bg_picture",
         "character",
-        "character_image",
         "command",
         "motion",
         "native_array_order",
@@ -15404,7 +16095,6 @@
         "bg_music",
         "bg_picture",
         "character",
-        "character_image",
         "command",
         "motion",
         "native_array_order",
@@ -15431,7 +16121,6 @@
         "bg_music",
         "bg_picture",
         "character",
-        "character_image",
         "command",
         "motion",
         "native_array_order",
@@ -15458,7 +16147,6 @@
         "bg_music",
         "bg_picture",
         "character",
-        "character_image",
         "command",
         "motion",
         "native_array_order",
@@ -15485,7 +16173,6 @@
         "bg_music",
         "bg_picture",
         "character",
-        "character_image",
         "command",
         "motion",
         "native_array_order",
@@ -15512,7 +16199,6 @@
         "bg_music",
         "bg_picture",
         "character",
-        "character_image",
         "command",
         "motion",
         "native_array_order",

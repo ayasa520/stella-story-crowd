@@ -103,7 +103,7 @@
       "character_image": "",
       "motion": "",
       "msg_character": "黒衣の女性",
-      "msg_text": "呵呵……",
+      "msg_text": "呵呵……！",
       "position": "",
       "se": "",
       "talk_chara": "",
@@ -163,7 +163,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"weapon_pose01\"",
         "",
         ""
       ],
@@ -211,9 +211,9 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
+        "SE,\"elsa_attack01\"\nWait,65\nSE,\"elsa_attack02\"\nWait,350",
         "",
-        "",
-        ""
+        "Tap\nPlayFX,\"adv_ef_flash02\"\nSE,\"wilhelm_attack01\""
       ],
       "branch_list": [
         {
@@ -260,8 +260,8 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
-        ""
+        "Wait,1000",
+        "PlayFX,\"adv_ef_flash02\"\nSE,\"wilhelm_attack01\""
       ],
       "branch_list": [
         {
@@ -307,9 +307,9 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
+        "SE,\"weapon_clash01\"",
         "",
-        "",
-        ""
+        "PlayFX,\"adv_ef_flash02\"\nSE,\"elsa_attack01\""
       ],
       "branch_list": [
         {
@@ -343,7 +343,7 @@
       "character_image": "",
       "motion": "",
       "msg_character": "スバル",
-      "msg_text": "这、这是什么动作啊……那个女人也是，尤里乌斯也是……",
+      "msg_text": "这、这是什么动作啊……那个女人也是，尤里乌斯也是……！",
       "position": "",
       "se": "",
       "talk_chara": "",
@@ -547,7 +547,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"weapon_clash01\"",
         "",
         ""
       ],
@@ -557,12 +557,60 @@
             {
               "uniq_id": 1025005310121,
               "transition_id": 12101,
-              "next_scenario_id": 13,
+              "next_scenario_id": 82,
               "next_scenario_label": ""
             }
           ],
           "uniq_id": 1025005310121,
           "branch_id": 121,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
+      "bg_picture": "",
+      "character": "",
+      "character_image": "",
+      "motion": "",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 82,
+      "uniq_id": 1025005300082,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "SE,\"elsa_attack01\"",
+        "Wait,450\nPlayFX,\"adv_ef_zangeki02\"\nSE,\"weapon_clash01\"",
+        ""
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1025005310821,
+              "transition_id": 82101,
+              "next_scenario_id": 13,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1025005310821,
+          "branch_id": 821,
           "type": 1,
           "quote_voice": "",
           "gain_points": [
@@ -595,7 +643,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"weapon_clash01\"",
         "",
         ""
       ],
@@ -643,7 +691,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"elsa_attack02\"\nWait,145\nSE,\"elsa_attack01\"\nWait,70\nSE,\"elsa_attack02\"\nWait,350",
         "",
         ""
       ],
@@ -691,7 +739,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"wilhelm_attack01\"",
         "",
         ""
       ],
@@ -701,12 +749,60 @@
             {
               "uniq_id": 1025005310151,
               "transition_id": 15101,
-              "next_scenario_id": 16,
+              "next_scenario_id": 83,
               "next_scenario_label": ""
             }
           ],
           "uniq_id": 1025005310151,
           "branch_id": 151,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
+      "bg_picture": "",
+      "character": "",
+      "character_image": "",
+      "motion": "",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 83,
+      "uniq_id": 1025005300083,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "",
+        "Wait,100\nPlayFX,\"adv_ef_zangeki01\"\nSE,\"elsa_attack02\"",
+        ""
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1025005310831,
+              "transition_id": 83101,
+              "next_scenario_id": 16,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1025005310831,
+          "branch_id": 831,
           "type": 1,
           "quote_voice": "",
           "gain_points": [
@@ -739,9 +835,9 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
-        "",
-        ""
+        "SE,\"elsa_attack01\"",
+        "Quake,\"CardQuake\"",
+        "PlayFX,\"adv_ef_flash02\"\nSE,\"wilhelm_attack01\""
       ],
       "branch_list": [
         {
@@ -787,7 +883,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"elsa_attack01\"\nWait,550\nPlayFX,\"adv_ef_zangeki02\"\nSE,\"weapon_clash01\"",
         "",
         ""
       ],
@@ -835,7 +931,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"elsa_attack01\"",
         "",
         ""
       ],
@@ -883,7 +979,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"weapon_pose01\"\nWait,250\nPlayFX,\"adv_ef_zangeki02\"\nSE,\"wilhelm_attack01\"",
         "",
         ""
       ],
@@ -979,9 +1075,9 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
+        "SE,\"elsa_attack01\"\nWait,70\nSE,\"elsa_attack02\"\nWait,450",
         "",
-        "",
-        ""
+        "PlayFX,\"adv_ef_flash02\"\nSE,\"wilhelm_attack01\""
       ],
       "branch_list": [
         {
@@ -1027,7 +1123,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "PlayFX,\"adv_ef_protect01\"\nSE,\"weapon_clash01\"",
         "",
         ""
       ],
@@ -1220,7 +1316,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "Quake,\"CardQuake\"\nPlayFX,\"adv_ef_foot_attack_01\"\nSE,\"knife_woodhit01\"",
         ""
       ],
       "branch_list": [
@@ -1267,7 +1363,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"tumble01\"\nWait,800\nSE,\"weapon_clash01\"",
         "",
         ""
       ],
@@ -1363,7 +1459,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"weapon_pose01\"",
         "",
         ""
       ],
@@ -1509,7 +1605,7 @@
       "command": [
         "",
         "",
-        ""
+        "Wait,1800\nQuake,\"CardQuake\"\nPlayFX,\"adv_ef_juliusspecial01\"\nSE,\"julius01_special01\"\nWait,2000"
       ],
       "branch_list": [
         {
@@ -1556,8 +1652,8 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
-        ""
+        "Quake,\"CardQuake\"\nPlayFX,\"adv_ef_explosion01\"\nSE,\"explosion_l01\"",
+        "Wait,1000\nWipeOut,\"wipe_warp\",\"fade_color_white\",0\nCardOut"
       ],
       "branch_list": [
         {
@@ -1565,12 +1661,60 @@
             {
               "uniq_id": 1025005310331,
               "transition_id": 33101,
-              "next_scenario_id": 34,
+              "next_scenario_id": 84,
               "next_scenario_label": ""
             }
           ],
           "uniq_id": 1025005310331,
           "branch_id": 331,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
+      "bg_picture": "",
+      "character": "",
+      "character_image": "",
+      "motion": "",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 84,
+      "uniq_id": 1025005300084,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "",
+        "WipeIn,\"wipe_warp\",\"fade_color_white\",0",
+        ""
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1025005310841,
+              "transition_id": 84101,
+              "next_scenario_id": 34,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1025005310841,
+          "branch_id": 841,
           "type": 1,
           "quote_voice": "",
           "gain_points": [
@@ -1604,7 +1748,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "Wait,1000",
         ""
       ],
       "branch_list": [
@@ -1844,7 +1988,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "PlayFX,\"adv_ef_zangeki01\"\nSE,\"elsa_attack02\"",
         ""
       ],
       "branch_list": [
@@ -1892,8 +2036,8 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
-        ""
+        "Quake,\"CardQuake\"",
+        "Wait,400\nSE,\"weapon_stab01\""
       ],
       "branch_list": [
         {
@@ -1987,8 +2131,8 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
-        "",
+        "SE,\"walk01\"",
+        "Wait,2900",
         ""
       ],
       "branch_list": [
@@ -2141,7 +2285,7 @@
             {
               "uniq_id": 1025005310451,
               "transition_id": 45101,
-              "next_scenario_id": 46,
+              "next_scenario_id": 85,
               "next_scenario_label": ""
             }
           ],
@@ -2166,6 +2310,54 @@
       "character": "",
       "character_image": "",
       "motion": "",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 85,
+      "uniq_id": 1025005300085,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "SE,\"weapon_pose01\"",
+        "PlayFX,\"adv_ef_zangeki01\"\nSE,\"elsa_attack02\"",
+        ""
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1025005310851,
+              "transition_id": 85101,
+              "next_scenario_id": 46,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1025005310851,
+          "branch_id": 851,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
+      "bg_picture": "bg/bg001_black",
+      "character": "",
+      "character_image": "",
+      "motion": "",
       "msg_character": "スバル",
       "msg_text": "啊嘎！？",
       "position": "",
@@ -2180,7 +2372,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "SE,\"weapon_stab01\"",
         ""
       ],
       "branch_list": [
@@ -2210,7 +2402,7 @@
     },
     {
       "bg_music": "",
-      "bg_picture": "",
+      "bg_picture": "bg/bg031b_stealshop",
       "character": "live2d/AC_julius01",
       "character_image": "",
       "motion": "",
@@ -2227,8 +2419,8 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
-        "",
+        "SE,\"fall_down\"\nWait,1400",
+        "PlayFX,\"adv_ef_black_fade1\"",
         ""
       ],
       "branch_list": [
@@ -2276,8 +2468,8 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
-        ""
+        "PlayFX,\"adv_ef_black_fade1\"",
+        "PlayFX,\"adv_ef_flash02\"\nSE,\"elsa_attack01\""
       ],
       "branch_list": [
         {
@@ -2324,7 +2516,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "PlayFX,\"adv_ef_black_fade1\"\nSE,\"weapon_clash01\"",
         ""
       ],
       "branch_list": [
@@ -2372,8 +2564,8 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
-        ""
+        "PlayFX,\"adv_ef_black_fade1\"",
+        "PlayFX,\"adv_ef_flash02\"\nSE,\"wilhelm_attack01\""
       ],
       "branch_list": [
         {
@@ -2420,8 +2612,8 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
-        ""
+        "PlayFX,\"adv_ef_black_fade1\"",
+        "PlayFX,\"adv_ef_zangeki02\"\nSE,\"wilhelm_attack01\"\nWait,650\nPlayFX,\"adv_ef_zangeki01\"\nSE,\"weapon_clash01\""
       ],
       "branch_list": [
         {
@@ -2468,7 +2660,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "PlayFX,\"adv_ef_black_fade2\"\nWait,1000",
         ""
       ],
       "branch_list": [
@@ -2516,7 +2708,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "PlayFX,\"adv_ef_black_fade2\"\nSE,\"weapon_clash01\"",
         ""
       ],
       "branch_list": [
@@ -2563,8 +2755,8 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
-        "",
+        "SE,\"elsa_attack01\"\nWait,175\nSE,\"weapon_clash01\"",
+        "PlayFX,\"adv_ef_black_fade2\"\nWait,1000",
         ""
       ],
       "branch_list": [
@@ -2612,7 +2804,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "PlayFX,\"adv_ef_black_fade2\"\nWait,1000",
         ""
       ],
       "branch_list": [
@@ -2660,7 +2852,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "PlayFX,\"adv_ef_black_fade2\"\nWait,1000",
         ""
       ],
       "branch_list": [
@@ -2690,7 +2882,7 @@
     },
     {
       "bg_music": "",
-      "bg_picture": "",
+      "bg_picture": "bg/bg001_black",
       "character": "",
       "character_image": "",
       "motion": "",
@@ -2708,7 +2900,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "Wait,1100",
         ""
       ],
       "branch_list": [
@@ -2756,7 +2948,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "Wait,1600",
         ""
       ],
       "branch_list": [

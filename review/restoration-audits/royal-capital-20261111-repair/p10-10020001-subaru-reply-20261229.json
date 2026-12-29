@@ -1,0 +1,147 @@
+{
+  "recordingId": "bili-capital-10",
+  "sourceFile": "10 6本编「不可理解的再会」Ver拉姆.mp4",
+  "sourceSha256": "96a3db9d785b238488c9bc5776542fde797673af94aa5a431b0f75e743c9f7f8",
+  "findings": {
+    "19": {
+      "motion": {
+        "scenarioId": 19,
+        "uniqId": 1002000100019,
+        "model": "live2d/AC_subaru01",
+        "motion": "act_unazuku,face_shinken,option02_on",
+        "status": "confirmed",
+        "sourceText": "見た感じ、銀髪の子は少ない……。\n街中探せば、きっと見つかるはずだ！",
+        "start": 8.69,
+        "end": 14.556,
+        "frameCount": 177,
+        "sequenceSha256": "c9a93010146a622a02f8ee782f2c2deed8ec97fcc55eec0ef73a92335cc8cef5",
+        "sequencePath": "artifacts/ch1-20261229/subaru/audit/10/10020001-19/index.json",
+        "sourceFirstFrame": 44,
+        "sourceLastFrame": 220,
+        "sourceAudit": "artifacts/ch1-20261229/subaru/audit/10/10020001-19/review.json",
+        "auditSha256": "4fb97cbb6e9c779e70395c520b9eb7408556121df3214c731f5a0054290f7042",
+        "visualReview": "artifacts/ch1-20261229/subaru/audit/10/10020001-19/strip.jpg",
+        "visualReviewSha256": "bde3d83c2b602eec2259812c133f3896390ad98cd967a9f9cd52f8cca83082ff",
+        "completeEntranceReviewed": true,
+        "observed": "The market is empty at first. A fresh frontal fade and short nod accompany direct eyes and a firm frown, with persistent pale drops on the forehead and both lower cheeks.",
+        "trajectory": {
+          "entryEstimate": 9.323,
+          "panel": [
+            9.456,
+            14.323
+          ],
+          "fitFrames": [
+            63,
+            180
+          ],
+          "joint": {
+            "act_uru_kuzu,face_shinken": [
+              1.09296,
+              -14
+            ],
+            "act_unazuku,face_shinken": [
+              1.09291,
+              -14
+            ],
+            "act_uru_kuzu,face_normal_hai": [
+              0.81325,
+              -14
+            ],
+            "act_uru_kuzu,face_kangaeru": [
+              0.8083,
+              -14
+            ]
+          },
+          "opening": {
+            "act_uru_kuzu,face_shinken": [
+              1.15635,
+              -15
+            ],
+            "act_unazuku,face_shinken": [
+              1.15635,
+              -15
+            ]
+          },
+          "torsoFamilies": {
+            "act_uru_kuzu": 0.78333,
+            "act_normal": 0.6281,
+            "act_zuboshi": 0.58736,
+            "act_suneru": 0.52954
+          },
+          "markContrast": [
+            1.17,
+            1.3,
+            11.72,
+            6.57,
+            6.02,
+            15.99
+          ],
+          "markFrequency": [
+            0.04,
+            0.0,
+            1.0,
+            0.97,
+            0.89,
+            1.0
+          ],
+          "alignedBackgroundShifts": 0,
+          "selectedScore": [
+            1.09291,
+            -14
+          ]
+        },
+        "stableKey": "s10020001-p10-at0010",
+        "window": {
+          "firstSha256": "9585d7736cbe94d1c7a9655543b5809f104b6efe4f38edf8c958cb13fcb5e3ae",
+          "lastSha256": "d69c80779bcce4aee68ce0ca05c9729e3897c2060c320b5e66f24553cbd35e2e",
+          "format": "yuv420p",
+          "ptsTimeBase": [
+            1,
+            16000
+          ],
+          "firstTick": 139040,
+          "lastTick": 232896
+        }
+      }
+    }
+  },
+  "originalCsvRecovered": false,
+  "fullSceneAccepted": false,
+  "clientPlaybackVerified": false,
+  "method": "Contiguous native yuv420p decode with original PTS and per-frame SHA-256. Visual review of complete appearances, panel text and adjacent transitions against 30 Hz Cubism mesh projections from the same local costume. Torso texture and brow, eyelid, eye and nose detail share an onset. The first three mark probes check the main face drops and the next two check independent optional drops. Joint scores rank trajectories and are not probabilities. Coincident curves use a reproducible representative from the Japanese motion inventory. Original command spelling is not recoverable from equivalent pixels.",
+  "reviewer": "subaru",
+  "reviewSha256": "ad9cc7504d990707018a24c632bf87f92b60ee339cbd89994c17bf3c9acb4baf",
+  "scope": "Reviewed entries and changes of expression on the recorded route. Empty continuations and unverified layers are preserved. Equivalent clips are identified by visible behavior only.",
+  "kept": [],
+  "controls": {
+    "live2d/AC_subaru01": {
+      "act_unazuku": {
+        "layer": "motion",
+        "trigger": "act_unazuku",
+        "state": "act_unazuku",
+        "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru01/ac/motions/AC_subaru01_act_unazuku.motion3.json",
+        "sha256": "3c8f42cae8dec7bedcd63be59de12bba057d2ea7578a6454a29663d8a1adf4a6"
+      },
+      "face_shinken": {
+        "layer": "face",
+        "trigger": "face_shinken_w",
+        "state": "face_shinken_w",
+        "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru01/ac/motions/AC_subaru01_face_shinken_w.motion3.json",
+        "sha256": "737f596012c2865cd87194e227c4f07797109bea5b441408e19a05ae02f2e7e3"
+      },
+      "option02_on": {
+        "layer": "option02",
+        "trigger": "option02_on",
+        "state": "face_option02_on",
+        "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_subaru01/ac/motions/AC_subaru01_face_option02_on.motion3.json",
+        "sha256": "aa350ab25d3169b196b4302a8ba8a37dce4e40c492aa659c5a9dbb2f291925dc"
+      }
+    }
+  },
+  "sceneId": 10020001,
+  "dataHead": "2c7867fb581fe570472ac7e3ff9d7f9b2a4da4cf",
+  "batchId": "2ab66df422d11a23c340",
+  "fieldCounts": {
+    "motion": 1
+  }
+}

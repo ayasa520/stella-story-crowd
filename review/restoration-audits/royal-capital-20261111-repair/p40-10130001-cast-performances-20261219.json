@@ -1,0 +1,1490 @@
+{
+  "recordingId": "bili-capital-40",
+  "sourceFile": "40-remote-qn32.mp4",
+  "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+  "findings": {
+    "4": {
+      "motion": {
+        "sceneId": 10130001,
+        "scenarioId": 4,
+        "uniqId": 1013000100004,
+        "stableKey": "s10130001-p40-at0022",
+        "recordingId": "bili-capital-40",
+        "sourceFile": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/40-remote-qn32.mp4",
+        "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+        "sourceSpeaker": "鎧を着た衛兵",
+        "sourceText": "そっちはどうだ？",
+        "ptsDenominator": 16000,
+        "reviewer": "/root/otto_motion",
+        "model": "live2d/AC_soldier01",
+        "motion": "act_unazuku,face_nayamu",
+        "visualAliases": [],
+        "ptsSeconds": [
+          20.356,
+          24.623
+        ],
+        "frameCount": 129,
+        "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/soldier01-40-1-4",
+        "frameIndex": "Zero based, inclusive. Original video PTS and BGR24 SHA256 of all full-resolution decoded frames in index.json. The two contact sheets cover each frame. Diagnostic brightPanelIntervals use a fixed luminance patch and can include bright sky. They do not establish a panel boundary.",
+        "method": "Native Unity state bindings, clip channels and controller transitions evaluated in Cubism at 30 Hz. Body and optional face combinations compared at the nominal projection and with constant raster adjustment (+1,+1.5px) across all frames, groups and candidates. Relative displacement from original video patches is a separate test independent of raster adjustment. The technical clock origins are pose fits, not card or script start claims.",
+        "timeline": [
+          {
+            "frames": [
+              0,
+              15
+            ],
+            "ptsSeconds": [
+              20.356,
+              20.856
+            ],
+            "event": "Bare street, previous location card."
+          },
+          {
+            "frames": [
+              16,
+              22
+            ],
+            "ptsSeconds": [
+              20.889,
+              21.089
+            ],
+            "event": "Street loses focus and darkens, no soldier yet."
+          },
+          {
+            "frames": [
+              23,
+              30
+            ],
+            "ptsSeconds": [
+              21.123,
+              21.356
+            ],
+            "event": "The visor, neck rings and both pauldrons fade in together. The helmet starts near centre before it rotates."
+          },
+          {
+            "frames": [
+              31,
+              49
+            ],
+            "ptsSeconds": [
+              21.389,
+              21.989
+            ],
+            "event": "Helmet rises then drops with the chest. The visor crease continues to the screen right as the plate returns."
+          },
+          {
+            "frames": [
+              50,
+              70
+            ],
+            "ptsSeconds": [
+              22.023,
+              22.689
+            ],
+            "event": "The crease and top tip shift farther right, the shoulder edges settle."
+          },
+          {
+            "frames": [
+              71,
+              100
+            ],
+            "ptsSeconds": [
+              22.723,
+              23.689
+            ],
+            "event": "The plate holds its asymmetric tilt during the completed line."
+          },
+          {
+            "frames": [
+              101,
+              107
+            ],
+            "ptsSeconds": [
+              23.723,
+              23.923
+            ],
+            "event": "The armour disappears on a common dark cut, leaving the blurred empty street."
+          },
+          {
+            "frames": [
+              108,
+              128
+            ],
+            "ptsSeconds": [
+              23.956,
+              24.623
+            ],
+            "event": "Unoccupied street returns for the offscreen answer."
+          }
+        ],
+        "japaneseLine": "そっちはどうだ？",
+        "japaneseFrame": {
+          "frame": 75,
+          "ptsSeconds": 22.856,
+          "jpeg": "frame-075.jpg",
+          "sha256": "60773023be306ddbacb48add771a1f27ffcb6e3d1eda2ab2acb16b302764bd94",
+          "bgrSha256": "1acd774eb7ec14378c923142048c224d49242dbffc1b68fdb4263edb17b8bf98"
+        },
+        "decisionBasis": "On the 72 trackable frames starting at f29, the median five helmet anchors move right by 2.2 px at f35 and by 5.9 px at f77. Body-only ranking favours act_unazuku in both coordinate systems. Registered opening NCC .7273, recovery .7691, overall .7520. Projected head displacement RMS .843 px versus 4.606 with face_normal and 7.173 without a face override. No other jointly tested pair persists through both phases.",
+        "limitations": "This is a visible horizontal head turn. No reading of the emotion or of any hidden eyes is required. The unknown exact launch instant is free within the common fade-in.",
+        "layerReview": "A closed helmet has no visible eyes, eyebrows or lip channel. A face clip can still be identified by the rigid visor motion because its ParamAngleX/Y/Z override the body track. Both arms stay at the sides, no accessory, sweat, cheek, particle or wall-shake change. No second trigger within the card.",
+        "ranks": {
+          "bodyXY": {
+            "act_unazuku": {
+              "rms": 2.1836,
+              "origin": 21.25
+            },
+            "act_ikaru": {
+              "rms": 3.8618,
+              "origin": 17.75
+            },
+            "act_egao": {
+              "rms": 3.8739,
+              "origin": 25.5
+            },
+            "act_nayamu": {
+              "rms": 4.4937,
+              "origin": 17.0
+            },
+            "act_normal": {
+              "rms": 4.6109,
+              "origin": 17.0
+            }
+          },
+          "headXY": {
+            "act_unazuku,face_nayamu": {
+              "rms": 0.8431,
+              "origin": 20.5
+            },
+            "act_ikaru,face_nayamu": {
+              "rms": 2.6294,
+              "origin": 17.75
+            },
+            "act_nayamu,face_egao": {
+              "rms": 3.0578,
+              "origin": 17.0
+            },
+            "act_nayamu,face_normal": {
+              "rms": 3.0804,
+              "origin": 17.0
+            },
+            "act_odoroku,face_normal": {
+              "rms": 3.4819,
+              "origin": 25.5
+            }
+          },
+          "registered": {
+            "all": {
+              "body": {
+                "act_unazuku": {
+                  "mean": 0.738112,
+                  "origin": 21
+                },
+                "act_normal": {
+                  "mean": 0.554607,
+                  "origin": 17
+                },
+                "act_nayamu": {
+                  "mean": 0.521217,
+                  "origin": 18
+                },
+                "act_tameiki": {
+                  "mean": 0.444639,
+                  "origin": 20
+                },
+                "act_egao": {
+                  "mean": 0.438105,
+                  "origin": 17
+                }
+              },
+              "head": {
+                "act_unazuku,face_nayamu": {
+                  "mean": 0.771872,
+                  "origin": 22
+                },
+                "act_normal,face_nayamu": {
+                  "mean": 0.54137,
+                  "origin": 29
+                },
+                "act_ikaru,face_normal": {
+                  "mean": 0.528715,
+                  "origin": 23
+                },
+                "act_egao,face_odoroku": {
+                  "mean": 0.468821,
+                  "origin": 28
+                },
+                "act_odoroku,face_odoroku": {
+                  "mean": 0.437335,
+                  "origin": 29
+                }
+              },
+              "combined": {
+                "act_unazuku,face_nayamu": {
+                  "mean": 0.751954,
+                  "origin": 22
+                },
+                "act_normal,face_nayamu": {
+                  "mean": 0.53707,
+                  "origin": 28
+                },
+                "act_unazuku,face_ikaru": {
+                  "mean": 0.462465,
+                  "origin": 21
+                },
+                "act_egao,face_odoroku": {
+                  "mean": 0.443817,
+                  "origin": 29
+                },
+                "act_unazuku": {
+                  "mean": 0.440306,
+                  "origin": 21
+                }
+              }
+            },
+            "opening": {
+              "body": {
+                "act_unazuku": {
+                  "mean": 0.707396,
+                  "origin": 21
+                },
+                "act_nayamu": {
+                  "mean": 0.513663,
+                  "origin": 18
+                },
+                "act_egao": {
+                  "mean": 0.452256,
+                  "origin": 17
+                },
+                "act_normal": {
+                  "mean": 0.4323,
+                  "origin": 17
+                },
+                "act_tameiki": {
+                  "mean": 0.373944,
+                  "origin": 21
+                }
+              },
+              "head": {
+                "act_unazuku,face_nayamu": {
+                  "mean": 0.757134,
+                  "origin": 22
+                },
+                "act_nayamu,face_normal": {
+                  "mean": 0.455152,
+                  "origin": 26
+                },
+                "act_normal,face_nayamu": {
+                  "mean": 0.443722,
+                  "origin": 29
+                },
+                "act_egao,face_odoroku": {
+                  "mean": 0.416265,
+                  "origin": 29
+                },
+                "act_egao,face_normal": {
+                  "mean": 0.411579,
+                  "origin": 29
+                }
+              },
+              "combined": {
+                "act_unazuku,face_nayamu": {
+                  "mean": 0.727315,
+                  "origin": 22
+                },
+                "act_unazuku": {
+                  "mean": 0.453182,
+                  "origin": 22
+                },
+                "act_nayamu,face_normal": {
+                  "mean": 0.449388,
+                  "origin": 24
+                },
+                "act_normal,face_nayamu": {
+                  "mean": 0.433537,
+                  "origin": 29
+                },
+                "act_egao,face_odoroku": {
+                  "mean": 0.418202,
+                  "origin": 29
+                }
+              }
+            },
+            "recovery": {
+              "body": {
+                "act_unazuku": {
+                  "mean": 0.75959,
+                  "origin": 19
+                },
+                "act_normal": {
+                  "mean": 0.63609,
+                  "origin": 19
+                },
+                "act_nayamu": {
+                  "mean": 0.530689,
+                  "origin": 23
+                },
+                "act_tameiki": {
+                  "mean": 0.509933,
+                  "origin": 17
+                },
+                "act_egao": {
+                  "mean": 0.440824,
+                  "origin": 29
+                }
+              },
+              "head": {
+                "act_unazuku,face_nayamu": {
+                  "mean": 0.781483,
+                  "origin": 22
+                },
+                "act_normal,face_nayamu": {
+                  "mean": 0.641365,
+                  "origin": 19
+                },
+                "act_ikaru,face_normal": {
+                  "mean": 0.624977,
+                  "origin": 22
+                },
+                "act_egao,face_odoroku": {
+                  "mean": 0.545097,
+                  "origin": 22
+                },
+                "act_tameiki,face_nayamu": {
+                  "mean": 0.535776,
+                  "origin": 17
+                }
+              },
+              "combined": {
+                "act_unazuku,face_nayamu": {
+                  "mean": 0.769149,
+                  "origin": 21
+                },
+                "act_normal,face_nayamu": {
+                  "mean": 0.635163,
+                  "origin": 19
+                },
+                "act_unazuku,face_ikaru": {
+                  "mean": 0.531714,
+                  "origin": 21
+                },
+                "act_tameiki,face_nayamu": {
+                  "mean": 0.522769,
+                  "origin": 17
+                },
+                "act_egao,face_odoroku": {
+                  "mean": 0.476555,
+                  "origin": 22
+                }
+              }
+            }
+          },
+          "nominal": {
+            "all": {
+              "body": {
+                "act_unazuku": {
+                  "mean": 0.550387,
+                  "origin": 21
+                },
+                "act_nayamu": {
+                  "mean": 0.464483,
+                  "origin": 17
+                },
+                "act_egao": {
+                  "mean": 0.449385,
+                  "origin": 29
+                },
+                "act_normal": {
+                  "mean": 0.428151,
+                  "origin": 23
+                },
+                "act_tameiki": {
+                  "mean": 0.414521,
+                  "origin": 23
+                }
+              },
+              "head": {
+                "act_unazuku,face_nayamu": {
+                  "mean": 0.537949,
+                  "origin": 19
+                },
+                "act_ikaru,face_normal": {
+                  "mean": 0.472661,
+                  "origin": 17
+                },
+                "act_normal,face_nayamu": {
+                  "mean": 0.430753,
+                  "origin": 29
+                },
+                "act_egao,face_normal": {
+                  "mean": 0.407426,
+                  "origin": 29
+                },
+                "act_tameiki,face_nayamu": {
+                  "mean": 0.387852,
+                  "origin": 24
+                }
+              },
+              "combined": {
+                "act_unazuku,face_nayamu": {
+                  "mean": 0.532844,
+                  "origin": 19
+                },
+                "act_normal,face_nayamu": {
+                  "mean": 0.423138,
+                  "origin": 29
+                },
+                "act_egao,face_normal": {
+                  "mean": 0.419089,
+                  "origin": 29
+                },
+                "act_unazuku,face_ikaru": {
+                  "mean": 0.415728,
+                  "origin": 22
+                },
+                "act_nayamu,face_normal": {
+                  "mean": 0.402115,
+                  "origin": 21
+                }
+              }
+            },
+            "opening": {
+              "body": {
+                "act_unazuku": {
+                  "mean": 0.539566,
+                  "origin": 21
+                },
+                "act_egao": {
+                  "mean": 0.44891,
+                  "origin": 17
+                },
+                "act_nayamu": {
+                  "mean": 0.447252,
+                  "origin": 17
+                },
+                "act_normal": {
+                  "mean": 0.397891,
+                  "origin": 17
+                },
+                "act_odoroku": {
+                  "mean": 0.348538,
+                  "origin": 29
+                }
+              },
+              "head": {
+                "act_unazuku,face_nayamu": {
+                  "mean": 0.559516,
+                  "origin": 19
+                },
+                "act_normal,face_nayamu": {
+                  "mean": 0.472453,
+                  "origin": 29
+                },
+                "act_egao,face_normal": {
+                  "mean": 0.469983,
+                  "origin": 22
+                },
+                "act_odoroku,face_odoroku": {
+                  "mean": 0.411963,
+                  "origin": 29
+                },
+                "act_odoroku": {
+                  "mean": 0.409881,
+                  "origin": 29
+                }
+              },
+              "combined": {
+                "act_unazuku,face_nayamu": {
+                  "mean": 0.535301,
+                  "origin": 20
+                },
+                "act_egao,face_normal": {
+                  "mean": 0.44378,
+                  "origin": 22
+                },
+                "act_normal,face_nayamu": {
+                  "mean": 0.431138,
+                  "origin": 29
+                },
+                "act_nayamu,face_normal": {
+                  "mean": 0.418666,
+                  "origin": 21
+                },
+                "act_egao,face_odoroku": {
+                  "mean": 0.392889,
+                  "origin": 29
+                }
+              }
+            },
+            "recovery": {
+              "body": {
+                "act_unazuku": {
+                  "mean": 0.557444,
+                  "origin": 21
+                },
+                "act_tameiki": {
+                  "mean": 0.483813,
+                  "origin": 17
+                },
+                "act_nayamu": {
+                  "mean": 0.483474,
+                  "origin": 28
+                },
+                "act_normal": {
+                  "mean": 0.455548,
+                  "origin": 23
+                },
+                "act_egao": {
+                  "mean": 0.450409,
+                  "origin": 29
+                }
+              },
+              "head": {
+                "act_ikaru,face_normal": {
+                  "mean": 0.582373,
+                  "origin": 17
+                },
+                "act_tameiki,face_nayamu": {
+                  "mean": 0.539387,
+                  "origin": 20
+                },
+                "act_unazuku,face_nayamu": {
+                  "mean": 0.52523,
+                  "origin": 17
+                },
+                "act_unazuku,face_ikaru": {
+                  "mean": 0.47362,
+                  "origin": 27
+                },
+                "act_normal,face_ikaru": {
+                  "mean": 0.441606,
+                  "origin": 22
+                }
+              },
+              "combined": {
+                "act_unazuku,face_nayamu": {
+                  "mean": 0.531497,
+                  "origin": 19
+                },
+                "act_unazuku,face_ikaru": {
+                  "mean": 0.51139,
+                  "origin": 24
+                },
+                "act_tameiki,face_nayamu": {
+                  "mean": 0.508334,
+                  "origin": 19
+                },
+                "act_ikaru,face_normal": {
+                  "mean": 0.471178,
+                  "origin": 21
+                },
+                "act_normal,face_ikaru": {
+                  "mean": 0.445467,
+                  "origin": 22
+                }
+              }
+            }
+          }
+        },
+        "sourceFiles": {
+          "artifacts/story-resume-20261219/otto-motion/soldier01-40-1-4/compact.jpg": "eba677ec864d9a88542f40257921456c4d922e8b6e2cb1ef6f734f264aecbc3e",
+          "artifacts/story-resume-20261219/otto-motion/soldier01-40-1-4/expression.jpg": "a5d6e826f83dc6e50eb27b8bcc0e0e1f7d78d55c2bdfc675762b26e5a44d8840",
+          "artifacts/story-resume-20261219/otto-motion/soldier01-40-1-4/index.json": "582ebb775b07f1f2acb408c8dc9a3b6518bc70c36faacbe578d1938bf00a4b1e",
+          "artifacts/story-resume-20261219/otto-motion/soldier01-40-1-4/witness.json": "c2b48c112d31427b4cc1b86b160c212f0065b61d041f000cc1f512e295c918ad",
+          "artifacts/story-resume-20261219/otto-motion/record.py": "0db4362b0d9d5fa6f83efc1b9fc1f3a118c7aee770ed9bb331ac3ee28d689d35",
+          "artifacts/story-resume-20261219/otto-motion/actor_take.py": "d9905aabc9765254a7c7790f4e45eacc14d21cb74fd9411b6a92f353188f24f5",
+          "artifacts/story-resume-20261219/otto-motion/source_roles.py": "035ad03acf9d05c256f13534dbceb487228752d5abd220c37bdb3576cf9e1f7d",
+          "artifacts/story-resume-20261219/otto-motion/source40_roles.py": "6fb006c2dfb5eae59f91e5094dad4160a937fbb86120bc12334fe67e7a6354bb",
+          "artifacts/story-resume-20261219/otto-motion/source40_markers.py": "63ac5414f602b60a7469fb600826ac9b88be3d60949fd979f1b1e609aeb6dfce",
+          "artifacts/story-resume-20261219/otto-motion/source40_probes.py": "99ca8ca521f0f04f49a7fe588f3b0be72c84774a4251c6e86a90395b4272c1e6",
+          "artifacts/story-resume-20261219/otto-motion/source40_compare.py": "10189c5e539677bcc73d84d81614a239e19f768b2d44d9bc9729c614a29d5c27",
+          "artifacts/story-resume-20261219/otto-motion/source_layers.py": "bd3d96d5eb17903033f134f1c80b65cb66d5ba5c92fad4a5871b1254b028a827",
+          "artifacts/story-resume-20261219/otto-motion/source40_review.py": "f897234cd93fad955aef321bc8ea572317333c9ad951bb3cedcdba0ee9905047",
+          "artifacts/story-resume-20261219/otto-motion/material_role.py": "31acd92780a1b766d687f45f6a81523bd9f3af196edd0be5cfb60db1f9e263b4",
+          "artifacts/story-resume-20261219/otto-motion/role_geometry.py": "bbe4fb472b83e9cdc1176d7ec4118428928379bb378886973f904cb241e400a4",
+          "artifacts/story-resume-20261219/otto-motion/role_uv.py": "302f0b8052fd0d4aeed377c3131e842721b4bacda6c4b58ce03f0cdf25ea0637",
+          "artifacts/story-resume-20261219/otto-motion/role40.mjs": "41870e75f6a11ece97bf7e88ce06967099be18d4e4afec5932fb4a972336f426",
+          "artifacts/story-resume-20261219/otto-motion/trajectory_role.py": "623f3fd67ab122b9f0124bf38eca819456a3df04b4636a41326802dbfc072bbc",
+          "artifacts/story-resume-20261219/otto-motion/flash24_compare.py": "3d2f9206808b0428a47c3e66e1c28c375308a41df5f31a3584209312a9c79abb",
+          "artifacts/story-resume-20261219/otto-motion/rig40/extract.py": "155f40deaf5d3c1ea334968190db6dd265b29b7579a365a1409bcfb5a39d8bfe",
+          "artifacts/story-resume-20261219/otto-motion/rig40/pose.mjs": "c1a7ea128fd702103f72511f548bfff2f765cbb0c50df3c4663d263685ad9911",
+          "artifacts/story-resume-20261219/otto-motion/p40_soldier.py": "5f5d92fd9584ed87619a1f932bf06aa8cc205ff65b79fda84144c5a871c562b9",
+          "artifacts/story-resume-20261219/otto-motion/soldier01/points.json": "b52d4ac6f4c00ef367a09a046e999611a894b49321105c2f4338b0c983775d9d",
+          "artifacts/story-resume-20261219/otto-motion/soldier01/paired.json": "f9e7e9d6cdcdfc430a342555807f7200571adf201093152275c9b39a36d77186",
+          "artifacts/story-resume-20261219/otto-motion/soldier01/paired.f32": "0a6bf76a229fffd8c3c5d597b2cfdd96ccb497323f631e6253201691c2cd0bca",
+          "live2d_workbench/ui/vendor/live2dcubismcore.min.js": "25ae938cb4fe282ce189b357bcc97e603d1e1f7ec78bf04150d401c23cdc792f",
+          "story_crowd_data/assets/models/soldier01/ac/ac.model3.json": "7261476e17aff87c7dd565005c429294b57874b004349854bb942df59935cd25",
+          "story_crowd_data/assets/models/soldier01/ac/ac.moc3": "0304b4b786540511c1c825b6007d305c94b8951f94b45024047b495f8b4e6c06",
+          "artifacts/story-resume-20261219/otto-motion/rig40/soldier01/native-tracks.json": "31cc54923f81cd2aeafe1a0532c4b9b0281dc429ce9ad06dd03bd22135f887d8",
+          "story_crowd_data/assets/models/soldier01/detail.json": "83f9f8b91547cfb75c64dbbeeffaab482ad463d1cce0f6dd619498081a1d2ce1",
+          "story_crowd_data/assets/player/animation.json": "a8d4ff6b24b9a545a0d20d5a234c7f4ed59afbee815fb3fafab81e3d1c74bd40",
+          "story_crowd_data/assets/player/manifest.json": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+          "story_crowd_data/assets/player/player_config.json": "dcec871ebcc83706b6592ef70eb787f97bf1121df1b59826ac5e0a40cbd58311",
+          "artifacts/story-resume-20261219/otto-motion/soldier01-uv/points.json": "052fa93085c1d14e98304f2677c2b4da12593d308326f4e3ce350bc804df0561",
+          "artifacts/story-resume-20261219/otto-motion/soldier01-uv/paired.json": "f43ca95d7ca7ef1945ac9b0602fd644ea29274ba4030c0ee528468ae60262c78",
+          "artifacts/story-resume-20261219/otto-motion/soldier01-uv/paired.f32": "8415b7d7f6535bc43b60008eeb13521252afd64a2b615dfdc4b784de2dec2284",
+          "artifacts/story-resume-20261219/otto-motion/rig40/soldier01/geometry.json": "84c657b193b7417239e21afda267fec395c9f80fa148aa32fe62dd2642fe1e65",
+          "artifacts/story-resume-20261219/otto-motion/rig40/soldier01/poses.f32": "f81ebc13835a05ae744919fdf5c422c674fdd36bc7439d016a5f7435f6f21204",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/ac.moc3": "0304b4b786540511c1c825b6007d305c94b8951f94b45024047b495f8b4e6c06",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/ac.model3.json": "7261476e17aff87c7dd565005c429294b57874b004349854bb942df59935cd25",
+          "story_crowd_data/assets/models/soldier01/ac/textures/texture_00.png": "24086e6ae90cd4773c57f85d81f77fcae0a24de5376f6ce431b2e2fe04b2a925",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/textures/texture_00.png": "24086e6ae90cd4773c57f85d81f77fcae0a24de5376f6ce431b2e2fe04b2a925",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_act_egao_w.motion3.json": "f90cd6a483fc8bdfa04e80f7c98c562a48436eb34f11135fc710437158df99ea",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_act_egao_w.motion3.json": "f90cd6a483fc8bdfa04e80f7c98c562a48436eb34f11135fc710437158df99ea",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_act_egao_w.anim": "810279ea0099c7d3c39765ad7c9a48e4034745ae50c2568bc428982e1167f281",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_act_ikaru.motion3.json": "6615b4b5d19cec0db16ee91ab2f0df36df1a24a0d69f015e6ee2f32e52d3a141",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_act_ikaru.motion3.json": "6615b4b5d19cec0db16ee91ab2f0df36df1a24a0d69f015e6ee2f32e52d3a141",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_act_ikaru.anim": "fc31148468c51f820210e3ac48f9299c654852643916a1a93e6d954024d6d3c8",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_act_ikaru_w.motion3.json": "7b6c22a81193209c171963b815bdbcb59b851a4df77f4f54985822ac24832217",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_act_ikaru_w.motion3.json": "7b6c22a81193209c171963b815bdbcb59b851a4df77f4f54985822ac24832217",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_act_ikaru_w.anim": "384734e35e723680dd1f921c9e3299af02d48f6e60a7e6f061e128c5340a726c",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_act_nayamu.motion3.json": "1dd86b1302367ac8ba04732a67ad8401ab2e7e6cc185af9a38ae1f1d94b8faaa",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_act_nayamu.motion3.json": "1dd86b1302367ac8ba04732a67ad8401ab2e7e6cc185af9a38ae1f1d94b8faaa",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_act_nayamu.anim": "75e4e5118c5afbdf78f99f9bebc6662b33caf80e12ce43decfa8cab118d166ee",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_act_nayamu_w.motion3.json": "b5b11fabc5682f4c295654140a63e195622ca0e19461b810fba83cda06f5537b",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_act_nayamu_w.motion3.json": "b5b11fabc5682f4c295654140a63e195622ca0e19461b810fba83cda06f5537b",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_act_nayamu_w.anim": "67a3b9f3b195e6ba38a58e794d1b1929bf8b8af0c25eb36fd8fa3d2c3e3b6acd",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_act_normal_w.motion3.json": "2b340373f88a8bcbb4bce5f30c8ea5b27826c717f0ddca9a575f747a58329f5e",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_act_normal_w.motion3.json": "2b340373f88a8bcbb4bce5f30c8ea5b27826c717f0ddca9a575f747a58329f5e",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_act_normal_w.anim": "c09ad32eea666eb5988dddafd7684b43da8cad44d74972269dd406f6e5d8eee6",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_act_odoroku.motion3.json": "0284711ec68b37f6336c04808f6840a914029d53eea15fe1eacd44b20c4d490b",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_act_odoroku.motion3.json": "0284711ec68b37f6336c04808f6840a914029d53eea15fe1eacd44b20c4d490b",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_act_odoroku.anim": "fbf6354d85f1f91ce37c7658e00b1098458fe6af9827ff00355846f69e9356f2",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_act_odoroku_w.motion3.json": "0a9f5aed32d3179df1037df3d0aef71ab49e34c4fd6449ac9ce47b52d8135bac",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_act_odoroku_w.motion3.json": "0a9f5aed32d3179df1037df3d0aef71ab49e34c4fd6449ac9ce47b52d8135bac",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_act_odoroku_w.anim": "81ec4ca627aceecd1eb53f6c59ec4c0bab66650ccaef5443bad8a33abc0dc19e",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_act_tameiki.motion3.json": "6b4ee9d87b8f605cdaa1119e6b14f4d4b2397ea81b0761164f1d023f892455b4",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_act_tameiki.motion3.json": "6b4ee9d87b8f605cdaa1119e6b14f4d4b2397ea81b0761164f1d023f892455b4",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_act_tameiki.anim": "1d75a7dba903b0f60622e0fc11c182580bc32f625a9a53598638782f1efcedcd",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_act_unazuku.motion3.json": "24e374fee3b8edaea883e091f2508ef33f8658b832c352215c4aea354864f6f8",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_act_unazuku.motion3.json": "24e374fee3b8edaea883e091f2508ef33f8658b832c352215c4aea354864f6f8",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_act_unazuku.anim": "35151e4982ca6e512eadf24c9fa14ba89e8e6bf9f45b2338d67446d1d0da902b",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_add_select_C.motion3.json": "66e3005bd1831d9930720c345004bc5abbbd730b0a1b7f190332bed2a485eab3",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_add_select_C.motion3.json": "66e3005bd1831d9930720c345004bc5abbbd730b0a1b7f190332bed2a485eab3",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_add_select_L.motion3.json": "8525c03c68cbc9e6319d8c5123dae39af3439dda4cbed8c9ac3b8dfef5817d26",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_add_select_L.motion3.json": "8525c03c68cbc9e6319d8c5123dae39af3439dda4cbed8c9ac3b8dfef5817d26",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_add_select_R.motion3.json": "dac35e1bc002d5c238a784f622a84a5fe2e6085c962b5f6582f60b4a7a306cd4",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_add_select_R.motion3.json": "dac35e1bc002d5c238a784f622a84a5fe2e6085c962b5f6582f60b4a7a306cd4",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_egao_w.motion3.json": "7a1681dd223140cffaa8e65b3cb4c7d6533eda328afc1eee069c104e15f2c4a7",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_egao_w.motion3.json": "7a1681dd223140cffaa8e65b3cb4c7d6533eda328afc1eee069c104e15f2c4a7",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_egao_w.anim": "12227a5a6821c36146c33e8b80928b453726b701999448c63eafa62cb5ecc71b",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_ikaru.motion3.json": "51c58a7904a6778e0e5316e8da64048f0dac177717aa999223fe115e85fd4190",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_ikaru.motion3.json": "51c58a7904a6778e0e5316e8da64048f0dac177717aa999223fe115e85fd4190",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_ikaru.anim": "dd5a50ff3bf0e75df29120f7a3316b9fcbb8d65199be93d45754f76b1bb827ea",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_ikaru_w.motion3.json": "4fa9e2967085fb3b9939b2922c1a23000ebf92305987d0f29c3421743c230bc9",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_ikaru_w.motion3.json": "4fa9e2967085fb3b9939b2922c1a23000ebf92305987d0f29c3421743c230bc9",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_ikaru_w.anim": "2e76c9c1592061c377fe779ada97d9c67d8123339c5d959c20dad2e8ab4a8a36",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_nayamu.motion3.json": "114619afc1b5f3e765c37657790eda40d0250a4a7bb93c12525ddeef739a4036",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_nayamu.motion3.json": "114619afc1b5f3e765c37657790eda40d0250a4a7bb93c12525ddeef739a4036",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_nayamu.anim": "9467b9e972d8b39a0c04eef847e11e3747a69468db993dba8408a14b65365295",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_nayamu_w.motion3.json": "fcd3caaca8f34e9cec46505fca432ec32ff1e2610a3a7edaa80cb88378fe13c9",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_nayamu_w.motion3.json": "fcd3caaca8f34e9cec46505fca432ec32ff1e2610a3a7edaa80cb88378fe13c9",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_nayamu_w.anim": "c0a9f919b35011405e9fc3d82ac088b2184aa9d08cab24b6c2093b58e23be482",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_normal_w.motion3.json": "708138205b0d36d6af3536e854f1b5f4942b358197e8b18d1555bdf41d56061d",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_normal_w.motion3.json": "708138205b0d36d6af3536e854f1b5f4942b358197e8b18d1555bdf41d56061d",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_normal_w.anim": "aea25559b88b919f9da23945d50b4c8771cea90e81489f905d8e8ad740b39f50",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_odoroku.motion3.json": "a07c8433c5f6d600aea4b732d996a282af78f2489edd6fb193616b263bf5cbc2",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_odoroku.motion3.json": "a07c8433c5f6d600aea4b732d996a282af78f2489edd6fb193616b263bf5cbc2",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_odoroku.anim": "2f93fd8405b00658160570d39aefca22d5b0ac528cd284bdcb66854599ec4305",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_odoroku_w.motion3.json": "295d0b200d54b8e3b2bd4a9d29b3b2a74dfabfda32f443bcc0d5d49b7721e927",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_odoroku_w.motion3.json": "295d0b200d54b8e3b2bd4a9d29b3b2a74dfabfda32f443bcc0d5d49b7721e927",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_odoroku_w.anim": "5de90b7c42a08b8d3637f5f6849e7a6774162be8f9c09d8759155232fed561a5",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_talk_large.motion3.json": "48a426ab4b2e5267b243675e5530c8fe794003bd959d3ecc8a16c70bd43c0786",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_talk_large.motion3.json": "48a426ab4b2e5267b243675e5530c8fe794003bd959d3ecc8a16c70bd43c0786",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_talk_large.anim": "00d1c4df902bb77eac4d860f8ba254c6d6987263846a53fc1f5ce826fce05ce0",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_talk_normal.motion3.json": "1fe32ac87788751fb1d7c47898c1ba393111bd2ad979126cba58a437d2fea752",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_talk_normal.motion3.json": "1fe32ac87788751fb1d7c47898c1ba393111bd2ad979126cba58a437d2fea752",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_talk_normal.anim": "df558b5cef23bd3ad593a443377ad4baffae326e46ea9ecab0f45559e5b2150a",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_talk_off.motion3.json": "f040ba3486a11bfe8320543024d2e12ab711da17f8cae1514c705c1fd6282feb",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_talk_off.motion3.json": "f040ba3486a11bfe8320543024d2e12ab711da17f8cae1514c705c1fd6282feb",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_talk_off.anim": "ee78822c9d3482b9db990c13d4f75492b629cfd91c3a04422d70830fa45d17f8",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_talk_small.motion3.json": "f9dab6c5867610f8c8020bf6b28cdd770b113a3fb6debb41533eba017e732cc6",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_talk_small.motion3.json": "f9dab6c5867610f8c8020bf6b28cdd770b113a3fb6debb41533eba017e732cc6",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_talk_small.anim": "8ea3d13d51d52d91aa61bf5bc0c5adbcb734eeb1b56c5cea6f17bcedf5227d24",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01.prefab": "795c404d1c88718c1c0465f0d021de11ea9ab8f71b3260a9dfb1334c967651f5",
+          "story_studio/transitions.py": "05c8e81449767947cf9ad473527fae5516599b16a4f585a1b0b886715ee1dae5",
+          "artifacts/story-resume-20261219/otto-motion/soldier01-40-1-4/wall.json": "2b7d4e9cb2f0c37476dc9663eedea4cc7eed15b163ca6268dbaf7ac111e1dc61",
+          "artifacts/story-resume-20261219/otto-motion/soldier01-40-1-4/material.json": "7459f545320c977bfffc395ec4cf60fec1f41ba8374d7d7a33eaef72db9aa9b4",
+          "artifacts/story-resume-20261219/otto-motion/soldier01-40-1-4/material-nominal.json": "02d21694760fe414969d39d96d2743caa3b5be755d302459175b5f38c30877fb",
+          "artifacts/story-resume-20261219/otto-motion/soldier01-40-1-4/track.json": "d35500d0edbb075576eeb007fbed0df14f8dbed9299d3a32c9cdceecbe04adb8",
+          "artifacts/story-resume-20261219/otto-motion/soldier01-40-1-4/layers.json": "e01c026bbdb201539318478d8045cfb7c0b759c4b57ac86f794d71b4654990ca"
+        }
+      }
+    },
+    "6": {
+      "motion": {
+        "sceneId": 10130001,
+        "scenarioId": 6,
+        "uniqId": 1013000100006,
+        "stableKey": "s10130001-p40-at0028",
+        "recordingId": "bili-capital-40",
+        "sourceFile": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/40-remote-qn32.mp4",
+        "sourceSha256": "cc01f9d67b5f0c10720923fcb95bffe756075ec98652afc8410d560ccc48823d",
+        "sourceSpeaker": "鎧を着た衛兵",
+        "sourceText": "よし、ではもうひと回りしたら、一旦引き上げよう",
+        "ptsDenominator": 16000,
+        "reviewer": "/root/otto_motion",
+        "model": "live2d/AC_soldier01",
+        "motion": "act_unazuku,face_normal",
+        "visualAliases": [],
+        "ptsSeconds": [
+          26.356,
+          31.623
+        ],
+        "frameCount": 159,
+        "evidenceDirectory": "artifacts/story-resume-20261219/otto-motion/soldier01-40-1-6",
+        "frameIndex": "Zero based, inclusive. Original video PTS and BGR24 SHA256 of all full-resolution decoded frames in index.json. The two contact sheets cover each frame. Diagnostic brightPanelIntervals use a fixed luminance patch and can include bright sky. They do not establish a panel boundary.",
+        "method": "Native Unity state bindings, clip channels and controller transitions evaluated in Cubism at 30 Hz. Body and optional face combinations compared at the nominal projection and with constant raster adjustment (+1,+1.5px) across all frames, groups and candidates. Relative displacement from original video patches is a separate test independent of raster adjustment. The technical clock origins are pose fits, not card or script start claims.",
+        "timeline": [
+          {
+            "frames": [
+              0,
+              1
+            ],
+            "ptsSeconds": [
+              26.356,
+              26.389
+            ],
+            "event": "The previous offscreen answer ends over an empty street."
+          },
+          {
+            "frames": [
+              2,
+              8
+            ],
+            "ptsSeconds": [
+              26.423,
+              26.623
+            ],
+            "event": "Blur and darkening. No carry of the previous guard."
+          },
+          {
+            "frames": [
+              9,
+              16
+            ],
+            "ptsSeconds": [
+              26.656,
+              26.889
+            ],
+            "event": "The full guard briefly fades up with squared frontal visor and twin shoulder plates."
+          },
+          {
+            "frames": [
+              17,
+              35
+            ],
+            "ptsSeconds": [
+              26.923,
+              27.523
+            ],
+            "event": "Helmet and armour first lift then dip in unison. The visor keeps the frontal angle."
+          },
+          {
+            "frames": [
+              36,
+              56
+            ],
+            "ptsSeconds": [
+              27.556,
+              28.223
+            ],
+            "event": "Small settling return. No directed turn or exposed face."
+          },
+          {
+            "frames": [
+              57,
+              134
+            ],
+            "ptsSeconds": [
+              28.256,
+              30.823
+            ],
+            "event": "Stable frontal mask through the complete order to withdraw."
+          },
+          {
+            "frames": [
+              135,
+              141
+            ],
+            "ptsSeconds": [
+              30.856,
+              31.056
+            ],
+            "event": "Guard and command fade away into the dark street."
+          },
+          {
+            "frames": [
+              142,
+              158
+            ],
+            "ptsSeconds": [
+              31.089,
+              31.623
+            ],
+            "event": "Empty street and the next offscreen answer."
+          }
+        ],
+        "japaneseLine": "よし、\nではもうひと回りしたら、一旦引き上げよう",
+        "japaneseFrame": {
+          "frame": 111,
+          "ptsSeconds": 30.056,
+          "jpeg": "frame-111.jpg",
+          "sha256": "92d6daa94c25677c5be91c7875f587fd84483aba066f05ba72c5a9c99bb6b54e",
+          "bgrSha256": "76a2f17738ba8c2e51a91fa4e3763d163ca65acaee5f5a4ec0dca6a958d2ad2c"
+        },
+        "decisionBasis": "On the five visor and helmet patches centred at f14, median displacement at f21 is (-.6,-1.8)px, f35 (-.4,+5.3), f56 (+1.8,+4.2). The body is act_unazuku, registered opening NCC .7617 with face_normal versus .4726 for body only. Relative head RMS .3114 vs 3.7002. face_egao has a similar relative trajectory after the blend (.410), but a materially different absolute angle (.3723 opening NCC). Same winning pair without registration in the opening and overall.",
+        "limitations": "After the nod the head alone cannot separate the body-only track from a frontal face override. The full rising edge and the joint visor/shoulder descent resolve it.",
+        "layerReview": "A closed helmet has no visible eyes, eyebrows or lip channel. A face clip can still be identified by the rigid visor motion because its ParamAngleX/Y/Z override the body track. Both arms stay at the sides, no accessory, sweat, cheek, particle or wall-shake change. No second trigger within the card.",
+        "ranks": {
+          "bodyXY": {
+            "act_unazuku": {
+              "rms": 1.94,
+              "origin": 6.75
+            },
+            "act_egao": {
+              "rms": 3.6257,
+              "origin": 10.75
+            },
+            "act_ikaru": {
+              "rms": 4.026,
+              "origin": 3.5
+            },
+            "act_normal": {
+              "rms": 4.3505,
+              "origin": 2.0
+            },
+            "act_nayamu": {
+              "rms": 4.3868,
+              "origin": 2.0
+            }
+          },
+          "headXY": {
+            "act_unazuku,face_normal": {
+              "rms": 0.3114,
+              "origin": 6.5
+            },
+            "act_unazuku,face_egao": {
+              "rms": 0.4098,
+              "origin": 6.25
+            },
+            "act_unazuku,face_nayamu": {
+              "rms": 3.2632,
+              "origin": 2.0
+            },
+            "act_ikaru,face_nayamu": {
+              "rms": 3.5636,
+              "origin": 2.0
+            },
+            "act_egao,face_normal": {
+              "rms": 3.579,
+              "origin": 10.5
+            }
+          },
+          "registered": {
+            "all": {
+              "body": {
+                "act_unazuku": {
+                  "mean": 0.718734,
+                  "origin": 7
+                },
+                "act_normal": {
+                  "mean": 0.570509,
+                  "origin": 2
+                },
+                "act_tameiki": {
+                  "mean": 0.537831,
+                  "origin": 6
+                },
+                "act_nayamu": {
+                  "mean": 0.52071,
+                  "origin": 5
+                },
+                "act_egao": {
+                  "mean": 0.447802,
+                  "origin": 13
+                }
+              },
+              "head": {
+                "act_unazuku,face_normal": {
+                  "mean": 0.886534,
+                  "origin": 7
+                },
+                "act_unazuku": {
+                  "mean": 0.674988,
+                  "origin": 7
+                },
+                "act_normal,face_normal": {
+                  "mean": 0.617462,
+                  "origin": 2
+                },
+                "act_normal": {
+                  "mean": 0.617462,
+                  "origin": 2
+                },
+                "act_tameiki,face_normal": {
+                  "mean": 0.615138,
+                  "origin": 2
+                }
+              },
+              "combined": {
+                "act_unazuku,face_normal": {
+                  "mean": 0.802634,
+                  "origin": 7
+                },
+                "act_unazuku": {
+                  "mean": 0.696161,
+                  "origin": 7
+                },
+                "act_normal": {
+                  "mean": 0.577424,
+                  "origin": 2
+                },
+                "act_normal,face_normal": {
+                  "mean": 0.577424,
+                  "origin": 2
+                },
+                "act_tameiki,face_normal": {
+                  "mean": 0.575462,
+                  "origin": 2
+                }
+              }
+            },
+            "opening": {
+              "body": {
+                "act_unazuku": {
+                  "mean": 0.683414,
+                  "origin": 7
+                },
+                "act_nayamu": {
+                  "mean": 0.510235,
+                  "origin": 4
+                },
+                "act_egao": {
+                  "mean": 0.462693,
+                  "origin": 2
+                },
+                "act_normal": {
+                  "mean": 0.454421,
+                  "origin": 2
+                },
+                "act_tameiki": {
+                  "mean": 0.385829,
+                  "origin": 6
+                }
+              },
+              "head": {
+                "act_unazuku,face_normal": {
+                  "mean": 0.839926,
+                  "origin": 7
+                },
+                "act_nayamu,face_egao": {
+                  "mean": 0.534175,
+                  "origin": 2
+                },
+                "act_egao": {
+                  "mean": 0.492743,
+                  "origin": 2
+                },
+                "act_egao,face_egao": {
+                  "mean": 0.492743,
+                  "origin": 2
+                },
+                "act_odoroku,face_egao": {
+                  "mean": 0.418324,
+                  "origin": 14
+                }
+              },
+              "combined": {
+                "act_unazuku,face_normal": {
+                  "mean": 0.76167,
+                  "origin": 7
+                },
+                "act_nayamu,face_egao": {
+                  "mean": 0.5037,
+                  "origin": 3
+                },
+                "act_unazuku": {
+                  "mean": 0.472609,
+                  "origin": 7
+                },
+                "act_egao": {
+                  "mean": 0.458277,
+                  "origin": 2
+                },
+                "act_egao,face_egao": {
+                  "mean": 0.458277,
+                  "origin": 2
+                }
+              }
+            },
+            "recovery": {
+              "body": {
+                "act_unazuku": {
+                  "mean": 0.733118,
+                  "origin": 4
+                },
+                "act_normal": {
+                  "mean": 0.611481,
+                  "origin": 2
+                },
+                "act_tameiki": {
+                  "mean": 0.602941,
+                  "origin": 2
+                },
+                "act_nayamu": {
+                  "mean": 0.524517,
+                  "origin": 7
+                },
+                "act_egao": {
+                  "mean": 0.451011,
+                  "origin": 14
+                }
+              },
+              "head": {
+                "act_unazuku,face_normal": {
+                  "mean": 0.903047,
+                  "origin": 6
+                },
+                "act_unazuku": {
+                  "mean": 0.822672,
+                  "origin": 2
+                },
+                "act_tameiki,face_normal": {
+                  "mean": 0.759798,
+                  "origin": 2
+                },
+                "act_normal": {
+                  "mean": 0.706664,
+                  "origin": 2
+                },
+                "act_normal,face_normal": {
+                  "mean": 0.706664,
+                  "origin": 2
+                }
+              },
+              "combined": {
+                "act_unazuku,face_normal": {
+                  "mean": 0.81761,
+                  "origin": 6
+                },
+                "act_unazuku": {
+                  "mean": 0.777421,
+                  "origin": 2
+                },
+                "act_tameiki,face_normal": {
+                  "mean": 0.681369,
+                  "origin": 2
+                },
+                "act_tameiki": {
+                  "mean": 0.642874,
+                  "origin": 2
+                },
+                "act_normal,face_normal": {
+                  "mean": 0.640976,
+                  "origin": 2
+                }
+              }
+            }
+          },
+          "nominal": {
+            "all": {
+              "body": {
+                "act_unazuku": {
+                  "mean": 0.578297,
+                  "origin": 7
+                },
+                "act_tameiki": {
+                  "mean": 0.464836,
+                  "origin": 7
+                },
+                "act_egao": {
+                  "mean": 0.461494,
+                  "origin": 14
+                },
+                "act_nayamu": {
+                  "mean": 0.459811,
+                  "origin": 2
+                },
+                "act_normal": {
+                  "mean": 0.432657,
+                  "origin": 2
+                }
+              },
+              "head": {
+                "act_unazuku,face_normal": {
+                  "mean": 0.559633,
+                  "origin": 5
+                },
+                "act_unazuku": {
+                  "mean": 0.526416,
+                  "origin": 8
+                },
+                "act_tameiki,face_normal": {
+                  "mean": 0.468074,
+                  "origin": 8
+                },
+                "act_normal,face_normal": {
+                  "mean": 0.448169,
+                  "origin": 2
+                },
+                "act_normal": {
+                  "mean": 0.448169,
+                  "origin": 2
+                }
+              },
+              "combined": {
+                "act_unazuku,face_normal": {
+                  "mean": 0.53873,
+                  "origin": 5
+                },
+                "act_unazuku": {
+                  "mean": 0.525732,
+                  "origin": 8
+                },
+                "act_tameiki,face_normal": {
+                  "mean": 0.457568,
+                  "origin": 8
+                },
+                "act_egao,face_odoroku": {
+                  "mean": 0.425116,
+                  "origin": 2
+                },
+                "act_normal": {
+                  "mean": 0.422113,
+                  "origin": 2
+                }
+              }
+            },
+            "opening": {
+              "body": {
+                "act_unazuku": {
+                  "mean": 0.566921,
+                  "origin": 7
+                },
+                "act_egao": {
+                  "mean": 0.45088,
+                  "origin": 14
+                },
+                "act_nayamu": {
+                  "mean": 0.445527,
+                  "origin": 2
+                },
+                "act_normal": {
+                  "mean": 0.398016,
+                  "origin": 2
+                },
+                "act_odoroku": {
+                  "mean": 0.346549,
+                  "origin": 14
+                }
+              },
+              "head": {
+                "act_unazuku,face_normal": {
+                  "mean": 0.591866,
+                  "origin": 5
+                },
+                "act_odoroku,face_egao": {
+                  "mean": 0.503065,
+                  "origin": 14
+                },
+                "act_egao": {
+                  "mean": 0.495061,
+                  "origin": 14
+                },
+                "act_egao,face_egao": {
+                  "mean": 0.495061,
+                  "origin": 14
+                },
+                "act_normal,face_normal": {
+                  "mean": 0.433715,
+                  "origin": 14
+                }
+              },
+              "combined": {
+                "act_unazuku,face_normal": {
+                  "mean": 0.553035,
+                  "origin": 5
+                },
+                "act_egao": {
+                  "mean": 0.463171,
+                  "origin": 14
+                },
+                "act_egao,face_egao": {
+                  "mean": 0.463171,
+                  "origin": 14
+                },
+                "act_unazuku": {
+                  "mean": 0.457309,
+                  "origin": 7
+                },
+                "act_nayamu,face_egao": {
+                  "mean": 0.426064,
+                  "origin": 2
+                }
+              }
+            },
+            "recovery": {
+              "body": {
+                "act_unazuku": {
+                  "mean": 0.582516,
+                  "origin": 6
+                },
+                "act_tameiki": {
+                  "mean": 0.52451,
+                  "origin": 2
+                },
+                "act_nayamu": {
+                  "mean": 0.483794,
+                  "origin": 14
+                },
+                "act_egao": {
+                  "mean": 0.46524,
+                  "origin": 14
+                },
+                "act_normal": {
+                  "mean": 0.444883,
+                  "origin": 2
+                }
+              },
+              "head": {
+                "act_tameiki,face_normal": {
+                  "mean": 0.580368,
+                  "origin": 5
+                },
+                "act_unazuku": {
+                  "mean": 0.576601,
+                  "origin": 8
+                },
+                "act_unazuku,face_normal": {
+                  "mean": 0.551028,
+                  "origin": 2
+                },
+                "act_egao,face_odoroku": {
+                  "mean": 0.538867,
+                  "origin": 2
+                },
+                "act_odoroku": {
+                  "mean": 0.496592,
+                  "origin": 14
+                }
+              },
+              "combined": {
+                "act_unazuku": {
+                  "mean": 0.549931,
+                  "origin": 9
+                },
+                "act_tameiki,face_normal": {
+                  "mean": 0.535141,
+                  "origin": 4
+                },
+                "act_unazuku,face_normal": {
+                  "mean": 0.533864,
+                  "origin": 4
+                },
+                "act_egao,face_odoroku": {
+                  "mean": 0.478092,
+                  "origin": 2
+                },
+                "act_tameiki": {
+                  "mean": 0.475294,
+                  "origin": 2
+                }
+              }
+            }
+          }
+        },
+        "sourceFiles": {
+          "artifacts/story-resume-20261219/otto-motion/soldier01-40-1-6/compact.jpg": "1373ebce0770b2fb69ebc38dc1a62d159d7cdd7b64105a461051e5825caa74b7",
+          "artifacts/story-resume-20261219/otto-motion/soldier01-40-1-6/expression.jpg": "118ae12ab115006b95136162031b13871f5b32429864fef3c7851ddf3224e8e6",
+          "artifacts/story-resume-20261219/otto-motion/soldier01-40-1-6/index.json": "eff54e2cf04918655371e257c680b6672e6fff1135f474f55f21e3f54d095495",
+          "artifacts/story-resume-20261219/otto-motion/soldier01-40-1-6/witness.json": "cf7f61ab9c5f83b7fb0930da7c075c8a0a6218e776fc60f13e00caef8e8101a1",
+          "artifacts/story-resume-20261219/otto-motion/record.py": "0db4362b0d9d5fa6f83efc1b9fc1f3a118c7aee770ed9bb331ac3ee28d689d35",
+          "artifacts/story-resume-20261219/otto-motion/actor_take.py": "d9905aabc9765254a7c7790f4e45eacc14d21cb74fd9411b6a92f353188f24f5",
+          "artifacts/story-resume-20261219/otto-motion/source_roles.py": "035ad03acf9d05c256f13534dbceb487228752d5abd220c37bdb3576cf9e1f7d",
+          "artifacts/story-resume-20261219/otto-motion/source40_roles.py": "6fb006c2dfb5eae59f91e5094dad4160a937fbb86120bc12334fe67e7a6354bb",
+          "artifacts/story-resume-20261219/otto-motion/source40_markers.py": "63ac5414f602b60a7469fb600826ac9b88be3d60949fd979f1b1e609aeb6dfce",
+          "artifacts/story-resume-20261219/otto-motion/source40_probes.py": "99ca8ca521f0f04f49a7fe588f3b0be72c84774a4251c6e86a90395b4272c1e6",
+          "artifacts/story-resume-20261219/otto-motion/source40_compare.py": "10189c5e539677bcc73d84d81614a239e19f768b2d44d9bc9729c614a29d5c27",
+          "artifacts/story-resume-20261219/otto-motion/source_layers.py": "bd3d96d5eb17903033f134f1c80b65cb66d5ba5c92fad4a5871b1254b028a827",
+          "artifacts/story-resume-20261219/otto-motion/source40_review.py": "f897234cd93fad955aef321bc8ea572317333c9ad951bb3cedcdba0ee9905047",
+          "artifacts/story-resume-20261219/otto-motion/material_role.py": "31acd92780a1b766d687f45f6a81523bd9f3af196edd0be5cfb60db1f9e263b4",
+          "artifacts/story-resume-20261219/otto-motion/role_geometry.py": "bbe4fb472b83e9cdc1176d7ec4118428928379bb378886973f904cb241e400a4",
+          "artifacts/story-resume-20261219/otto-motion/role_uv.py": "302f0b8052fd0d4aeed377c3131e842721b4bacda6c4b58ce03f0cdf25ea0637",
+          "artifacts/story-resume-20261219/otto-motion/role40.mjs": "41870e75f6a11ece97bf7e88ce06967099be18d4e4afec5932fb4a972336f426",
+          "artifacts/story-resume-20261219/otto-motion/trajectory_role.py": "623f3fd67ab122b9f0124bf38eca819456a3df04b4636a41326802dbfc072bbc",
+          "artifacts/story-resume-20261219/otto-motion/flash24_compare.py": "3d2f9206808b0428a47c3e66e1c28c375308a41df5f31a3584209312a9c79abb",
+          "artifacts/story-resume-20261219/otto-motion/rig40/extract.py": "155f40deaf5d3c1ea334968190db6dd265b29b7579a365a1409bcfb5a39d8bfe",
+          "artifacts/story-resume-20261219/otto-motion/rig40/pose.mjs": "c1a7ea128fd702103f72511f548bfff2f765cbb0c50df3c4663d263685ad9911",
+          "artifacts/story-resume-20261219/otto-motion/p40_soldier.py": "5f5d92fd9584ed87619a1f932bf06aa8cc205ff65b79fda84144c5a871c562b9",
+          "artifacts/story-resume-20261219/otto-motion/soldier01/points.json": "b52d4ac6f4c00ef367a09a046e999611a894b49321105c2f4338b0c983775d9d",
+          "artifacts/story-resume-20261219/otto-motion/soldier01/paired.json": "f9e7e9d6cdcdfc430a342555807f7200571adf201093152275c9b39a36d77186",
+          "artifacts/story-resume-20261219/otto-motion/soldier01/paired.f32": "0a6bf76a229fffd8c3c5d597b2cfdd96ccb497323f631e6253201691c2cd0bca",
+          "live2d_workbench/ui/vendor/live2dcubismcore.min.js": "25ae938cb4fe282ce189b357bcc97e603d1e1f7ec78bf04150d401c23cdc792f",
+          "story_crowd_data/assets/models/soldier01/ac/ac.model3.json": "7261476e17aff87c7dd565005c429294b57874b004349854bb942df59935cd25",
+          "story_crowd_data/assets/models/soldier01/ac/ac.moc3": "0304b4b786540511c1c825b6007d305c94b8951f94b45024047b495f8b4e6c06",
+          "artifacts/story-resume-20261219/otto-motion/rig40/soldier01/native-tracks.json": "31cc54923f81cd2aeafe1a0532c4b9b0281dc429ce9ad06dd03bd22135f887d8",
+          "story_crowd_data/assets/models/soldier01/detail.json": "83f9f8b91547cfb75c64dbbeeffaab482ad463d1cce0f6dd619498081a1d2ce1",
+          "story_crowd_data/assets/player/animation.json": "a8d4ff6b24b9a545a0d20d5a234c7f4ed59afbee815fb3fafab81e3d1c74bd40",
+          "story_crowd_data/assets/player/manifest.json": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1",
+          "story_crowd_data/assets/player/player_config.json": "dcec871ebcc83706b6592ef70eb787f97bf1121df1b59826ac5e0a40cbd58311",
+          "artifacts/story-resume-20261219/otto-motion/soldier01-uv/points.json": "052fa93085c1d14e98304f2677c2b4da12593d308326f4e3ce350bc804df0561",
+          "artifacts/story-resume-20261219/otto-motion/soldier01-uv/paired.json": "f43ca95d7ca7ef1945ac9b0602fd644ea29274ba4030c0ee528468ae60262c78",
+          "artifacts/story-resume-20261219/otto-motion/soldier01-uv/paired.f32": "8415b7d7f6535bc43b60008eeb13521252afd64a2b615dfdc4b784de2dec2284",
+          "artifacts/story-resume-20261219/otto-motion/rig40/soldier01/geometry.json": "84c657b193b7417239e21afda267fec395c9f80fa148aa32fe62dd2642fe1e65",
+          "artifacts/story-resume-20261219/otto-motion/rig40/soldier01/poses.f32": "f81ebc13835a05ae744919fdf5c422c674fdd36bc7439d016a5f7435f6f21204",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/ac.moc3": "0304b4b786540511c1c825b6007d305c94b8951f94b45024047b495f8b4e6c06",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/ac.model3.json": "7261476e17aff87c7dd565005c429294b57874b004349854bb942df59935cd25",
+          "story_crowd_data/assets/models/soldier01/ac/textures/texture_00.png": "24086e6ae90cd4773c57f85d81f77fcae0a24de5376f6ce431b2e2fe04b2a925",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/textures/texture_00.png": "24086e6ae90cd4773c57f85d81f77fcae0a24de5376f6ce431b2e2fe04b2a925",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_act_egao_w.motion3.json": "f90cd6a483fc8bdfa04e80f7c98c562a48436eb34f11135fc710437158df99ea",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_act_egao_w.motion3.json": "f90cd6a483fc8bdfa04e80f7c98c562a48436eb34f11135fc710437158df99ea",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_act_egao_w.anim": "810279ea0099c7d3c39765ad7c9a48e4034745ae50c2568bc428982e1167f281",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_act_ikaru.motion3.json": "6615b4b5d19cec0db16ee91ab2f0df36df1a24a0d69f015e6ee2f32e52d3a141",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_act_ikaru.motion3.json": "6615b4b5d19cec0db16ee91ab2f0df36df1a24a0d69f015e6ee2f32e52d3a141",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_act_ikaru.anim": "fc31148468c51f820210e3ac48f9299c654852643916a1a93e6d954024d6d3c8",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_act_ikaru_w.motion3.json": "7b6c22a81193209c171963b815bdbcb59b851a4df77f4f54985822ac24832217",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_act_ikaru_w.motion3.json": "7b6c22a81193209c171963b815bdbcb59b851a4df77f4f54985822ac24832217",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_act_ikaru_w.anim": "384734e35e723680dd1f921c9e3299af02d48f6e60a7e6f061e128c5340a726c",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_act_nayamu.motion3.json": "1dd86b1302367ac8ba04732a67ad8401ab2e7e6cc185af9a38ae1f1d94b8faaa",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_act_nayamu.motion3.json": "1dd86b1302367ac8ba04732a67ad8401ab2e7e6cc185af9a38ae1f1d94b8faaa",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_act_nayamu.anim": "75e4e5118c5afbdf78f99f9bebc6662b33caf80e12ce43decfa8cab118d166ee",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_act_nayamu_w.motion3.json": "b5b11fabc5682f4c295654140a63e195622ca0e19461b810fba83cda06f5537b",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_act_nayamu_w.motion3.json": "b5b11fabc5682f4c295654140a63e195622ca0e19461b810fba83cda06f5537b",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_act_nayamu_w.anim": "67a3b9f3b195e6ba38a58e794d1b1929bf8b8af0c25eb36fd8fa3d2c3e3b6acd",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_act_normal_w.motion3.json": "2b340373f88a8bcbb4bce5f30c8ea5b27826c717f0ddca9a575f747a58329f5e",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_act_normal_w.motion3.json": "2b340373f88a8bcbb4bce5f30c8ea5b27826c717f0ddca9a575f747a58329f5e",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_act_normal_w.anim": "c09ad32eea666eb5988dddafd7684b43da8cad44d74972269dd406f6e5d8eee6",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_act_odoroku.motion3.json": "0284711ec68b37f6336c04808f6840a914029d53eea15fe1eacd44b20c4d490b",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_act_odoroku.motion3.json": "0284711ec68b37f6336c04808f6840a914029d53eea15fe1eacd44b20c4d490b",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_act_odoroku.anim": "fbf6354d85f1f91ce37c7658e00b1098458fe6af9827ff00355846f69e9356f2",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_act_odoroku_w.motion3.json": "0a9f5aed32d3179df1037df3d0aef71ab49e34c4fd6449ac9ce47b52d8135bac",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_act_odoroku_w.motion3.json": "0a9f5aed32d3179df1037df3d0aef71ab49e34c4fd6449ac9ce47b52d8135bac",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_act_odoroku_w.anim": "81ec4ca627aceecd1eb53f6c59ec4c0bab66650ccaef5443bad8a33abc0dc19e",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_act_tameiki.motion3.json": "6b4ee9d87b8f605cdaa1119e6b14f4d4b2397ea81b0761164f1d023f892455b4",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_act_tameiki.motion3.json": "6b4ee9d87b8f605cdaa1119e6b14f4d4b2397ea81b0761164f1d023f892455b4",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_act_tameiki.anim": "1d75a7dba903b0f60622e0fc11c182580bc32f625a9a53598638782f1efcedcd",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_act_unazuku.motion3.json": "24e374fee3b8edaea883e091f2508ef33f8658b832c352215c4aea354864f6f8",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_act_unazuku.motion3.json": "24e374fee3b8edaea883e091f2508ef33f8658b832c352215c4aea354864f6f8",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_act_unazuku.anim": "35151e4982ca6e512eadf24c9fa14ba89e8e6bf9f45b2338d67446d1d0da902b",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_add_select_C.motion3.json": "66e3005bd1831d9930720c345004bc5abbbd730b0a1b7f190332bed2a485eab3",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_add_select_C.motion3.json": "66e3005bd1831d9930720c345004bc5abbbd730b0a1b7f190332bed2a485eab3",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_add_select_L.motion3.json": "8525c03c68cbc9e6319d8c5123dae39af3439dda4cbed8c9ac3b8dfef5817d26",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_add_select_L.motion3.json": "8525c03c68cbc9e6319d8c5123dae39af3439dda4cbed8c9ac3b8dfef5817d26",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_add_select_R.motion3.json": "dac35e1bc002d5c238a784f622a84a5fe2e6085c962b5f6582f60b4a7a306cd4",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_add_select_R.motion3.json": "dac35e1bc002d5c238a784f622a84a5fe2e6085c962b5f6582f60b4a7a306cd4",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_egao_w.motion3.json": "7a1681dd223140cffaa8e65b3cb4c7d6533eda328afc1eee069c104e15f2c4a7",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_egao_w.motion3.json": "7a1681dd223140cffaa8e65b3cb4c7d6533eda328afc1eee069c104e15f2c4a7",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_egao_w.anim": "12227a5a6821c36146c33e8b80928b453726b701999448c63eafa62cb5ecc71b",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_ikaru.motion3.json": "51c58a7904a6778e0e5316e8da64048f0dac177717aa999223fe115e85fd4190",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_ikaru.motion3.json": "51c58a7904a6778e0e5316e8da64048f0dac177717aa999223fe115e85fd4190",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_ikaru.anim": "dd5a50ff3bf0e75df29120f7a3316b9fcbb8d65199be93d45754f76b1bb827ea",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_ikaru_w.motion3.json": "4fa9e2967085fb3b9939b2922c1a23000ebf92305987d0f29c3421743c230bc9",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_ikaru_w.motion3.json": "4fa9e2967085fb3b9939b2922c1a23000ebf92305987d0f29c3421743c230bc9",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_ikaru_w.anim": "2e76c9c1592061c377fe779ada97d9c67d8123339c5d959c20dad2e8ab4a8a36",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_nayamu.motion3.json": "114619afc1b5f3e765c37657790eda40d0250a4a7bb93c12525ddeef739a4036",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_nayamu.motion3.json": "114619afc1b5f3e765c37657790eda40d0250a4a7bb93c12525ddeef739a4036",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_nayamu.anim": "9467b9e972d8b39a0c04eef847e11e3747a69468db993dba8408a14b65365295",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_nayamu_w.motion3.json": "fcd3caaca8f34e9cec46505fca432ec32ff1e2610a3a7edaa80cb88378fe13c9",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_nayamu_w.motion3.json": "fcd3caaca8f34e9cec46505fca432ec32ff1e2610a3a7edaa80cb88378fe13c9",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_nayamu_w.anim": "c0a9f919b35011405e9fc3d82ac088b2184aa9d08cab24b6c2093b58e23be482",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_normal_w.motion3.json": "708138205b0d36d6af3536e854f1b5f4942b358197e8b18d1555bdf41d56061d",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_normal_w.motion3.json": "708138205b0d36d6af3536e854f1b5f4942b358197e8b18d1555bdf41d56061d",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_normal_w.anim": "aea25559b88b919f9da23945d50b4c8771cea90e81489f905d8e8ad740b39f50",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_odoroku.motion3.json": "a07c8433c5f6d600aea4b732d996a282af78f2489edd6fb193616b263bf5cbc2",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_odoroku.motion3.json": "a07c8433c5f6d600aea4b732d996a282af78f2489edd6fb193616b263bf5cbc2",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_odoroku.anim": "2f93fd8405b00658160570d39aefca22d5b0ac528cd284bdcb66854599ec4305",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_odoroku_w.motion3.json": "295d0b200d54b8e3b2bd4a9d29b3b2a74dfabfda32f443bcc0d5d49b7721e927",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_odoroku_w.motion3.json": "295d0b200d54b8e3b2bd4a9d29b3b2a74dfabfda32f443bcc0d5d49b7721e927",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_odoroku_w.anim": "5de90b7c42a08b8d3637f5f6849e7a6774162be8f9c09d8759155232fed561a5",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_talk_large.motion3.json": "48a426ab4b2e5267b243675e5530c8fe794003bd959d3ecc8a16c70bd43c0786",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_talk_large.motion3.json": "48a426ab4b2e5267b243675e5530c8fe794003bd959d3ecc8a16c70bd43c0786",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_talk_large.anim": "00d1c4df902bb77eac4d860f8ba254c6d6987263846a53fc1f5ce826fce05ce0",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_talk_normal.motion3.json": "1fe32ac87788751fb1d7c47898c1ba393111bd2ad979126cba58a437d2fea752",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_talk_normal.motion3.json": "1fe32ac87788751fb1d7c47898c1ba393111bd2ad979126cba58a437d2fea752",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_talk_normal.anim": "df558b5cef23bd3ad593a443377ad4baffae326e46ea9ecab0f45559e5b2150a",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_talk_off.motion3.json": "f040ba3486a11bfe8320543024d2e12ab711da17f8cae1514c705c1fd6282feb",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_talk_off.motion3.json": "f040ba3486a11bfe8320543024d2e12ab711da17f8cae1514c705c1fd6282feb",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_talk_off.anim": "ee78822c9d3482b9db990c13d4f75492b629cfd91c3a04422d70830fa45d17f8",
+          "story_crowd_data/assets/models/soldier01/ac/motions/AC_soldier01_face_talk_small.motion3.json": "f9dab6c5867610f8c8020bf6b28cdd770b113a3fb6debb41533eba017e732cc6",
+          "data/extracted_archives/limeos/LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_talk_small.motion3.json": "f9dab6c5867610f8c8020bf6b28cdd770b113a3fb6debb41533eba017e732cc6",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01_face_talk_small.anim": "8ea3d13d51d52d91aa61bf5bc0c5adbcb734eeb1b56c5cea6f17bcedf5227d24",
+          "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/ac_soldier01.prefab": "795c404d1c88718c1c0465f0d021de11ea9ab8f71b3260a9dfb1334c967651f5",
+          "story_studio/transitions.py": "05c8e81449767947cf9ad473527fae5516599b16a4f585a1b0b886715ee1dae5",
+          "artifacts/story-resume-20261219/otto-motion/soldier01-40-1-6/wall.json": "401ee2bf2f322dbc3ec125f1caabf458160568b4d9b4684a970f0ebfa7492a75",
+          "artifacts/story-resume-20261219/otto-motion/soldier01-40-1-6/material.json": "ad5f98593723eeba674a01290277446a4017dbb516a7abb63aa8e0a5bbc8da9f",
+          "artifacts/story-resume-20261219/otto-motion/soldier01-40-1-6/material-nominal.json": "152426c42412a184be3175577fc8d75a0ec552e651d4d38fca1f7d08bb94e673",
+          "artifacts/story-resume-20261219/otto-motion/soldier01-40-1-6/track.json": "93c1b2604fcec9e7c62e83152fbb9a0cb189975fe66cd219b39cac69681f9200",
+          "artifacts/story-resume-20261219/otto-motion/soldier01-40-1-6/layers.json": "f57c6e82d3c7295bd9ae29f6961d081a69acb975ccfe22c867087c3ca3d85959"
+        }
+      }
+    }
+  },
+  "sourceBasis": "Verified alternate encoding for the same recording, matching the imported dialogue timeline.",
+  "tracks": {
+    "act_unazuku": {
+      "layer": "motion",
+      "trigger": "act_unazuku",
+      "state": "act_unazuku",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_act_unazuku.motion3.json",
+      "sha256": "24e374fee3b8edaea883e091f2508ef33f8658b832c352215c4aea354864f6f8"
+    },
+    "face_nayamu": {
+      "layer": "face",
+      "trigger": "face_nayamu",
+      "state": "face_nayamu",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_nayamu.motion3.json",
+      "sha256": "114619afc1b5f3e765c37657790eda40d0250a4a7bb93c12525ddeef739a4036"
+    },
+    "face_normal": {
+      "layer": "face",
+      "trigger": "face_normal_w",
+      "state": "face_normal_w",
+      "member": "LIMEOS/assets/downloadassets/assetbundle/models/ac/ac_soldier01/ac/motions/AC_soldier01_face_normal_w.motion3.json",
+      "sha256": "708138205b0d36d6af3536e854f1b5f4942b358197e8b18d1555bdf41d56061d"
+    }
+  },
+  "actorHandoffSha256": "ce6247d4d31c242486a8abf5bd600536f237edd132b9282c7b0cd6bc717a8ca2",
+  "actorProof": [
+    {
+      "sceneId": 10130001,
+      "scenarioId": 4,
+      "stableKey": "s10130001-p40-at0022",
+      "actor": "live2d/AC_soldier01",
+      "motion": "act_unazuku,face_nayamu",
+      "status": "new",
+      "receipt": "guard40-receipt.json",
+      "audit": "soldier01-40-1-4/audit.json",
+      "sha256": "ea01b2d51f7b4fc42281129d1705b71f76308512860feb41961e9ab5e71a056d",
+      "japanese": "そっちはどうだ？",
+      "at": 22.856,
+      "receiptSha256": "0d22afdefe1ffc779877ed3a25a16f14b4c901191ab8a0b9cbe51dee4e6c5a9b"
+    },
+    {
+      "sceneId": 10130001,
+      "scenarioId": 6,
+      "stableKey": "s10130001-p40-at0028",
+      "actor": "live2d/AC_soldier01",
+      "motion": "act_unazuku,face_normal",
+      "status": "new",
+      "receipt": "guard40-receipt.json",
+      "audit": "soldier01-40-1-6/audit.json",
+      "sha256": "c21fa22385e21f50b5c7527409052f5ac5560a21c49718b13f4137b21ee5419d",
+      "japanese": "よし、\nではもうひと回りしたら、一旦引き上げよう",
+      "at": 30.056,
+      "receiptSha256": "0d22afdefe1ffc779877ed3a25a16f14b4c901191ab8a0b9cbe51dee4e6c5a9b"
+    }
+  ],
+  "unchanged": [],
+  "uniqueDecodedFrames": 288,
+  "originalCsvRecovered": false,
+  "scope": "Complete measured entrance and facial trajectory from the supplied source. Use existing costume and controller clips with explicit limits on equivalent aliases. Preserve actor holds, neutral defaults and independent previous reviews.",
+  "sceneId": 10130001,
+  "dataHead": "d801a99ef6cd519cc363f7243bdcf9360cefb0ac",
+  "batchId": "1b681cb468b90aca4033",
+  "fieldCounts": {
+    "motion": 2
+  },
+  "clientPlaybackVerified": false,
+  "fullSceneAccepted": false
+}

@@ -1,0 +1,928 @@
+{
+  "recordingId": "bili-capital-11",
+  "sourceFile": "11 7本篇Ver拉姆 「只属于两个人的奋斗」.mp4",
+  "sourceSha256": "bbd6cb2936a937540d679b67b8a9e4f0a40e38cda0fc8c0442ff5e49bc63f876",
+  "findings": {},
+  "originalCsvRecovered": false,
+  "fullSceneAccepted": false,
+  "clientPlaybackVerified": false,
+  "continuousReview": [
+    {
+      "scenarioId": 8,
+      "sourceText": "……何とか隙を作るわ。その間に逃げなさい！",
+      "start": 501.289,
+      "end": 504.256,
+      "frameCount": 90,
+      "observed": "Ram clears after the final line. Empty room details return before three white curves sweep across the stage. Both walls then displace together and settle. Elsa starts appearing after the shake.",
+      "reviewSha256": "1a3842379d5bb9261fbde859f9d5ce88c6537a18c860f836b1fe9bc13b2ec01e",
+      "sequenceSha256": "33b8ac1355e9b6bebac57909fd0a7a2933976c9793cd83e6d6a73202150024ed",
+      "format": "bgr24",
+      "frameBounds": [
+        938,
+        1027
+      ],
+      "timeBase": [
+        1,
+        16000
+      ],
+      "ptsBounds": [
+        8020624,
+        8068096
+      ],
+      "frameHashes": [
+        "a6baa0cbe3ffbb8e04ce148ad425d880ac7d101d03c90f2e0a5eb0d757448bb9",
+        "6086c261a27fb589890836ca8ac291a53033b6758b446e52d75147acd3416292"
+      ],
+      "reportSha256": "dfbf0de90e2de44eecdb0c255acdd2562a3834d75f3e3210c7e88be9df3abc3e",
+      "supplementalChecksums": [
+        "bd65b9db5119960be268c802a6d34839b262262a0157764e94fa9fb10baadea7"
+      ],
+      "affected": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "entrances": [
+        {
+          "scenarios": [
+            7
+          ],
+          "actor": "live2d/AC_subaru01",
+          "appearance": {
+            "first": 744,
+            "last": 815,
+            "start": 494.822,
+            "end": 497.189,
+            "count": 72,
+            "firstChunkFrame": "2.144",
+            "lastChunkFrame": "2.215"
+          },
+          "note": "Subaru fades in with a visible orange sleeve before the panel.",
+          "intervalBeforeEntry": {
+            "first": 738,
+            "last": 743,
+            "start": 494.622,
+            "end": 494.789,
+            "count": 6,
+            "firstChunkFrame": "2.138",
+            "lastChunkFrame": "2.143"
+          }
+        },
+        {
+          "scenarios": [
+            8
+          ],
+          "actor": "live2d/AC_ram01",
+          "appearance": {
+            "first": 821,
+            "last": 942,
+            "start": 497.389,
+            "end": 501.422,
+            "count": 122,
+            "firstChunkFrame": "2.221",
+            "lastChunkFrame": "3.042"
+          },
+          "note": "Ram emerges at center, disappears cleanly with her speech bubble.",
+          "intervalBeforeEntry": {
+            "first": 816,
+            "last": 820,
+            "start": 497.222,
+            "end": 497.356,
+            "count": 5,
+            "firstChunkFrame": "2.216",
+            "lastChunkFrame": "2.220"
+          }
+        },
+        {
+          "scenarios": [
+            9,
+            10
+          ],
+          "actor": "live2d/AC_elsa01",
+          "appearance": {
+            "first": 1017,
+            "last": 1203,
+            "start": 503.922,
+            "end": 510.122,
+            "count": 187,
+            "firstChunkFrame": "3.117",
+            "lastChunkFrame": "4.003"
+          },
+          "note": "Elsa emerges after the empty room brightens, the wind and quake. Her outline holds through the bubble change.",
+          "intervalBeforeEntry": {
+            "first": 943,
+            "last": 1016,
+            "start": 501.456,
+            "end": 503.889,
+            "count": 74,
+            "firstChunkFrame": "3.043",
+            "lastChunkFrame": "3.116"
+          }
+        }
+      ],
+      "triggerPhase": "after #8 clears and before #9 becomes visible",
+      "previousScenarioId": 7,
+      "nextScenarioId": 9,
+      "triggerScenarioId": 8,
+      "phenomena": [
+        {
+          "first": 943,
+          "last": 1016,
+          "start": 501.456,
+          "end": 503.889,
+          "count": 74,
+          "firstChunkFrame": "3.043",
+          "lastChunkFrame": "3.116",
+          "kind": "vacant",
+          "observed": "No actor or dialogue panel is visible between Ram and Elsa."
+        },
+        {
+          "first": 964,
+          "last": 974,
+          "start": 502.156,
+          "end": 502.489,
+          "count": 11,
+          "firstChunkFrame": "3.064",
+          "lastChunkFrame": "3.074",
+          "kind": "wind",
+          "observed": "Bright curved slashes in a wind sweep, detached from either silhouette."
+        },
+        {
+          "first": 991,
+          "last": 999,
+          "start": 503.056,
+          "end": 503.322,
+          "count": 9,
+          "firstChunkFrame": "3.091",
+          "lastChunkFrame": "3.099",
+          "kind": "quake",
+          "observed": "Nine consecutive displaced frames, horizontal only. At 480 px the common x offsets are approximately -3,-22,-7,+35,+1,-44,-33,+12,+4 pixels. The exact script strength is unknown."
+        },
+        {
+          "first": 1017,
+          "last": 1027,
+          "start": 503.922,
+          "end": 504.256,
+          "count": 11,
+          "firstChunkFrame": "3.117",
+          "lastChunkFrame": "3.127",
+          "kind": "entry",
+          "observed": "Elsa returns before #9 becomes legible."
+        }
+      ],
+      "panels": [
+        {
+          "scenarioId": 7,
+          "sourceText": "ら、ラム",
+          "sourceSpeaker": "スバル",
+          "model": "live2d/AC_subaru01",
+          "stableKey": "s10280016-p11-at0496",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10280016/panels/7.png",
+            "sha256": "574d4e73cfe98afc1d6606fb6e0cf56369c3407dee30b1c8246a6d7a77c6f8f4"
+          },
+          "frame": 802,
+          "frameSha256": "d69f03253944640056d468271988b1ada6235fdff0544bae6488c43b1368efe8",
+          "seconds": 496.756,
+          "measuredPanel": {
+            "first": 754,
+            "last": 814,
+            "start": 495.156,
+            "end": 497.156,
+            "count": 61,
+            "firstChunkFrame": "2.154",
+            "lastChunkFrame": "2.214"
+          }
+        },
+        {
+          "scenarioId": 8,
+          "sourceText": "……何とか隙を作るわ。その間に逃げなさい！",
+          "sourceSpeaker": "ラム",
+          "model": "live2d/AC_ram01",
+          "stableKey": "s10280016-p11-at0498",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10280016/panels/8.png",
+            "sha256": "7cf437fdf0aa012aeaca9f627bebbb93a5583aed762b38377db5e27c658849c3"
+          },
+          "frame": 922,
+          "frameSha256": "fe3b89b3874d2485b240b4ea6e651f9d58ac5f12e699e5c9d1d57dd2b29d307d",
+          "seconds": 500.756,
+          "measuredPanel": {
+            "first": 832,
+            "last": 942,
+            "start": 497.756,
+            "end": 501.422,
+            "count": 111,
+            "firstChunkFrame": "2.232",
+            "lastChunkFrame": "3.042"
+          }
+        },
+        {
+          "scenarioId": 9,
+          "sourceText": "これは……",
+          "sourceSpeaker": "黒衣の女性",
+          "model": "live2d/AC_elsa01",
+          "stableKey": "s10280016-p11-at0505",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10280016/panels/9.png",
+            "sha256": "04621901fed3e8bd269c16a6f5b8deac5031b0609567c9f070d9072b4a4c46f2"
+          },
+          "frame": 1072,
+          "frameSha256": "87d2df87f42d9c5dd70601e7d97038b573e4927121d28a5713a43c68bb41fef1",
+          "seconds": 505.756,
+          "measuredPanel": {
+            "first": 1027,
+            "last": 1084,
+            "start": 504.256,
+            "end": 506.156,
+            "count": 58,
+            "firstChunkFrame": "3.127",
+            "lastChunkFrame": "3.184"
+          }
+        },
+        {
+          "scenarioId": 10,
+          "sourceText": "風の魔法で道を塞いだ？素敵な時間稼ぎね?",
+          "sourceSpeaker": "黒衣の女性",
+          "model": "live2d/AC_elsa01",
+          "stableKey": "s10280016-p11-at0507",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10280016/panels/10.png",
+            "sha256": "65a376eda0797e590ac7868ca9dcfe5b427c341c4ebe6b4653dd0cd1ccdeb5d3"
+          },
+          "frame": 1192,
+          "frameSha256": "2d9f01523a90725240fa1686dfa3c86bf45fd197e4333a905e7c5133752968dd",
+          "seconds": 509.756,
+          "measuredPanel": {
+            "first": 1090,
+            "last": 1202,
+            "start": 506.356,
+            "end": 510.089,
+            "count": 113,
+            "firstChunkFrame": "3.190",
+            "lastChunkFrame": "4.002"
+          }
+        }
+      ],
+      "firstFrameSha256": "a6baa0cbe3ffbb8e04ce148ad425d880ac7d101d03c90f2e0a5eb0d757448bb9",
+      "lastFrameSha256": "6086c261a27fb589890836ca8ac291a53033b6758b446e52d75147acd3416292",
+      "candidates": [
+        "adv_ef_windmagic01",
+        "CardQuake"
+      ],
+      "method": "Direct yuv420p native frames, non-resampled PTS and all frame hashes. Read the full ordered contact and inspect shorter native windows as needed. The light panel interval marks luma above the text box threshold and is independent of the actor. First and last readable silhouettes are manual limits within the fades, approximate to one or two frames. A held pose can span panels. The mapped cue owner and phase are visible equivalents. Authored invocation and delays are unknown."
+    }
+  ],
+  "originalCommandPhaseRecovered": false,
+  "effects": {
+    "adv_ef_windmagic01": {
+      "original": {
+        "path": "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/adv_ef_windmagic01.prefab",
+        "sha256": "bc474a374b6574b4f1998b937f78b19f2ea94c3fc4423fd6576e9e176b3c7001"
+      },
+      "systems": [
+        "attack_l_02",
+        "attack_l_03",
+        "attack_r_02"
+      ],
+      "keepTime": 3.0,
+      "autoDestroyEnabled": true
+    }
+  },
+  "advances": [
+    {
+      "interval": [
+        501.2,
+        504.2
+      ],
+      "hits": [
+        [
+          501.721375,
+          0.1453,
+          0.13489,
+          [
+            [
+              0.4522,
+              0.14569
+            ],
+            [
+              0.48722,
+              0.12539
+            ],
+            [
+              0.53907,
+              0.131
+            ],
+            [
+              0.07669,
+              0.13756
+            ]
+          ]
+        ],
+        [
+          503.9628125,
+          0.3518,
+          0.14331,
+          [
+            [
+              0.5035,
+              0.13981
+            ],
+            [
+              0.80788,
+              0.14957
+            ],
+            [
+              0.90517,
+              0.13626
+            ],
+            [
+              0.20286,
+              0.14763
+            ]
+          ]
+        ]
+      ],
+      "method": "Full pitched native cue, signed NCC and projection at 16 kHz. Gain centered on each source using peaks with NCC > 0.2 and every quarter of reference energy positive. Retain events within 28% of that median and positive quarter projections. No negative inference is drawn from the absence of a match.",
+      "cue": 24,
+      "cents": 500,
+      "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54"
+    }
+  ],
+  "sound": {
+    "elsa_attack02@501.6858125": {
+      "measurement": {
+        "key": "elsa_attack02",
+        "at": 501.6858125,
+        "previous": true,
+        "originalIndex": 11,
+        "method": "simultaneous",
+        "gain": 0.1760833,
+        "neighbors": [
+          {
+            "key": "magic_wind02",
+            "at": 501.83821875,
+            "mutual": 0.007651,
+            "amplitude": 0.1219216
+          }
+        ],
+        "fit": {
+          "origin": 501.6858125,
+          "raw": [
+            0.656433,
+            0.176083
+          ],
+          "firstDifference": [
+            0.595153,
+            0.162336
+          ],
+          "bestOther": 0.29731,
+          "fifths": [
+            [
+              0.782982,
+              0.146587
+            ],
+            [
+              0.611752,
+              0.160425
+            ],
+            [
+              0.739623,
+              0.176131
+            ],
+            [
+              0.743759,
+              0.158945
+            ],
+            [
+              0.416526,
+              0.169589
+            ]
+          ],
+          "indices": [
+            0,
+            5156,
+            6806,
+            7906,
+            8909,
+            30710
+          ],
+          "quarters": [
+            [
+              0.768378,
+              0.182611
+            ],
+            [
+              0.876025,
+              0.180496
+            ],
+            [
+              0.754216,
+              0.175401
+            ],
+            [
+              0.451714,
+              0.165845
+            ]
+          ]
+        },
+        "blocks": [
+          [
+            0.0,
+            0.855933,
+            0.182495
+          ],
+          [
+            0.1,
+            0.645047,
+            0.144681
+          ],
+          [
+            0.2,
+            0.727362,
+            0.16898
+          ],
+          [
+            0.3,
+            0.512964,
+            0.172764
+          ],
+          [
+            0.4,
+            0.112102,
+            0.131896
+          ],
+          [
+            0.5,
+            0.064991,
+            0.093413
+          ],
+          [
+            0.6,
+            0.065937,
+            0.168069
+          ]
+        ],
+        "confirmed": true,
+        "passesAll": true,
+        "stableBlocks": 3
+      },
+      "resource": {
+        "member": "LIMEOS/audio/se_adv/elsa_attack02.wav",
+        "nativeRate": 28000,
+        "ppm": 239,
+        "nativeSha256": "113f035200dc850ba4674ba04eed5ddf4650f74420e931e7b0649dacbf8144fe",
+        "preview": "preview/sounds/elsa_attack02.flac",
+        "previewSha256": "9d198a5160be72635a54c602bbfa51f8b194f35c999dd108064d1cccb036074c"
+      },
+      "unmixedFit": {
+        "origin": 501.6858125,
+        "raw": [
+          0.410222,
+          0.178699
+        ],
+        "firstDifference": [
+          0.456329,
+          0.170019
+        ],
+        "bestOther": 0.233615,
+        "fifths": [
+          [
+            0.755779,
+            0.149005
+          ],
+          [
+            0.427422,
+            0.173201
+          ],
+          [
+            0.639584,
+            0.185319
+          ],
+          [
+            0.713648,
+            0.164849
+          ],
+          [
+            0.298859,
+            0.177712
+          ]
+        ],
+        "indices": [
+          0,
+          5156,
+          6806,
+          7906,
+          8909,
+          30710
+        ],
+        "quarters": [
+          [
+            0.768378,
+            0.182611
+          ],
+          [
+            0.806242,
+            0.179032
+          ],
+          [
+            0.466867,
+            0.182867
+          ],
+          [
+            0.240955,
+            0.170304
+          ]
+        ]
+      }
+    },
+    "magic_wind02@501.83821875": {
+      "measurement": {
+        "key": "magic_wind02",
+        "at": 501.83821875,
+        "previous": true,
+        "originalIndex": 12,
+        "method": "simultaneous",
+        "gain": 0.1219216,
+        "neighbors": [
+          {
+            "key": "elsa_attack02",
+            "at": 501.6858125,
+            "mutual": 0.007651,
+            "amplitude": 0.1760833
+          }
+        ],
+        "fit": {
+          "origin": 501.83821875,
+          "raw": [
+            0.860189,
+            0.121922
+          ],
+          "firstDifference": [
+            0.771592,
+            0.099946
+          ],
+          "bestOther": 0.164201,
+          "fifths": [
+            [
+              0.805056,
+              0.107007
+            ],
+            [
+              0.713264,
+              0.095174
+            ],
+            [
+              0.812683,
+              0.107523
+            ],
+            [
+              0.671318,
+              0.079867
+            ],
+            [
+              0.850902,
+              0.110165
+            ]
+          ],
+          "indices": [
+            0,
+            1574,
+            4495,
+            7075,
+            11311,
+            36822
+          ],
+          "quarters": [
+            [
+              0.889217,
+              0.121714
+            ],
+            [
+              0.901502,
+              0.12323
+            ],
+            [
+              0.869456,
+              0.116505
+            ],
+            [
+              0.798697,
+              0.126235
+            ]
+          ]
+        },
+        "blocks": [
+          [
+            0.0,
+            0.782962,
+            0.107304
+          ],
+          [
+            0.1,
+            0.769241,
+            0.097198
+          ],
+          [
+            0.2,
+            0.679314,
+            0.079533
+          ],
+          [
+            0.3,
+            0.754501,
+            0.096129
+          ],
+          [
+            0.4,
+            0.89752,
+            0.116284
+          ],
+          [
+            0.5,
+            0.902415,
+            0.116056
+          ],
+          [
+            0.6,
+            0.827556,
+            0.115145
+          ],
+          [
+            0.7,
+            0.60068,
+            0.117685
+          ],
+          [
+            0.8,
+            0.279109,
+            0.11125
+          ],
+          [
+            0.9,
+            0.160202,
+            0.1207
+          ],
+          [
+            1.0,
+            0.036582,
+            0.059854
+          ]
+        ],
+        "confirmed": true,
+        "passesAll": true,
+        "stableBlocks": 8
+      },
+      "resource": {
+        "member": "LIMEOS/audio/se_adv/magic_wind02.wav",
+        "nativeRate": 28000,
+        "ppm": 239,
+        "nativeSha256": "13f9b9825ee5aefb0c3302eba891d5ee780ae2ddd6223eaa47f5fbd7429f20a0",
+        "preview": "preview/sounds/magic_wind02.flac",
+        "previewSha256": "b4dfdb5bd04dd2a882c60d5f580c79e4ce2c2496835d7b90f7fbb66530abec8f"
+      },
+      "unmixedFit": {
+        "origin": 501.83821875,
+        "raw": [
+          0.82107,
+          0.122402
+        ],
+        "firstDifference": [
+          0.706589,
+          0.101655
+        ],
+        "bestOther": 0.149086,
+        "fifths": [
+          [
+            0.737486,
+            0.107007
+          ],
+          [
+            0.587417,
+            0.101872
+          ],
+          [
+            0.751469,
+            0.10921
+          ],
+          [
+            0.665559,
+            0.080118
+          ],
+          [
+            0.850562,
+            0.110071
+          ]
+        ],
+        "indices": [
+          0,
+          1574,
+          4495,
+          7075,
+          11311,
+          36822
+        ],
+        "quarters": [
+          [
+            0.785977,
+            0.122974
+          ],
+          [
+            0.847585,
+            0.123803
+          ],
+          [
+            0.866708,
+            0.116618
+          ],
+          [
+            0.798648,
+            0.12621
+          ]
+        ]
+      }
+    }
+  },
+  "soundSource": {
+    "inventorySha256": "b2aeac95da76c8d9ef5456de1042d616bce5186a477d8c7dcfa92ef5d3173b0a",
+    "previousFitSha256": "073b85fa88f1fab8183b2ae750b8115e46af94000633db5d0e4021f74fc4c125",
+    "repeatFitSha256": "bac3ec29908fc2ad5760fe0edfc29327346c624f31855b2ffa62800ae49ae8b6",
+    "agreedCount": 38
+  },
+  "soundMethod": "Independent continuous recording and resource decoding at 32 kHz, after a separate 8/16 kHz shortlist. Calibrate sub-millisecond source-clock drift by native sample rate (ppm is diagnostic only). Check full raw and first-difference peaks, four raw-energy and five first-difference energy partitions. Each pair is signed NCC and linear gain. The preview FLAC and original clip decode identically. A waveform shared with a second cue is tested jointly. Never replay a shared transient twice.",
+  "wallDisplacement": [
+    {
+      "scenario": 8,
+      "measurements": [
+        [
+          503.089,
+          [
+            -22,
+            0,
+            0.994
+          ],
+          [
+            -22,
+            0,
+            0.8338
+          ],
+          "c9546af7344212b01decfb7ec3db902435a2c29451a58852c349ca66c9e7e952"
+        ],
+        [
+          503.122,
+          [
+            -7,
+            0,
+            0.9948
+          ],
+          [
+            -6,
+            0,
+            0.8029
+          ],
+          "e1616d28dffcc333772cc11ef4ac9866ca4cf4f24e1c26d1ec5d0601791e2202"
+        ],
+        [
+          503.156,
+          [
+            35,
+            0,
+            0.9855
+          ],
+          [
+            35,
+            0,
+            0.7969
+          ],
+          "7633807b399f0c9566b146d11fa5c17ef95ae5d83106081cadc6cb0468fb5c39"
+        ],
+        [
+          503.222,
+          [
+            -44,
+            0,
+            0.9877
+          ],
+          [
+            -44,
+            0,
+            0.7919
+          ],
+          "a93b37d2bb8e347ca2213e40bacd4cd56bc74b002e1371a4295826c0b408f090"
+        ],
+        [
+          503.256,
+          [
+            -33,
+            0,
+            0.9892
+          ],
+          [
+            -32,
+            0,
+            0.7804
+          ],
+          "9eaa8bab7a2d4eefe9351ed9e77204cd0a02b972a2121701ebf2433a400574e9"
+        ],
+        [
+          503.289,
+          [
+            12,
+            0,
+            0.9869
+          ],
+          [
+            12,
+            0,
+            0.7736
+          ],
+          "8178428f6eb5c6fd3be1296dd3299d2339b9862f0251c9bb20a12d28541f708a"
+        ]
+      ],
+      "axis": "x",
+      "report": "bd65b9db5119960be268c802a6d34839b262262a0157764e94fa9fb10baadea7",
+      "locations": [
+        [
+          56,
+          352,
+          36,
+          114
+        ],
+        [
+          387,
+          352,
+          36,
+          114
+        ]
+      ],
+      "asset": "c7b8a7d2c0df2587204003fda085d5021c3eb97cf6ccaeb7d0691ff103258d1f",
+      "occlusion": null,
+      "scope": "The two independent walls move horizontally in unison. Use the native horizontal impulse. Its exact phase and amplitude are approximate, especially through the white or yellow frames."
+    }
+  ],
+  "sceneId": 10280016,
+  "dataHead": "2289331d9799d574c41bfc128a02e8311f242a3a",
+  "sourceEvidence": {
+    "visibleRoute": [
+      "s10280016-p11-at0498",
+      "s10280016-p11-stage-after-8",
+      "s10280016-p11-at0505"
+    ],
+    "nativeBlankConvention": [
+      10010001,
+      9
+    ],
+    "scope": "Three curved sweeps cross the empty room before a separate jolt. Both walls return to their initial coordinates. Keep the cleared room until the second advance reveals Elsa.",
+    "originalCommandPhaseRecovered": false,
+    "authoredTiming": true
+  },
+  "definitions": [
+    {
+      "order": 5114.99,
+      "key": "s10280016-p11-stage-after-8",
+      "segment": "p11-s10280016",
+      "stageOnly": true,
+      "fields": {
+        "scenario_type": 2,
+        "msg_character": "未設定",
+        "msg_text": "未設定",
+        "command": [
+          "SE,\"elsa_attack02\"\nPlayFX,\"adv_ef_windmagic01\"\nWait,150\nSE,\"magic_wind02\"",
+          "Wait,1000\nQuake,\"CardQuake\"",
+          ""
+        ]
+      },
+      "start": 501.456,
+      "end": 503.889,
+      "anchor": 502.256,
+      "basis": "Three curved sweeps cross the empty room before a separate jolt. Both walls return to their initial coordinates. Keep the cleared room until the second advance reveals Elsa."
+    }
+  ],
+  "ledgerSha256": "f6e2f0ca1c93e99349ba2b22f940684930cccd01f0ec27f2996e5f359b8982b0",
+  "newPath": [
+    8,
+    34,
+    9
+  ],
+  "nativeIdOrigin": "authored",
+  "recordedBranch": 81,
+  "allocations": [
+    {
+      "row": {
+        "sceneId": 10280016,
+        "scenarioId": 34,
+        "nativeIdOrigin": "authored"
+      },
+      "branch": {
+        "sceneId": 10280016,
+        "scenarioId": 34,
+        "branchId": 341,
+        "branchType": 1,
+        "nativeIdOrigin": "authored"
+      }
+    }
+  ],
+  "retainedDocumentVerifiedByRemoval": true,
+  "batchId": "ca99fe217d2e5e862e78"
+}

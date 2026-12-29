@@ -1,0 +1,211 @@
+{
+  "scope": "Transport the original animated black edge through the existing stage material path. These are three playback entries for one source prefab, not three separate original prefabs. The bare name includes its two-second blend from range -1. Suffixes 1 and 2 select the active states without repeating that opening blend. The native second state plays at 1.5 times speed. Each new foreground starts its own effect clock. Absolute phase across unrelated card changes and the quarter-second crossfade to the second state are not preserved.",
+  "conversion": "Retain the original Plane triangles, UVs and transform. Store the original red mask in B with G=1. For original animation value R use alpha=1+Scale*R and Custom1X=(1-2*R)/alpha. This reproduces clamp(mask*(1+Scale*R)+2*R-1) with black RGB. The original spline is sampled at 60 Hz with its native extrema. Transfer errors are measured at three substeps of each interval.",
+  "originalGraphSha256": "59c28040579e02aa7eaf58e78dadcebf3c3225395c0309f2369dec3875b43ae2",
+  "resources": [
+    "adv_ef_black_fade",
+    "adv_ef_black_fade1",
+    "adv_ef_black_fade2"
+  ],
+  "textures": {
+    "sourcePng": "e410fcff40a735210a8faa1421e01ca454d99d0dcc8a0defdc9c2d1140256eb2",
+    "sourceScalarSha256": "8162f6d77dc4eaa719d3aaea8b4205782f704c3b50a88452ece8e0a49d00bf91",
+    "packedScalarSha256": "8162f6d77dc4eaa719d3aaea8b4205782f704c3b50a88452ece8e0a49d00bf91",
+    "packedRgbaSha256": "e376e89c4dcffa6e33096dbe5b0be16c67d5324b00d40b95434d9ccd6a60cf8c",
+    "packedPng": "0be2b0039439e1a6b92848f581c5fa989b759aa9e576681bfdce968133be7a01",
+    "losslessWebp": "042635ecea706aae1ea50f8090792ff068408458d3a5dddfb803698d61250dc3"
+  },
+  "sourceProjection": {
+    "sourceReviewSha256": "ee01e847afb3c7030a71405230ec971ced2bd30e513f06d5a1f8ed8f12f6e5c5",
+    "manifest": {
+      "path": "story_crowd_data/assets/player/manifest.json",
+      "sha256": "b7737a1db7820af433d070ed5f4731883760c5c74909b125fdf607c6ba5954a1"
+    },
+    "dimensions": [
+      679.3948475595415,
+      944.298328641017
+    ],
+    "axes": [
+      -1,
+      1
+    ],
+    "rmse": 2.12149
+  },
+  "measuredAlphaError": 0.00018432749477509391,
+  "original": {
+    "reference": "7e783ec555346f76c9fefb9fd475575e692a79eda76282e4a1e0003778139079",
+    "animations": {
+      "ADV_ef_black_fade2": {
+        "length": 2.049999952316284,
+        "keys": [
+          {
+            "t": 0.0,
+            "polynomial": [
+              -1.0459678173065186,
+              0.8367742896080017,
+              0.0,
+              0.6196299195289612
+            ]
+          },
+          {
+            "t": 0.5333333611488342,
+            "polynomial": [
+              1.558976173400879,
+              -1.091832160949707,
+              0.0,
+              0.6989685297012329
+            ]
+          },
+          {
+            "t": 1.0,
+            "polynomial": [
+              -0.7840966582298279,
+              0.6277575492858887,
+              -0.000512267928570509,
+              0.6196299195289612
+            ]
+          },
+          {
+            "t": 1.5333333015441895,
+            "polynomial": [
+              0.8604700565338135,
+              -0.666864275932312,
+              0.0,
+              0.6789684891700745
+            ]
+          },
+          {
+            "t": 2.049999952316284,
+            "polynomial": [
+              0.0,
+              0.0,
+              0.0,
+              0.6196299195289612
+            ]
+          }
+        ],
+        "speed": 1.5,
+        "id": "5417366768506191377"
+      },
+      "ADV_ef_black_fade1": {
+        "length": 2.049999952316284,
+        "keys": [
+          {
+            "t": 0.0,
+            "polynomial": [
+              -1.318359375,
+              1.0546876192092896,
+              0.0,
+              0.5
+            ]
+          },
+          {
+            "t": 0.5333333611488342,
+            "polynomial": [
+              1.9655784368515015,
+              -1.3764537572860718,
+              0.0,
+              0.6000000238418579
+            ]
+          },
+          {
+            "t": 1.0,
+            "polynomial": [
+              -1.056488275527954,
+              0.8456709384918213,
+              -0.000512267928570509,
+              0.5
+            ]
+          },
+          {
+            "t": 1.5333333015441895,
+            "polynomial": [
+              1.1600817441940308,
+              -0.8990632891654968,
+              0.0,
+              0.5799999833106995
+            ]
+          },
+          {
+            "t": 2.049999952316284,
+            "polynomial": [
+              0.0,
+              0.0,
+              0.0,
+              0.5
+            ]
+          }
+        ],
+        "speed": 1.0,
+        "id": "8781081990106954728"
+      }
+    },
+    "meshId": "10209",
+    "order": 0,
+    "shader": {
+      "name": "UI/Fade Texture2",
+      "sha256": "2cae1e1d4d801d562a6b45745a0d163b000a6004ea42b3c18bb5ea843ec6a6ee",
+      "scale": -0.15000000596046448,
+      "mask": {
+        "m_Texture": {
+          "m_FileID": 2,
+          "m_PathID": -5697968453736739059
+        },
+        "m_Scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "m_Offset": {
+          "x": 0.0,
+          "y": 0.0
+        }
+      },
+      "materialId": "8798753093313279956"
+    },
+    "transform": {
+      "position": [
+        0.0,
+        0.0,
+        -0.6000000238418579
+      ],
+      "scale": [
+        0.3998147249221802,
+        1.0,
+        0.5557068586349487
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        0.0,
+        0.7071068286895752
+      ]
+    },
+    "texture": "fx-texture--5697968453736739059.png",
+    "sources": {
+      "adv_ef_black_fade.prefab": {
+        "path": "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/adv_ef_black_fade.prefab",
+        "sha256": "56e150140a0834894aea647b334c6f1a28beae755f89dd71e862cbfb0abe2d99"
+      },
+      "unity default resources": {
+        "path": "re-zero-lost-in-memories-1-19-7.apk",
+        "member": "assets/bin/Data/unity default resources",
+        "sha256": "7957d9b8ca877399b2c404124e428e21dff145b0f0af2962cda45fa7e7a7d8a1"
+      },
+      "adv_ef_black_wipe.psd": {
+        "path": "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/adv_ef_black_wipe.psd",
+        "sha256": "2cad8adb62d68010a448a87b51440b1f898573ae6b48942ea9fe37c37111f1ee"
+      }
+    }
+  },
+  "parentAssets": "82e8a6a49f5de46e34cf440a7a64407e5043bf15",
+  "newAssets": "d9056ee42fbed4b16db3bc93bfc1e0d8ed990c4c",
+  "files": {
+    "assets/player/effects.json": "7cb162af84c393c85c7fec7736c07b9ba077128f05d0f78f2b400a06936c4203",
+    "assets/catalog.json": "1689af39f3056f0c60279ebdbab2fcfd6038d8593b2b40212ee4502c7a73453f",
+    "assets/preview/catalog.json": "e76f6df4d38ec7d167b74a9b032c28020a36ac697e1c64116a4c7ed853062221",
+    "assets/player/fx-texture--5697968453736739059-packed.png": "0be2b0039439e1a6b92848f581c5fa989b759aa9e576681bfdce968133be7a01",
+    "assets/preview/player/fx-texture--5697968453736739059-packed.webp": "042635ecea706aae1ea50f8090792ff068408458d3a5dddfb803698d61250dc3"
+  },
+  "clientPlaybackVerified": false,
+  "dataHead": "fd8b57b209eccfda71526f6e03b767009370c495"
+}

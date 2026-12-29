@@ -1,0 +1,716 @@
+{
+  "recordingId": "bili-capital-18",
+  "sourceFile": "18-remote-qn32.mp4",
+  "sourceSha256": "08705190ab12fc4b6cfbbfb1e1dfe30632cf5a96deb84f82f5354f8558a96f5d",
+  "findings": {
+    "46": {
+      "bg_picture": {
+        "reference": {
+          "member": "LIMEOS/assets/downloadassets/assetbundle/images/adv_bg/ADV_bg001_black.png",
+          "memberSha256": "8fc79f5e2d71a3cf5cfd6c8f2ceea6f9eb529f647e7de97bd6a8b3f3f4e34274",
+          "preview": "preview/backgrounds/ADV_bg001_black.webp",
+          "previewSha256": "74f2ac733e53eefdb86663d7de754ac8b01ada54429b3d52411bc9de25e790dd"
+        },
+        "basis": "No actor, blood sprite or room remains behind this cry."
+      },
+      "command": {
+        "previous": [
+          "",
+          "",
+          ""
+        ],
+        "applied": [
+          "",
+          "SE,\"weapon_stab01\"",
+          ""
+        ],
+        "basis": "A single stab on black immediately before the cry.",
+        "originalCommandPhaseRecovered": false
+      }
+    },
+    "47": {
+      "bg_picture": {
+        "reference": {
+          "member": "LIMEOS/assets/downloadassets/assetbundle/images/adv_bg/ADV_bg031b_stealshop.png",
+          "memberSha256": "be0cb9f08a752bbf06925edfd726483ebc783d745bfde9f5cd836e300022b342",
+          "preview": "preview/backgrounds/ADV_bg031b_stealshop.webp",
+          "previewSha256": "112d3091b36d6f4f69aa5c3dd878b2abf2b82c217d7bba594e4cb4da3527b6b3"
+        },
+        "basis": "The same dusk room returns with the knight. The dark edge is a separate overlay."
+      },
+      "command": {
+        "previous": [
+          "",
+          "",
+          ""
+        ],
+        "applied": [
+          "SE,\"fall_down\"\nWait,1400",
+          "",
+          ""
+        ],
+        "basis": "The fall is heard while the outgoing stage is dark. Julius only begins to enter at 698.622.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "originalCsvRecovered": false,
+  "fullSceneAccepted": false,
+  "clientPlaybackVerified": false,
+  "visual": [
+    {
+      "verification": {
+        "sourceReview": "artifacts/story-resume-20261219/battle-18/p18-10250053-681-effects.json",
+        "reviewSha256": "e8e23f0af9da9935b1aea724d26a8ad554168831f231c58f64c44f9e05dfcf6b",
+        "sourceSha256": "08705190ab12fc4b6cfbbfb1e1dfe30632cf5a96deb84f82f5354f8558a96f5d",
+        "reviewer": "/root/source18",
+        "part": 18,
+        "sceneId": 10250053,
+        "span": [
+          681,
+          716
+        ],
+        "timeBase": "1/16000",
+        "verifiedFrames": 1050,
+        "witnesses": 60,
+        "streamSha256": "8952b34f832f3c459ced107fd168cd34361ac79ae58a7d7d58348a17632f48e0",
+        "panelAnchors": 6,
+        "events": 5,
+        "firstTick": 10896352,
+        "lastTick": 11455808
+      },
+      "events": [
+        {
+          "affected": [
+            45,
+            46
+          ],
+          "window": "45",
+          "description": "仓库空景双紫斩，渐黑后才出现昴受伤台词",
+          "observation": "692.955 清晰空仓库，692.988–693.022 白光，693.055 第一条紫斜线，693.122 第二条，693.255–693.455 紫点消散。693.555 仓库开始转黑，693.788 全黑。694.056 刺声落在全黑，694.155 起昴台词框淡入，无人物和独立血滴。",
+          "candidate": "adv_ef_zangeki01",
+          "candidates": [
+            "adv_ef_zangeki01"
+          ],
+          "status": "strong",
+          "jointSounds": [
+            {
+              "key": "elsa_attack02",
+              "at": 693.30128125
+            },
+            {
+              "key": "weapon_stab01",
+              "at": 694.0559375
+            }
+          ],
+          "frames": [
+            {
+              "ptsTicks": 11087280,
+              "pts": 692.955,
+              "sha256Bgr24": "126e349542ea4d6ef009fabfcff7391e4021d06a78e587d1878db469e7133853"
+            },
+            {
+              "ptsTicks": 11087808,
+              "pts": 692.988,
+              "sha256Bgr24": "0c019587f64c64dc5ad688940f99c688647add8046f215a197b39f09b31feb9e"
+            },
+            {
+              "ptsTicks": 11088352,
+              "pts": 693.022,
+              "sha256Bgr24": "e93a93cb7608aba4d7c68806a8dc0a37bddac088d5f0b47bd639a28abbfd9986"
+            },
+            {
+              "ptsTicks": 11088880,
+              "pts": 693.055,
+              "sha256Bgr24": "aed65751bd2b6c47ba2b2de6f7737c3796286ac15dafcaeb16d068d94db55e80"
+            },
+            {
+              "ptsTicks": 11089408,
+              "pts": 693.088,
+              "sha256Bgr24": "cfbde9717240c5b8c3e886f9b48deef7547007d705be65a4494b9dd70e72ec2b"
+            },
+            {
+              "ptsTicks": 11089952,
+              "pts": 693.122,
+              "sha256Bgr24": "bad6e39bea1d3c0fcfacbe00c7d4fb1fb85eb20970bd882e22ea08ce03c5b92c"
+            },
+            {
+              "ptsTicks": 11090480,
+              "pts": 693.155,
+              "sha256Bgr24": "0cce9ebb3d092b91acbd8a08ba3f2cce109b8f48c10d8b7636b15801e86e3dea"
+            },
+            {
+              "ptsTicks": 11092080,
+              "pts": 693.255,
+              "sha256Bgr24": "e7b24935a09f74d759a4bc2980c8a913780ab656a6e4ed8d70a971fafe4e7462"
+            },
+            {
+              "ptsTicks": 11093680,
+              "pts": 693.355,
+              "sha256Bgr24": "89a7cd052cd2a276bbfef3cc8aa5ef354a158d521377d829533502a64258518c"
+            },
+            {
+              "ptsTicks": 11095280,
+              "pts": 693.455,
+              "sha256Bgr24": "2c13df84da77efa89a13734bda7bab0c78ee02abd640273e9d15aebf67ad2de2"
+            },
+            {
+              "ptsTicks": 11096880,
+              "pts": 693.555,
+              "sha256Bgr24": "0f344d0e3243d43ba9734126c1f5ce3d49a3736164e49213661492f683ecc040"
+            },
+            {
+              "ptsTicks": 11098480,
+              "pts": 693.655,
+              "sha256Bgr24": "4ad4d4066561fc8c56c69c11f5f5b2093620affbf376cfdd62d403170f4e5c56"
+            },
+            {
+              "ptsTicks": 11100608,
+              "pts": 693.788,
+              "sha256Bgr24": "1db56ef9d4d4121be5a7647b987c31cb6c9fe0075c13416a137d462ea9298b50"
+            },
+            {
+              "ptsTicks": 11104880,
+              "pts": 694.055,
+              "sha256Bgr24": "42e08adc15257b7ce7b54235b355be7b3f1a1ce58212b4b954f4cdf06eaec741"
+            },
+            {
+              "ptsTicks": 11106480,
+              "pts": 694.155,
+              "sha256Bgr24": "e3309c84f0921b15d4e83804f2320183f3770a687ed51d541ed7f3a5523eaee3"
+            },
+            {
+              "ptsTicks": 11108608,
+              "pts": 694.288,
+              "sha256Bgr24": "9c29c38513cc33e7f747e82c37787da9aa0e4a50beeb6376a7c2cdd5a84aad3b"
+            }
+          ],
+          "flashComparison": [
+            {
+              "start": 692.988,
+              "plateauFrameCount": 2,
+              "rmse": 0.522527,
+              "bestStart": 692.9203333333334
+            }
+          ]
+        },
+        {
+          "affected": [
+            46,
+            47
+          ],
+          "window": "46",
+          "description": "黑场跌倒声后暗角中尤里乌斯显现",
+          "observation": "696.855 昴旧框变暗，696.988 只剩黑屏，697.070 倒地声。698.522 起可见边缘发黑的仓库，698.622 起尤里乌斯渐入，698.888 新框。未见跌倒人物。黑屏期间无法确定暗角首帧。",
+          "candidate": "adv_ef_black_fade",
+          "candidates": [
+            "adv_ef_black_fade"
+          ],
+          "status": "candidate",
+          "jointSounds": [
+            {
+              "key": "fall_down",
+              "at": 697.0701875
+            }
+          ],
+          "frames": [
+            {
+              "ptsTicks": 11149152,
+              "pts": 696.822,
+              "sha256Bgr24": "4a8089b3e1e5ad29929ecb55b861081ab3d3c0efc4c44c645ee008adc63b9a1d"
+            },
+            {
+              "ptsTicks": 11149680,
+              "pts": 696.855,
+              "sha256Bgr24": "372922e924471778d967027a67daef47b34fb384107fa252834adb242f15430b"
+            },
+            {
+              "ptsTicks": 11151808,
+              "pts": 696.988,
+              "sha256Bgr24": "78c15f7ef39be7ddc7e5c952cdab02007aa0a79c4fcc4f0bd2f0916a970afba2"
+            },
+            {
+              "ptsTicks": 11152880,
+              "pts": 697.055,
+              "sha256Bgr24": "81432b692e5506f78343d2fb3339eac30eef3c204c9f9c30c0b99ebacb6e11da"
+            },
+            {
+              "ptsTicks": 11153952,
+              "pts": 697.122,
+              "sha256Bgr24": "e53265cef26ac9c64ea95718c8ee52386fbe2c6e02f282ec155f91faaadfed3e"
+            },
+            {
+              "ptsTicks": 11175808,
+              "pts": 698.488,
+              "sha256Bgr24": "c41204e5c0866cafdc78618d228034a2afd30c778c17063b301bd527acaa3851"
+            },
+            {
+              "ptsTicks": 11176352,
+              "pts": 698.522,
+              "sha256Bgr24": "fabf5933e4544517426b6b0b2edab5ea72bfb2548238c7d0663a31b4eddc9996"
+            },
+            {
+              "ptsTicks": 11177952,
+              "pts": 698.622,
+              "sha256Bgr24": "bb6066e5d191b667758c193680671d669101d9611f80abfc9fbe7df69b8a6269"
+            },
+            {
+              "ptsTicks": 11180608,
+              "pts": 698.788,
+              "sha256Bgr24": "3952a2815ef60dab7df6b9356fad95bd98fef68d5be352ca0a98371885d0d459"
+            },
+            {
+              "ptsTicks": 11182208,
+              "pts": 698.888,
+              "sha256Bgr24": "1b6840cdc4224a317a0694fda8f5db1276032443ea742b52d58b9cc7abbf7df6"
+            },
+            {
+              "ptsTicks": 11184880,
+              "pts": 699.055,
+              "sha256Bgr24": "73720d6729aab6bc9025f052e462f378554f14152a445c48938c528c058505d6"
+            }
+          ],
+          "flashComparison": []
+        }
+      ],
+      "panels": [
+        {
+          "sceneId": 10250053,
+          "scenarioId": 45,
+          "stableKey": "s10250053-p18-at0689p5",
+          "recordingId": "bili-capital-18",
+          "segmentId": "p18-s10250053",
+          "start": 689.4,
+          "end": 692.5,
+          "speaker": "エルザ",
+          "sourceText": "そしてあなたは、\nこれで、おしまい",
+          "reference": {
+            "ptsTicks": 11077680,
+            "pts": 692.355,
+            "sha256": "9cc950706fd333b57135f3000f57694eb7fdaa5bbf4b4dac7c1c295cccf255ce"
+          },
+          "sourceSpeakerObserved": "エルザ",
+          "sourceTextObserved": "そしてあなたは、\nこれで、おしまい",
+          "classification": "exact"
+        },
+        {
+          "sceneId": 10250053,
+          "scenarioId": 46,
+          "stableKey": "s10250053-p18-at0695",
+          "recordingId": "bili-capital-18",
+          "segmentId": "p18-s10250053",
+          "start": 694.9,
+          "end": 696.5,
+          "speaker": "スバル",
+          "sourceText": "あがぁっ！？",
+          "reference": {
+            "ptsTicks": 11141680,
+            "pts": 696.355,
+            "sha256": "25a6691168f183e89170fa0f8bd8bfc4eea44a8e90126b526f0cd3d871ea2cc6"
+          },
+          "sourceSpeakerObserved": "スバル",
+          "sourceTextObserved": "あがぁっ！？",
+          "classification": "exact"
+        },
+        {
+          "sceneId": 10250053,
+          "scenarioId": 47,
+          "stableKey": "s10250053-p18-at0699",
+          "recordingId": "bili-capital-18",
+          "segmentId": "p18-s10250053",
+          "start": 698.999,
+          "end": 702.499,
+          "speaker": "ユリウス",
+          "sourceText": "スバルっ!くっ、今すぐ治癒魔法を……ぐっ！",
+          "reference": {
+            "ptsTicks": 11237680,
+            "pts": 702.355,
+            "sha256": "7265e68f3028b0637c7da655ebc77aaf18488c06b7ed2938f20aa3e111820030"
+          },
+          "sourceSpeakerObserved": "ユリウス",
+          "sourceTextObserved": "スバル――っ！\nくっ、今すぐ治癒魔法を……ぐっ！",
+          "classification": "text"
+        }
+      ],
+      "eventIndices": [
+        1,
+        2
+      ],
+      "reviewMethod": "图帧路径相对 battle-18。全帧索引含独立 BGR24 SHA-256、原始 PTS、颜色和亮度指标。小格 72×111，每行 16 张，顺序从零开始。面板读取原片上方日文。affected 关联相邻台词，未指定脚本槽位。status 区分 strong 多项原生特征吻合、candidate 存在替代解释和 visible 仅能观察到现象。未推测立绘动作编号。 满帧照片 SHA 单列，未压缩原帧摘要同时在索引中。附加测量范围 y240:730，白三通道均超过 224，青 B>119 且 B−R>47 和 G>81，蓝 B−R>45、B−G>8、B>90，绿 G−R>52、G−B>18、G>96，黄绿点 G>145、R>135、G−B>43、G≥R−20 且 8 连通面积 3–380，紫 R>114、B>124、G<74。紫斩角度自右顺时针，形状细长程度由主次轴方差比表示。颜色仅用于复查，具体效果需结合连续画面和原生材质。 逐帧彩色接触表带时间标记，另列相邻帧局部平移及同源白光亮度曲线。位移仅在多处独立背景块同向往返且人工复查时作为抖动依据。短白闪和完整白光分开记录。未看见独立效果不等于无音效。"
+    }
+  ],
+  "method": "The independent reviewer followed the supplied recording in presentation order. An additional full decode matched the raw event frame digests at their exact integer timestamps. Use the continuous shot and material layers to distinguish screen effects. Dialogue clicks are evidence of a boundary, never an SE to duplicate. Relative waits approximate measured offsets between scripted events. User dwell and the input-to-audio offset do not define a script timer.",
+  "originalCommandPhaseRecovered": false,
+  "effects": {},
+  "advances": [
+    {
+      "interval": [
+        693.65,
+        698.48
+      ],
+      "hits": [
+        [
+          693.91225,
+          0.17387,
+          0.09038,
+          [
+            [
+              0.65273,
+              0.09116
+            ],
+            [
+              0.83779,
+              0.091
+            ],
+            [
+              0.91058,
+              0.08659
+            ],
+            [
+              0.09101,
+              0.09279
+            ]
+          ]
+        ],
+        [
+          697.1209375,
+          0.21956,
+          0.09801,
+          [
+            [
+              0.90884,
+              0.0959
+            ],
+            [
+              0.98556,
+              0.09878
+            ],
+            [
+              0.97879,
+              0.09614
+            ],
+            [
+              0.1157,
+              0.10123
+            ]
+          ]
+        ]
+      ],
+      "method": "Full pitched native cue, signed NCC and projection at 16 kHz. Gain centered on each source using peaks with NCC > 0.2 and every quarter of reference energy positive. Retain events within 28% of that median and positive quarter projections. No negative inference is drawn from the absence of a match.",
+      "cue": 24,
+      "cents": 500,
+      "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54"
+    }
+  ],
+  "sound": {
+    "weapon_stab01@694.0559375": {
+      "measurement": {
+        "key": "weapon_stab01",
+        "at": 694.0559375,
+        "previous": true,
+        "originalIndex": 48,
+        "method": "simultaneous",
+        "gain": 0.116249,
+        "neighbors": [
+          {
+            "key": "weapon_pose01",
+            "at": 692.6388125,
+            "mutual": -0.001926,
+            "amplitude": 0.0956855
+          },
+          {
+            "key": "elsa_attack02",
+            "at": 693.30128125,
+            "mutual": -0.0,
+            "amplitude": 0.109966
+          }
+        ],
+        "fit": {
+          "origin": 694.0559375,
+          "raw": [
+            0.614716,
+            0.116249
+          ],
+          "firstDifference": [
+            0.687548,
+            0.113187
+          ],
+          "bestOther": 0.050205,
+          "fifths": [
+            [
+              0.901223,
+              0.110359
+            ],
+            [
+              0.939118,
+              0.115034
+            ],
+            [
+              0.964925,
+              0.115194
+            ],
+            [
+              0.94775,
+              0.114907
+            ],
+            [
+              0.399172,
+              0.110434
+            ]
+          ],
+          "indices": [
+            0,
+            7874,
+            9099,
+            10678,
+            13079,
+            50849
+          ],
+          "quarters": [
+            [
+              0.860173,
+              0.115059
+            ],
+            [
+              0.966675,
+              0.115568
+            ],
+            [
+              0.962743,
+              0.116561
+            ],
+            [
+              0.379937,
+              0.117807
+            ]
+          ]
+        },
+        "blocks": [
+          [
+            0.0,
+            0.512126,
+            0.089606
+          ],
+          [
+            0.1,
+            0.700956,
+            0.099581
+          ],
+          [
+            0.2,
+            0.955658,
+            0.11446
+          ],
+          [
+            0.3,
+            0.951699,
+            0.115004
+          ],
+          [
+            0.4,
+            0.702115,
+            0.109997
+          ],
+          [
+            0.5,
+            0.552431,
+            0.110245
+          ],
+          [
+            0.6,
+            0.368874,
+            0.109443
+          ],
+          [
+            0.7,
+            0.471823,
+            0.122191
+          ],
+          [
+            0.8,
+            0.147124,
+            0.103427
+          ],
+          [
+            0.9,
+            0.134452,
+            0.130223
+          ],
+          [
+            1.0,
+            0.04213,
+            0.082273
+          ],
+          [
+            1.1,
+            0.619732,
+            0.1079
+          ]
+        ],
+        "confirmed": true,
+        "passesAll": true,
+        "stableBlocks": 6
+      },
+      "resource": {
+        "member": "LIMEOS/audio/se_adv/weapon_stab01.wav",
+        "nativeRate": 24000,
+        "ppm": 55,
+        "nativeSha256": "3c2c0479c92b555f199ab6709aaff379849b5acfcb91b0103bd76bcf4722fd16",
+        "preview": "preview/sounds/weapon_stab01.flac",
+        "previewSha256": "24be86e009601671e073c65104991e8d97019d83bc18d8f246f968828101add4"
+      },
+      "unmixedFit": {
+        "origin": 694.0559375,
+        "raw": [
+          0.605327,
+          0.116058
+        ],
+        "firstDifference": [
+          0.641005,
+          0.113166
+        ],
+        "bestOther": 0.048213,
+        "fifths": [
+          [
+            0.771878,
+            0.109404
+          ],
+          [
+            0.845487,
+            0.114062
+          ],
+          [
+            0.857086,
+            0.115533
+          ],
+          [
+            0.819168,
+            0.115404
+          ],
+          [
+            0.395122,
+            0.111422
+          ]
+        ],
+        "indices": [
+          0,
+          7874,
+          9099,
+          10678,
+          13079,
+          50849
+        ],
+        "quarters": [
+          [
+            0.815704,
+            0.1139
+          ],
+          [
+            0.937628,
+            0.115678
+          ],
+          [
+            0.9353,
+            0.116635
+          ],
+          [
+            0.37951,
+            0.118018
+          ]
+        ]
+      }
+    },
+    "fall_down@697.0701875": {
+      "measurement": {
+        "key": "fall_down",
+        "at": 697.0701875,
+        "previous": true,
+        "originalIndex": 49,
+        "confirmed": true,
+        "method": "isolated"
+      },
+      "resource": {
+        "member": "LIMEOS/audio/se_adv/fall_down.wav",
+        "nativeRate": 22000,
+        "ppm": 173,
+        "nativeSha256": "2693fbd8718cb3b172d6e13da407768d701f7bee7fad4a268c03aa4dd5940135",
+        "preview": "preview/sounds/fall_down.flac",
+        "previewSha256": "2d578220b35a4d0c4118dfd6d9a81c60e98fe4a6c78aa7eeb0ebab3b5b68546b"
+      },
+      "unmixedFit": {
+        "origin": 697.0701875,
+        "raw": [
+          0.918446,
+          0.169307
+        ],
+        "firstDifference": [
+          0.811919,
+          0.143694
+        ],
+        "bestOther": 0.044139,
+        "fifths": [
+          [
+            0.682153,
+            0.143706
+          ],
+          [
+            0.906087,
+            0.151503
+          ],
+          [
+            0.911465,
+            0.148732
+          ],
+          [
+            0.922555,
+            0.139675
+          ],
+          [
+            0.723773,
+            0.134858
+          ]
+        ],
+        "indices": [
+          0,
+          7430,
+          9408,
+          10699,
+          11420,
+          30585
+        ],
+        "quarters": [
+          [
+            0.875597,
+            0.167297
+          ],
+          [
+            0.988484,
+            0.170021
+          ],
+          [
+            0.95951,
+            0.171757
+          ],
+          [
+            0.864926,
+            0.168153
+          ]
+        ]
+      }
+    }
+  },
+  "soundSource": {
+    "inventorySha256": "6b9e7347d5a513f8d02119e84543f9775d64438824ae458bedb45c59fb46ae0e",
+    "previousFitSha256": "e63f815402b504a9f43a94afbdfbd43b642b027ed61ccdf20b48df6e13f03456",
+    "repeatFitSha256": "5eab1a65458e97c1a580a66c9f7495bd63effa0da9887959e326f2ac62800171",
+    "agreedCount": 59
+  },
+  "soundMethod": "Independent continuous recording and resource decoding at 32 kHz, after a separate 8/16 kHz shortlist. Calibrate sub-millisecond source-clock drift by native sample rate (ppm is diagnostic only). Check full raw and first-difference peaks, four raw-energy and five first-difference energy partitions. Each pair is signed NCC and linear gain. The preview FLAC and original clip decode identically. A waveform shared with a second cue is tested jointly. Never replay a shared transient twice.",
+  "sceneId": 10250053,
+  "dataHead": "4c054f1f2186231003326b72ed5233091d29ae83",
+  "batchId": "33aa9df5b0358a28c6c1",
+  "fieldCounts": {
+    "bg_picture": 2,
+    "command": 2
+  }
+}

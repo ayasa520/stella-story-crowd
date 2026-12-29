@@ -1,0 +1,1991 @@
+{
+  "recordingId": "bili-capital-18",
+  "sourceFile": "18-remote-qn32.mp4",
+  "sourceSha256": "08705190ab12fc4b6cfbbfb1e1dfe30632cf5a96deb84f82f5354f8558a96f5d",
+  "findings": {
+    "4": {
+      "command": {
+        "previous": [
+          "",
+          "",
+          ""
+        ],
+        "applied": [
+          "SE,\"weapon_pose01\"",
+          "",
+          ""
+        ],
+        "basis": "The draw sounds on the darkened shop after the woman leaves. The two light frames do not establish a specific flash.",
+        "originalCommandPhaseRecovered": false
+      }
+    },
+    "5": {
+      "command": {
+        "previous": [
+          "",
+          "",
+          ""
+        ],
+        "applied": [
+          "SE,\"elsa_attack01\"\nWait,65\nSE,\"elsa_attack02\"\nWait,350",
+          "",
+          "Tap\nPlayFX,\"adv_ef_flash02\"\nSE,\"wilhelm_attack01\""
+        ],
+        "basis": "Two overlapping sword sounds precede the dark jersey by about 0.4 s. The first of two advances over the short, complete line brings a white pulse. The same jersey is visible again through the decay. Wait for the normal second advance before changing the outfit.",
+        "originalCommandPhaseRecovered": false
+      }
+    },
+    "6": {
+      "command": {
+        "previous": [
+          "",
+          "",
+          ""
+        ],
+        "applied": [
+          "",
+          "Wait,1000",
+          "PlayFX,\"adv_ef_flash02\"\nSE,\"wilhelm_attack01\""
+        ],
+        "basis": "The white cape enters at 515.188 s and the panel only opens at 516.522 s. The next pulse visibly returns to that same costume and its completed line before the character leaves.",
+        "originalCommandPhaseRecovered": false
+      }
+    },
+    "7": {
+      "command": {
+        "previous": [
+          "",
+          "",
+          ""
+        ],
+        "applied": [
+          "SE,\"weapon_clash01\"",
+          "",
+          "PlayFX,\"adv_ef_flash02\"\nSE,\"elsa_attack01\""
+        ],
+        "basis": "The incoming metal impact has no gold particles. The outgoing full pulse decays over Elsa before Subaru replaces her.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "originalCsvRecovered": false,
+  "fullSceneAccepted": false,
+  "clientPlaybackVerified": false,
+  "visual": [
+    {
+      "verification": {
+        "sourceReview": "artifacts/story-resume-20261219/battle-18/p18-10250053-496-effects.json",
+        "reviewSha256": "28c8def02c7d1c8dde195046ed708bee420615aac81c8c85052d7aeecc1cd12f",
+        "sourceSha256": "08705190ab12fc4b6cfbbfb1e1dfe30632cf5a96deb84f82f5354f8558a96f5d",
+        "reviewer": "/root/source18",
+        "part": 18,
+        "sceneId": 10250053,
+        "span": [
+          496,
+          530
+        ],
+        "timeBase": "1/16000",
+        "verifiedFrames": 1020,
+        "witnesses": 61,
+        "streamSha256": "489209e24ce4e1404dce291ae5cf072c79fb704c3ebab9140461aed93886e438",
+        "panelAnchors": 7,
+        "events": 5,
+        "firstTick": 7936352,
+        "lastTick": 8479808
+      },
+      "events": [
+        {
+          "affected": [
+            2,
+            3,
+            4
+          ],
+          "window": "02",
+          "description": "黑衣女性的白闪随旧框截断，昴睁大眼入场",
+          "observation": "504.122 旁白退净，504.255 黑衣女性渐入，504.522 对话框初显。506.488 人仍在，506.522–506.588 急白，506.655 只有旧框，506.755 空场。拔刀声在暗空场。506.855 昴渐入，先闭眼抬肘再睁大眼，507.122 新框，507.355 后双臂回落。短白闪不足以单独确认资源。",
+          "candidate": "adv_ef_flash02",
+          "candidates": [
+            "adv_ef_flash02"
+          ],
+          "status": "candidate",
+          "jointSounds": [
+            {
+              "key": "weapon_pose01",
+              "at": 506.78628125
+            }
+          ],
+          "frames": [
+            {
+              "ptsTicks": 8065952,
+              "pts": 504.122,
+              "sha256Bgr24": "fc8130b938d2b3d0a46f6f2f7fde2f2425fb774d518f773515e7865310da2896"
+            },
+            {
+              "ptsTicks": 8068080,
+              "pts": 504.255,
+              "sha256Bgr24": "b28e78482459548f47f4f173979bb5687c2b243a74936b3e82f6b3f80eb6ce3a"
+            },
+            {
+              "ptsTicks": 8072352,
+              "pts": 504.522,
+              "sha256Bgr24": "c8396cf7765955ad9e21c1453e33f64a7a9c975f230665d8cfd18d53766e6b7f"
+            },
+            {
+              "ptsTicks": 8103808,
+              "pts": 506.488,
+              "sha256Bgr24": "1420e4c0a233739d8968ec33d827f55f84a879c42e7eefe2aaa52368a795f5da"
+            },
+            {
+              "ptsTicks": 8104352,
+              "pts": 506.522,
+              "sha256Bgr24": "df3fdf13835ac1de6577343533734c7b9b070616bc285f898138e7252157cce7"
+            },
+            {
+              "ptsTicks": 8105408,
+              "pts": 506.588,
+              "sha256Bgr24": "cdc9e73443a9ebf418e2b6883e3f89d6a0dbac52f614bc953f3ad61aed6a9541"
+            },
+            {
+              "ptsTicks": 8106480,
+              "pts": 506.655,
+              "sha256Bgr24": "f1fa55297155d9081375b933cfd257aa324c2a56f9c768d86a2b18b8a3397588"
+            },
+            {
+              "ptsTicks": 8108080,
+              "pts": 506.755,
+              "sha256Bgr24": "abb8c714d3d26059a1ca730436eb6890ce22be925cdf8a059d90f24d27c44740"
+            },
+            {
+              "ptsTicks": 8109680,
+              "pts": 506.855,
+              "sha256Bgr24": "2853d4a37bdf94431475db0fe40ee8706f8006702b1cd6acb3dfd2483b324dc7"
+            },
+            {
+              "ptsTicks": 8111808,
+              "pts": 506.988,
+              "sha256Bgr24": "53ba8fa977c004d83e5ba9946e01025a4eed5bdc6578ca9e7bd31e47e6a89869"
+            },
+            {
+              "ptsTicks": 8113952,
+              "pts": 507.122,
+              "sha256Bgr24": "a66d43416039f3613068e0766c319e4bf038a46f0339e81e0da0660055184a4d"
+            },
+            {
+              "ptsTicks": 8117680,
+              "pts": 507.355,
+              "sha256Bgr24": "a843435666b61e3b72b59c59957e228f5293654eca293136cf123a3024d196da"
+            }
+          ],
+          "flashComparison": [
+            {
+              "start": 506.522,
+              "plateauFrameCount": 3,
+              "rmse": 0.476453,
+              "bestStart": 506.454
+            }
+          ]
+        },
+        {
+          "affected": [
+            4,
+            5
+          ],
+          "window": "04",
+          "description": "昴退场后两道刀声落在空景",
+          "observation": "511.022 昴变暗，511.055 只剩旧框，511.122 退框。511.403 和 511.467 两声均在暗空场，没有独立紫斩、光或格挡。511.822 深色运动服尤里乌斯渐入，512.188 新框。",
+          "candidate": null,
+          "candidates": [],
+          "status": "visible",
+          "jointSounds": [
+            {
+              "key": "elsa_attack01",
+              "at": 511.40340625
+            },
+            {
+              "key": "elsa_attack02",
+              "at": 511.4665625
+            }
+          ],
+          "frames": [
+            {
+              "ptsTicks": 8175808,
+              "pts": 510.988,
+              "sha256Bgr24": "e42db468b6b8b7dc096aef74814c9f8290392cd04eaa69b578c09705a52ee5ac"
+            },
+            {
+              "ptsTicks": 8176352,
+              "pts": 511.022,
+              "sha256Bgr24": "e62cfd6ee1c506d4f4778b110856f5a0e4e52541eb7603bd27fdbce5efc621c5"
+            },
+            {
+              "ptsTicks": 8176880,
+              "pts": 511.055,
+              "sha256Bgr24": "69f3193704b197bcc37bfcc5f75013cac34c0efcaad2ae78ec4ef07280f309c8"
+            },
+            {
+              "ptsTicks": 8177952,
+              "pts": 511.122,
+              "sha256Bgr24": "f8f9105c302c5037db669d5d518050fec5c2a3a4f31faf9730e04f72ee5bcf19"
+            },
+            {
+              "ptsTicks": 8182208,
+              "pts": 511.388,
+              "sha256Bgr24": "c6693a729e510e196f754e0d1665bedf0d57ed793c72600383b07b08d211b613"
+            },
+            {
+              "ptsTicks": 8183280,
+              "pts": 511.455,
+              "sha256Bgr24": "8f3480659388d4c9106a51a390438dac1d307fc5057e19c51759810403613ac7"
+            },
+            {
+              "ptsTicks": 8188608,
+              "pts": 511.788,
+              "sha256Bgr24": "f21faf4767bac15b0675f3be45e56a96e37253c643eae1e5f5c0d1e7194a28f0"
+            },
+            {
+              "ptsTicks": 8189152,
+              "pts": 511.822,
+              "sha256Bgr24": "e08ebd4c897802c8f3142b7e46d0e8875baa823a7f1db357d7cdbfcc9405b5e7"
+            },
+            {
+              "ptsTicks": 8191280,
+              "pts": 511.955,
+              "sha256Bgr24": "857ee4a2165922ee3885fd4d03aec70d6f78d309a09d1b75906e70ef4a97d80a"
+            },
+            {
+              "ptsTicks": 8195008,
+              "pts": 512.188,
+              "sha256Bgr24": "4e3170455843231b1045cb02803bb744b28f436ed4dc5ca79019e4d5fbe8f78b"
+            },
+            {
+              "ptsTicks": 8197152,
+              "pts": 512.322,
+              "sha256Bgr24": "7e7d8223d25edb8e095b537371662b7f69122cb4ba6bd06397c0c51f077b2e7a"
+            }
+          ],
+          "flashComparison": []
+        },
+        {
+          "affected": [
+            5,
+            6
+          ],
+          "window": "05",
+          "description": "白光覆盖旧台词后尤里乌斯换装",
+          "observation": "514.188 旧框和深色运动服仍在，514.222 起白光，514.355 已开始回落，514.688 原人物恢复。514.988 人已退，515.155 仍为暗空景，515.188 白披风红领的骑士装重新渐入，516.522 才有新框。完整约半秒白脉冲和原生白色单层衰减相符，无彩色剑弧。",
+          "candidate": "adv_ef_flash02",
+          "candidates": [
+            "adv_ef_flash02"
+          ],
+          "status": "strong",
+          "jointSounds": [
+            {
+              "key": "wilhelm_attack01",
+              "at": 514.49240625
+            }
+          ],
+          "frames": [
+            {
+              "ptsTicks": 8227008,
+              "pts": 514.188,
+              "sha256Bgr24": "d507872ba8b69f99375aa707dc75f7fc99c10f7d61049f5d8a2133e2e557ecc7"
+            },
+            {
+              "ptsTicks": 8227552,
+              "pts": 514.222,
+              "sha256Bgr24": "24a0633e77a569e3fa89c33df8f1d3818f9d1f8eade74270d29a799d66df4d18"
+            },
+            {
+              "ptsTicks": 8229152,
+              "pts": 514.322,
+              "sha256Bgr24": "217753c797d38dda9656b0f00623ef38cbc400ea32b235e712507acda871e3be"
+            },
+            {
+              "ptsTicks": 8230752,
+              "pts": 514.422,
+              "sha256Bgr24": "09210cc9d761de14e041dec3b03a6ed69d2c84763ac4bbe36ac39189d43ee478"
+            },
+            {
+              "ptsTicks": 8232880,
+              "pts": 514.555,
+              "sha256Bgr24": "210dbc41fdc93f7b0088e65020872dc51ef92f6a6e2991545fa2127a5d21176b"
+            },
+            {
+              "ptsTicks": 8235008,
+              "pts": 514.688,
+              "sha256Bgr24": "b5082d72fc8546e1f986aa0348249290f38cea6a2b582290ab7bf48187226463"
+            },
+            {
+              "ptsTicks": 8238752,
+              "pts": 514.922,
+              "sha256Bgr24": "ea60a26950f49e838162e9ddd30095be2bbf062cabd83383034abf8025e06b14"
+            },
+            {
+              "ptsTicks": 8239808,
+              "pts": 514.988,
+              "sha256Bgr24": "d7af82ec42ee9c0359cb9ac68afdfcac1163d0863b6f79ae270a49b6aed336f5"
+            },
+            {
+              "ptsTicks": 8242480,
+              "pts": 515.155,
+              "sha256Bgr24": "4ff71ae545044db0bad16480db3c856cd95520d5154cd0245e78de3297787632"
+            },
+            {
+              "ptsTicks": 8243552,
+              "pts": 515.222,
+              "sha256Bgr24": "d28a4a567a6b6e0277d626ce14e4d6f161585897522c8a2d62dfef2f737e481e"
+            },
+            {
+              "ptsTicks": 8246752,
+              "pts": 515.422,
+              "sha256Bgr24": "e04e27326e3ccbe24086ca893ee5daf74c9a48e23f1feec959b7b81663c16614"
+            },
+            {
+              "ptsTicks": 8263808,
+              "pts": 516.488,
+              "sha256Bgr24": "72bcb888fed916e8656278ba4d52efd72c345e3dbd7f00f29bb2b1887d76af32"
+            },
+            {
+              "ptsTicks": 8264880,
+              "pts": 516.555,
+              "sha256Bgr24": "25e62e78b174ffc217d55d4561d438a34c6f073c0d7061d4be242f80693f5013"
+            },
+            {
+              "ptsTicks": 8266480,
+              "pts": 516.655,
+              "sha256Bgr24": "330c96b27baf6bc9d0632cc2fc0b1212559331efb3201382afb187cf89b8a870"
+            }
+          ],
+          "flashComparison": [
+            {
+              "start": 514.222,
+              "plateauFrameCount": 4,
+              "rmse": 0.078774,
+              "bestStart": 514.1876666666667
+            }
+          ]
+        },
+        {
+          "affected": [
+            6,
+            7
+          ],
+          "window": "06",
+          "description": "尤里乌斯旧框内再闪白，金属声衔接黑衣女性",
+          "observation": "519.622–519.755 全屏白光，之后同一骑士装和台词回显，520.122 已复原。520.288 人退，520.388 空景，520.488 黑衣女性渐入，520.722 新框。金属声邻近其入场，未额外看见金光或粒子。",
+          "candidate": "adv_ef_flash02",
+          "candidates": [
+            "adv_ef_flash02"
+          ],
+          "status": "strong",
+          "jointSounds": [
+            {
+              "key": "wilhelm_attack01",
+              "at": 519.88234375
+            },
+            {
+              "key": "weapon_clash01",
+              "at": 520.6493125
+            }
+          ],
+          "frames": [
+            {
+              "ptsTicks": 8313408,
+              "pts": 519.588,
+              "sha256Bgr24": "0d5db4788c8655463f6cd94b7f625c437e530197e83ecead034572d6117f61d9"
+            },
+            {
+              "ptsTicks": 8313952,
+              "pts": 519.622,
+              "sha256Bgr24": "2da620efedd5366516d9d42fa2dfc927bfe114455c4eda4d1e9704cede782152"
+            },
+            {
+              "ptsTicks": 8316080,
+              "pts": 519.755,
+              "sha256Bgr24": "bdb8458101979bdacc55c82757ee7c94fbbcadef7c0d5443aca373419e806d3b"
+            },
+            {
+              "ptsTicks": 8318208,
+              "pts": 519.888,
+              "sha256Bgr24": "5199fc03534debaa5f03759032440db02f7c5b9351e901744253e16ebaaf6891"
+            },
+            {
+              "ptsTicks": 8321952,
+              "pts": 520.122,
+              "sha256Bgr24": "ff6923ee6887ed2752959098f1322fb25428379e6501871ebea3ae161cdfa0bb"
+            },
+            {
+              "ptsTicks": 8324080,
+              "pts": 520.255,
+              "sha256Bgr24": "23f71f837b1702de7cc7117a131ce05af7e393d1534b937ea58b7335ad7a1675"
+            },
+            {
+              "ptsTicks": 8324608,
+              "pts": 520.288,
+              "sha256Bgr24": "84a06d7e508a717414173916594cdddfe9b4c325c3f941cead1841f613d61749"
+            },
+            {
+              "ptsTicks": 8326208,
+              "pts": 520.388,
+              "sha256Bgr24": "71376ddb3f3ae68ec91f3031015e6390e37aee92eaabd5e613404b6678776a61"
+            },
+            {
+              "ptsTicks": 8327808,
+              "pts": 520.488,
+              "sha256Bgr24": "4151c5723b33d78c415288a645aa08b33fb9902df74de8870dd9df82aae7c464"
+            },
+            {
+              "ptsTicks": 8330480,
+              "pts": 520.655,
+              "sha256Bgr24": "a99a05170b358c4e72c5bf6bd175bc1d3bbcdd4e7a81f2178e5561b0644c76d2"
+            },
+            {
+              "ptsTicks": 8331552,
+              "pts": 520.722,
+              "sha256Bgr24": "6e27329cc720efeb672e9d7471a0089e6e109d887ed314dea92c9d5b69f01c18"
+            },
+            {
+              "ptsTicks": 8333152,
+              "pts": 520.822,
+              "sha256Bgr24": "af0ba97c69754261de33aaf354c6562251c833f66d5826cd8c5c922b5d67c956"
+            }
+          ],
+          "flashComparison": [
+            {
+              "start": 519.622,
+              "plateauFrameCount": 5,
+              "rmse": 0.077355,
+              "bestStart": 519.5876666666667
+            }
+          ]
+        },
+        {
+          "affected": [
+            7,
+            8
+          ],
+          "window": "07",
+          "description": "黑衣女性台词末白光后切昴",
+          "observation": "522.822 旧框仍在，522.855–522.988 全白，其后同一人物随白光回落，523.355 恢复。523.522 人已退，523.622 框退，523.688 昴渐显，由闭眼转睁大眼，523.922 新框。未见紫色双斩。",
+          "candidate": "adv_ef_flash02",
+          "candidates": [
+            "adv_ef_flash02"
+          ],
+          "status": "strong",
+          "jointSounds": [
+            {
+              "key": "elsa_attack01",
+              "at": 523.10046875
+            }
+          ],
+          "frames": [
+            {
+              "ptsTicks": 8365152,
+              "pts": 522.822,
+              "sha256Bgr24": "f7be4bc97814d83a144437a5bedf36fbd418ec8529434b2cc728ed1ea1290a6f"
+            },
+            {
+              "ptsTicks": 8365680,
+              "pts": 522.855,
+              "sha256Bgr24": "5e5989d7723cd2485c803805ef9bf96790869b945799af5fde37c4c091cdc0fe"
+            },
+            {
+              "ptsTicks": 8367808,
+              "pts": 522.988,
+              "sha256Bgr24": "e5e14d825172377c388fa5dba34466851615023d29617b4a967926e901fdf2c3"
+            },
+            {
+              "ptsTicks": 8369952,
+              "pts": 523.122,
+              "sha256Bgr24": "3cb29411932821cafd498ef9550b99a23b4ffecca787ba4a4df889ed3d187f28"
+            },
+            {
+              "ptsTicks": 8373680,
+              "pts": 523.355,
+              "sha256Bgr24": "a7971bd008ad07061082604e5be87cb2df3f55d38a20bb05211b1803b771b198"
+            },
+            {
+              "ptsTicks": 8375808,
+              "pts": 523.488,
+              "sha256Bgr24": "4633332947c7eda3416da05dc67383849d94be2054dae18ee7605fb677aa93c8"
+            },
+            {
+              "ptsTicks": 8376352,
+              "pts": 523.522,
+              "sha256Bgr24": "ed0012fcbc268e302532a42a383ee8604628a94eebda5912894f1db1fb3717d1"
+            },
+            {
+              "ptsTicks": 8377952,
+              "pts": 523.622,
+              "sha256Bgr24": "1e30533029d7c5585865f89ace9b5ec5f364fb5384b5e93e6f88e176f70112a5"
+            },
+            {
+              "ptsTicks": 8379008,
+              "pts": 523.688,
+              "sha256Bgr24": "cad4f8e0fa27a5ad37ff22a44961e618eab48416ba60985c6ef29771dbb3dd4a"
+            },
+            {
+              "ptsTicks": 8381152,
+              "pts": 523.822,
+              "sha256Bgr24": "d66d3d047e16a0a321a733393b03e1bf91a00664f0730156e00b024d7654296f"
+            },
+            {
+              "ptsTicks": 8382752,
+              "pts": 523.922,
+              "sha256Bgr24": "1f1a0d8e9f50e6c9f1e242196d919260c27463c04ea12aebebe2d019047e58d1"
+            },
+            {
+              "ptsTicks": 8385952,
+              "pts": 524.122,
+              "sha256Bgr24": "707b647df75687d615b2c242f97d032f9e5fd57191c5cac12dd579ec77be1e39"
+            }
+          ],
+          "flashComparison": [
+            {
+              "start": 522.855,
+              "plateauFrameCount": 5,
+              "rmse": 0.043071,
+              "bestStart": 522.8218333333334
+            }
+          ]
+        }
+      ],
+      "panels": [
+        {
+          "sceneId": 10250053,
+          "scenarioId": 2,
+          "stableKey": "s10250053-p18-at0498",
+          "recordingId": "bili-capital-18",
+          "segmentId": "p18-s10250053",
+          "start": 497.9,
+          "end": 504.0,
+          "speaker": "",
+          "sourceText": "――殺戮者の刃とユリウスの剣が交差し、一\n進一退の攻防が続く。勝負は互角、そう思っ\nたスバルだが……",
+          "reference": {
+            "ptsTicks": 8061680,
+            "pts": 503.855,
+            "sha256": "a9263605874de11acbcf6a38a2e2c073d8346c3cdd5052471da83f2d614f32c4"
+          },
+          "sourceSpeakerObserved": "",
+          "sourceTextObserved": "――殺戮者の刃とユリウスの剣が交差し、一\n進一退の攻防が続く。勝負は互角、そう思っ\nたスバルだが……",
+          "classification": "exact"
+        },
+        {
+          "sceneId": 10250053,
+          "scenarioId": 3,
+          "stableKey": "s10250053-p18-at0505",
+          "recordingId": "bili-capital-18",
+          "segmentId": "p18-s10250053",
+          "start": 504.999,
+          "end": 506.499,
+          "speaker": "黒衣の女性",
+          "sourceText": "ふふ……",
+          "reference": {
+            "ptsTicks": 8101680,
+            "pts": 506.355,
+            "sha256": "a43416b84698c98046c319e320d585d296c95163ff6abc369a05bc55fd4e9fad"
+          },
+          "sourceSpeakerObserved": "黒衣の女性",
+          "sourceTextObserved": "ふふ……！",
+          "classification": "text"
+        },
+        {
+          "sceneId": 10250053,
+          "scenarioId": 4,
+          "stableKey": "s10250053-p18-at0508",
+          "recordingId": "bili-capital-18",
+          "segmentId": "p18-s10250053",
+          "start": 507.999,
+          "end": 510.999,
+          "speaker": "スバル",
+          "sourceText": "あれは……ククリナイフ!？ユリウス！よけろ!",
+          "reference": {
+            "ptsTicks": 8173680,
+            "pts": 510.855,
+            "sha256": "b6741542456b51ec32a2984268503409152c32955ca3e7d6848d42a675858271"
+          },
+          "sourceSpeakerObserved": "スバル",
+          "sourceTextObserved": "あれは……ククリナイフ！？\nユリウス！　よけろ！",
+          "classification": "text"
+        },
+        {
+          "sceneId": 10250053,
+          "scenarioId": 5,
+          "stableKey": "s10250053-p18-at0513",
+          "recordingId": "bili-capital-18",
+          "segmentId": "p18-s10250053",
+          "start": 512.9,
+          "end": 514.0,
+          "speaker": "ユリウス",
+          "sourceText": "――っ！？",
+          "reference": {
+            "ptsTicks": 8221680,
+            "pts": 513.855,
+            "sha256": "6db02925923b975ba9c4a69f29cffcce5302ce9142cad71b866b1faab3744433"
+          },
+          "sourceSpeakerObserved": "ユリウス",
+          "sourceTextObserved": "――っ！？",
+          "classification": "exact"
+        },
+        {
+          "sceneId": 10250053,
+          "scenarioId": 6,
+          "stableKey": "s10250053-p18-at0517",
+          "recordingId": "bili-capital-18",
+          "segmentId": "p18-s10250053",
+          "start": 516.999,
+          "end": 519.999,
+          "speaker": "ユリウス",
+          "sourceText": "生憎と、その剣では負けられないな",
+          "reference": {
+            "ptsTicks": 8317680,
+            "pts": 519.855,
+            "sha256": "00e4cb8cfd036c0b647ddabd7fa44be5e26b00bcbf71d20474b1b35da29c7634"
+          },
+          "sourceSpeakerObserved": "ユリウス",
+          "sourceTextObserved": "生憎と、その剣では負けられないな",
+          "classification": "exact"
+        },
+        {
+          "sceneId": 10250053,
+          "scenarioId": 7,
+          "stableKey": "s10250053-p18-at0521",
+          "recordingId": "bili-capital-18",
+          "segmentId": "p18-s10250053",
+          "start": 520.999,
+          "end": 523.499,
+          "speaker": "黒衣の女性",
+          "sourceText": "あら、そう?",
+          "reference": {
+            "ptsTicks": 8373680,
+            "pts": 523.355,
+            "sha256": "4740711fa73be59df00151cd136be761fec4cc5b20cf12fc87312f79c42a7bd5"
+          },
+          "sourceSpeakerObserved": "黒衣の女性",
+          "sourceTextObserved": "あら、そう？",
+          "classification": "text"
+        },
+        {
+          "sceneId": 10250053,
+          "scenarioId": 8,
+          "stableKey": "s10250053-p18-at0524",
+          "recordingId": "bili-capital-18",
+          "segmentId": "p18-s10250053",
+          "start": 523.999,
+          "end": 527.999,
+          "speaker": "スバル",
+          "sourceText": "な、なんて動きしてやがる·あの女も、ユリウスも……",
+          "reference": {
+            "ptsTicks": 8445680,
+            "pts": 527.855,
+            "sha256": "97bbc78e503ff91e510f1d23739ab91d9b009b20040d140f591901db8252ba4e"
+          },
+          "sourceSpeakerObserved": "スバル",
+          "sourceTextObserved": "な、なんて動きしてやがる……。\nあの女も、ユリウスも……！",
+          "classification": "text"
+        }
+      ],
+      "eventIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "reviewMethod": "图帧路径相对 battle-18。全帧索引含独立 BGR24 SHA-256、原始 PTS、颜色和亮度指标。小格 72×111，每行 16 张，顺序从零开始。面板读取原片上方日文。affected 关联相邻台词，未指定脚本槽位。status 区分 strong 多项原生特征吻合、candidate 存在替代解释和 visible 仅能观察到现象。未推测立绘动作编号。 满帧照片 SHA 单列，未压缩原帧摘要同时在索引中。附加测量范围 y240:730，白三通道均超过 224，青 B>119 且 B−R>47 和 G>81，蓝 B−R>45、B−G>8、B>90，绿 G−R>52、G−B>18、G>96，黄绿点 G>145、R>135、G−B>43、G≥R−20 且 8 连通面积 3–380，紫 R>114、B>124、G<74。紫斩角度自右顺时针，形状细长程度由主次轴方差比表示。颜色仅用于复查，具体效果需结合连续画面和原生材质。 逐帧彩色接触表带时间标记，另列相邻帧局部平移及同源白光亮度曲线。位移仅在多处独立背景块同向往返且人工复查时作为抖动依据。短白闪和完整白光分开记录。未看见独立效果不等于无音效。"
+    }
+  ],
+  "method": "The independent reviewer followed the supplied recording in presentation order. An additional full decode matched the raw event frame digests at their exact integer timestamps. Use the continuous shot and material layers to distinguish screen effects. Dialogue clicks are evidence of a boundary, never an SE to duplicate. Relative waits approximate measured offsets between scripted events. User dwell and the input-to-audio offset do not define a script timer.",
+  "originalCommandPhaseRecovered": false,
+  "effects": {
+    "adv_ef_flash02": {
+      "original": {
+        "path": "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/adv_ef_flash02.prefab",
+        "sha256": "76cdfbce294b7ff4585842cf741a47e727137b9e5b60a8ef38fe4e0d50f93b3b"
+      },
+      "systems": [
+        "ef"
+      ],
+      "keepTime": 1.5,
+      "autoDestroyEnabled": true
+    }
+  },
+  "advances": [
+    {
+      "interval": [
+        505,
+        524
+      ],
+      "hits": [
+        [
+          506.9270625,
+          0.29219,
+          0.08985,
+          [
+            [
+              0.71175,
+              0.08875
+            ],
+            [
+              0.95602,
+              0.09199
+            ],
+            [
+              0.97168,
+              0.08879
+            ],
+            [
+              0.15308,
+              0.08989
+            ]
+          ]
+        ],
+        [
+          511.292375,
+          0.16615,
+          0.08751,
+          [
+            [
+              0.72471,
+              0.08452
+            ],
+            [
+              0.93683,
+              0.08884
+            ],
+            [
+              0.91255,
+              0.08877
+            ],
+            [
+              0.08467,
+              0.08791
+            ]
+          ]
+        ],
+        [
+          514.4684375,
+          0.20181,
+          0.09921,
+          [
+            [
+              0.71892,
+              0.08891
+            ],
+            [
+              0.88398,
+              0.09493
+            ],
+            [
+              0.74443,
+              0.09164
+            ],
+            [
+              0.12618,
+              0.1213
+            ]
+          ]
+        ],
+        [
+          515.238375,
+          0.43337,
+          0.0875,
+          [
+            [
+              0.71751,
+              0.08818
+            ],
+            [
+              0.92481,
+              0.08939
+            ],
+            [
+              0.94285,
+              0.08645
+            ],
+            [
+              0.23841,
+              0.08601
+            ]
+          ]
+        ],
+        [
+          520.505625,
+          0.18684,
+          0.08883,
+          [
+            [
+              0.61993,
+              0.0853
+            ],
+            [
+              0.91511,
+              0.09339
+            ],
+            [
+              0.92141,
+              0.08584
+            ],
+            [
+              0.09759,
+              0.09077
+            ]
+          ]
+        ],
+        [
+          523.750625,
+          0.2459,
+          0.09115,
+          [
+            [
+              0.3192,
+              0.09293
+            ],
+            [
+              0.78315,
+              0.08823
+            ],
+            [
+              0.74829,
+              0.08952
+            ],
+            [
+              0.14115,
+              0.09393
+            ]
+          ]
+        ]
+      ],
+      "method": "Full pitched native cue, signed NCC and projection at 16 kHz. Gain centered on each source using peaks with NCC > 0.2 and every quarter of reference energy positive. Retain events within 28% of that median and positive quarter projections. No negative inference is drawn from the absence of a match.",
+      "cue": 24,
+      "cents": 500,
+      "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54"
+    }
+  ],
+  "sound": {
+    "weapon_pose01@506.78628125": {
+      "measurement": {
+        "key": "weapon_pose01",
+        "at": 506.78628125,
+        "previous": true,
+        "originalIndex": 9,
+        "confirmed": true,
+        "method": "isolated"
+      },
+      "resource": {
+        "member": "LIMEOS/audio/se_adv/weapon_pose01.wav",
+        "nativeRate": 28000,
+        "ppm": 239,
+        "nativeSha256": "d91c12c40129fa52ee1278f6e028da77dbd2b0fb52df4027a36c4f5e99d6765f",
+        "preview": "preview/sounds/weapon_pose01.flac",
+        "previewSha256": "ef324ddf536fc563729b6fb7fd4d50ffa65f383345152572ab952f0553174ca8"
+      },
+      "unmixedFit": {
+        "origin": 506.78628125,
+        "raw": [
+          0.755618,
+          0.105917
+        ],
+        "firstDifference": [
+          0.95718,
+          0.100737
+        ],
+        "bestOther": 0.143389,
+        "fifths": [
+          [
+            0.956241,
+            0.096623
+          ],
+          [
+            0.962862,
+            0.102356
+          ],
+          [
+            0.94751,
+            0.099547
+          ],
+          [
+            0.980895,
+            0.10392
+          ],
+          [
+            0.939617,
+            0.101228
+          ]
+        ],
+        "indices": [
+          0,
+          6745,
+          11836,
+          28872,
+          31960,
+          72262
+        ],
+        "quarters": [
+          [
+            0.783723,
+            0.104187
+          ],
+          [
+            0.786284,
+            0.107644
+          ],
+          [
+            0.879067,
+            0.105231
+          ],
+          [
+            0.638822,
+            0.106603
+          ]
+        ]
+      }
+    },
+    "elsa_attack01@511.40340625": {
+      "measurement": {
+        "key": "elsa_attack01",
+        "at": 511.40340625,
+        "previous": true,
+        "originalIndex": 10,
+        "method": "simultaneous",
+        "gain": 0.1657577,
+        "neighbors": [
+          {
+            "key": "elsa_attack02",
+            "at": 511.4665625,
+            "mutual": 0.007049,
+            "amplitude": 0.1117607
+          }
+        ],
+        "fit": {
+          "origin": 511.40340625,
+          "raw": [
+            0.839388,
+            0.165758
+          ],
+          "firstDifference": [
+            0.474149,
+            0.108286
+          ],
+          "bestOther": 0.056006,
+          "fifths": [
+            [
+              0.355327,
+              0.124841
+            ],
+            [
+              0.736742,
+              0.114788
+            ],
+            [
+              0.749854,
+              0.115066
+            ],
+            [
+              0.671536,
+              0.09137
+            ],
+            [
+              0.358062,
+              0.095404
+            ]
+          ],
+          "indices": [
+            0,
+            15627,
+            15949,
+            16234,
+            16748,
+            78892
+          ],
+          "quarters": [
+            [
+              0.801766,
+              0.167257
+            ],
+            [
+              0.951522,
+              0.164653
+            ],
+            [
+              0.95544,
+              0.164048
+            ],
+            [
+              0.725442,
+              0.167074
+            ]
+          ]
+        },
+        "blocks": [
+          [
+            0.2,
+            0.033582,
+            0.18614
+          ],
+          [
+            0.3,
+            0.0733,
+            0.109437
+          ],
+          [
+            0.4,
+            0.691295,
+            0.120396
+          ],
+          [
+            0.5,
+            0.659211,
+            0.096144
+          ],
+          [
+            0.6,
+            0.48258,
+            0.119966
+          ],
+          [
+            0.7,
+            0.40236,
+            0.133259
+          ],
+          [
+            0.8,
+            0.30729,
+            0.139923
+          ],
+          [
+            0.9,
+            0.157899,
+            0.129785
+          ],
+          [
+            1.0,
+            0.125637,
+            0.135826
+          ],
+          [
+            1.1,
+            0.100619,
+            0.174058
+          ]
+        ],
+        "confirmed": true,
+        "passesAll": true,
+        "stableBlocks": 2
+      },
+      "resource": {
+        "member": "LIMEOS/audio/se_adv/elsa_attack01.wav",
+        "nativeRate": 28000,
+        "ppm": 239,
+        "nativeSha256": "232848fe08faa7bcd6b832b5dcad0155170adf2bdd1dcd8009edff6888b8063a",
+        "preview": "preview/sounds/elsa_attack01.flac",
+        "previewSha256": "6ce958c96ca9cafb5b280c62658dc1ce3157cf4ae1575ce3a6baa70a91216895"
+      },
+      "unmixedFit": {
+        "origin": 511.40340625,
+        "raw": [
+          0.783345,
+          0.166299
+        ],
+        "firstDifference": [
+          0.348613,
+          0.108231
+        ],
+        "bestOther": 0.041569,
+        "fifths": [
+          [
+            0.212816,
+            0.124674
+          ],
+          [
+            0.736111,
+            0.11503
+          ],
+          [
+            0.748085,
+            0.115928
+          ],
+          [
+            0.663076,
+            0.090243
+          ],
+          [
+            0.355361,
+            0.095317
+          ]
+        ],
+        "indices": [
+          0,
+          15627,
+          15949,
+          16234,
+          16748,
+          78892
+        ],
+        "quarters": [
+          [
+            0.651042,
+            0.169409
+          ],
+          [
+            0.950754,
+            0.164685
+          ],
+          [
+            0.954692,
+            0.164028
+          ],
+          [
+            0.725435,
+            0.167074
+          ]
+        ]
+      }
+    },
+    "elsa_attack02@511.4665625": {
+      "measurement": {
+        "key": "elsa_attack02",
+        "at": 511.4665625,
+        "previous": true,
+        "originalIndex": 11,
+        "method": "simultaneous",
+        "gain": 0.1117607,
+        "neighbors": [
+          {
+            "key": "elsa_attack01",
+            "at": 511.40340625,
+            "mutual": 0.007049,
+            "amplitude": 0.1657577
+          }
+        ],
+        "fit": {
+          "origin": 511.4665625,
+          "raw": [
+            0.707601,
+            0.111761
+          ],
+          "firstDifference": [
+            0.738048,
+            0.102681
+          ],
+          "bestOther": 0.369201,
+          "fifths": [
+            [
+              0.77664,
+              0.09435
+            ],
+            [
+              0.818586,
+              0.101427
+            ],
+            [
+              0.890727,
+              0.10355
+            ],
+            [
+              0.912145,
+              0.102508
+            ],
+            [
+              0.554218,
+              0.111562
+            ]
+          ],
+          "indices": [
+            0,
+            5156,
+            6806,
+            7906,
+            8909,
+            30710
+          ],
+          "quarters": [
+            [
+              0.843171,
+              0.120398
+            ],
+            [
+              0.847913,
+              0.109972
+            ],
+            [
+              0.80773,
+              0.10925
+            ],
+            [
+              0.510732,
+              0.107468
+            ]
+          ]
+        },
+        "blocks": [
+          [
+            0.0,
+            0.744389,
+            0.111425
+          ],
+          [
+            0.1,
+            0.819091,
+            0.096011
+          ],
+          [
+            0.2,
+            0.882294,
+            0.103064
+          ],
+          [
+            0.3,
+            0.776936,
+            0.114483
+          ],
+          [
+            0.4,
+            0.143131,
+            0.098988
+          ],
+          [
+            0.5,
+            0.195055,
+            0.097601
+          ],
+          [
+            0.6,
+            0.090427,
+            0.112738
+          ]
+        ],
+        "confirmed": true,
+        "passesAll": true,
+        "stableBlocks": 4
+      },
+      "resource": {
+        "member": "LIMEOS/audio/se_adv/elsa_attack02.wav",
+        "nativeRate": 28000,
+        "ppm": 239,
+        "nativeSha256": "113f035200dc850ba4674ba04eed5ddf4650f74420e931e7b0649dacbf8144fe",
+        "preview": "preview/sounds/elsa_attack02.flac",
+        "previewSha256": "9d198a5160be72635a54c602bbfa51f8b194f35c999dd108064d1cccb036074c"
+      },
+      "unmixedFit": {
+        "origin": 511.4665625,
+        "raw": [
+          0.403085,
+          0.113462
+        ],
+        "firstDifference": [
+          0.702806,
+          0.102661
+        ],
+        "bestOther": 0.351159,
+        "fifths": [
+          [
+            0.776581,
+            0.094357
+          ],
+          [
+            0.818456,
+            0.101434
+          ],
+          [
+            0.890444,
+            0.103535
+          ],
+          [
+            0.912003,
+            0.102528
+          ],
+          [
+            0.496405,
+            0.111447
+          ]
+        ],
+        "indices": [
+          0,
+          5156,
+          6806,
+          7906,
+          8909,
+          30710
+        ],
+        "quarters": [
+          [
+            0.848861,
+            0.121485
+          ],
+          [
+            0.84763,
+            0.114845
+          ],
+          [
+            0.759516,
+            0.109592
+          ],
+          [
+            0.212901,
+            0.107958
+          ]
+        ]
+      }
+    },
+    "wilhelm_attack01@514.49240625": {
+      "measurement": {
+        "key": "wilhelm_attack01",
+        "at": 514.49240625,
+        "previous": true,
+        "originalIndex": 12,
+        "method": "simultaneous",
+        "gain": 0.131078,
+        "neighbors": [
+          {
+            "key": "surprise_attack01",
+            "at": 514.28890625,
+            "mutual": 0.636403,
+            "amplitude": -0.0016967
+          }
+        ],
+        "fit": {
+          "origin": 514.49240625,
+          "raw": [
+            0.901053,
+            0.131078
+          ],
+          "firstDifference": [
+            0.941335,
+            0.123714
+          ],
+          "bestOther": 0.232353,
+          "fifths": [
+            [
+              0.936677,
+              0.127401
+            ],
+            [
+              0.939415,
+              0.116595
+            ],
+            [
+              0.945255,
+              0.11392
+            ],
+            [
+              0.958504,
+              0.129888
+            ],
+            [
+              0.934779,
+              0.130763
+            ]
+          ],
+          "indices": [
+            0,
+            2899,
+            4053,
+            5397,
+            7937,
+            22507
+          ],
+          "quarters": [
+            [
+              0.901973,
+              0.133235
+            ],
+            [
+              0.968038,
+              0.131818
+            ],
+            [
+              0.933313,
+              0.127082
+            ],
+            [
+              0.823858,
+              0.132172
+            ]
+          ]
+        },
+        "blocks": [
+          [
+            0.0,
+            0.937051,
+            0.12673
+          ],
+          [
+            0.1,
+            0.945299,
+            0.117706
+          ],
+          [
+            0.2,
+            0.969394,
+            0.130004
+          ],
+          [
+            0.3,
+            0.96275,
+            0.131982
+          ],
+          [
+            0.4,
+            0.811363,
+            0.128816
+          ],
+          [
+            0.5,
+            0.381844,
+            0.127553
+          ],
+          [
+            0.6,
+            0.060513,
+            0.08061
+          ]
+        ],
+        "confirmed": true,
+        "passesAll": true,
+        "stableBlocks": 5
+      },
+      "resource": {
+        "member": "LIMEOS/audio/se_adv/wilhelm_attack01.wav",
+        "nativeRate": 28000,
+        "ppm": 239,
+        "nativeSha256": "6fbb24c01cd61c87bc3917118036d8f641c58806b21d86304303d3da509d28eb",
+        "preview": "preview/sounds/wilhelm_attack01.flac",
+        "previewSha256": "ce2c60d6b0363642c2bcd7177c370a6dd4949cc4d9f8eeaf83958ee53ff79081"
+      },
+      "unmixedFit": {
+        "origin": 514.49240625,
+        "raw": [
+          0.899504,
+          0.12993
+        ],
+        "firstDifference": [
+          0.940309,
+          0.122792
+        ],
+        "bestOther": 0.233329,
+        "fifths": [
+          [
+            0.934938,
+            0.125927
+          ],
+          [
+            0.938086,
+            0.115228
+          ],
+          [
+            0.944405,
+            0.113122
+          ],
+          [
+            0.957953,
+            0.129242
+          ],
+          [
+            0.934452,
+            0.13044
+          ]
+        ],
+        "indices": [
+          0,
+          2899,
+          4053,
+          5397,
+          7937,
+          22507
+        ],
+        "quarters": [
+          [
+            0.901069,
+            0.132508
+          ],
+          [
+            0.967112,
+            0.130022
+          ],
+          [
+            0.932009,
+            0.125855
+          ],
+          [
+            0.82218,
+            0.13133
+          ]
+        ]
+      }
+    },
+    "wilhelm_attack01@519.88234375": {
+      "measurement": {
+        "key": "wilhelm_attack01",
+        "at": 519.88234375,
+        "previous": true,
+        "originalIndex": 13,
+        "method": "simultaneous",
+        "gain": 0.1218602,
+        "neighbors": [
+          {
+            "key": "surprise_attack01",
+            "at": 519.6788125,
+            "mutual": 0.593455,
+            "amplitude": 0.0075183
+          }
+        ],
+        "fit": {
+          "origin": 519.88234375,
+          "raw": [
+            0.878723,
+            0.12186
+          ],
+          "firstDifference": [
+            0.897786,
+            0.113761
+          ],
+          "bestOther": 0.239877,
+          "fifths": [
+            [
+              0.904935,
+              0.115757
+            ],
+            [
+              0.870756,
+              0.100955
+            ],
+            [
+              0.880722,
+              0.102283
+            ],
+            [
+              0.909696,
+              0.120713
+            ],
+            [
+              0.927321,
+              0.12909
+            ]
+          ],
+          "indices": [
+            0,
+            2899,
+            4053,
+            5397,
+            7937,
+            22507
+          ],
+          "quarters": [
+            [
+              0.944269,
+              0.125838
+            ],
+            [
+              0.947922,
+              0.117023
+            ],
+            [
+              0.900556,
+              0.117224
+            ],
+            [
+              0.77542,
+              0.127345
+            ]
+          ]
+        },
+        "blocks": [
+          [
+            0.0,
+            0.899683,
+            0.114281
+          ],
+          [
+            0.1,
+            0.8768,
+            0.104491
+          ],
+          [
+            0.2,
+            0.951649,
+            0.126544
+          ],
+          [
+            0.3,
+            0.957814,
+            0.130775
+          ],
+          [
+            0.4,
+            0.830599,
+            0.125099
+          ],
+          [
+            0.5,
+            0.603608,
+            0.124932
+          ],
+          [
+            0.6,
+            0.068656,
+            0.128376
+          ]
+        ],
+        "confirmed": true,
+        "passesAll": true,
+        "stableBlocks": 6
+      },
+      "resource": {
+        "member": "LIMEOS/audio/se_adv/wilhelm_attack01.wav",
+        "nativeRate": 28000,
+        "ppm": 239,
+        "nativeSha256": "6fbb24c01cd61c87bc3917118036d8f641c58806b21d86304303d3da509d28eb",
+        "preview": "preview/sounds/wilhelm_attack01.flac",
+        "previewSha256": "ce2c60d6b0363642c2bcd7177c370a6dd4949cc4d9f8eeaf83958ee53ff79081"
+      },
+      "unmixedFit": {
+        "origin": 519.88234375,
+        "raw": [
+          0.8851,
+          0.126604
+        ],
+        "firstDifference": [
+          0.895703,
+          0.11673
+        ],
+        "bestOther": 0.235389,
+        "fifths": [
+          [
+            0.899908,
+            0.120341
+          ],
+          [
+            0.865859,
+            0.105112
+          ],
+          [
+            0.877892,
+            0.105011
+          ],
+          [
+            0.908878,
+            0.122842
+          ],
+          [
+            0.928078,
+            0.130338
+          ]
+        ],
+        "indices": [
+          0,
+          2899,
+          4053,
+          5397,
+          7937,
+          22507
+        ],
+        "quarters": [
+          [
+            0.945731,
+            0.12883
+          ],
+          [
+            0.949711,
+            0.124338
+          ],
+          [
+            0.905939,
+            0.122324
+          ],
+          [
+            0.78377,
+            0.130913
+          ]
+        ]
+      }
+    },
+    "weapon_clash01@520.6493125": {
+      "measurement": {
+        "key": "weapon_clash01",
+        "at": 520.6493125,
+        "previous": true,
+        "originalIndex": 14,
+        "method": "simultaneous",
+        "gain": 0.116825,
+        "neighbors": [
+          {
+            "key": "surprise_attack01",
+            "at": 519.6788125,
+            "mutual": 4e-06,
+            "amplitude": 0.0755372
+          }
+        ],
+        "fit": {
+          "origin": 520.6493125,
+          "raw": [
+            0.58541,
+            0.116826
+          ],
+          "firstDifference": [
+            0.807465,
+            0.11546
+          ],
+          "bestOther": 0.311086,
+          "fifths": [
+            [
+              0.969402,
+              0.114359
+            ],
+            [
+              0.982188,
+              0.113965
+            ],
+            [
+              0.966492,
+              0.112737
+            ],
+            [
+              0.982764,
+              0.118492
+            ],
+            [
+              0.544824,
+              0.117747
+            ]
+          ],
+          "indices": [
+            0,
+            2358,
+            3946,
+            6106,
+            7706,
+            41886
+          ],
+          "quarters": [
+            [
+              0.935325,
+              0.115241
+            ],
+            [
+              0.94389,
+              0.115382
+            ],
+            [
+              0.954977,
+              0.118339
+            ],
+            [
+              0.350961,
+              0.118336
+            ]
+          ]
+        },
+        "blocks": [
+          [
+            0.0,
+            0.973169,
+            0.11471
+          ],
+          [
+            0.1,
+            0.973017,
+            0.113858
+          ],
+          [
+            0.2,
+            0.980511,
+            0.116864
+          ],
+          [
+            0.3,
+            0.899159,
+            0.120263
+          ],
+          [
+            0.4,
+            0.543024,
+            0.118463
+          ],
+          [
+            0.5,
+            0.309678,
+            0.107879
+          ],
+          [
+            0.6,
+            0.303035,
+            0.106456
+          ],
+          [
+            0.7,
+            0.197058,
+            0.131013
+          ],
+          [
+            0.8,
+            0.022152,
+            0.109051
+          ]
+        ],
+        "confirmed": true,
+        "passesAll": true,
+        "stableBlocks": 4
+      },
+      "resource": {
+        "member": "LIMEOS/audio/se_adv/weapon_clash01.wav",
+        "nativeRate": 28000,
+        "ppm": 239,
+        "nativeSha256": "83a8d50887358e31ebfbd0defe814800025e9459743e787343db7cd2b016251d",
+        "preview": "preview/sounds/weapon_clash01.flac",
+        "previewSha256": "7bfd27753cb901556b8943abd4586f8f13c07f1c33a494885853679a60f246e8"
+      },
+      "unmixedFit": {
+        "origin": 520.6493125,
+        "raw": [
+          0.585411,
+          0.116826
+        ],
+        "firstDifference": [
+          0.807467,
+          0.115461
+        ],
+        "bestOther": 0.31109,
+        "fifths": [
+          [
+            0.969403,
+            0.114365
+          ],
+          [
+            0.982186,
+            0.113965
+          ],
+          [
+            0.966492,
+            0.112736
+          ],
+          [
+            0.982764,
+            0.118492
+          ],
+          [
+            0.544823,
+            0.117747
+          ]
+        ],
+        "indices": [
+          0,
+          2358,
+          3946,
+          6106,
+          7706,
+          41886
+        ],
+        "quarters": [
+          [
+            0.935331,
+            0.115242
+          ],
+          [
+            0.943883,
+            0.115383
+          ],
+          [
+            0.954977,
+            0.118339
+          ],
+          [
+            0.350961,
+            0.118336
+          ]
+        ]
+      }
+    },
+    "elsa_attack01@523.10046875": {
+      "measurement": {
+        "key": "elsa_attack01",
+        "at": 523.10046875,
+        "previous": true,
+        "originalIndex": 15,
+        "confirmed": true,
+        "method": "isolated"
+      },
+      "resource": {
+        "member": "LIMEOS/audio/se_adv/elsa_attack01.wav",
+        "nativeRate": 28000,
+        "ppm": 239,
+        "nativeSha256": "232848fe08faa7bcd6b832b5dcad0155170adf2bdd1dcd8009edff6888b8063a",
+        "preview": "preview/sounds/elsa_attack01.flac",
+        "previewSha256": "6ce958c96ca9cafb5b280c62658dc1ce3157cf4ae1575ce3a6baa70a91216895"
+      },
+      "unmixedFit": {
+        "origin": 523.10046875,
+        "raw": [
+          0.810565,
+          0.167645
+        ],
+        "firstDifference": [
+          0.746525,
+          0.138159
+        ],
+        "bestOther": 0.068135,
+        "fifths": [
+          [
+            0.791579,
+            0.151963
+          ],
+          [
+            0.943153,
+            0.146678
+          ],
+          [
+            0.936292,
+            0.13818
+          ],
+          [
+            0.873089,
+            0.124976
+          ],
+          [
+            0.495436,
+            0.129075
+          ]
+        ],
+        "indices": [
+          0,
+          15627,
+          15949,
+          16234,
+          16748,
+          78892
+        ],
+        "quarters": [
+          [
+            0.876056,
+            0.168631
+          ],
+          [
+            0.975705,
+            0.165963
+          ],
+          [
+            0.925631,
+            0.167035
+          ],
+          [
+            0.627244,
+            0.16895
+          ]
+        ]
+      }
+    }
+  },
+  "soundSource": {
+    "inventorySha256": "6b9e7347d5a513f8d02119e84543f9775d64438824ae458bedb45c59fb46ae0e",
+    "previousFitSha256": "e63f815402b504a9f43a94afbdfbd43b642b027ed61ccdf20b48df6e13f03456",
+    "repeatFitSha256": "5eab1a65458e97c1a580a66c9f7495bd63effa0da9887959e326f2ac62800171",
+    "agreedCount": 59
+  },
+  "soundMethod": "Independent continuous recording and resource decoding at 32 kHz, after a separate 8/16 kHz shortlist. Calibrate sub-millisecond source-clock drift by native sample rate (ppm is diagnostic only). Check full raw and first-difference peaks, four raw-energy and five first-difference energy partitions. Each pair is signed NCC and linear gain. The preview FLAC and original clip decode identically. A waveform shared with a second cue is tested jointly. Never replay a shared transient twice.",
+  "sceneId": 10250053,
+  "dataHead": "cf0ff0832fd4d5360504fd797afc70f7bdb30aad",
+  "batchId": "c31215a0085f807ed827",
+  "fieldCounts": {
+    "command": 4
+  }
+}

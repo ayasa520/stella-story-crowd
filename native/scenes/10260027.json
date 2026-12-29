@@ -197,7 +197,7 @@
       "bg_picture": "",
       "character": "live2d/AC_elsa01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_tameiki,face_hohoemu",
       "msg_character": "黒衣の女性",
       "msg_text": "虽然很对不起你们，不过情况改变了。所以，可以请你们去死吗？",
       "position": "",
@@ -293,7 +293,7 @@
       "bg_picture": "",
       "character": "live2d/AC_felt01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_odoroku,face_bikkuri",
       "msg_character": "フェルト",
       "msg_text": "该说开什么玩笑的是我吧！到底是怎么回事！",
       "position": "",
@@ -341,7 +341,7 @@
       "bg_picture": "",
       "character": "live2d/AC_rom01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_tameiki,face_normal",
       "msg_character": "ロム爺",
       "msg_text": "这状况……",
       "position": "",
@@ -389,7 +389,7 @@
       "bg_picture": "",
       "character": "live2d/AC_rom01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_shinken",
       "msg_character": "ロム爺",
       "msg_text": "——菲鲁特，我们走！",
       "position": "",
@@ -437,7 +437,7 @@
       "bg_picture": "",
       "character": "live2d/AC_felt01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_normal,face_ikaru02",
       "msg_character": "フェルト",
       "msg_text": "可是，罗姆爷……！",
       "position": "",
@@ -485,7 +485,7 @@
       "bg_picture": "",
       "character": "live2d/AC_rom01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_shinken",
       "msg_character": "ロム爺",
       "msg_text": "活着才有以后。那个女人就交给那个人解决，我们留在这里只会碍事！",
       "position": "",
@@ -533,7 +533,7 @@
       "bg_picture": "",
       "character": "live2d/AC_felt01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_tameiki,face_ikaru02",
       "msg_character": "フェルト",
       "msg_text": "可恶！给我记住，黑衣女！我绝对饶不了你！",
       "position": "",
@@ -557,12 +557,60 @@
             {
               "uniq_id": 1026002710121,
               "transition_id": 12101,
-              "next_scenario_id": 13,
+              "next_scenario_id": 88,
               "next_scenario_label": ""
             }
           ],
           "uniq_id": 1026002710121,
           "branch_id": 121,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
+      "bg_picture": "",
+      "character": "",
+      "character_image": "",
+      "motion": "",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 88,
+      "uniq_id": 1026002700088,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "SE,\"run01\"",
+        "",
+        ""
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1026002710881,
+              "transition_id": 88101,
+              "next_scenario_id": 13,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1026002710881,
+          "branch_id": 881,
           "type": 1,
           "quote_voice": "",
           "gain_points": [
@@ -965,7 +1013,7 @@
       "bg_picture": "",
       "character": "live2d/AC_elsa01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_shitanamezuri",
       "msg_character": "黒衣の女性",
       "msg_text": "我很期待哦，让我尽情享受吧。",
       "position": "",
@@ -981,7 +1029,7 @@
       "command": [
         "",
         "",
-        ""
+        "SE,\"elsa_attack01\""
       ],
       "branch_list": [
         {
@@ -1076,7 +1124,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "SE,\"weapon_clash01\"",
         ""
       ],
       "branch_list": [
@@ -1325,7 +1373,7 @@
             {
               "uniq_id": 1026002710281,
               "transition_id": 28101,
-              "next_scenario_id": 29,
+              "next_scenario_id": 89,
               "next_scenario_label": ""
             }
           ],
@@ -1346,10 +1394,58 @@
     },
     {
       "bg_music": "",
+      "bg_picture": "",
+      "character": "",
+      "character_image": "",
+      "motion": "",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 89,
+      "uniq_id": 1026002700089,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "",
+        "PlayFX,\"adv_ef_zangeki02\"\nSE,\"wilhelm_attack01\"",
+        ""
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1026002710891,
+              "transition_id": 89101,
+              "next_scenario_id": 29,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1026002710891,
+          "branch_id": 891,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
       "bg_picture": "bg/bg031b_stealshop",
       "character": "live2d/AC_elsa01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_odoroku",
       "msg_character": "エルザ",
       "msg_text": "——！",
       "position": "",
@@ -1373,7 +1469,7 @@
             {
               "uniq_id": 1026002710291,
               "transition_id": 29101,
-              "next_scenario_id": 30,
+              "next_scenario_id": 90,
               "next_scenario_label": ""
             }
           ],
@@ -1395,11 +1491,59 @@
     {
       "bg_music": "",
       "bg_picture": "",
+      "character": "",
+      "character_image": "",
+      "motion": "",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 90,
+      "uniq_id": 1026002700090,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "SE,\"weapon_pose01\"",
+        "Wait,250\nPlayFX,\"adv_ef_zangeki01\"\nSE,\"elsa_attack02\"",
+        ""
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1026002710901,
+              "transition_id": 90101,
+              "next_scenario_id": 30,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1026002710901,
+          "branch_id": 901,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
+      "bg_picture": "",
       "character": "live2d/AC_wilhelm01",
       "character_image": "",
       "motion": "",
       "msg_character": "ヴィルヘルム",
-      "msg_text": "……唔。喝啊啊！",
+      "msg_text": "……唔。——喝啊啊啊！",
       "position": "",
       "se": "",
       "talk_chara": "",
@@ -1411,7 +1555,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"weapon_clash01\"",
         "",
         ""
       ],
@@ -1421,7 +1565,7 @@
             {
               "uniq_id": 1026002710301,
               "transition_id": 30101,
-              "next_scenario_id": 31,
+              "next_scenario_id": 91,
               "next_scenario_label": ""
             }
           ],
@@ -1443,9 +1587,57 @@
     {
       "bg_music": "",
       "bg_picture": "",
-      "character": "live2d/AC_elsa01",
+      "character": "",
       "character_image": "",
       "motion": "",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 91,
+      "uniq_id": 1026002700091,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "",
+        "PlayFX,\"adv_ef_zangeki02\"\nSE,\"wilhelm_attack01\"",
+        ""
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1026002710911,
+              "transition_id": 91101,
+              "next_scenario_id": 31,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1026002710911,
+          "branch_id": 911,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
+      "bg_picture": "",
+      "character": "live2d/AC_elsa01",
+      "character_image": "",
+      "motion": "act_unazuku,face_hohoemu",
       "msg_character": "エルザ",
       "msg_text": "真棒，太棒了！不过，这样又如何呢？",
       "position": "",
@@ -1460,7 +1652,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "PlayFX,\"adv_ef_protect01\"\nSE,\"weapon_clash01\"",
         ""
       ],
       "branch_list": [
@@ -1469,12 +1661,60 @@
             {
               "uniq_id": 1026002710311,
               "transition_id": 31101,
-              "next_scenario_id": 32,
+              "next_scenario_id": 92,
               "next_scenario_label": ""
             }
           ],
           "uniq_id": 1026002710311,
           "branch_id": 311,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
+      "bg_picture": "",
+      "character": "",
+      "character_image": "",
+      "motion": "",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 92,
+      "uniq_id": 1026002700092,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "SE,\"weapon_pose01\"",
+        "SE,\"wilhelm_attack01\"\nWait,500\nPlayFX,\"adv_ef_zangeki01\"\nSE,\"elsa_attack02\"",
+        ""
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1026002710921,
+              "transition_id": 92101,
+              "next_scenario_id": 32,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1026002710921,
+          "branch_id": 921,
           "type": 1,
           "quote_voice": "",
           "gain_points": [
@@ -1517,7 +1757,7 @@
             {
               "uniq_id": 1026002710321,
               "transition_id": 32101,
-              "next_scenario_id": 33,
+              "next_scenario_id": 93,
               "next_scenario_label": ""
             }
           ],
@@ -1539,9 +1779,57 @@
     {
       "bg_music": "",
       "bg_picture": "",
-      "character": "live2d/AC_elsa01",
+      "character": "",
       "character_image": "",
       "motion": "",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 93,
+      "uniq_id": 1026002700093,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "",
+        "PlayFX,\"adv_ef_zangeki02\"\nSE,\"weapon_clash01\"",
+        ""
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1026002710931,
+              "transition_id": 93101,
+              "next_scenario_id": 33,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1026002710931,
+          "branch_id": 931,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
+      "bg_picture": "",
+      "character": "live2d/AC_elsa01",
+      "character_image": "",
+      "motion": "act_normal,face_ikaru",
       "msg_character": "エルザ",
       "msg_text": "唔……",
       "position": "",
@@ -1555,7 +1843,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "Wait,700\nSE,\"weapon_drop01\"\nWait,400",
         "",
         ""
       ],
@@ -1637,7 +1925,7 @@
       "bg_picture": "",
       "character": "live2d/AC_elsa01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_shinken",
       "msg_character": "エルザ",
       "msg_text": "……那可不行，不合我的性子。",
       "position": "",
@@ -1733,7 +2021,7 @@
       "bg_picture": "",
       "character": "live2d/AC_elsa01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_kuyasii",
       "msg_character": "エルザ",
       "msg_text": "唔！",
       "position": "",
@@ -1747,8 +2035,8 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
-        "",
+        "SE,\"weapon_clash01\"",
+        "Wait,100\nPlayFX,\"adv_ef_protect01\"\nSE,\"weapon_clash01\"\nWait,700\nSE,\"weapon_clash01\"",
         ""
       ],
       "branch_list": [
@@ -1781,7 +2069,7 @@
       "bg_picture": "",
       "character": "live2d/AC_elsa01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_egao",
       "msg_character": "エルザ",
       "msg_text": "……呵呵。",
       "position": "",
@@ -1805,12 +2093,60 @@
             {
               "uniq_id": 1026002710381,
               "transition_id": 38101,
-              "next_scenario_id": 39,
+              "next_scenario_id": 94,
               "next_scenario_label": ""
             }
           ],
           "uniq_id": 1026002710381,
           "branch_id": 381,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
+      "bg_picture": "",
+      "character": "",
+      "character_image": "",
+      "motion": "",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 94,
+      "uniq_id": 1026002700094,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "SE,\"wilhelm_attack01\"",
+        "Wait,300\nPlayFX,\"adv_ef_zangeki01\"\nSE,\"elsa_attack02\"",
+        ""
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1026002710941,
+              "transition_id": 94101,
+              "next_scenario_id": 39,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1026002710941,
+          "branch_id": 941,
           "type": 1,
           "quote_voice": "",
           "gain_points": [
@@ -1877,7 +2213,7 @@
       "bg_picture": "",
       "character": "live2d/AC_elsa01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_hohoemu",
       "msg_character": "エルザ",
       "msg_text": "以为我会让您逃掉吗？我们好不容易才靠得这么近呢。",
       "position": "",
@@ -1901,12 +2237,60 @@
             {
               "uniq_id": 1026002710401,
               "transition_id": 40101,
-              "next_scenario_id": 41,
+              "next_scenario_id": 95,
               "next_scenario_label": ""
             }
           ],
           "uniq_id": 1026002710401,
           "branch_id": 401,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
+      "bg_picture": "",
+      "character": "",
+      "character_image": "",
+      "motion": "",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 95,
+      "uniq_id": 1026002700095,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "SE,\"elsa_attack01\"\nWait,100\nSE,\"elsa_attack02\"",
+        "Wait,700\nPlayFX,\"adv_ef_protect01\"\nSE,\"weapon_clash01\"",
+        ""
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1026002710951,
+              "transition_id": 95101,
+              "next_scenario_id": 41,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1026002710951,
+          "branch_id": 951,
           "type": 1,
           "quote_voice": "",
           "gain_points": [
@@ -1939,7 +2323,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"weapon_clash01\"",
         "",
         ""
       ],
@@ -1973,7 +2357,7 @@
       "bg_picture": "",
       "character": "live2d/AC_elsa01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_hohoemu",
       "msg_character": "エルザ",
       "msg_text": "这样就势均力敌了……不，还是我稍占优势吧？无论如何，该结束了。",
       "position": "",
@@ -2117,7 +2501,7 @@
       "bg_picture": "",
       "character": "live2d/AC_elsa01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_ikaru",
       "msg_character": "エルザ",
       "msg_text": "正到精彩的地方，别来打扰。",
       "position": "",
@@ -2179,8 +2563,8 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
-        "",
+        "SE,\"weapon_pose01\"",
+        "PlayFX,\"adv_ef_zangeki01\"\nSE,\"elsa_attack02\"\nWait,1000\nSE,\"weapon_stab01\"",
         ""
       ],
       "branch_list": [
@@ -2227,7 +2611,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"fall_down\"\nWait,1500",
         "",
         ""
       ],
@@ -2257,7 +2641,7 @@
       ]
     },
     {
-      "bg_music": "",
+      "bg_music": "bgm_adv_fuon03_cd2_20",
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
@@ -2307,7 +2691,7 @@
     {
       "bg_music": "",
       "bg_picture": "",
-      "character": "",
+      "character": "live2d/AC_wilhelm01",
       "character_image": "",
       "motion": "",
       "msg_character": "ヴィルヘルム",
@@ -2405,7 +2789,7 @@
       "bg_picture": "",
       "character": "live2d/AC_elsa01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_tameiki,face_normal",
       "msg_character": "エルザ",
       "msg_text": "是你不好哦……？非要来破坏这么美好的时光。",
       "position": "",
@@ -2549,9 +2933,9 @@
       "bg_picture": "",
       "character": "live2d/AC_elsa01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_egao",
       "msg_character": "エルザ",
-      "msg_text": "多么漂亮的红色……来，继续战斗吧。也让我看看您的颜色。",
+      "msg_text": "多么漂亮的红色……来，继续战斗吧。也让我看看您的颜色……",
       "position": "",
       "se": "",
       "talk_chara": "",
@@ -2611,8 +2995,8 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
-        "",
+        "SE,\"elsa_attack01\"",
+        "Wait,300\nPlayFX,\"adv_ef_zangeki01\"\nSE,\"elsa_attack02\"",
         ""
       ],
       "branch_list": [
@@ -2707,8 +3091,8 @@
       "scenario_type": 1,
       "battle_stage_id": 0,
       "command": [
-        "",
-        "",
+        "SE,\"elsa_attack01\"",
+        "Wait,450\nPlayFX,\"adv_ef_protect01\"\nSE,\"weapon_clash01\"",
         ""
       ],
       "branch_list": [
@@ -2804,7 +3188,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "SE,\"weapon_clash01\"",
         ""
       ],
       "branch_list": [
@@ -2851,7 +3235,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"elsa_attack01\"",
         "",
         ""
       ],
@@ -2885,7 +3269,7 @@
       "bg_picture": "",
       "character": "live2d/AC_elsa01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_hohoemu",
       "msg_character": "エルザ",
       "msg_text": "慢慢地……慢慢地，一点一点地……身上的热气逐渐散去……",
       "position": "",
@@ -2981,7 +3365,7 @@
       "bg_picture": "",
       "character": "live2d/AC_elsa01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_tameiki,face_hohoemu",
       "msg_character": "エルザ",
       "msg_text": "然后，忽然熄灭，一切结束。",
       "position": "",
@@ -3332,7 +3716,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "SE,\"water_splash01\"\nPlayFX,\"adv_ef_splashes\"",
         ""
       ],
       "branch_list": [
@@ -3619,7 +4003,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"walk01\"",
         "",
         ""
       ],
@@ -3667,7 +4051,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"run01\"",
         "",
         ""
       ],
@@ -3701,7 +4085,7 @@
       "bg_picture": "",
       "character": "live2d/AC_emilia01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_normal,face_shinken",
       "msg_character": "サテラ",
       "msg_text": "…………",
       "position": "",
@@ -3893,7 +4277,7 @@
       "bg_picture": "",
       "character": "live2d/AC_emilia01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_normal,face_shinken",
       "msg_character": "サテラ",
       "msg_text": "你……到底是什么意思？",
       "position": "",
@@ -3989,7 +4373,7 @@
       "bg_picture": "",
       "character": "live2d/AC_emilia01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_shinken",
       "msg_character": "銀髪の少女",
       "msg_text": "我不知道你是谁，但你居然用『嫉妒魔女』的名字叫我，到底是什么意思！？",
       "position": "",

@@ -116,7 +116,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "SE,\"knock_door01\"",
         ""
       ],
       "branch_list": [
@@ -245,7 +245,7 @@
       "bg_picture": "",
       "character": "live2d/AC_rom01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_nayamu",
       "msg_character": "ロム爺",
       "msg_text": "老夫也没听说详情，想来是菲鲁特的委托人吧。",
       "position": "",
@@ -317,7 +317,7 @@
             {
               "uniq_id": 1026002610071,
               "transition_id": 7101,
-              "next_scenario_id": 8,
+              "next_scenario_id": 26,
               "next_scenario_label": ""
             }
           ],
@@ -339,9 +339,57 @@
     {
       "bg_music": "",
       "bg_picture": "",
-      "character": "live2d/AC_felt01",
+      "character": "",
       "character_image": "",
       "motion": "",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 26,
+      "uniq_id": 1026002600026,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "SE,\"door_open01\"",
+        "",
+        ""
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1026002610261,
+              "transition_id": 26101,
+              "next_scenario_id": 8,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1026002610261,
+          "branch_id": 261,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
+      "bg_picture": "",
+      "character": "live2d/AC_felt01",
+      "character_image": "",
+      "motion": "act_unazuku,face_normal",
       "msg_character": "フェルト",
       "msg_text": "果然是我的客人。",
       "position": "",
@@ -387,9 +435,9 @@
     {
       "bg_music": "bgm_adv_fuon02_cd2_14",
       "bg_picture": "",
-      "character": "",
+      "character": "live2d/AC_elsa01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_tameiki,face_hohoemu",
       "msg_character": "黒衣の女性",
       "msg_text": "无关的人似乎有点多呢。",
       "position": "",
@@ -403,8 +451,8 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
-        "",
+        "SE,\"walk01\"\nWait,180\nSE,\"walk01\"",
+        "Wait,1000",
         ""
       ],
       "branch_list": [
@@ -452,7 +500,7 @@
       "bg_picture": "",
       "character": "live2d/AC_elsa01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_hohoemu",
       "msg_character": "黒衣の女性",
       "msg_text": "不好意思，无关的人还是……对吧？",
       "position": "",
@@ -498,9 +546,9 @@
     {
       "bg_music": "",
       "bg_picture": "",
-      "character": "",
+      "character": "live2d/AC_rom01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_normal",
       "msg_character": "ロム爺",
       "msg_text": "这小子已经在和菲鲁特交涉了。也就是说，是你的竞争对手。",
       "position": "",
@@ -563,7 +611,7 @@
       "bg_picture": "",
       "character": "live2d/AC_rom01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_tameiki,face_shinken",
       "msg_character": "ロム爺",
       "msg_text": "别说这种天真的话。相信老夫的眼光，堂堂正正地谈就是了。",
       "position": "",
@@ -611,7 +659,7 @@
       "bg_picture": "",
       "character": "live2d/AC_felt01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_hohoemu",
       "msg_character": "フェルト",
       "msg_text": "好了，约好的东西就在这里。是这个没错吧？",
       "position": "",
@@ -674,7 +722,7 @@
       "bg_picture": "",
       "character": "live2d/AC_felt01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_odoroku",
       "msg_character": "フェルト",
       "msg_text": "哈？小哥，你连见都没见过就想要？真搞不懂。",
       "position": "",
@@ -1058,7 +1106,7 @@
       "bg_picture": "",
       "character": "live2d/AC_elsa01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_normal,face_hohoemu",
       "msg_character": "黒衣の女性",
       "msg_text": "什么嘛，原来你们是相关人士啊。",
       "position": "",
@@ -1120,7 +1168,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"weapon_pose01\"",
         "",
         ""
       ],
@@ -1168,7 +1216,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"push01\"\nWait,180\nSE,\"elsa_attack01\"\nWait,600\nPlayFX,\"adv_ef_zangeki02\"\nSE,\"weapon_clash01\"",
         "",
         ""
       ],
@@ -1202,7 +1250,7 @@
       "bg_picture": "",
       "character": "live2d/AC_elsa01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_normal,face_shitanamezuri",
       "msg_character": "黒衣の女性",
       "msg_text": "果然和我想的一样，你身手很好呢。看来能好好享受一番了。",
       "position": "",
@@ -1216,7 +1264,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"tumble01\"",
         "",
         ""
       ],

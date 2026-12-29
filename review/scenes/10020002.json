@@ -421,7 +421,6 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -440,7 +439,6 @@
             "bg_picture",
             "character_image",
             "command",
-            "motion",
             "native_array_order",
             "original_scenario_id",
             "position",
@@ -674,6 +672,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-audio-frames-20261219.json",
               "node": 4
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p09-10020002-subaru-alley-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-09",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-subaru-alley-20261229.json",
+              "node": 4
+            }
           }
         ]
       }
@@ -742,6 +751,13 @@
           "severity": "warning",
           "message": "Some text evidence still needs visual review.",
           "scenarioId": 5
+        },
+        {
+          "code": "studio_extension_unmapped",
+          "severity": "blocker",
+          "scenarioId": 5,
+          "field": "actors",
+          "message": "此项演出在工作台预览中生效，尚未确认原生脚本的等价写法。"
         }
       ],
       "branches": [
@@ -789,6 +805,94 @@
               "recordingId": "bili-capital-09",
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-source-review-20261219.json",
               "node": 5
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p09-10020002-three-men-20261229/performance.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-09",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-three-men-20261229.json",
+              "node": 5,
+              "originalCommandPhaseRecovered": false
+            }
+          },
+          {
+            "packet": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-three-men-20261229.json",
+            "fields": [
+              "studioExtensions"
+            ],
+            "evidence": {
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-three-men-20261229.json",
+              "node": 5,
+              "recordingId": "bili-capital-09",
+              "key": "s10020002-p09-at0171",
+              "studioFields": [
+                "actors"
+              ]
+            }
+          }
+        ]
+      },
+      "studioExtensions": {
+        "actors": [
+          {
+            "model": "ton01",
+            "body": "",
+            "face": "",
+            "extra_motions": [],
+            "placement": {
+              "x": 0.8367601037025452,
+              "y": 0.8509820103645325,
+              "scale": 0.0001263039983736392,
+              "rotation": -0.0251478304836515
+            },
+            "speaking": false,
+            "evidence": {
+              "time": 170.999513,
+              "method": "P09 full entrance matched to registered P04 group",
+              "score": 0.99702,
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-three-men-20261229.json"
+            }
+          },
+          {
+            "model": "chin01",
+            "body": "",
+            "face": "",
+            "extra_motions": [],
+            "placement": {
+              "x": 0.4722846746444702,
+              "y": 0.8855054378509521,
+              "scale": 0.00011305480294217367,
+              "rotation": 0.006859688550954654
+            },
+            "speaking": false,
+            "evidence": {
+              "time": 170.999513,
+              "method": "P09 full entrance matched to registered P04 group",
+              "score": 0.99736,
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-three-men-20261229.json"
+            }
+          },
+          {
+            "model": "kan01",
+            "body": "",
+            "face": "",
+            "extra_motions": [],
+            "placement": {
+              "x": 0.16947132349014282,
+              "y": 0.9303556680679321,
+              "scale": 7.817216571730648e-05,
+              "rotation": 0.0007378025454636288
+            },
+            "speaking": false,
+            "evidence": {
+              "time": 170.999513,
+              "method": "P09 full entrance matched to registered P04 group",
+              "score": 0.99815,
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-three-men-20261229.json"
             }
           }
         ]
@@ -838,7 +942,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -1165,6 +1269,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-source-review-20261219.json",
               "node": 6
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p09-10020002-alley-thugs-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-09",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-alley-thugs-20261229.json",
+              "node": 6
+            }
           }
         ]
       }
@@ -1198,7 +1313,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -1439,6 +1554,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-source-review-20261219.json",
               "node": 7
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p09-10020002-alley-thugs-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-09",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-alley-thugs-20261229.json",
+              "node": 7
+            }
           }
         ]
       }
@@ -1486,7 +1612,8 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
+        "motion.face",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -1814,6 +1941,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-source-review-20261219.json",
               "node": 8
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p09-10020002-alley-thugs-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-09",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-alley-thugs-20261229.json",
+              "node": 8
+            }
           }
         ]
       }
@@ -1863,7 +2001,8 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
+        "motion.face",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -2110,6 +2249,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-source-review-20261219.json",
               "node": 9
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p09-10020002-alley-thugs-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-09",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-alley-thugs-20261229.json",
+              "node": 9
+            }
           }
         ]
       }
@@ -2143,7 +2293,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -2432,6 +2582,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-source-review-20261219.json",
               "node": 10
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p09-10020002-alley-thugs-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-09",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-alley-thugs-20261229.json",
+              "node": 10
+            }
           }
         ]
       }
@@ -2465,7 +2626,8 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
+        "motion.face",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -2704,6 +2866,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-source-review-20261219.json",
               "node": 11
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p09-10020002-alley-thugs-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-09",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-alley-thugs-20261229.json",
+              "node": 11
+            }
           }
         ]
       }
@@ -2737,7 +2910,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -2978,6 +3151,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-source-review-20261219.json",
               "node": 12
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p09-10020002-subaru-alley-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-09",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-subaru-alley-20261229.json",
+              "node": 12
+            }
           }
         ]
       }
@@ -3124,7 +3308,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -3369,6 +3553,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-source-review-20261219.json",
               "node": 14
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p09-10020002-subaru-alley-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-09",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-subaru-alley-20261229.json",
+              "node": 14
+            }
           }
         ],
         "sourceCorrections": [
@@ -3474,6 +3669,20 @@
           "severity": "warning",
           "message": "Some text evidence still needs visual review.",
           "scenarioId": 15
+        },
+        {
+          "code": "studio_extension_unmapped",
+          "severity": "blocker",
+          "scenarioId": 15,
+          "field": "actors",
+          "message": "此项演出在工作台预览中生效，尚未确认原生脚本的等价写法。"
+        },
+        {
+          "code": "studio_extension_unmapped",
+          "severity": "blocker",
+          "scenarioId": 15,
+          "field": "fx_emission_times",
+          "message": "此项演出在工作台预览中生效，尚未确认原生脚本的等价写法。"
         }
       ],
       "branches": [
@@ -3499,9 +3708,10 @@
               "ocrReviewReasons": [
                 "low_confidence"
               ],
-              "nextStableKey": "s10020002-p09-at0303",
-              "basis": "Consecutive fixed recording anchors inside one manually identified scene.",
-              "recordingId": "bili-capital-09"
+              "nextStableKey": "s10020002-p09-stage-after-15",
+              "basis": "The trio have left by 300.456 s. A separate horizontal shake in the vacant alley coincides with the fall. The second advance leads to Subaru. The impact emission schedule belongs only to the prior group.",
+              "recordingId": "bili-capital-09",
+              "visualProof": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-empty-alley-20261229.json"
             }
           ],
           "gainPointsRecovered": false
@@ -3524,7 +3734,101 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-bgm-entry-20261219.json",
               "node": 15
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p09-10020002-three-men-20261229/performance.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-09",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-three-men-20261229.json",
+              "node": 15,
+              "originalCommandPhaseRecovered": false
+            }
+          },
+          {
+            "packet": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-three-men-20261229.json",
+            "fields": [
+              "studioExtensions"
+            ],
+            "evidence": {
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-three-men-20261229.json",
+              "node": 15,
+              "recordingId": "bili-capital-09",
+              "key": "s10020002-p09-at0299",
+              "studioFields": [
+                "actors",
+                "fx_emission_times"
+              ]
+            }
           }
+        ]
+      },
+      "studioExtensions": {
+        "actors": [
+          {
+            "model": "ton01",
+            "body": "act_bikkuri",
+            "face": "face_bikkuri",
+            "extra_motions": [],
+            "placement": {
+              "x": 0.843672513961792,
+              "y": 0.8623871803283691,
+              "scale": 0.00012946484179693482,
+              "rotation": 0.017780563435321483
+            },
+            "speaking": false,
+            "evidence": {
+              "time": 298.999149,
+              "method": "P09 full entrance matched to registered P04 group",
+              "score": 0.99254,
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-three-men-20261229.json"
+            }
+          },
+          {
+            "model": "chin01",
+            "body": "act_bikkuri",
+            "face": "face_bikkuri",
+            "extra_motions": [],
+            "placement": {
+              "x": 0.47765305638313293,
+              "y": 0.8799305558204651,
+              "scale": 0.00011241332871128975,
+              "rotation": -0.004183696428790542
+            },
+            "speaking": false,
+            "evidence": {
+              "time": 298.999149,
+              "method": "P09 full entrance matched to registered P04 group",
+              "score": 0.99675,
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-three-men-20261229.json"
+            }
+          },
+          {
+            "model": "kan01",
+            "body": "act_bikkuri",
+            "face": "face_bikkuri",
+            "extra_motions": [],
+            "placement": {
+              "x": 0.17161060869693756,
+              "y": 0.9237862825393677,
+              "scale": 7.618303612541288e-05,
+              "rotation": -0.011938638016192143
+            },
+            "speaking": false,
+            "evidence": {
+              "time": 298.999149,
+              "method": "P09 full entrance matched to registered P04 group",
+              "score": 0.99746,
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-three-men-20261229.json"
+            }
+          }
+        ],
+        "fx_emission_times": [
+          0,
+          600,
+          1434
         ]
       }
     },
@@ -3574,7 +3878,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -3817,6 +4121,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p09-10020002-subaru-alley-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-09",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-subaru-alley-20261229.json",
+              "node": 16
+            }
           }
         ]
       }
@@ -3850,7 +4165,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -4091,6 +4406,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-source-review-20261219.json",
               "node": 17
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p09-10020002-subaru-alley-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-09",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-subaru-alley-20261229.json",
+              "node": 17
+            }
           }
         ]
       }
@@ -4154,7 +4480,7 @@
         "bg_music",
         "bg_picture",
         "character_image",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_command_phase",
         "original_scenario_id",
@@ -4533,6 +4859,17 @@
                 ]
               }
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p09-10020002-subaru-alley-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-09",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-subaru-alley-20261229.json",
+              "node": 18
+            }
           }
         ]
       }
@@ -4566,7 +4903,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -4810,6 +5147,17 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-source-review-20261219.json",
               "node": 19
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p09-10020002-subaru-alley-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-09",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-subaru-alley-20261229.json",
+              "node": 19
+            }
           }
         ]
       }
@@ -4857,7 +5205,7 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
+        "motion.extra",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -5139,9 +5487,108 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p12-10020002-voices-20261219.json",
               "node": 20
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p12-10020002-subaru-reply-20261229/fields.json",
+            "fields": [
+              "motion"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-12",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p12-10020002-subaru-reply-20261229.json",
+              "node": 20
+            }
           }
         ]
       }
+    },
+    "21": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10020002-p09-stage-after-15",
+      "sourceText": "",
+      "translation": "未設定",
+      "sourceSpeaker": "未設定",
+      "recordings": [
+        {
+          "segmentId": "p09-s10020002",
+          "recordingId": "bili-capital-09",
+          "sourceVideo": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/09-remote-qn32.mp4",
+          "sourceSha256": "5c983351b6eea1cc89344669b3db2984908e9ac38b516a906bedfeff4519163f",
+          "start": 300.689,
+          "end": 301.789,
+          "sourceAnchorSeconds": 300.923,
+          "visualTime": 300.923,
+          "visualReviewer": "Independent source reviews",
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-empty-alley-20261229.json"
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [
+        {
+          "code": "performance_unrecovered",
+          "severity": "warning",
+          "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+          "scenarioId": 21,
+          "fields": [
+            "bg_music",
+            "bg_picture",
+            "character",
+            "character_image",
+            "command",
+            "motion",
+            "native_array_order",
+            "original_command_phase",
+            "original_scenario_id",
+            "position",
+            "se",
+            "talk_chara",
+            "video",
+            "voice"
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "branchId": 211,
+          "stableKey": "s10020002-p09-stage-after-15-next",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "gainPointsRecovered": false,
+          "evidence": [
+            {
+              "segmentId": "p09-s10020002",
+              "recordingId": "bili-capital-09",
+              "sourceVideo": "/home/rikka/Projects/stella/data/native_recovery/royal-capital-20261110/source-quality/09-remote-qn32.mp4",
+              "sourceSha256": "5c983351b6eea1cc89344669b3db2984908e9ac38b516a906bedfeff4519163f",
+              "start": 300.689,
+              "end": 301.789,
+              "sourceAnchorSeconds": 300.923,
+              "visualTime": 300.923,
+              "visualReviewer": "Independent source reviews",
+              "evidence": "review/restoration-audits/royal-capital-20261111-repair/p09-10020002-empty-alley-20261229.json",
+              "nextStableKey": "s10020002-p09-at0303",
+              "basis": "The trio have left by 300.456 s. A separate horizontal shake in the vacant alley coincides with the fall. The second advance leads to Subaru. The impact emission schedule belongs only to the prior group."
+            }
+          ]
+        }
+      ]
     }
   },
   "issues": [
@@ -5232,7 +5679,6 @@
         "bg_picture",
         "character_image",
         "command",
-        "motion",
         "native_array_order",
         "original_scenario_id",
         "position",
@@ -5266,6 +5712,13 @@
       "severity": "warning",
       "message": "Some text evidence still needs visual review.",
       "scenarioId": 5
+    },
+    {
+      "code": "studio_extension_unmapped",
+      "severity": "blocker",
+      "scenarioId": 5,
+      "field": "actors",
+      "message": "此项演出在工作台预览中生效，尚未确认原生脚本的等价写法。"
     },
     {
       "code": "performance_unrecovered",
@@ -5513,6 +5966,42 @@
       "scenarioId": 15
     },
     {
+      "code": "studio_extension_unmapped",
+      "severity": "blocker",
+      "scenarioId": 15,
+      "field": "actors",
+      "message": "此项演出在工作台预览中生效，尚未确认原生脚本的等价写法。"
+    },
+    {
+      "code": "studio_extension_unmapped",
+      "severity": "blocker",
+      "scenarioId": 15,
+      "field": "fx_emission_times",
+      "message": "此项演出在工作台预览中生效，尚未确认原生脚本的等价写法。"
+    },
+    {
+      "code": "performance_unrecovered",
+      "severity": "warning",
+      "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+      "scenarioId": 21,
+      "fields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ]
+    },
+    {
       "code": "performance_unrecovered",
       "severity": "warning",
       "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
@@ -5727,6 +6216,11 @@
       "stableKey": "s10020002-p09-at0299",
       "scenarioId": 15,
       "order": 3090.0
+    },
+    {
+      "stableKey": "s10020002-p09-stage-after-15",
+      "scenarioId": 21,
+      "order": 3110.0
     },
     {
       "stableKey": "s10020002-p09-at0303",

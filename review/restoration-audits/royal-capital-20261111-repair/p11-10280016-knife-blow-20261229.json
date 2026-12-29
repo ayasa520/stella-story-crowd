@@ -1,0 +1,1149 @@
+{
+  "recordingId": "bili-capital-11",
+  "sourceFile": "11 7本篇Ver拉姆 「只属于两个人的奋斗」.mp4",
+  "sourceSha256": "bbd6cb2936a937540d679b67b8a9e4f0a40e38cda0fc8c0442ff5e49bc63f876",
+  "findings": {
+    "19": {
+      "command": {
+        "previous": [
+          "",
+          "",
+          ""
+        ],
+        "applied": [
+          "",
+          "",
+          "PlayFX,\"adv_ef_flash02\"\nSE,\"elsa_attack01\""
+        ],
+        "basis": "The white pulse covers Elsa during her last words. Her outline returns before the cut.",
+        "originalCommandPhaseRecovered": false
+      }
+    },
+    "20": {
+      "command": {
+        "previous": [
+          "",
+          "",
+          ""
+        ],
+        "applied": [
+          "",
+          "Quake,\"CardQuake\"\nPlayFX,\"adv_ef_foot_attack_01\"\nSE,\"knife_woodhit01\"",
+          ""
+        ],
+        "basis": "Subaru is already visible when the room moves. The two low fans of gold streaks and round white flecks share the knife impact. This is separate from the preceding white pulse.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "originalCsvRecovered": false,
+  "fullSceneAccepted": false,
+  "clientPlaybackVerified": false,
+  "continuousReview": [
+    {
+      "scenarioId": 19,
+      "sourceText": "どちらにせよ、時間切れよ",
+      "start": 544.356,
+      "end": 545.389,
+      "frameCount": 32,
+      "observed": "Elsa is obscured by white behind the HUD and speech balloon. Her silhouette returns before the cut. The walls settle at the same coordinates after the flash.",
+      "reviewSha256": "1a3842379d5bb9261fbde859f9d5ce88c6537a18c860f836b1fe9bc13b2ec01e",
+      "sequenceSha256": "33b8ac1355e9b6bebac57909fd0a7a2933976c9793cd83e6d6a73202150024ed",
+      "format": "bgr24",
+      "frameBounds": [
+        2230,
+        2261
+      ],
+      "timeBase": [
+        1,
+        16000
+      ],
+      "ptsBounds": [
+        8709696,
+        8726224
+      ],
+      "frameHashes": [
+        "2e9643dd278859b901a32fd629e2c07c92033a0c5a77e74213248af28eb64970",
+        "795919754c19c5fd21d345b4bfd00a14a3471a68def9f2d537ccbea57a829a84"
+      ],
+      "reportSha256": "1dd9b48335ccdf76eb6dc1d4124e760fae36ea76150d8c65f0b6de3030ef14a0",
+      "supplementalChecksums": [
+        "85d11ebac3cd3b1df74f2b184ea85b2227cd76245706b78b8af2ae7040dcaf38"
+      ],
+      "affected": [
+        18,
+        19,
+        20
+      ],
+      "entrances": [
+        {
+          "scenarios": [
+            18,
+            19
+          ],
+          "actor": "live2d/AC_elsa01",
+          "appearance": {
+            "first": 2028,
+            "last": 2253,
+            "start": 537.622,
+            "end": 545.122,
+            "count": 226,
+            "firstChunkFrame": "6.228",
+            "lastChunkFrame": "7.153"
+          },
+          "note": "Elsa is present at the speech switch and briefly covered by a flash. She reappears before the cut.",
+          "intervalBeforeEntry": {
+            "first": 2023,
+            "last": 2027,
+            "start": 537.456,
+            "end": 537.589,
+            "count": 5,
+            "firstChunkFrame": "6.223",
+            "lastChunkFrame": "6.227"
+          }
+        },
+        {
+          "scenarios": [
+            20
+          ],
+          "actor": "live2d/AC_subaru01",
+          "appearance": {
+            "first": 2259,
+            "last": 2351,
+            "start": 545.322,
+            "end": 548.389,
+            "count": 93,
+            "firstChunkFrame": "7.159",
+            "lastChunkFrame": "7.251"
+          },
+          "note": "Subaru enters before the impact, the whole field moves laterally. Amber streaks cluster at the lower edge.",
+          "intervalBeforeEntry": {
+            "first": 2254,
+            "last": 2258,
+            "start": 545.156,
+            "end": 545.289,
+            "count": 5,
+            "firstChunkFrame": "7.154",
+            "lastChunkFrame": "7.158"
+          }
+        }
+      ],
+      "triggerPhase": "over the last line of #19, prior to #20",
+      "previousScenarioId": 18,
+      "nextScenarioId": 20,
+      "triggerScenarioId": 19,
+      "phenomena": [
+        {
+          "first": 2234,
+          "last": 2237,
+          "start": 544.489,
+          "end": 544.589,
+          "count": 4,
+          "firstChunkFrame": "7.134",
+          "lastChunkFrame": "7.137",
+          "kind": "white",
+          "observed": "Near-total whiteout under the HUD."
+        },
+        {
+          "first": 2238,
+          "last": 2248,
+          "start": 544.622,
+          "end": 544.956,
+          "count": 11,
+          "firstChunkFrame": "7.138",
+          "lastChunkFrame": "7.148",
+          "kind": "recovery",
+          "observed": "Elsa reappears under receding white."
+        },
+        {
+          "first": 2254,
+          "last": 2258,
+          "start": 545.156,
+          "end": 545.289,
+          "count": 5,
+          "firstChunkFrame": "7.154",
+          "lastChunkFrame": "7.158",
+          "kind": "vacant",
+          "observed": "Brief gap between the two silhouettes."
+        }
+      ],
+      "panels": [
+        {
+          "scenarioId": 18,
+          "sourceText": "優しいのね。いえ、甘い。青いのかしら？",
+          "sourceSpeaker": "黒衣の女性",
+          "model": "live2d/AC_elsa01",
+          "stableKey": "s10280016-p11-at0539",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10280016/panels/18.png",
+            "sha256": "f46213012299895d57a27b63d06816b83925a384308c0f7bb7464272c3e9be51"
+          },
+          "frame": 2137,
+          "frameSha256": "b5abc43d53699b4cec243664db586a8abf554cbe3aeb5db0887373e955ecce29",
+          "seconds": 541.256,
+          "measuredPanel": {
+            "first": 2040,
+            "last": 2149,
+            "start": 538.022,
+            "end": 541.656,
+            "count": 110,
+            "firstChunkFrame": "6.240",
+            "lastChunkFrame": "7.049"
+          }
+        },
+        {
+          "scenarioId": 19,
+          "sourceText": "どちらにせよ、時間切れよ",
+          "sourceSpeaker": "黒衣の女性",
+          "model": "live2d/AC_elsa01",
+          "stableKey": "s10280016-p11-at0542",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10280016/panels/19.png",
+            "sha256": "77e5a160b5cb0c27a469bdd3839f8d5a49fa4d0089fab33e713ace52aabcb805"
+          },
+          "frame": 2242,
+          "frameSha256": "bbcb83ed88d17b90bf0aad3fcd98897d35bd000ac3e7849a26d6ade7f4cd7415",
+          "seconds": 544.756,
+          "measuredPanel": {
+            "first": 2154,
+            "last": 2253,
+            "start": 541.822,
+            "end": 545.122,
+            "count": 100,
+            "firstChunkFrame": "7.054",
+            "lastChunkFrame": "7.153"
+          }
+        },
+        {
+          "scenarioId": 20,
+          "sourceText": "――ッ！ ぐああああ！！",
+          "sourceSpeaker": "スバル",
+          "model": "live2d/AC_subaru01",
+          "stableKey": "s10280016-p11-at0546",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10280016/panels/20.png",
+            "sha256": "2f46970d75daf77f99d2c0d652ee4040a8df890b57d242fe320a133ce5825536"
+          },
+          "frame": 2332,
+          "frameSha256": "a9dae70009e8c327c6facd793e040efa57db8281d28f63d26f81b0546c52712d",
+          "seconds": 547.756,
+          "measuredPanel": {
+            "first": 2273,
+            "last": 2350,
+            "start": 545.789,
+            "end": 548.356,
+            "count": 78,
+            "firstChunkFrame": "7.173",
+            "lastChunkFrame": "7.250"
+          }
+        }
+      ],
+      "firstFrameSha256": "2e9643dd278859b901a32fd629e2c07c92033a0c5a77e74213248af28eb64970",
+      "lastFrameSha256": "795919754c19c5fd21d345b4bfd00a14a3471a68def9f2d537ccbea57a829a84",
+      "candidates": [
+        "adv_ef_flash02"
+      ],
+      "method": "Direct yuv420p native frames, non-resampled PTS and all frame hashes. Read the full ordered contact and inspect shorter native windows as needed. The light panel interval marks luma above the text box threshold and is independent of the actor. First and last readable silhouettes are manual limits within the fades, approximate to one or two frames. A held pose can span panels. The mapped cue owner and phase are visible equivalents. Authored invocation and delays are unknown."
+    },
+    {
+      "scenarioId": 20,
+      "sourceText": "――ッ！ ぐああああ！！",
+      "start": 545.122,
+      "end": 546.022,
+      "frameCount": 28,
+      "observed": "Subaru appears before the shake. Both walls and the body shift together. Gold oblique streaks and white round flecks flare from the lower edge. The six active native layers, placement and order agree with the foot impact cue.",
+      "reviewSha256": "1a3842379d5bb9261fbde859f9d5ce88c6537a18c860f836b1fe9bc13b2ec01e",
+      "sequenceSha256": "33b8ac1355e9b6bebac57909fd0a7a2933976c9793cd83e6d6a73202150024ed",
+      "format": "bgr24",
+      "frameBounds": [
+        2253,
+        2280
+      ],
+      "timeBase": [
+        1,
+        16000
+      ],
+      "ptsBounds": [
+        8721952,
+        8736352
+      ],
+      "frameHashes": [
+        "51fc978dae7891540fa1fd5f7ee2f666bf7e337475d463e25043e0d4cd5e11ee",
+        "9fc578d033185b691af114e654fabb082dbc84ec67201f28146b05f2833f3a64"
+      ],
+      "reportSha256": "986ebceaf9dac36752a3ee7cd60dd335272c87f55ff04124202ed1ac73cce053",
+      "supplementalChecksums": [
+        "e9f2b833fc979d3ddc2fc5a7d26ed7b716e69741845c1a46534bf50c1dcdfb12",
+        "0c1ca757b4e14c7fd2b6291e4d483f1aa56f47ed6df2f36716aa4154ec24bbab",
+        "f1e124a528b152234d9cc652f4e4c953977185ec50b5a6a263aded601968ce51",
+        "1036101a6737b4aed0b03278884deb3b5e862fd7f3e599e5e354e1d29484408b"
+      ],
+      "affected": [
+        19,
+        20,
+        21
+      ],
+      "entrances": [
+        {
+          "scenarios": [
+            18,
+            19
+          ],
+          "actor": "live2d/AC_elsa01",
+          "appearance": {
+            "first": 2028,
+            "last": 2253,
+            "start": 537.622,
+            "end": 545.122,
+            "count": 226,
+            "firstChunkFrame": "6.228",
+            "lastChunkFrame": "7.153"
+          },
+          "note": "Elsa is present at the speech switch and briefly covered by a flash. She reappears before the cut.",
+          "intervalBeforeEntry": {
+            "first": 2023,
+            "last": 2027,
+            "start": 537.456,
+            "end": 537.589,
+            "count": 5,
+            "firstChunkFrame": "6.223",
+            "lastChunkFrame": "6.227"
+          }
+        },
+        {
+          "scenarios": [
+            20
+          ],
+          "actor": "live2d/AC_subaru01",
+          "appearance": {
+            "first": 2259,
+            "last": 2351,
+            "start": 545.322,
+            "end": 548.389,
+            "count": 93,
+            "firstChunkFrame": "7.159",
+            "lastChunkFrame": "7.251"
+          },
+          "note": "Subaru enters before the impact, the whole field moves laterally. Amber streaks cluster at the lower edge.",
+          "intervalBeforeEntry": {
+            "first": 2254,
+            "last": 2258,
+            "start": 545.156,
+            "end": 545.289,
+            "count": 5,
+            "firstChunkFrame": "7.154",
+            "lastChunkFrame": "7.158"
+          }
+        },
+        {
+          "scenarios": [
+            21
+          ],
+          "actor": "live2d/AC_ram01",
+          "appearance": {
+            "first": 2357,
+            "last": 2473,
+            "start": 548.589,
+            "end": 552.456,
+            "count": 117,
+            "firstChunkFrame": "7.257",
+            "lastChunkFrame": "8.073"
+          },
+          "note": "Ram disappears, leaving a long clear view of the vacant room.",
+          "intervalBeforeEntry": {
+            "first": 2352,
+            "last": 2356,
+            "start": 548.422,
+            "end": 548.556,
+            "count": 5,
+            "firstChunkFrame": "7.252",
+            "lastChunkFrame": "7.256"
+          }
+        }
+      ],
+      "triggerPhase": "after #19 leaves, over #20 entry and first characters",
+      "previousScenarioId": 19,
+      "nextScenarioId": 21,
+      "triggerScenarioId": 20,
+      "phenomena": [
+        {
+          "first": 2259,
+          "last": 2266,
+          "start": 545.322,
+          "end": 545.556,
+          "count": 8,
+          "firstChunkFrame": "7.159",
+          "lastChunkFrame": "7.166",
+          "kind": "entry",
+          "observed": "Subaru becomes visible in a stationary frame."
+        },
+        {
+          "first": 2267,
+          "last": 2275,
+          "start": 545.589,
+          "end": 545.856,
+          "count": 9,
+          "firstChunkFrame": "7.167",
+          "lastChunkFrame": "7.175",
+          "kind": "quake",
+          "observed": "Nine displaced frames with paired horizontal offsets approximately -13,-20,+31,+44,0,-45,-12,+22,+10 at width 480, and no matching vertical displacement. Both edges return to zero."
+        },
+        {
+          "first": 2272,
+          "last": 2275,
+          "start": 545.756,
+          "end": 545.856,
+          "count": 4,
+          "firstChunkFrame": "7.172",
+          "lastChunkFrame": "7.175",
+          "kind": "impact",
+          "observed": "Bright angled streaks and round glints rise at bottom right while #20 appears."
+        }
+      ],
+      "panels": [
+        {
+          "scenarioId": 19,
+          "sourceText": "どちらにせよ、時間切れよ",
+          "sourceSpeaker": "黒衣の女性",
+          "model": "live2d/AC_elsa01",
+          "stableKey": "s10280016-p11-at0542",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10280016/panels/19.png",
+            "sha256": "77e5a160b5cb0c27a469bdd3839f8d5a49fa4d0089fab33e713ace52aabcb805"
+          },
+          "frame": 2242,
+          "frameSha256": "bbcb83ed88d17b90bf0aad3fcd98897d35bd000ac3e7849a26d6ade7f4cd7415",
+          "seconds": 544.756,
+          "measuredPanel": {
+            "first": 2154,
+            "last": 2253,
+            "start": 541.822,
+            "end": 545.122,
+            "count": 100,
+            "firstChunkFrame": "7.054",
+            "lastChunkFrame": "7.153"
+          }
+        },
+        {
+          "scenarioId": 20,
+          "sourceText": "――ッ！ ぐああああ！！",
+          "sourceSpeaker": "スバル",
+          "model": "live2d/AC_subaru01",
+          "stableKey": "s10280016-p11-at0546",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10280016/panels/20.png",
+            "sha256": "2f46970d75daf77f99d2c0d652ee4040a8df890b57d242fe320a133ce5825536"
+          },
+          "frame": 2332,
+          "frameSha256": "a9dae70009e8c327c6facd793e040efa57db8281d28f63d26f81b0546c52712d",
+          "seconds": 547.756,
+          "measuredPanel": {
+            "first": 2273,
+            "last": 2350,
+            "start": 545.789,
+            "end": 548.356,
+            "count": 78,
+            "firstChunkFrame": "7.173",
+            "lastChunkFrame": "7.250"
+          }
+        },
+        {
+          "scenarioId": 21,
+          "sourceText": "バルス!?風を切り裂いて……なんて芸当！",
+          "sourceSpeaker": "ラム",
+          "model": "live2d/AC_ram01",
+          "stableKey": "s10280016-p11-at0549",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10280016/panels/21.png",
+            "sha256": "c5a784ef7f1934dc7e8c793e57d5f36facfa411026d557178553271d447c1461"
+          },
+          "frame": 2452,
+          "frameSha256": "99852f11e54a0695b58d88fa30444e0e72774e208a2c2f188c3b72c93ce6d764",
+          "seconds": 551.756,
+          "measuredPanel": {
+            "first": 2368,
+            "last": 2473,
+            "start": 548.956,
+            "end": 552.456,
+            "count": 106,
+            "firstChunkFrame": "7.268",
+            "lastChunkFrame": "8.073"
+          }
+        }
+      ],
+      "firstFrameSha256": "51fc978dae7891540fa1fd5f7ee2f666bf7e337475d463e25043e0d4cd5e11ee",
+      "lastFrameSha256": "9fc578d033185b691af114e654fabb082dbc84ec67201f28146b05f2833f3a64",
+      "candidates": [
+        "CardQuake",
+        "adv_ef_foot_attack_01"
+      ],
+      "method": "Direct yuv420p native frames, non-resampled PTS and all frame hashes. Read the full ordered contact and inspect shorter native windows as needed. The light panel interval marks luma above the text box threshold and is independent of the actor. First and last readable silhouettes are manual limits within the fades, approximate to one or two frames. A held pose can span panels. The mapped cue owner and phase are visible equivalents. Authored invocation and delays are unknown."
+    }
+  ],
+  "originalCommandPhaseRecovered": false,
+  "effects": {
+    "adv_ef_flash02": {
+      "original": {
+        "path": "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/adv_ef_flash02.prefab",
+        "sha256": "76cdfbce294b7ff4585842cf741a47e727137b9e5b60a8ef38fe4e0d50f93b3b"
+      },
+      "systems": [
+        "ef"
+      ],
+      "keepTime": 1.5,
+      "autoDestroyEnabled": true
+    },
+    "adv_ef_foot_attack_01": {
+      "original": {
+        "path": "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/adv_ef_foot_attack_01.prefab",
+        "sha256": "6b098505b0bf842586f541ef413580923bafb4c58fb2b361019444d66b5d7077"
+      },
+      "systems": [
+        "root",
+        "small1",
+        "small2",
+        "small1",
+        "small2",
+        "root2"
+      ],
+      "keepTime": 0.0,
+      "autoDestroyEnabled": true
+    }
+  },
+  "advances": [
+    {
+      "interval": [
+        541.8,
+        548.9
+      ],
+      "hits": [
+        [
+          541.914375,
+          0.27548,
+          0.15063,
+          [
+            [
+              0.52107,
+              0.1906
+            ],
+            [
+              0.6427,
+              0.12167
+            ],
+            [
+              0.72822,
+              0.14521
+            ],
+            [
+              0.14627,
+              0.14525
+            ]
+          ]
+        ],
+        [
+          545.38725,
+          0.1868,
+          0.14237,
+          [
+            [
+              0.33907,
+              0.15678
+            ],
+            [
+              0.4463,
+              0.12643
+            ],
+            [
+              0.61037,
+              0.14726
+            ],
+            [
+              0.09892,
+              0.13904
+            ]
+          ]
+        ],
+        [
+          548.649625,
+          0.24817,
+          0.13621,
+          [
+            [
+              0.37837,
+              0.1328
+            ],
+            [
+              0.74934,
+              0.13284
+            ],
+            [
+              0.81692,
+              0.15756
+            ],
+            [
+              0.12078,
+              0.12153
+            ]
+          ]
+        ]
+      ],
+      "method": "Full pitched native cue, signed NCC and projection at 16 kHz. Gain centered on each source using peaks with NCC > 0.2 and every quarter of reference energy positive. Retain events within 28% of that median and positive quarter projections. No negative inference is drawn from the absence of a match.",
+      "cue": 24,
+      "cents": 500,
+      "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54"
+    }
+  ],
+  "nativeAnalogues": [
+    {
+      "script": "data/localization/ja-originals/skits/13001/802103.json",
+      "sha256": "395bd521567523fdef691083f52724b7fb12119e69c8a21b861482dfe4a696d5",
+      "row": 44,
+      "commands": [
+        "",
+        "Quake,\"CardQuake\"\nPlayFX,\"adv_ef_foot_attack_01\"\nSE,\"catch01\"",
+        "Wait,500\nCardOut"
+      ],
+      "scope": "Corroborates the native grouping of these operations only. The recording determines placement and sound."
+    }
+  ],
+  "sound": {
+    "elsa_attack01@544.70078125": {
+      "measurement": {
+        "key": "elsa_attack01",
+        "at": 544.70078125,
+        "previous": true,
+        "originalIndex": 14,
+        "method": "simultaneous",
+        "gain": 0.2703587,
+        "neighbors": [
+          {
+            "key": "knife_woodhit01",
+            "at": 545.956125,
+            "mutual": 0.011206,
+            "amplitude": 0.1922914
+          }
+        ],
+        "fit": {
+          "origin": 544.70078125,
+          "raw": [
+            0.536414,
+            0.27036
+          ],
+          "firstDifference": [
+            0.363628,
+            0.19551
+          ],
+          "bestOther": 0.039796,
+          "fifths": [
+            [
+              0.568856,
+              0.228799
+            ],
+            [
+              0.847968,
+              0.196137
+            ],
+            [
+              0.851616,
+              0.19621
+            ],
+            [
+              0.782543,
+              0.171699
+            ],
+            [
+              0.174057,
+              0.184747
+            ]
+          ],
+          "indices": [
+            0,
+            15627,
+            15949,
+            16234,
+            16748,
+            78892
+          ],
+          "quarters": [
+            [
+              0.527823,
+              0.251207
+            ],
+            [
+              0.897947,
+              0.251092
+            ],
+            [
+              0.823202,
+              0.304356
+            ],
+            [
+              0.362465,
+              0.274772
+            ]
+          ]
+        },
+        "blocks": [
+          [
+            0.2,
+            0.06223,
+            0.235653
+          ],
+          [
+            0.3,
+            0.15963,
+            0.175026
+          ],
+          [
+            0.4,
+            0.798968,
+            0.211105
+          ],
+          [
+            0.5,
+            0.744063,
+            0.180463
+          ],
+          [
+            0.6,
+            0.559217,
+            0.208714
+          ],
+          [
+            0.7,
+            0.341642,
+            0.223262
+          ],
+          [
+            0.8,
+            0.273011,
+            0.228212
+          ],
+          [
+            0.9,
+            0.139539,
+            0.280428
+          ],
+          [
+            1.0,
+            0.108039,
+            0.259645
+          ],
+          [
+            1.1,
+            0.082267,
+            0.279182
+          ]
+        ],
+        "confirmed": true,
+        "passesAll": true,
+        "stableBlocks": 3
+      },
+      "resource": {
+        "member": "LIMEOS/audio/se_adv/elsa_attack01.wav",
+        "nativeRate": 28000,
+        "ppm": 239,
+        "nativeSha256": "232848fe08faa7bcd6b832b5dcad0155170adf2bdd1dcd8009edff6888b8063a",
+        "preview": "preview/sounds/elsa_attack01.flac",
+        "previewSha256": "6ce958c96ca9cafb5b280c62658dc1ce3157cf4ae1575ce3a6baa70a91216895"
+      },
+      "unmixedFit": {
+        "origin": 544.70078125,
+        "raw": [
+          0.486519,
+          0.273095
+        ],
+        "firstDifference": [
+          0.251743,
+          0.195576
+        ],
+        "bestOther": 0.027454,
+        "fifths": [
+          [
+            0.568856,
+            0.228799
+          ],
+          [
+            0.847968,
+            0.196137
+          ],
+          [
+            0.851616,
+            0.19621
+          ],
+          [
+            0.782543,
+            0.171699
+          ],
+          [
+            0.112728,
+            0.185073
+          ]
+        ],
+        "indices": [
+          0,
+          15627,
+          15949,
+          16234,
+          16748,
+          78892
+        ],
+        "quarters": [
+          [
+            0.527823,
+            0.251207
+          ],
+          [
+            0.897947,
+            0.251092
+          ],
+          [
+            0.823202,
+            0.304356
+          ],
+          [
+            0.315735,
+            0.28571
+          ]
+        ]
+      }
+    },
+    "knife_woodhit01@545.956125": {
+      "measurement": {
+        "key": "knife_woodhit01",
+        "at": 545.956125,
+        "previous": true,
+        "originalIndex": 15,
+        "method": "simultaneous",
+        "gain": 0.1922914,
+        "neighbors": [
+          {
+            "key": "elsa_attack01",
+            "at": 544.70078125,
+            "mutual": 0.011206,
+            "amplitude": 0.2703587
+          }
+        ],
+        "fit": {
+          "origin": 545.956125,
+          "raw": [
+            0.658645,
+            0.192292
+          ],
+          "firstDifference": [
+            0.810965,
+            0.175573
+          ],
+          "bestOther": 0.376453,
+          "fifths": [
+            [
+              0.868124,
+              0.175645
+            ],
+            [
+              0.882375,
+              0.165092
+            ],
+            [
+              0.943015,
+              0.186538
+            ],
+            [
+              0.922296,
+              0.192178
+            ],
+            [
+              0.575011,
+              0.15837
+            ]
+          ],
+          "indices": [
+            0,
+            3444,
+            5131,
+            5923,
+            7156,
+            29189
+          ],
+          "quarters": [
+            [
+              0.82964,
+              0.186475
+            ],
+            [
+              0.909559,
+              0.190014
+            ],
+            [
+              0.947243,
+              0.200138
+            ],
+            [
+              0.428234,
+              0.192482
+            ]
+          ]
+        },
+        "blocks": [
+          [
+            0.0,
+            0.872618,
+            0.175656
+          ],
+          [
+            0.1,
+            0.912402,
+            0.179224
+          ],
+          [
+            0.2,
+            0.882953,
+            0.169469
+          ],
+          [
+            0.3,
+            0.417148,
+            0.171227
+          ],
+          [
+            0.4,
+            0.252907,
+            0.173261
+          ],
+          [
+            0.5,
+            0.043702,
+            0.12812
+          ],
+          [
+            0.6,
+            0.033934,
+            0.271448
+          ]
+        ],
+        "confirmed": true,
+        "passesAll": true,
+        "stableBlocks": 3
+      },
+      "resource": {
+        "member": "LIMEOS/audio/se_adv/knife_woodhit01.wav",
+        "nativeRate": 28000,
+        "ppm": 239,
+        "nativeSha256": "ba94958876d25671986f43198e6e628df6cc68ad957885d726e3684809922aab",
+        "preview": "preview/sounds/knife_woodhit01.flac",
+        "previewSha256": "504a8217465e8238471ebff2677b7f25ea412295a0f234287149431e3d24d6a6"
+      },
+      "unmixedFit": {
+        "origin": 545.956125,
+        "raw": [
+          0.660209,
+          0.194679
+        ],
+        "firstDifference": [
+          0.81096,
+          0.175581
+        ],
+        "bestOther": 0.376403,
+        "fifths": [
+          [
+            0.86808,
+            0.175659
+          ],
+          [
+            0.882381,
+            0.165119
+          ],
+          [
+            0.943017,
+            0.186539
+          ],
+          [
+            0.922275,
+            0.192181
+          ],
+          [
+            0.575008,
+            0.158371
+          ]
+        ],
+        "indices": [
+          0,
+          3444,
+          5131,
+          5923,
+          7156,
+          29189
+        ],
+        "quarters": [
+          [
+            0.819181,
+            0.186468
+          ],
+          [
+            0.910708,
+            0.191401
+          ],
+          [
+            0.948874,
+            0.203528
+          ],
+          [
+            0.434901,
+            0.197245
+          ]
+        ]
+      }
+    }
+  },
+  "soundSource": {
+    "inventorySha256": "b2aeac95da76c8d9ef5456de1042d616bce5186a477d8c7dcfa92ef5d3173b0a",
+    "previousFitSha256": "073b85fa88f1fab8183b2ae750b8115e46af94000633db5d0e4021f74fc4c125",
+    "repeatFitSha256": "bac3ec29908fc2ad5760fe0edfc29327346c624f31855b2ffa62800ae49ae8b6",
+    "agreedCount": 38
+  },
+  "soundMethod": "Independent continuous recording and resource decoding at 32 kHz, after a separate 8/16 kHz shortlist. Calibrate sub-millisecond source-clock drift by native sample rate (ppm is diagnostic only). Check full raw and first-difference peaks, four raw-energy and five first-difference energy partitions. Each pair is signed NCC and linear gain. The preview FLAC and original clip decode identically. A waveform shared with a second cue is tested jointly. Never replay a shared transient twice.",
+  "wallDisplacement": [
+    {
+      "scenario": 20,
+      "measurements": [
+        [
+          545.589,
+          [
+            -13,
+            0,
+            0.9852
+          ],
+          [
+            -13,
+            0,
+            0.9265
+          ],
+          "0e3a4f0510d0bed203294018cfc0582632fe67d1851ddd43c27145642d21c550"
+        ],
+        [
+          545.622,
+          [
+            -20,
+            0,
+            0.9796
+          ],
+          [
+            -20,
+            0,
+            0.9132
+          ],
+          "87ffdeaf3ac23ad6ea05d28c9856187119f1b2112c3d68e661f8cde7160fd7d5"
+        ],
+        [
+          545.656,
+          [
+            31,
+            0,
+            0.9844
+          ],
+          [
+            31,
+            0,
+            0.9258
+          ],
+          "e53f1ee82cceaad3d3317d4e8f9348eaa544b7d8ec8c277e5e5af86955a1c061"
+        ],
+        [
+          545.689,
+          [
+            44,
+            0,
+            0.9857
+          ],
+          [
+            44,
+            0,
+            0.9196
+          ],
+          "9b78332d572d1a436f7751c4dbe3487156a20dbd4e37878fba6bbecaf45d12da"
+        ],
+        [
+          545.756,
+          [
+            -45,
+            0,
+            0.9822
+          ],
+          [
+            -45,
+            0,
+            0.9142
+          ],
+          "b08bf1d38516ae1226c83312f83c1a27ab5601dcf6f4ff988547fc5229135926"
+        ],
+        [
+          545.789,
+          [
+            -12,
+            0,
+            0.9816
+          ],
+          [
+            -12,
+            0,
+            0.915
+          ],
+          "7a6c71788c487058f81540612513baf054c064c05735f696b10d54706b2853ca"
+        ],
+        [
+          545.822,
+          [
+            22,
+            0,
+            0.9876
+          ],
+          [
+            22,
+            0,
+            0.9093
+          ],
+          "ee3e0f92e0b4ff2aa64892acdcc72a863e679ba974a8bdb8f5cdf9c4eff0f577"
+        ],
+        [
+          545.856,
+          [
+            10,
+            0,
+            0.9897
+          ],
+          [
+            10,
+            0,
+            0.8799
+          ],
+          "cc91cadc8d41691d3f7f98233f9127bbb55c76737e3eabdfd998de5b722c56f5"
+        ]
+      ],
+      "axis": "x",
+      "report": "e9f2b833fc979d3ddc2fc5a7d26ed7b716e69741845c1a46534bf50c1dcdfb12",
+      "locations": [
+        [
+          56,
+          352,
+          36,
+          114
+        ],
+        [
+          387,
+          352,
+          36,
+          114
+        ]
+      ],
+      "asset": "c7b8a7d2c0df2587204003fda085d5021c3eb97cf6ccaeb7d0691ff103258d1f",
+      "occlusion": null,
+      "scope": "The two independent walls move horizontally in unison. Use the native horizontal impulse. Its exact phase and amplitude are approximate, especially through the white or yellow frames."
+    }
+  ],
+  "sceneId": 10280016,
+  "dataHead": "88f9bc30f0480528a32d484bef1f73d18afd3006",
+  "batchId": "ccc35a097a228906739d",
+  "fieldCounts": {
+    "command": 2
+  }
+}
