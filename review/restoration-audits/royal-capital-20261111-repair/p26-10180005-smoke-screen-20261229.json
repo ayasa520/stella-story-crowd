@@ -1,0 +1,732 @@
+{
+  "recordingId": "bili-capital-26",
+  "sourceFile": "26-remote-qn32.mp4",
+  "sourceSha256": "8377d19a60e10e8886ec60e23ac709c2567575af619b641ac5d9bab8e87efff1",
+  "findings": {
+    "35": {
+      "command": {
+        "previous": [
+          "",
+          "",
+          ""
+        ],
+        "applied": [
+          "",
+          "Quake,\"CardQuake\"\nPlayFX,\"adv_ef_smoke01\"\nSE,\"explosion_l01\"\nWait,750",
+          ""
+        ],
+        "basis": "The trees move first. The grey cloud fills the frame, then clears over the same cloaked actor. The sound matches the large explosion cue, while the visible texture is the grey smoke system.",
+        "originalCommandPhaseRecovered": false
+      }
+    },
+    "36": {
+      "command": {
+        "previous": [
+          "",
+          "",
+          ""
+        ],
+        "applied": [
+          "SE,\"push01\"\nWait,200\nSE,\"fall_down\"",
+          "",
+          ""
+        ],
+        "basis": "A shove and the subsequent fall are distinct sounds between the scream and narration.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "originalCsvRecovered": false,
+  "fullSceneAccepted": false,
+  "clientPlaybackVerified": false,
+  "shopEvents": [
+    {
+      "sourceSha256": "8377d19a60e10e8886ec60e23ac709c2567575af619b641ac5d9bab8e87efff1",
+      "stableKey": "s10180005-p26-at0307",
+      "kind": "cardQuake",
+      "report": "aac91694981ce289d571cbe648edc008b7b0674d5275d92911425304ef539b6c",
+      "observation": "305.94s 左右水平中震，先见 −3.53、−18.87、−11.91、+33.65 像素。306.023s 灰烟涌起，306.09s 遮住人物，306.49s 可见轮廓，约 306.82s 恢复。仅对遮挡前的样本拟合，中震残差 0.142 像素。",
+      "checks": {
+        "indexFile": "4d8f148b42e07e1d7453b564dda5200a9631c111620780ac2f08a1f8d18bf553",
+        "panelFile": "5c90b1f55c18f60d3f448667b0fe2d21b2c87bd737047a48c68bb292143a3e4f",
+        "sequenceFile": "ebe2c13fd4377bc709116db0750d71960a97bdcf9d9f2d980e5ef91786e852da",
+        "colorIndexFile": "766216e3dfd4cbadd5f7a5d3a8c40dc4aef74c78bbddcc8be113ee331315f365",
+        "colorStripFile": "76282c8b64c8157a1d9d635561d48174636f3464eb94d52e0fb260c2261f5d80"
+      },
+      "range": [
+        4856368,
+        4979024
+      ],
+      "denominator": 16000,
+      "count": 231,
+      "reference": 4932624,
+      "referenceDenominator": 16000,
+      "captionY": "c3c70fa466992cb41a77ab5ed655b0d7cc75925a58af46911be7b7b7bc0b8fb0",
+      "firstY": "3ae1cd7160c48c1e4c40f1c0498bf5b5efcd5f7aa414dd3c0d88a55f8452cae1",
+      "lastY": "b62dc6c94192e23b11038d5c9bf7ecb235275921a24ee9e93b47e3e6fdbabb08",
+      "fit": {
+        "clip": "CardQuake:H:M",
+        "activeFrames": [
+          73,
+          76
+        ],
+        "onsetSec": 305.93967,
+        "rmsPx": 0.1416,
+        "halfFrameCheckRmsPx": 0.1418,
+        "rangePx": [
+          -18.866,
+          33.654
+        ],
+        "clipFileSha256": "c7b8a7d2c0df2587204003fda085d5021c3eb97cf6ccaeb7d0691ff103258d1f",
+        "wallFile": "26-10180005-35-quake.json",
+        "wallSha256": "f7cad8f154a928342e64d84b472df4e0ab19a9778e573a00e3c474169fa351f8",
+        "compensatedFitFile": "26-10180005-35-quake-fit.json",
+        "compensatedFitSha256": "34f4c1495d34f2eaee7c771eed9f58cd7e574e773ce7056b0cc12ce2df16dde2"
+      },
+      "comparison": {
+        "CardQuake:H:M": [
+          0.142,
+          305.956333
+        ],
+        "CardQuake:H:S": [
+          0.855,
+          305.925667
+        ],
+        "CardQuake:H:L": [
+          1.421,
+          305.9215
+        ]
+      }
+    },
+    {
+      "sourceSha256": "8377d19a60e10e8886ec60e23ac709c2567575af619b641ac5d9bab8e87efff1",
+      "stableKey": "s10180005-p26-at0307",
+      "kind": "smokeAsset",
+      "report": "72396993a88bbec6a904fa8a15c7762f2e36e65e0e7a04b2ea471fe00627484b",
+      "observation": "306.023s 初现灰烟。左下 (69,665) 原始 adv_ef_smoke01 8×8 的 4,0 格，配准背景后纹理相关 0.730，爆炸烟块对照 0.492。306.056s 已填满画面，306.056–306.356s 中位色差为 0，未见黄绿或粉红前闪。原件 smoke 延时 +0.10s，Blk +0.20s。约 306.5s 后演员恢复。",
+      "checks": {
+        "indexFile": "4d8f148b42e07e1d7453b564dda5200a9631c111620780ac2f08a1f8d18bf553",
+        "panelFile": "5c90b1f55c18f60d3f448667b0fe2d21b2c87bd737047a48c68bb292143a3e4f",
+        "particlesFile": "1fcedad5fd8b72e1ac46326e81fdbfe4c4908e9f0ae386779adcf8ccb522b1f4",
+        "sequenceFile": "f86388b4b74c28560304eae2c6e745a2e026d340df84674260be82c1bde0a1d6",
+        "colorIndexFile": "bff0cd5dd17114478de8cdd2a7b15eb96179b5747f4d9eaf0bbba23b12fdc8d2",
+        "colorStripFile": "27b81aeb6bea5a9eb6a5e574bfc185bdf450c57641f0beb55c4748d86ef2eb24",
+        "enlargedFile": "1b19982b6bfb7ea2be4891fd01d237e965561c14c0a5e4ea7a264f07d4176516"
+      },
+      "range": [
+        4890496,
+        4915024
+      ],
+      "denominator": 16000,
+      "count": 47,
+      "reference": 4932624,
+      "referenceDenominator": 16000,
+      "captionY": "c3c70fa466992cb41a77ab5ed655b0d7cc75925a58af46911be7b7b7bc0b8fb0",
+      "firstY": "7fa6f9b058977437f73a26ae1144774df12e61792de5e0e9b83e1384e7ac05b4",
+      "lastY": "53c77f59067aafdd89b2e46659301a8759dd7dab258a622f13b86b93c75abe64"
+    }
+  ],
+  "originalCommandPhaseRecovered": false,
+  "effects": {
+    "adv_ef_smoke01": {
+      "original": {
+        "path": "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/adv_ef_smoke01.prefab",
+        "sha256": "9bca6c823671dd2a19c9a990591f940d9481a842ff8c587b2ca3920a3fca73ea"
+      },
+      "systems": [
+        "Blk",
+        "smoke"
+      ],
+      "keepTime": 3.0,
+      "autoDestroyEnabled": true
+    }
+  },
+  "dust": {
+    "contrast": {
+      "frame": 11,
+      "time": 306.023,
+      "center": [
+        69,
+        665
+      ],
+      "halfSize": 63,
+      "channel": 0,
+      "coverage": 1.0,
+      "dx": 6.952,
+      "scores": {
+        "smoke01": {
+          "combined": 0.72991,
+          "gray": 0.8994,
+          "interior": 0.61692,
+          "angle": 265.0,
+          "flip": true,
+          "size": 67,
+          "offset": [
+            1,
+            0
+          ]
+        },
+        "explosion01": {
+          "combined": 0.4925,
+          "gray": 0.81603,
+          "interior": 0.27681,
+          "angle": 73.0,
+          "flip": false,
+          "size": 60,
+          "offset": [
+            1,
+            -2
+          ]
+        }
+      }
+    },
+    "peak": {
+      "frame": 0,
+      "time": 305.656,
+      "rgb": [
+        38.853,
+        43.935,
+        47.015
+      ],
+      "yellow": 0,
+      "pink": 182,
+      "medianChroma": 18.0,
+      "dark": 81980
+    },
+    "allSamples": {
+      "smoke01": [
+        0.72991,
+        0.35499,
+        0.35952,
+        0.4746,
+        0.32967,
+        0.34969
+      ],
+      "explosion01": [
+        0.4925,
+        0.38235,
+        0.3311,
+        0.46833,
+        0.34297,
+        0.35991
+      ]
+    },
+    "study": "1fcedad5fd8b72e1ac46326e81fdbfe4c4908e9f0ae386779adcf8ccb522b1f4",
+    "texture": "a1f0ae851257b11d1d5b130ab776c2017dc650a4e8e51a2f6fb68dce3cc18dab"
+  },
+  "advances": [
+    {
+      "interval": [
+        305.18,
+        310.98
+      ],
+      "hits": [
+        [
+          306.04025,
+          0.13827,
+          0.09001,
+          [
+            [
+              0.98732,
+              0.08981
+            ],
+            [
+              0.98635,
+              0.08991
+            ],
+            [
+              0.98765,
+              0.09004
+            ],
+            [
+              0.06988,
+              0.09027
+            ]
+          ]
+        ],
+        [
+          309.197375,
+          0.16123,
+          0.09567,
+          [
+            [
+              0.20846,
+              0.12549
+            ],
+            [
+              0.45219,
+              0.10346
+            ],
+            [
+              0.43391,
+              0.08346
+            ],
+            [
+              0.07205,
+              0.0705
+            ]
+          ]
+        ]
+      ],
+      "method": "Full pitched native cue, signed NCC and projection at 16 kHz. Gain centered on each source using peaks with NCC > 0.2 and every quarter of reference energy positive. Retain events within 28% of that median and positive quarter projections. No negative inference is drawn from the absence of a match.",
+      "cue": 24,
+      "cents": 500,
+      "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54"
+    }
+  ],
+  "sound": {
+    "explosion_l01@306.22596875": {
+      "measurement": {
+        "key": "explosion_l01",
+        "at": 306.22596875,
+        "previous": true,
+        "originalIndex": 28,
+        "confirmed": true,
+        "method": "isolated"
+      },
+      "resource": {
+        "member": "LIMEOS/audio/se_adv/explosion_l01.wav",
+        "nativeRate": 22000,
+        "ppm": 173,
+        "nativeSha256": "8c790ce80fcb5c95a38c7e2632786dc4f4256d1c5915de61d0aa25039161f73f",
+        "preview": "preview/sounds/explosion_l01.flac",
+        "previewSha256": "cf15ca9bc8562eea3dad33f94fa87b42894e29f4704e5c6713f9414291f81106"
+      },
+      "unmixedFit": {
+        "origin": 306.22596875,
+        "raw": [
+          0.94674,
+          0.115979
+        ],
+        "firstDifference": [
+          0.807887,
+          0.101317
+        ],
+        "bestOther": 0.04454,
+        "fifths": [
+          [
+            0.922777,
+            0.104394
+          ],
+          [
+            0.919183,
+            0.101006
+          ],
+          [
+            0.925737,
+            0.101242
+          ],
+          [
+            0.589504,
+            0.100765
+          ],
+          [
+            0.88393,
+            0.099181
+          ]
+        ],
+        "indices": [
+          0,
+          5279,
+          8998,
+          13463,
+          20928,
+          74001
+        ],
+        "quarters": [
+          [
+            0.910532,
+            0.114601
+          ],
+          [
+            0.986101,
+            0.11646
+          ],
+          [
+            0.911324,
+            0.11502
+          ],
+          [
+            0.984946,
+            0.117835
+          ]
+        ]
+      }
+    },
+    "push01@309.12846875": {
+      "measurement": {
+        "key": "push01",
+        "at": 309.12846875,
+        "previous": true,
+        "originalIndex": 29,
+        "method": "simultaneous",
+        "gain": 0.1554757,
+        "neighbors": [
+          {
+            "key": "fall_down",
+            "at": 309.32221875,
+            "mutual": -1.4e-05,
+            "amplitude": 0.1689543
+          }
+        ],
+        "fit": {
+          "origin": 309.12846875,
+          "raw": [
+            0.973071,
+            0.155476
+          ],
+          "firstDifference": [
+            0.957245,
+            0.140039
+          ],
+          "bestOther": 0.07802,
+          "fifths": [
+            [
+              0.953344,
+              0.130973
+            ],
+            [
+              0.963562,
+              0.135517
+            ],
+            [
+              0.96358,
+              0.136363
+            ],
+            [
+              0.957496,
+              0.148982
+            ],
+            [
+              0.955304,
+              0.148343
+            ]
+          ],
+          "indices": [
+            0,
+            1935,
+            2581,
+            3314,
+            4131,
+            15278
+          ],
+          "quarters": [
+            [
+              0.986563,
+              0.149783
+            ],
+            [
+              0.988151,
+              0.155242
+            ],
+            [
+              0.941601,
+              0.160852
+            ],
+            [
+              0.982795,
+              0.156028
+            ]
+          ]
+        },
+        "blocks": [
+          [
+            0.0,
+            0.959933,
+            0.134239
+          ],
+          [
+            0.1,
+            0.96036,
+            0.147675
+          ],
+          [
+            0.2,
+            0.958619,
+            0.150398
+          ],
+          [
+            0.3,
+            0.390995,
+            0.145081
+          ]
+        ],
+        "confirmed": true,
+        "passesAll": true,
+        "stableBlocks": 3
+      },
+      "resource": {
+        "member": "LIMEOS/audio/se_adv/push01.wav",
+        "nativeRate": 24000,
+        "ppm": 55,
+        "nativeSha256": "b5cf9697eea0605931bcd10f5effc0671e820a64a4f8b1c9474e06f68e75b096",
+        "preview": "preview/sounds/push01.flac",
+        "previewSha256": "2b16cc013f5909b2b89f0cfc728e1e315f2992f42d951735b52ecfbf27a25a84"
+      },
+      "unmixedFit": {
+        "origin": 309.12846875,
+        "raw": [
+          0.795019,
+          0.155474
+        ],
+        "firstDifference": [
+          0.936019,
+          0.140038
+        ],
+        "bestOther": 0.076138,
+        "fifths": [
+          [
+            0.953344,
+            0.130973
+          ],
+          [
+            0.963562,
+            0.135517
+          ],
+          [
+            0.96358,
+            0.136363
+          ],
+          [
+            0.957496,
+            0.148982
+          ],
+          [
+            0.871081,
+            0.148339
+          ]
+        ],
+        "indices": [
+          0,
+          1935,
+          2581,
+          3314,
+          4131,
+          15278
+        ],
+        "quarters": [
+          [
+            0.986563,
+            0.149783
+          ],
+          [
+            0.988151,
+            0.155242
+          ],
+          [
+            0.941601,
+            0.160852
+          ],
+          [
+            0.565901,
+            0.15602
+          ]
+        ]
+      }
+    },
+    "fall_down@309.32221875": {
+      "measurement": {
+        "key": "fall_down",
+        "at": 309.32221875,
+        "previous": true,
+        "originalIndex": 30,
+        "method": "simultaneous",
+        "gain": 0.1689543,
+        "neighbors": [
+          {
+            "key": "push01",
+            "at": 309.12846875,
+            "mutual": -1.4e-05,
+            "amplitude": 0.1554757
+          }
+        ],
+        "fit": {
+          "origin": 309.32221875,
+          "raw": [
+            0.997252,
+            0.168955
+          ],
+          "firstDifference": [
+            0.964081,
+            0.149994
+          ],
+          "bestOther": 0.049299,
+          "fifths": [
+            [
+              0.936167,
+              0.149267
+            ],
+            [
+              0.974306,
+              0.157082
+            ],
+            [
+              0.978269,
+              0.153582
+            ],
+            [
+              0.97387,
+              0.146405
+            ],
+            [
+              0.960423,
+              0.143639
+            ]
+          ],
+          "indices": [
+            0,
+            7430,
+            9408,
+            10699,
+            11420,
+            30585
+          ],
+          "quarters": [
+            [
+              0.996506,
+              0.170187
+            ],
+            [
+              0.998858,
+              0.169078
+            ],
+            [
+              0.997937,
+              0.169652
+            ],
+            [
+              0.995796,
+              0.166904
+            ]
+          ]
+        },
+        "blocks": [
+          [
+            0.0,
+            0.233748,
+            0.173296
+          ],
+          [
+            0.1,
+            0.967715,
+            0.149857
+          ],
+          [
+            0.2,
+            0.970676,
+            0.154819
+          ],
+          [
+            0.3,
+            0.972647,
+            0.147287
+          ],
+          [
+            0.4,
+            0.967003,
+            0.152397
+          ],
+          [
+            0.5,
+            0.950374,
+            0.138936
+          ],
+          [
+            0.6,
+            0.952389,
+            0.150186
+          ],
+          [
+            0.7,
+            0.931869,
+            0.137265
+          ]
+        ],
+        "confirmed": true,
+        "passesAll": true,
+        "stableBlocks": 7
+      },
+      "resource": {
+        "member": "LIMEOS/audio/se_adv/fall_down.wav",
+        "nativeRate": 22000,
+        "ppm": 173,
+        "nativeSha256": "2693fbd8718cb3b172d6e13da407768d701f7bee7fad4a268c03aa4dd5940135",
+        "preview": "preview/sounds/fall_down.flac",
+        "previewSha256": "2d578220b35a4d0c4118dfd6d9a81c60e98fe4a6c78aa7eeb0ebab3b5b68546b"
+      },
+      "unmixedFit": {
+        "origin": 309.32221875,
+        "raw": [
+          0.974327,
+          0.168952
+        ],
+        "firstDifference": [
+          0.899177,
+          0.149989
+        ],
+        "bestOther": 0.048372,
+        "fifths": [
+          [
+            0.715427,
+            0.149245
+          ],
+          [
+            0.974275,
+            0.157074
+          ],
+          [
+            0.978269,
+            0.153582
+          ],
+          [
+            0.97387,
+            0.146405
+          ],
+          [
+            0.960423,
+            0.143639
+          ]
+        ],
+        "indices": [
+          0,
+          7430,
+          9408,
+          10699,
+          11420,
+          30585
+        ],
+        "quarters": [
+          [
+            0.914251,
+            0.170011
+          ],
+          [
+            0.998888,
+            0.16915
+          ],
+          [
+            0.997892,
+            0.169746
+          ],
+          [
+            0.995796,
+            0.166904
+          ]
+        ]
+      }
+    }
+  },
+  "soundSource": {
+    "inventorySha256": "d6ccb3b3ce3a298613b0410c37844326ecb0e16638ae222e3b886e03d96f3862",
+    "previousFitSha256": "779be40bc389d9db6f252776d4671b940f0f4a936cd6a48ddea9bd9bb73d8c05",
+    "repeatFitSha256": "07fa8a1acec4d6ba13d3efaf3633f526ee09444f76deadea340ef4a2eeec069a",
+    "agreedCount": 41
+  },
+  "soundMethod": "Independent continuous recording and resource decoding at 32 kHz, after a separate 8/16 kHz shortlist. Calibrate sub-millisecond source-clock drift by native sample rate (ppm is diagnostic only). Check full raw and first-difference peaks, four raw-energy and five first-difference energy partitions. Each pair is signed NCC and linear gain. The preview FLAC and original clip decode identically. A waveform shared with a second cue is tested jointly. Never replay a shared transient twice.",
+  "sceneId": 10180005,
+  "dataHead": "0f0986d179bd9625ae5b58375f7abf21f872c654",
+  "batchId": "536f9a722a7a383b33da",
+  "fieldCounts": {
+    "command": 2
+  }
+}

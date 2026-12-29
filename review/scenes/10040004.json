@@ -3198,9 +3198,10 @@
               "originalOCRText": "ひいいい!",
               "ocrConfidence": 0.93973,
               "ocrReviewReasons": [],
-              "nextStableKey": "s10040004-p28-at0548",
-              "basis": "Consecutive fixed recording anchors inside one manually identified scene.",
-              "recordingId": "bili-capital-28"
+              "nextStableKey": "s10040004-p28-stage-after-13",
+              "basis": "Kan exits and the footsteps continue on the clear background. The next distinct input brings Subaru in. Keep both advances and use the actual empty alley between them.",
+              "recordingId": "bili-capital-28",
+              "visualProof": "review/restoration-audits/royal-capital-20261111-repair/p28-10040004-fleeing-kan-20261229.json"
             }
           ],
           "gainPointsRecovered": false
@@ -3892,6 +3893,18 @@
               "recordingId": "bili-capital-28",
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040004-entry-tracks-20261219.json",
               "node": 14
+            }
+          },
+          {
+            "packet": "review/restoration-audits/royal-capital-20261111-repair/p28-10040004-fleeing-kan-20261229.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-28",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040004-fleeing-kan-20261229.json",
+              "node": 14,
+              "originalCommandPhaseRecovered": false
             }
           }
         ]
@@ -4654,6 +4667,94 @@
           }
         ]
       }
+    },
+    "20": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10040004-p28-stage-after-13",
+      "sourceText": "",
+      "translation": "未設定",
+      "sourceSpeaker": "未設定",
+      "recordings": [
+        {
+          "segmentId": "p28-s10040004",
+          "recordingId": "bili-capital-28",
+          "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/28 9本篇「结束与开始」.mp4",
+          "sourceSha256": "94a15269228ae1ee3197eaee1fbd8690203c190e3061e4a6f8d8bf5e09e141f1",
+          "start": 545.655,
+          "end": 546.222,
+          "sourceAnchorSeconds": 545.955,
+          "visualTime": 545.955,
+          "visualReviewer": "Independent source reviews",
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p28-10040004-fleeing-kan-20261229.json"
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [
+        {
+          "code": "performance_unrecovered",
+          "severity": "warning",
+          "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+          "scenarioId": 20,
+          "fields": [
+            "bg_music",
+            "bg_picture",
+            "character",
+            "character_image",
+            "command",
+            "motion",
+            "native_array_order",
+            "original_command_phase",
+            "original_scenario_id",
+            "position",
+            "se",
+            "talk_chara",
+            "video",
+            "voice"
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "branchId": 201,
+          "stableKey": "s10040004-p28-stage-after-13-next",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "gainPointsRecovered": false,
+          "evidence": [
+            {
+              "segmentId": "p28-s10040004",
+              "recordingId": "bili-capital-28",
+              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/28 9本篇「结束与开始」.mp4",
+              "sourceSha256": "94a15269228ae1ee3197eaee1fbd8690203c190e3061e4a6f8d8bf5e09e141f1",
+              "start": 545.655,
+              "end": 546.222,
+              "sourceAnchorSeconds": 545.955,
+              "visualTime": 545.955,
+              "visualReviewer": "Independent source reviews",
+              "evidence": "review/restoration-audits/royal-capital-20261111-repair/p28-10040004-fleeing-kan-20261229.json",
+              "nextStableKey": "s10040004-p28-at0548",
+              "basis": "Kan exits and the footsteps continue on the clear background. The next distinct input brings Subaru in. Keep both advances and use the actual empty alley between them."
+            }
+          ]
+        }
+      ]
     }
   },
   "issues": [
@@ -5017,6 +5118,28 @@
       "code": "performance_unrecovered",
       "severity": "warning",
       "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+      "scenarioId": 20,
+      "fields": [
+        "bg_music",
+        "bg_picture",
+        "character",
+        "character_image",
+        "command",
+        "motion",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ]
+    },
+    {
+      "code": "performance_unrecovered",
+      "severity": "warning",
+      "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
       "scenarioId": 14,
       "fields": [
         "bg_music",
@@ -5202,6 +5325,11 @@
       "stableKey": "s10040004-p28-at0544",
       "scenarioId": 13,
       "order": 5540.0
+    },
+    {
+      "stableKey": "s10040004-p28-stage-after-13",
+      "scenarioId": 20,
+      "order": 5560.0
     },
     {
       "stableKey": "s10040004-p28-at0548",
