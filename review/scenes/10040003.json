@@ -442,6 +442,13 @@
           "message": "This side is not recorded here; reconcile its explicitly identified sibling recording before filling the destination.",
           "scenarioId": 4,
           "branchId": 43
+        },
+        {
+          "code": "studio_extension_unmapped",
+          "severity": "blocker",
+          "scenarioId": 4,
+          "field": "actors",
+          "message": "此项演出在工作台预览中生效，尚未确认原生脚本的等价写法。"
         }
       ],
       "branches": [
@@ -575,6 +582,82 @@
               "recordingId": "bili-capital-28",
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040003-voices-20261217.json",
               "node": 4
+            }
+          },
+          {
+            "packet": "review/restoration-audits/royal-capital-20261111-repair/p28-10040003-three-entrances-20261229.json",
+            "fields": [
+              "studioExtensions"
+            ],
+            "evidence": {
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040003-three-entrances-20261229.json",
+              "node": 4,
+              "recordingId": "bili-capital-28",
+              "key": "s10040003-p28-at0348",
+              "studioFields": [
+                "actors"
+              ]
+            }
+          }
+        ]
+      },
+      "studioExtensions": {
+        "actors": [
+          {
+            "model": "ton01",
+            "body": "act_ikaru",
+            "face": "face_ikaru",
+            "extra_motions": [],
+            "placement": {
+              "x": 0.8367601037025452,
+              "y": 0.8509820103645325,
+              "scale": 0.0001263039983736392,
+              "rotation": -0.0251478304836515
+            },
+            "speaking": true,
+            "evidence": {
+              "time": 347.289,
+              "method": "P28 full entrance, head and calibrated body trajectories at the P04 three-person layout, followed by mouth-layer controls",
+              "score": 0.85184,
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040003-three-entrances-20261229.json"
+            }
+          },
+          {
+            "model": "chin01",
+            "body": "act_ikaru",
+            "face": "face_ikaru",
+            "extra_motions": [],
+            "placement": {
+              "x": 0.4722846746444702,
+              "y": 0.8855054378509521,
+              "scale": 0.00011305480294217367,
+              "rotation": 0.006859688550954654
+            },
+            "speaking": true,
+            "evidence": {
+              "time": 347.289,
+              "method": "P28 full entrance, head and calibrated body trajectories at the P04 three-person layout, followed by mouth-layer controls",
+              "score": 0.83428,
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040003-three-entrances-20261229.json"
+            }
+          },
+          {
+            "model": "kan01",
+            "body": "act_ikaru",
+            "face": "face_ikaru",
+            "extra_motions": [],
+            "placement": {
+              "x": 0.16947132349014282,
+              "y": 0.9303556680679321,
+              "scale": 7.817216571730648e-05,
+              "rotation": 0.0007378025454636288
+            },
+            "speaking": true,
+            "evidence": {
+              "time": 347.289,
+              "method": "P28 full entrance, head and calibrated body trajectories at the P04 three-person layout, followed by mouth-layer controls",
+              "score": 0.7879,
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040003-three-entrances-20261229.json"
             }
           }
         ]
@@ -3314,6 +3397,18 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040003-alley-speakers-20261229.json",
               "node": 10
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p28-10040003-three-entrances-20261229/actors.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-28",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p28-10040003-three-entrances-20261229.json",
+              "node": 10,
+              "originalCommandPhaseRecovered": false
+            }
           }
         ]
       }
@@ -4987,6 +5082,13 @@
       "message": "This side is not recorded here; reconcile its explicitly identified sibling recording before filling the destination.",
       "scenarioId": 4,
       "branchId": 43
+    },
+    {
+      "code": "studio_extension_unmapped",
+      "severity": "blocker",
+      "scenarioId": 4,
+      "field": "actors",
+      "message": "此项演出在工作台预览中生效，尚未确认原生脚本的等价写法。"
     },
     {
       "code": "performance_unrecovered",
