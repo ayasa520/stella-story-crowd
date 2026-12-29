@@ -980,7 +980,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "Wait,500\nQuake,\"CardQuake\"\nWait,125\nPlayFX,\"adv_ef_flash02_exposure\"\nWait,400\nSE,\"shutter02\"",
         ""
       ],
       "branch_list": [
@@ -2215,7 +2215,7 @@
       "character_image": "",
       "motion": "",
       "msg_character": "ラム",
-      "msg_text": "快、逃……巴、鲁斯。",
+      "msg_text": "快、逃……巴、鲁斯……",
       "position": "",
       "se": "",
       "talk_chara": "",
@@ -3127,7 +3127,7 @@
       "character_image": "",
       "motion": "",
       "msg_character": "スバル",
-      "msg_text": "（要死了？死了吗？还活着？什么时候会死？什么时候会死？）",
+      "msg_text": "（要死了？死了吗？还活着？什么时候会死？什么时候会死——？）",
       "position": "",
       "se": "",
       "talk_chara": "",
@@ -3223,7 +3223,7 @@
       "character_image": "",
       "motion": "",
       "msg_character": "スバル",
-      "msg_text": "（好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕）",
+      "msg_text": "（好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕好怕——）",
       "position": "",
       "se": "",
       "talk_chara": "",
@@ -3619,8 +3619,8 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
-        "",
+        "WipeOut,\"wipe_eyeblink\",\"fade_color_black\",1",
+        "WipeIn,\"wipe_eyeblink\",\"fade_color_black\",0",
         ""
       ],
       "branch_list": [
@@ -3668,8 +3668,8 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
-        ""
+        "Wait,1000",
+        "Wait,1300\nWipeOut,\"wipe_eyeblink\",\"fade_color_black\",0\nWait,700\nCardOut"
       ],
       "branch_list": [
         {
@@ -3677,12 +3677,60 @@
             {
               "uniq_id": 1028001710731,
               "transition_id": 73101,
-              "next_scenario_id": 74,
+              "next_scenario_id": 97,
               "next_scenario_label": ""
             }
           ],
           "uniq_id": 1028001710731,
           "branch_id": 731,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
+      "bg_picture": "",
+      "character": "",
+      "character_image": "",
+      "motion": "",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 97,
+      "uniq_id": 1028001700097,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "SE,\"tumble01\"",
+        "",
+        "Wait,3500\nCardOut"
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1028001710971,
+              "transition_id": 97101,
+              "next_scenario_id": 74,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1028001710971,
+          "branch_id": 971,
           "type": 1,
           "quote_voice": "",
           "gain_points": [
@@ -3715,8 +3763,8 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
-        "",
+        "WipeIn,\"wipe_eyeblink\",\"fade_color_black\",1",
+        "SE,\"water_splash01\"\nPlayFX,\"adv_ef_splashes\"",
         ""
       ],
       "branch_list": [
@@ -4003,7 +4051,7 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
+        "SE,\"run01\"",
         "",
         ""
       ],

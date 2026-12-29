@@ -1,0 +1,466 @@
+{
+  "recordingId": "bili-capital-14",
+  "sourceFile": "14 7本篇Ver蜜蜜·后篇「蜜蜜的报恩」.mp4",
+  "sourceSha256": "801b5a4eff8ccde3e107c7c123c3ddf2dfcc1f8947ece88952cef9aa60baa5d1",
+  "findings": {
+    "49": {
+      "command": {
+        "previous": [
+          "",
+          "",
+          ""
+        ],
+        "applied": [
+          "WipeOut,\"wipe_eyeblink\",\"fade_color_black\",1",
+          "WipeIn,\"wipe_eyeblink\",\"fade_color_black\",0",
+          ""
+        ],
+        "basis": "Prepare a fully covered view first. The vendor is already visible behind the first slit. Let the native blink finish before the speech panel.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "originalCsvRecovered": false,
+  "fullSceneAccepted": false,
+  "clientPlaybackVerified": false,
+  "continuousReview": [
+    {
+      "scenarioId": 49,
+      "sourceText": "どうしたよ、兄ちゃん。急に呆けた面して",
+      "start": 703.267,
+      "end": 706.533,
+      "frameCount": 99,
+      "observed": "The fruit vendor is already present through the first partially opened slit. The best of the supplied masks is the eyelid and its inferred phase correlates 0.968 with the original WipeIn curve.",
+      "reviewSha256": "24b9f245c9817daccb0483ad297022861a6570d90440c2905287997547887669",
+      "sequenceSha256": "33201ee95f10731d4d239ab3b148464e986a24f8e38c5b2449d4ef5e92a5ffe1",
+      "format": "bgr24",
+      "frameBounds": [
+        3698,
+        3796
+      ],
+      "timeBase": [
+        1,
+        16000
+      ],
+      "ptsBounds": [
+        11252272,
+        11304528
+      ],
+      "frameHashes": [
+        "de48705f1eb2bfcf34e1d365fde7cf50d71964a50ae6192d3f0e01ee0c946b10",
+        "574fc63831a8f15f1fc7e26dd95dc5c62c96091df186d61233ae4744bb1ce47c"
+      ],
+      "reportSha256": "af4e02efdf981fc5a4bcfd9284c8c69ad9f3e78c43a8be6fcb4a29eb5cbbfe4e",
+      "supplementalChecksums": [
+        "869dda75c39683136fc6a2be234b1713c9c1151174e3f3ebbd0acbb43017b30c"
+      ],
+      "affected": [
+        47,
+        48,
+        49,
+        69
+      ],
+      "entrances": [
+        {
+          "scenarios": [
+            49
+          ],
+          "actor": "live2d/AC_kadomon01",
+          "appearance": {
+            "first": 3704,
+            "last": 3896,
+            "start": 703.467,
+            "end": 709.867,
+            "count": 193,
+            "firstChunkFrame": "12.104",
+            "lastChunkFrame": "12.296"
+          },
+          "note": "The fruit seller is already present behind the rapidly opening and closing mask. Earliest silhouette is partly occluded.",
+          "intervalBeforeEntry": {
+            "first": 3423,
+            "last": 3703,
+            "start": 694.1,
+            "end": 703.433,
+            "count": 281,
+            "firstChunkFrame": "11.123",
+            "lastChunkFrame": "12.103"
+          }
+        },
+        {
+          "scenarios": [
+            69
+          ],
+          "actor": "live2d/AC_subaru01",
+          "appearance": {
+            "first": 3908,
+            "last": 3974,
+            "start": 710.267,
+            "end": 712.467,
+            "count": 67,
+            "firstChunkFrame": "13.008",
+            "lastChunkFrame": "13.074"
+          },
+          "note": "Actual graph order is #49 to #69 to #50. Subaru opens his eyes wide above four dashes.",
+          "intervalBeforeEntry": {
+            "first": 3897,
+            "last": 3907,
+            "start": 709.9,
+            "end": 710.233,
+            "count": 11,
+            "firstChunkFrame": "12.297",
+            "lastChunkFrame": "13.007"
+          }
+        }
+      ],
+      "triggerPhase": "before #49 appears, following the location caption",
+      "previousScenarioId": 48,
+      "nextScenarioId": 69,
+      "triggerScenarioId": 49,
+      "phenomena": [
+        {
+          "first": 3704,
+          "last": 3713,
+          "start": 703.467,
+          "end": 703.767,
+          "count": 10,
+          "firstChunkFrame": "12.104",
+          "lastChunkFrame": "12.113",
+          "kind": "firstOpening",
+          "observed": "Short first view of the vendor, then the image narrows."
+        },
+        {
+          "first": 3714,
+          "last": 3715,
+          "start": 703.8,
+          "end": 703.833,
+          "count": 2,
+          "firstChunkFrame": "12.114",
+          "lastChunkFrame": "12.115",
+          "kind": "closed",
+          "observed": "Near black."
+        },
+        {
+          "first": 3716,
+          "last": 3728,
+          "start": 703.867,
+          "end": 704.267,
+          "count": 13,
+          "firstChunkFrame": "12.116",
+          "lastChunkFrame": "12.128",
+          "kind": "secondOpening",
+          "observed": "Reopens and closes to a narrow strip again."
+        },
+        {
+          "first": 3729,
+          "last": 3782,
+          "start": 704.3,
+          "end": 706.067,
+          "count": 54,
+          "firstChunkFrame": "12.129",
+          "lastChunkFrame": "12.182",
+          "kind": "reveal",
+          "observed": "Longer opening in two steps."
+        },
+        {
+          "first": 3783,
+          "last": 3796,
+          "start": 706.1,
+          "end": 706.533,
+          "count": 14,
+          "firstChunkFrame": "12.183",
+          "lastChunkFrame": "12.196",
+          "kind": "entry",
+          "observed": "The fruit vendor remains in view until his balloon opens."
+        }
+      ],
+      "panels": [
+        {
+          "scenarioId": 47,
+          "sourceText": "(……あ、死んだ)",
+          "sourceSpeaker": "スバル",
+          "model": "",
+          "stableKey": "s10240046-p14-at0696",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10240046-full/panels/47.png",
+            "sha256": "b754537660c5d72700c0b2e68ebf3bd20984596b1ed977ded0cae6f6f75c09a4"
+          },
+          "frame": 3517,
+          "frameSha256": "046575060d19b2c30f4e91b8b683e4d20ba4c936413337a094494f6ff56ee16d",
+          "seconds": 697.233,
+          "measuredPanel": {
+            "first": 3472,
+            "last": 3541,
+            "start": 695.733,
+            "end": 698.033,
+            "count": 70,
+            "firstChunkFrame": "11.172",
+            "lastChunkFrame": "11.241"
+          }
+        },
+        {
+          "scenarioId": 48,
+          "sourceText": "果物屋の前・昼",
+          "sourceSpeaker": "",
+          "model": "",
+          "stableKey": "s10240046-p14-at0701",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10240046-full/panels/48.png",
+            "sha256": "5b83803035232712f8252080057f685a2ec768e3dd21105a6edbfaf967ccbd99"
+          },
+          "frame": 3667,
+          "frameSha256": "0eecd6e92d17458810cfe18cdf00d8c8b58d4557e8e8f88517c9f9d57ad24c10",
+          "seconds": 702.233,
+          "darkNarration": true
+        },
+        {
+          "scenarioId": 49,
+          "sourceText": "どうしたよ、兄ちゃん。急に呆けた面して",
+          "sourceSpeaker": "果物屋の店主",
+          "model": "live2d/AC_kadomon01",
+          "stableKey": "s10240046-p14-at0707",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10240046-full/panels/49.png",
+            "sha256": "1369e56baab3662102abbb05c706c4f360e81a06f8669a53bd87545457004f0f"
+          },
+          "frame": 3877,
+          "frameSha256": "0400a2924e14cd38cd4e0d96efe6ee35ff67ea903b1a7e279b40177d555bdde6",
+          "seconds": 709.233,
+          "measuredPanel": {
+            "first": 3796,
+            "last": 3896,
+            "start": 706.533,
+            "end": 709.867,
+            "count": 101,
+            "firstChunkFrame": "12.196",
+            "lastChunkFrame": "12.296"
+          }
+        },
+        {
+          "scenarioId": 69,
+          "sourceText": "――――",
+          "sourceSpeaker": "スバル",
+          "model": "live2d/AC_subaru01",
+          "stableKey": "s10240046-p14-after-49-recorded-card",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10240046-full/panels/69.png",
+            "sha256": "c409413ab6abc606ef89e49b7130c3bbd92026790df2b1e043bcd1e085aa8676"
+          },
+          "frame": 3970,
+          "frameSha256": "b4950fbc3a4fe4a1323422ff927e9e87594dc55ea8cf45f23735aebd84ebe579",
+          "seconds": 712.333,
+          "measuredPanel": {
+            "first": 3919,
+            "last": 3974,
+            "start": 710.633,
+            "end": 712.467,
+            "count": 56,
+            "firstChunkFrame": "13.019",
+            "lastChunkFrame": "13.074"
+          }
+        }
+      ],
+      "firstFrameSha256": "de48705f1eb2bfcf34e1d365fde7cf50d71964a50ae6192d3f0e01ee0c946b10",
+      "lastFrameSha256": "574fc63831a8f15f1fc7e26dd95dc5c62c96091df186d61233ae4744bb1ce47c",
+      "candidates": [
+        "wipe_eyeblink",
+        "fade_color_black"
+      ],
+      "method": "Direct yuv420p native frames, non-resampled PTS and all frame hashes. Read the full ordered contact and inspect shorter native windows as needed. The light panel interval marks luma above the text box threshold and is independent of the actor. First and last readable silhouettes are manual limits within the fades, approximate to one or two frames. A held pose can span panels. The mapped cue owner and phase are visible equivalents. Authored invocation and delays are unknown."
+    }
+  ],
+  "originalCommandPhaseRecovered": false,
+  "effects": {},
+  "blinkComparison": {
+    "ranking": [
+      [
+        0.1333,
+        "wipe_eyeblink"
+      ],
+      [
+        0.14099,
+        "wipe_shutter_H"
+      ],
+      [
+        0.18524,
+        "wipe_circle"
+      ],
+      [
+        0.18542,
+        "wipe_warp"
+      ],
+      [
+        0.22848,
+        "wipe_side_R"
+      ],
+      [
+        0.23081,
+        "wipe_shutter_V"
+      ],
+      [
+        0.23135,
+        "wipe_clock_rev"
+      ],
+      [
+        0.23285,
+        "wipe_crystal"
+      ],
+      [
+        0.23437,
+        "wipe_side_L"
+      ],
+      [
+        0.23447,
+        "wipe_shutter_V_rev"
+      ],
+      [
+        0.23734,
+        "wipe_clock"
+      ],
+      [
+        0.23747,
+        "wipe_cloud"
+      ],
+      [
+        0.23848,
+        "wipe_blood"
+      ],
+      [
+        0.23983,
+        "wipe_X"
+      ],
+      [
+        0.24446,
+        "wipe_warp_rev"
+      ],
+      [
+        0.24547,
+        "wipe_circle_rev"
+      ],
+      [
+        0.24745,
+        "wipe_shutter_H_rev"
+      ]
+    ],
+    "curve": {
+      "phaseOrigin": 703.375,
+      "pearson": 0.96804,
+      "nativeProgress": [
+        1.00184,
+        0.9663,
+        0.82678,
+        0.63928,
+        0.45178,
+        0.31226,
+        0.27903,
+        0.33534,
+        0.45066,
+        0.59348,
+        0.7424,
+        0.87673,
+        0.96384,
+        0.98266,
+        0.89289,
+        0.73018,
+        0.54265,
+        0.37539,
+        0.28864,
+        0.29595,
+        0.34447,
+        0.41867,
+        0.50991,
+        0.61157,
+        0.70783,
+        0.79204,
+        0.85604,
+        0.88622,
+        0.88778,
+        0.88686,
+        0.88489,
+        0.88191,
+        0.87784,
+        0.87295,
+        0.86718,
+        0.86038,
+        0.85299,
+        0.84487,
+        0.83578,
+        0.82631,
+        0.81419,
+        0.7943,
+        0.76885,
+        0.73861,
+        0.70376,
+        0.66764,
+        0.6305,
+        0.59251,
+        0.55718,
+        0.52462,
+        0.4953,
+        0.47224,
+        0.45573,
+        0.44665,
+        0.44106,
+        0.43649,
+        0.43268,
+        0.42971,
+        0.42733,
+        0.42534,
+        0.42371,
+        0.42224,
+        0.42075,
+        0.41917,
+        0.41733,
+        0.415,
+        0.41219,
+        0.40869,
+        0.40422,
+        0.39874,
+        0.38895,
+        0.37363,
+        0.35436,
+        0.33143,
+        0.3047,
+        0.27643,
+        0.24654,
+        0.21478,
+        0.1837,
+        0.15306,
+        0.12264,
+        0.09494,
+        0.06972,
+        0.04703,
+        0.0289
+      ]
+    },
+    "mask": {
+      "path": "story_crowd_data/assets/player/wipe_eyeblink-mask.png",
+      "sha256": "ab1c5157b741d037f5796f83280a40f485412fe52dc507d2218141fad210ecaf"
+    },
+    "source": {
+      "path": "story_crowd_data/assets/player/transitions.json",
+      "sha256": "82908e75dbd4b6fcfd378ddea034344d97176f2e635794f5b9435eb709688636"
+    },
+    "report": "869dda75c39683136fc6a2be234b1713c9c1151174e3f3ebbd0acbb43017b30c",
+    "mode": "in",
+    "scope": "The eyelid has its own three second curve. Its nonmonotonic openings are internal to one native wipe. The recording does not determine exact command delays."
+  },
+  "advances": [
+    {
+      "interval": [
+        703.125,
+        706.633
+      ],
+      "hits": [],
+      "method": "Full pitched native cue, signed NCC and projection at 16 kHz. Gain centered on each source using peaks with NCC > 0.2 and every quarter of reference energy positive. Retain events within 28% of that median and positive quarter projections. No negative inference is drawn from the absence of a match.",
+      "cue": 24,
+      "cents": 500,
+      "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54"
+    }
+  ],
+  "sceneId": 10240046,
+  "dataHead": "0a61790a0d91b384e6df977e3414c4218ba19423",
+  "batchId": "22095442497ff8cab57f",
+  "fieldCounts": {
+    "command": 1
+  }
+}

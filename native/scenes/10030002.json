@@ -149,7 +149,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_tameiki,face_kanashimu,option02_on",
       "msg_character": "スバル",
       "msg_text": "哈啊……哈啊……",
       "position": "",
@@ -199,7 +199,7 @@
       "character_image": "",
       "motion": "",
       "msg_character": "スバル",
-      "msg_text": "可恶……就不能有谁……对我好一点吗……这样的话……我被召唤到异世界还有什么意义啊……",
+      "msg_text": "可恶……！就不能有谁……对我好一点吗……！我被召唤到异世界……到底有什么意义啊……！",
       "position": "",
       "se": "",
       "talk_chara": "",
@@ -245,7 +245,7 @@
       "bg_picture": "",
       "character": "live2d/AC_kan01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_tameiki,face_normal",
       "msg_character": "小柄なチンピラ",
       "msg_text": "你这家伙，在嘀咕什么啊？",
       "position": "",
@@ -293,7 +293,7 @@
       "bg_picture": "",
       "character": "live2d/AC_chin01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_normal",
       "msg_character": "痩せぎすなチンピラ",
       "msg_text": "不想吃苦头的话，就把该交的东西交出来。",
       "position": "",
@@ -356,7 +356,7 @@
       "bg_picture": "",
       "character": "live2d/AC_kan01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_ikaru,face_ikaru",
       "msg_character": "小柄なチンピラ",
       "msg_text": "什么？你那是什么态度！？",
       "position": "",
@@ -404,7 +404,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_tameiki,face_ikaru",
       "msg_character": "スバル",
       "msg_text": "别碍事！我有非去不可的地方啊！",
       "position": "",
@@ -452,7 +452,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_normal,face_bikkuri",
       "msg_character": "スバル",
       "msg_text": "——诶？",
       "position": "",
@@ -466,9 +466,9 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
+        "SE,\"weapon_stab01\"",
         "",
-        "",
-        ""
+        "Tap\nWipeOut,\"wipe_eyeblink\",\"fade_color_black\",1\nCardOut"
       ],
       "branch_list": [
         {
@@ -514,9 +514,9 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
-        "",
-        ""
+        "Wait,950",
+        "WipeIn,\"wipe_eyeblink\",\"fade_color_black\",1\nSE,\"fall_down\"\nQuake,\"CardQuake\"",
+        "Tap\nWipeOut,\"wipe_eyeblink\",\"fade_color_black\",1\nCardOut"
       ],
       "branch_list": [
         {
@@ -548,7 +548,7 @@
       "bg_picture": "",
       "character": "live2d/AC_chin01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_nayamu,face_shinken",
       "msg_character": "痩せぎすなチンピラ",
       "msg_text": "啊啊，闯祸了……",
       "position": "",
@@ -562,8 +562,8 @@
       "scenario_type": 2,
       "battle_stage_id": 0,
       "command": [
-        "",
-        "",
+        "Wait,900",
+        "WipeIn,\"wipe_eyeblink\",\"fade_color_black\",1",
         ""
       ],
       "branch_list": [
@@ -644,7 +644,7 @@
       "bg_picture": "",
       "character": "live2d/AC_ton01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_bikkuri",
       "msg_character": "大柄なチンピラ",
       "msg_text": "喂！你把他捅了！？",
       "position": "",
@@ -740,7 +740,7 @@
       "bg_picture": "",
       "character": "live2d/AC_chin01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_ikaru",
       "msg_character": "痩せぎすなチンピラ",
       "msg_text": "不、不是！是这家伙自己撞过来的——",
       "position": "",
@@ -810,7 +810,7 @@
       "bg_picture": "",
       "character": "live2d/AC_ton01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_tameiki,face_normal",
       "msg_character": "大柄なチンピラ",
       "msg_text": "啊——这下没救了。肚子里面都伤到了，这家伙要死了。",
       "position": "",
@@ -874,7 +874,7 @@
       "command": [
         "",
         "",
-        ""
+        "Tap\nWipeOut,\"wipe_eyeblink\",\"fade_color_black\",1\nCardOut"
       ],
       "branch_list": [
         {
@@ -882,12 +882,60 @@
             {
               "uniq_id": 1003000210181,
               "transition_id": 18101,
-              "next_scenario_id": 19,
+              "next_scenario_id": 44,
               "next_scenario_label": ""
             }
           ],
           "uniq_id": 1003000210181,
           "branch_id": 181,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
+      "bg_picture": "",
+      "character": "",
+      "character_image": "ADV_pic_102003",
+      "motion": "",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 44,
+      "uniq_id": 1003000200044,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "Wait,950",
+        "WipeIn,\"wipe_eyeblink\",\"fade_color_black\",1",
+        "Wait,1800\nWipeOut,\"wipe_eyeblink\",\"fade_color_black\",1\nCardOut"
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1003000210441,
+              "transition_id": 44101,
+              "next_scenario_id": 19,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1003000210441,
+          "branch_id": 441,
           "type": 1,
           "quote_voice": "",
           "gain_points": [
@@ -921,7 +969,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "PlayFX,\"adv_ef_black_fade\"\nWait,900\nWipeIn,\"wipe_eyeblink\",\"fade_color_black\",1\nWait,350",
         ""
       ],
       "branch_list": [
@@ -954,7 +1002,7 @@
       "bg_picture": "",
       "character": "live2d/AC_kan01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_normal,face_bikkuri",
       "msg_character": "小柄なチンピラ",
       "msg_text": "……什么……值钱的……带着……",
       "position": "",
@@ -969,7 +1017,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "PlayFX,\"adv_ef_black_fade1\"",
         ""
       ],
       "branch_list": [
@@ -1002,7 +1050,7 @@
       "bg_picture": "",
       "character": "live2d/AC_ton01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_normal,face_bikkuri",
       "msg_character": "大柄なチンピラ",
       "msg_text": "……糟了！卫兵……发现……！",
       "position": "",
@@ -1017,7 +1065,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "PlayFX,\"adv_ef_black_fade1\"",
         ""
       ],
       "branch_list": [
@@ -1050,7 +1098,7 @@
       "bg_picture": "",
       "character": "live2d/AC_chin01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_normal,face_bikkuri",
       "msg_character": "痩せぎすなチンピラ",
       "msg_text": "……快跑！不妙！",
       "position": "",
@@ -1065,7 +1113,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "PlayFX,\"adv_ef_black_fade1\"",
         ""
       ],
       "branch_list": [
@@ -1113,7 +1161,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "PlayFX,\"adv_ef_black_fade1\"\nWait,1250",
         ""
       ],
       "branch_list": [
@@ -1239,7 +1287,7 @@
     },
     {
       "bg_music": "",
-      "bg_picture": "",
+      "bg_picture": "bg/bg010a_backstreet",
       "character": "",
       "character_image": "",
       "motion": "",
@@ -1249,7 +1297,7 @@
       "se": "",
       "talk_chara": "",
       "video": "",
-      "voice": "",
+      "voice": "vo_adv_subaru,advk_subaru_ikigire",
       "scenario_id": 26,
       "uniq_id": 1003000200026,
       "is_root": 0,
@@ -1257,7 +1305,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "PlayFX,\"adv_ef_black_fade2\"",
         ""
       ],
       "branch_list": [
@@ -1450,7 +1498,7 @@
       "command": [
         "",
         "",
-        ""
+        "Wait,1600\nWipeOut,\"wipe_eyeblink\",\"fade_color_black\",0\nWait,3700\nCardOut"
       ],
       "branch_list": [
         {
@@ -1484,7 +1532,7 @@
       "character_image": "",
       "motion": "",
       "msg_character": "",
-      "msg_text": "水果摊前·白天",
+      "msg_text": "——水果摊前·白天",
       "position": "",
       "se": "",
       "talk_chara": "",
@@ -1497,7 +1545,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "WipeIn,\"wipe_eyeblink\",\"fade_color_black\",0",
         ""
       ],
       "branch_list": [
@@ -1530,7 +1578,7 @@
       "bg_picture": "",
       "character": "live2d/AC_kadomon01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_tameiki,face_normal",
       "msg_character": "果物屋の店主",
       "msg_text": "小哥，凛果要不要？",
       "position": "",
@@ -1545,7 +1593,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "Wait,1000",
         ""
       ],
       "branch_list": [
@@ -1578,7 +1626,7 @@
       "bg_picture": "bg/bg009a_fruitshop",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_normal,face_odoroku",
       "msg_character": "スバル",
       "msg_text": "——。",
       "position": "",
@@ -1593,7 +1641,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "Wait,1000",
         ""
       ],
       "branch_list": [
@@ -1674,7 +1722,7 @@
       "bg_picture": "bg/bg008a_fruitshop",
       "character": "live2d/AC_kadomon01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_tameiki,face_normal",
       "msg_character": "果物屋の店主",
       "msg_text": "什么第几次，我头一回见你啊！我说小哥，凛果到底要不要？",
       "position": "",
@@ -1698,7 +1746,7 @@
             {
               "uniq_id": 1003000210351,
               "transition_id": 35101,
-              "next_scenario_id": 36,
+              "next_scenario_id": 43,
               "next_scenario_label": ""
             }
           ],
@@ -1722,7 +1770,55 @@
       "bg_picture": "bg/bg009a_fruitshop",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_unazuku,face_kangaeru",
+      "msg_character": "未設定",
+      "msg_text": "未設定",
+      "position": "",
+      "se": "",
+      "talk_chara": "",
+      "video": "",
+      "voice": "",
+      "scenario_id": 43,
+      "uniq_id": 1003000200043,
+      "is_root": 0,
+      "scenario_type": 2,
+      "battle_stage_id": 0,
+      "command": [
+        "",
+        "",
+        "Wait,3650\nCardOut"
+      ],
+      "branch_list": [
+        {
+          "transition_list": [
+            {
+              "uniq_id": 1003000210431,
+              "transition_id": 43101,
+              "next_scenario_id": 36,
+              "next_scenario_label": ""
+            }
+          ],
+          "uniq_id": 1003000210431,
+          "branch_id": 431,
+          "type": 1,
+          "quote_voice": "",
+          "gain_points": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "msg_quote": "",
+          "msg_quote_subject": ""
+        }
+      ]
+    },
+    {
+      "bg_music": "",
+      "bg_picture": "bg/bg009a_fruitshop",
+      "character": "live2d/AC_subaru01",
+      "character_image": "",
+      "motion": "act_egao,face_doya02",
       "msg_character": "スバル",
       "msg_text": "抱歉，我可是个永远身无分文的穷光蛋！",
       "position": "",
@@ -1770,7 +1866,7 @@
       "bg_picture": "bg/bg008a_fruitshop",
       "character": "live2d/AC_kadomon01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_ikaru",
       "msg_character": "果物屋の店主",
       "msg_text": "赶紧滚蛋！",
       "position": "",
@@ -1785,7 +1881,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "Quake,\"CardQuake\"",
         ""
       ],
       "branch_list": [
@@ -1818,7 +1914,7 @@
       "bg_picture": "bg/bg009a_fruitshop",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_kangaeru,face_kangaeru",
       "msg_character": "スバル",
       "msg_text": "真是的，不管什么时候见面，都是个暴脾气的大叔啊……",
       "position": "",
@@ -1833,7 +1929,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "Wait,3100",
         ""
       ],
       "branch_list": [
@@ -1866,7 +1962,7 @@
       "bg_picture": "",
       "character": "live2d/AC_subaru01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_tameiki,face_oioi",
       "msg_character": "スバル",
       "msg_text": "……真的，不管什么时候见面，都是这样。",
       "position": "",
@@ -1881,7 +1977,7 @@
       "battle_stage_id": 0,
       "command": [
         "",
-        "",
+        "Wait,1000",
         ""
       ],
       "branch_list": [
@@ -1914,7 +2010,7 @@
       "bg_picture": "bg/bg010a_backstreet",
       "character": "live2d/AC_ton01",
       "character_image": "",
-      "motion": "",
+      "motion": "act_normal",
       "msg_character": "大柄なチンピラ",
       "msg_text": "让人发现就麻烦了。喂，赶紧撤！",
       "position": "",

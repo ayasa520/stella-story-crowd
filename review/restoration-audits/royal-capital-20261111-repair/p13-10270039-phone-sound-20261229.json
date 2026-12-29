@@ -1,0 +1,187 @@
+{
+  "recordingId": "bili-capital-13",
+  "sourceFile": "13-remote-qn32.mp4",
+  "sourceSha256": "f46e3f21f826150b04032cefc2166a5c8b7699ebed8428089232c87319b6b70b",
+  "findings": {
+    "22": {
+      "command": {
+        "previous": [
+          "",
+          "",
+          "PlayFX,\"adv_cutin_item006\""
+        ],
+        "applied": [
+          "",
+          "",
+          "SE,\"cutin_item01\"\nPlayFX,\"adv_cutin_item006\""
+        ],
+        "basis": "After the sentence prints, the silver phone starts to grow at 129.589. Its recorded sound starts on that frame. Preserve the existing cut-in and its user-controlled exit.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "originalCsvRecovered": false,
+  "fullSceneAccepted": false,
+  "clientPlaybackVerified": false,
+  "continuousReview": [
+    {
+      "scenarioId": 22,
+      "sourceText": "ここに取り出しましたるは、万物の時間を凍結させる魔器、『ケータイ』だ!",
+      "start": 129.589,
+      "end": 132.489,
+      "frameCount": 88,
+      "observed": "The existing phone cut-in appears over Subaru after the text has printed. First visible growth at frame 221, stable by 229. The white square and opened flip phone disappear with the line by frame 309.",
+      "reviewSha256": "a2de76220d2204a1ad1edaa4bab7618b6761de31d743c6afeede5dcfa49000de",
+      "sequenceSha256": "62fc71e9598dba5cfc7eec7cbfaf113e2bac265048e70302cb61d0160ee16688",
+      "format": "yuv420p",
+      "frameBounds": [
+        221,
+        308
+      ],
+      "timeBase": [
+        1,
+        16000
+      ],
+      "ptsBounds": [
+        2073424,
+        2119824
+      ],
+      "frameHashes": [
+        "1bb6cd0672c416025966fc24a4550c154c31ce85a963daa5f1bdf1339a3dd0a1",
+        "e4003b77eeeaae6d9c18175348d4def442c0fa6d9cdf0af7b78363ab38df366e"
+      ],
+      "reportSha256": "72c30b86c7a150c160984af3c07878ed8c212b464ecc8b7dd5623279c2aefcd8",
+      "supplementalChecksums": []
+    }
+  ],
+  "advances": [
+    {
+      "interval": [
+        129.2,
+        132.95
+      ],
+      "hits": [
+        [
+          132.7876875,
+          0.35525,
+          0.14729,
+          [
+            [
+              0.73416,
+              0.14499
+            ],
+            [
+              0.98005,
+              0.15082
+            ],
+            [
+              0.96906,
+              0.14948
+            ],
+            [
+              0.18562,
+              0.14385
+            ]
+          ]
+        ]
+      ],
+      "method": "Full pitched native cue, signed NCC and projection at 16 kHz. Gain centered on each source using peaks with NCC > 0.2 and every quarter of reference energy positive. Retain events within 28% of that median and positive quarter projections. No negative inference is drawn from the absence of a match.",
+      "cue": 24,
+      "cents": 500,
+      "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54"
+    }
+  ],
+  "sound": {
+    "cutin_item01@129.5876875": {
+      "measurement": {
+        "key": "cutin_item01",
+        "at": 129.5876875,
+        "previous": true,
+        "originalIndex": 0,
+        "confirmed": true,
+        "method": "isolated"
+      },
+      "resource": {
+        "member": "LIMEOS/audio/se_adv/cutin_item01.wav",
+        "nativeRate": 28000,
+        "ppm": 239,
+        "nativeSha256": "46ce42877755dc2e27d4d5052fdbc82a229dca7ae83224b82b3922c969c99762",
+        "preview": "preview/sounds/cutin_item01.flac",
+        "previewSha256": "46e10b5e7187b7f08d2561944141697dc7c981f1866b189c836a4d23901af712"
+      },
+      "unmixedFit": {
+        "origin": 129.5876875,
+        "raw": [
+          0.903804,
+          0.123096
+        ],
+        "firstDifference": [
+          0.982202,
+          0.120359
+        ],
+        "bestOther": 0.312908,
+        "fifths": [
+          [
+            0.990539,
+            0.122459
+          ],
+          [
+            0.996011,
+            0.12267
+          ],
+          [
+            0.994659,
+            0.121865
+          ],
+          [
+            0.987137,
+            0.116481
+          ],
+          [
+            0.944544,
+            0.118324
+          ]
+        ],
+        "indices": [
+          0,
+          4964,
+          6462,
+          7520,
+          8815,
+          25643
+        ],
+        "quarters": [
+          [
+            0.925952,
+            0.123408
+          ],
+          [
+            0.953445,
+            0.1259
+          ],
+          [
+            0.956832,
+            0.122883
+          ],
+          [
+            0.801209,
+            0.120197
+          ]
+        ]
+      }
+    }
+  },
+  "soundSource": {
+    "inventorySha256": "bc03de70715e7ecd9b9809299d46a0f340769be59375671be43e0cf8d9eea7e9",
+    "previousFitSha256": "6f8a3f839593ef6c613120dc245d53228659d3116bea1ddef2c9e930a2c09a6b",
+    "repeatFitSha256": "6f8a3f839593ef6c613120dc245d53228659d3116bea1ddef2c9e930a2c09a6b",
+    "agreedCount": 2
+  },
+  "soundMethod": "Independent continuous recording and resource decoding at 32 kHz, after a separate 8/16 kHz shortlist. Calibrate sub-millisecond source-clock drift by native sample rate (ppm is diagnostic only). Check full raw and first-difference peaks, four raw-energy and five first-difference energy partitions. Each pair is signed NCC and linear gain. The preview FLAC and original clip decode identically. A waveform shared with a second cue is tested jointly. Never replay a shared transient twice.",
+  "sceneId": 10270039,
+  "dataHead": "1b7e370263622bd8673dd0585f5a0841dd0a67ba",
+  "batchId": "0698b1ca77727f8741a1",
+  "fieldCounts": {
+    "command": 1
+  }
+}

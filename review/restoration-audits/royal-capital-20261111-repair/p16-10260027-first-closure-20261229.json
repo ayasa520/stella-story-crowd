@@ -1,0 +1,461 @@
+{
+  "recordingId": "bili-capital-16",
+  "sourceFile": "16 7本篇Ver威尔海姆「剑鬼、参上」.mp4",
+  "sourceSha256": "979969a8cf82d42d20b1baaf2b63b99f998ec04eec3da973a5ecc8d3677d3f44",
+  "findings": {
+    "49": {
+      "command": {
+        "previous": [
+          "",
+          "Quake,\"CardQuake\"",
+          ""
+        ],
+        "applied": [
+          "",
+          "Quake,\"CardQuake\"",
+          "Wait,1250\nWipeOut,\"wipe_eyeblink\",\"fade_color_black\",0\nWait,250\nCardOut"
+        ],
+        "basis": "The blink closes over Wilhelm’s short call. His panel disappears after the stage is covered. The shop reappears automatically behind the opening eyelid on the following empty view.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "originalCsvRecovered": false,
+  "fullSceneAccepted": false,
+  "clientPlaybackVerified": false,
+  "continuousReview": [
+    {
+      "scenarioId": 49,
+      "sourceText": "スバル殿！",
+      "start": 716.167,
+      "end": 722.433,
+      "frameCount": 189,
+      "observed": "Wilhelm disappears under a closing eyelid with two slight reversals while his line remains visible. Native WipeOut phase correlation is 0.963.",
+      "reviewSha256": "4d5fb4b03c48054c212b4caeae76b3e5378b7d49e9321c19eaef820a8f80ee62",
+      "sequenceSha256": "0851ebbb48cc11a43aaede19ac430ecaf87fe9ec1d9d9a5ca19c6f08e82e75f9",
+      "format": "bgr24",
+      "frameBounds": [
+        485,
+        673
+      ],
+      "timeBase": [
+        1,
+        16000
+      ],
+      "ptsBounds": [
+        11458672,
+        11558928
+      ],
+      "frameHashes": [
+        "e11b0253cba521c23ba9b05e6bde850f2d42b9bc59c184667a74b38bd3628b7b",
+        "669e2d58248985086c1f8ff3f02e7d7cd2b1f718331f1ad88ddb7675f8680269"
+      ],
+      "reportSha256": "2fc223def7944c5e3bf44c2df47f3ff7982dbc54f35d6e1a9082e856f88470ce",
+      "supplementalChecksums": [
+        "af23ca29f94e9b1c7337f62c9c81a134d116ea4eedd16accf70f51403804fb48"
+      ],
+      "affected": [
+        48,
+        49,
+        50
+      ],
+      "entrances": [
+        {
+          "scenarios": [
+            48
+          ],
+          "actor": "live2d/AC_subaru01",
+          "appearance": {
+            "first": 309,
+            "last": 484,
+            "start": 710.3,
+            "end": 716.133,
+            "count": 176,
+            "firstChunkFrame": "1.009",
+            "lastChunkFrame": "1.184"
+          },
+          "note": "Subaru alone in visible distress.",
+          "intervalBeforeEntry": {
+            "first": 304,
+            "last": 308,
+            "start": 710.133,
+            "end": 710.267,
+            "count": 5,
+            "firstChunkFrame": "1.004",
+            "lastChunkFrame": "1.008"
+          }
+        },
+        {
+          "scenarios": [
+            49
+          ],
+          "actor": "live2d/AC_wilhelm01",
+          "appearance": {
+            "first": 490,
+            "last": 642,
+            "start": 716.333,
+            "end": 721.4,
+            "count": 153,
+            "firstChunkFrame": "1.190",
+            "lastChunkFrame": "2.042"
+          },
+          "note": "Wilhelm fades under the eyelid.",
+          "intervalBeforeEntry": {
+            "first": 485,
+            "last": 489,
+            "start": 716.167,
+            "end": 716.3,
+            "count": 5,
+            "firstChunkFrame": "1.185",
+            "lastChunkFrame": "1.189"
+          }
+        }
+      ],
+      "triggerPhase": "during the last part of the call to Subaru",
+      "previousScenarioId": 48,
+      "nextScenarioId": 50,
+      "triggerScenarioId": 49,
+      "phenomena": [
+        {
+          "first": 490,
+          "last": 588,
+          "start": 716.333,
+          "end": 719.6,
+          "count": 99,
+          "firstChunkFrame": "1.190",
+          "lastChunkFrame": "1.288",
+          "kind": "entry",
+          "observed": "Wilhelm alone after Subaru."
+        },
+        {
+          "first": 589,
+          "last": 642,
+          "start": 719.633,
+          "end": 721.4,
+          "count": 54,
+          "firstChunkFrame": "1.289",
+          "lastChunkFrame": "2.042",
+          "kind": "closing",
+          "observed": "Darkening from both sides to a narrow band over him."
+        },
+        {
+          "first": 643,
+          "last": 653,
+          "start": 721.433,
+          "end": 721.767,
+          "count": 11,
+          "firstChunkFrame": "2.043",
+          "lastChunkFrame": "2.053",
+          "kind": "covered",
+          "observed": "His text remains on black."
+        },
+        {
+          "first": 654,
+          "last": 669,
+          "start": 721.8,
+          "end": 722.3,
+          "count": 16,
+          "firstChunkFrame": "2.054",
+          "lastChunkFrame": "2.069",
+          "kind": "black",
+          "observed": "Empty black stage before the first faint sliver."
+        }
+      ],
+      "panels": [
+        {
+          "scenarioId": 48,
+          "sourceText": "うぐ、がぁぁぁ！\n熱っ、熱い、熱い……熱い？\n腹が、血が、こんな……あ",
+          "sourceSpeaker": "スバル",
+          "model": "live2d/AC_subaru01",
+          "stableKey": "s10260027-p16-at0712",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/48.png",
+            "sha256": "98897b80790c5f4d4dff0799c179c7149a6fd66885314467fddff55a1c204a72"
+          },
+          "frame": 472,
+          "frameSha256": "08ee8a8be6818bc348e09daa787f67dcf8def95b8ee71b86dd80b3bd102a3a2b",
+          "seconds": 715.733,
+          "measuredPanel": {
+            "first": 337,
+            "last": 484,
+            "start": 711.233,
+            "end": 716.133,
+            "count": 148,
+            "firstChunkFrame": "1.037",
+            "lastChunkFrame": "1.184"
+          }
+        },
+        {
+          "scenarioId": 49,
+          "sourceText": "スバル殿！",
+          "sourceSpeaker": "ヴィルヘルム",
+          "model": "live2d/AC_wilhelm01",
+          "stableKey": "s10260027-p16-at0717",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/49.png",
+            "sha256": "a56ac318909049fe3be6cea18ac97ab0119fc3c495e9ed0bb2f904d3fca978a7"
+          },
+          "frame": 637,
+          "frameSha256": "0b7921c35419295e2f343ea219be8ceb1c196a4547ac38d1c066ebabf566952a",
+          "seconds": 721.233,
+          "measuredPanel": {
+            "first": 502,
+            "last": 653,
+            "start": 716.733,
+            "end": 721.767,
+            "count": 152,
+            "firstChunkFrame": "1.202",
+            "lastChunkFrame": "2.053"
+          }
+        },
+        {
+          "scenarioId": 50,
+          "sourceText": "あう…うあ……",
+          "sourceSpeaker": "スバル",
+          "model": "",
+          "stableKey": "s10260027-p16-at0727",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/50.png",
+            "sha256": "3268e4764ac2a5fcff08124ce75792936fecd448a00ec80eb9df8a38f59614ad"
+          },
+          "frame": 862,
+          "frameSha256": "987eef9d04b684ba90760c4921a286c61786cbd996d75269ffa4a81fa33caa36",
+          "seconds": 728.733,
+          "measuredPanel": {
+            "first": 811,
+            "last": 872,
+            "start": 727.033,
+            "end": 729.067,
+            "count": 62,
+            "firstChunkFrame": "2.211",
+            "lastChunkFrame": "2.272"
+          }
+        }
+      ],
+      "firstFrameSha256": "e11b0253cba521c23ba9b05e6bde850f2d42b9bc59c184667a74b38bd3628b7b",
+      "lastFrameSha256": "669e2d58248985086c1f8ff3f02e7d7cd2b1f718331f1ad88ddb7675f8680269",
+      "candidates": [
+        "wipe_eyeblink",
+        "fade_color_black"
+      ],
+      "method": "Direct yuv420p native frames, non-resampled PTS and all frame hashes. Read the full ordered contact and inspect shorter native windows as needed. The light panel interval marks luma above the text box threshold and is independent of the actor. First and last readable silhouettes are manual limits within the fades, approximate to one or two frames. A held pose can span panels. The mapped cue owner and phase are visible equivalents. Authored invocation and delays are unknown."
+    }
+  ],
+  "originalCommandPhaseRecovered": false,
+  "effects": {},
+  "blinkComparison": {
+    "ranking": [
+      [
+        0.12535,
+        "wipe_eyeblink"
+      ],
+      [
+        0.13683,
+        "wipe_shutter_H"
+      ],
+      [
+        0.17013,
+        "wipe_warp"
+      ],
+      [
+        0.18234,
+        "wipe_circle"
+      ],
+      [
+        0.21529,
+        "wipe_shutter_V_rev"
+      ],
+      [
+        0.21907,
+        "wipe_crystal"
+      ],
+      [
+        0.21933,
+        "wipe_shutter_V"
+      ],
+      [
+        0.2201,
+        "wipe_side_R"
+      ],
+      [
+        0.22181,
+        "wipe_blood"
+      ],
+      [
+        0.22518,
+        "wipe_cloud"
+      ],
+      [
+        0.2258,
+        "wipe_clock_rev"
+      ],
+      [
+        0.22669,
+        "wipe_side_L"
+      ],
+      [
+        0.23093,
+        "wipe_clock"
+      ],
+      [
+        0.23421,
+        "wipe_circle_rev"
+      ],
+      [
+        0.23791,
+        "wipe_warp_rev"
+      ],
+      [
+        0.23809,
+        "wipe_shutter_H_rev"
+      ],
+      [
+        0.23889,
+        "wipe_X"
+      ]
+    ],
+    "curve": {
+      "phaseOrigin": 718.638,
+      "pearson": 0.96269,
+      "nativeProgress": [
+        0.10804,
+        0.13797,
+        0.17042,
+        0.20381,
+        0.23667,
+        0.26464,
+        0.28632,
+        0.29958,
+        0.30161,
+        0.29649,
+        0.28624,
+        0.27278,
+        0.25717,
+        0.24021,
+        0.22423,
+        0.21003,
+        0.19863,
+        0.19203,
+        0.19146,
+        0.20138,
+        0.22052,
+        0.24709,
+        0.2802,
+        0.31593,
+        0.35325,
+        0.39134,
+        0.42598,
+        0.45638,
+        0.48123,
+        0.4971,
+        0.5029,
+        0.50079,
+        0.49755,
+        0.49353,
+        0.48885,
+        0.48409,
+        0.47937,
+        0.47487,
+        0.47111,
+        0.46825,
+        0.46652,
+        0.46689,
+        0.47551,
+        0.49371,
+        0.51914,
+        0.551,
+        0.58925,
+        0.63039,
+        0.67425,
+        0.721,
+        0.76662,
+        0.81126,
+        0.85493,
+        0.89381,
+        0.92799,
+        0.95702,
+        0.97792,
+        0.99043,
+        0.99423,
+        0.99755
+      ]
+    },
+    "mask": {
+      "path": "story_crowd_data/assets/player/wipe_eyeblink-mask.png",
+      "sha256": "ab1c5157b741d037f5796f83280a40f485412fe52dc507d2218141fad210ecaf"
+    },
+    "source": {
+      "path": "story_crowd_data/assets/player/transitions.json",
+      "sha256": "82908e75dbd4b6fcfd378ddea034344d97176f2e635794f5b9435eb709688636"
+    },
+    "report": "af23ca29f94e9b1c7337f62c9c81a134d116ea4eedd16accf70f51403804fb48",
+    "mode": "out",
+    "scope": "The eyelid has its own three second curve. Its nonmonotonic openings are internal to one native wipe. The recording does not determine exact command delays."
+  },
+  "advances": [
+    {
+      "interval": [
+        716.2,
+        729.7
+      ],
+      "hits": [
+        [
+          716.394125,
+          0.68443,
+          0.09034,
+          [
+            [
+              0.78784,
+              0.08629
+            ],
+            [
+              0.94979,
+              0.0973
+            ],
+            [
+              0.96314,
+              0.08485
+            ],
+            [
+              0.46791,
+              0.09291
+            ]
+          ]
+        ],
+        [
+          729.36175,
+          0.1408,
+          0.09189,
+          [
+            [
+              0.45711,
+              0.09806
+            ],
+            [
+              0.82341,
+              0.08826
+            ],
+            [
+              0.90102,
+              0.08455
+            ],
+            [
+              0.07563,
+              0.09674
+            ]
+          ]
+        ]
+      ],
+      "method": "Full pitched native cue, signed NCC and projection at 16 kHz. Gain centered on each source using peaks with NCC > 0.2 and every quarter of reference energy positive. Retain events within 28% of that median and positive quarter projections. No negative inference is drawn from the absence of a match.",
+      "cue": 24,
+      "cents": 500,
+      "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54"
+    }
+  ],
+  "sceneId": 10260027,
+  "dataHead": "cc2fa57b58b3cb25fae915deaf34d0bc321106f6",
+  "batchId": "62c137e7a50eef40383d",
+  "fieldCounts": {
+    "command": 1
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "recordingId": "bili-capital-20",
+  "sourceFile": "20-remote-qn32.mp4",
+  "sourceSha256": "d80adcb3669d16b440a2863b439b35abbabc8400a701defbda07993b6b490c0c",
+  "findings": {
+    "52": {
+      "command": {
+        "previous": [
+          "",
+          "PlayFX,\"adv_ef_black_fade2\"",
+          ""
+        ],
+        "applied": [
+          "StopBGM",
+          "PlayFX,\"adv_ef_black_fade2\"",
+          ""
+        ],
+        "basis": "The score fades while Elsa’s last question is still visible. It is already silent when the room disappears into black.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "originalCsvRecovered": false,
+  "fullSceneAccepted": false,
+  "clientPlaybackVerified": false,
+  "continuousReview": [
+    {
+      "scenarioId": 52,
+      "sourceText": "死んでしまいたい？",
+      "start": 602.622,
+      "end": 605.755,
+      "frameCount": 95,
+      "observed": "The best common fit gives 603.073 seconds as the fast-loop epoch and correlation 0.97517. The original 2.05 second track at speed 1.5 repeats every 1.367 seconds. Elsa remains visible without interruption as the intensity changes. The mask then clears for one unoccupied frame before black.",
+      "reviewSha256": "1e3311fa7dff8e8632bb9f8436fc7eb7959ef5dc3881abc90518c7c7ca91a8cd",
+      "sequenceSha256": "62387680bb1570653dbc2f62c21d82cc2a124b0d170c5e61dcf8515d7694e1cb",
+      "format": "bgr24",
+      "frameBounds": [
+        9078,
+        9172
+      ],
+      "timeBase": [
+        1,
+        16000
+      ],
+      "ptsBounds": [
+        9641952,
+        9692080
+      ],
+      "frameHashes": [
+        "737c4b062358315d588f17714f9d7d469dd0108482800c55ca315818b2be0a6a",
+        "216b0866f25f73cd6acac594d1f32f7895f372651f713a6b72f71eacfe00b66b"
+      ],
+      "reportSha256": "910cf28f764f8757e74606946e7e697ef97914685f4ebcd34c3b54d688176165",
+      "supplementalChecksums": [
+        "d16e074b01aa3d02db4b26a1d343df0791e1ca3f85a779eca529844e31681669",
+        "51d9ec3b196ca3986b1f316eac1e787d60c0e4ef69c9a2f686777276d8ce69a4",
+        "3505f06c42b3025eb6cfa96fd0667d1990eea45dadde515dc045c32a806e2388"
+      ],
+      "affected": [
+        50,
+        51,
+        52,
+        53
+      ],
+      "entrances": [
+        {
+          "scenarios": [
+            51,
+            52
+          ],
+          "actor": "live2d/AC_elsa01",
+          "appearance": {
+            "first": 8999,
+            "last": 9167,
+            "start": 599.988,
+            "end": 605.588,
+            "count": 169,
+            "firstChunkFrame": "29.299",
+            "lastChunkFrame": "30.167"
+          },
+          "note": "Elsa remains in place for the change to the faster rim.",
+          "intervalBeforeEntry": {
+            "first": 8891,
+            "last": 8998,
+            "start": 596.388,
+            "end": 599.955,
+            "count": 108,
+            "firstChunkFrame": "29.191",
+            "lastChunkFrame": "29.298"
+          }
+        }
+      ],
+      "triggerPhase": "on the transition to the last Elsa question",
+      "previousScenarioId": 51,
+      "nextScenarioId": 53,
+      "triggerScenarioId": 52,
+      "phenomena": [
+        {
+          "first": 9085,
+          "last": 9090,
+          "start": 602.855,
+          "end": 603.022,
+          "count": 6,
+          "firstChunkFrame": "30.085",
+          "lastChunkFrame": "30.090",
+          "kind": "slow",
+          "observed": "The earlier pulse recovers as the three questions end."
+        },
+        {
+          "first": 9091,
+          "last": 9098,
+          "start": 603.055,
+          "end": 603.288,
+          "count": 8,
+          "firstChunkFrame": "30.091",
+          "lastChunkFrame": "30.098",
+          "kind": "switch",
+          "observed": "The border deepens over a short interval with Elsa still in place."
+        },
+        {
+          "first": 9099,
+          "last": 9165,
+          "start": 603.322,
+          "end": 605.522,
+          "count": 67,
+          "firstChunkFrame": "30.099",
+          "lastChunkFrame": "30.165",
+          "kind": "fast",
+          "observed": "The faster pulse continues over the last question."
+        },
+        {
+          "first": 9166,
+          "last": 9167,
+          "start": 605.555,
+          "end": 605.588,
+          "count": 2,
+          "firstChunkFrame": "30.166",
+          "lastChunkFrame": "30.167",
+          "kind": "exit",
+          "observed": "Elsa disappears under the dark edge."
+        },
+        {
+          "first": 9168,
+          "last": 9168,
+          "start": 605.622,
+          "end": 605.622,
+          "count": 1,
+          "firstChunkFrame": "30.168",
+          "lastChunkFrame": "30.168",
+          "kind": "empty",
+          "observed": "The border is gone. The single unoccupied room differs from the earlier dim empty control by 0.3336 levels per channel."
+        },
+        {
+          "first": 9169,
+          "last": 9172,
+          "start": 605.655,
+          "end": 605.755,
+          "count": 4,
+          "firstChunkFrame": "30.169",
+          "lastChunkFrame": "30.172",
+          "kind": "black",
+          "observed": "A direct cut to black."
+        }
+      ],
+      "panels": [
+        {
+          "scenarioId": 50,
+          "sourceText": "(痛い……いや、痛くない?)",
+          "sourceSpeaker": "スバル",
+          "model": "",
+          "stableKey": "s10290010-p20-at0598",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10290010-full/panels/50.png",
+            "sha256": "a625c59e52b6b9a129dea9f5e29adbdfe6cac58e254ca0ae62621b392272c7b1"
+          },
+          "frame": 8977,
+          "frameSha256": "108bd70cd630b150f18e32b8a557659c1a3ef21bd932c23f944c507641a7267b",
+          "seconds": 599.255,
+          "measuredPanel": {
+            "first": 8909,
+            "last": 8993,
+            "start": 596.988,
+            "end": 599.788,
+            "count": 85,
+            "firstChunkFrame": "29.209",
+            "lastChunkFrame": "29.293"
+          }
+        },
+        {
+          "scenarioId": 51,
+          "sourceText": "苦しい？ 辛い？ 悲しい？",
+          "sourceSpeaker": "エルザ",
+          "model": "live2d/AC_elsa01",
+          "stableKey": "s10290010-p20-at0601",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10290010-full/panels/51.png",
+            "sha256": "0f9e11d2082aa8fd5afac9d079a44fc42844a99d538dafd02a9f62e2b212e5de"
+          },
+          "frame": 9082,
+          "frameSha256": "2cd484747021f8d064fffe1219acaea281049c9af54bbfd36f952b412863802c",
+          "seconds": 602.755,
+          "measuredPanel": {
+            "first": 9011,
+            "last": 9090,
+            "start": 600.388,
+            "end": 603.022,
+            "count": 80,
+            "firstChunkFrame": "30.011",
+            "lastChunkFrame": "30.090"
+          }
+        },
+        {
+          "scenarioId": 52,
+          "sourceText": "死んでしまいたい？",
+          "sourceSpeaker": "エルザ",
+          "model": "live2d/AC_elsa01",
+          "stableKey": "s10290010-p20-at0603p5",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10290010-full/panels/52.png",
+            "sha256": "244e099a4898ffa468776bdda4cef58706c4624d1679cd293d43e2e4a025f900"
+          },
+          "frame": 9157,
+          "frameSha256": "dc8f621ce0d6ef97727c25ad7c6dafde71d5ca1442a2c80c3af1aa3e6f94865b",
+          "seconds": 605.255,
+          "measuredPanel": {
+            "first": 9097,
+            "last": 9166,
+            "start": 603.255,
+            "end": 605.555,
+            "count": 70,
+            "firstChunkFrame": "30.097",
+            "lastChunkFrame": "30.166"
+          }
+        },
+        {
+          "scenarioId": 53,
+          "sourceText": "",
+          "sourceSpeaker": "",
+          "model": "",
+          "stableKey": "s10290010-p20-at0610",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10290010-full/panels/53.png",
+            "sha256": "4d4151b10b5bc5733ba9f8225b82237144c4a52a4d1ab8dafb7f112e3091f8d8"
+          },
+          "frame": 9300,
+          "frameSha256": "c06ad7a4d38e6749f3907ce38805da62c4b679a0008036bd6c50de876787fe79",
+          "seconds": 610.022,
+          "darkNarration": true
+        }
+      ],
+      "firstFrameSha256": "737c4b062358315d588f17714f9d7d469dd0108482800c55ca315818b2be0a6a",
+      "lastFrameSha256": "216b0866f25f73cd6acac594d1f32f7895f372651f713a6b72f71eacfe00b66b",
+      "candidates": [
+        "adv_ef_black_fade",
+        "ADV_ef_black_fade2"
+      ],
+      "method": "Direct yuv420p native frames, non-resampled PTS and all frame hashes. Read the full ordered contact and inspect shorter native windows as needed. The light panel interval marks luma above the text box threshold and is independent of the actor. First and last readable silhouettes are manual limits within the fades, approximate to one or two frames. A held pose can span panels. The mapped cue owner and phase are visible equivalents. Authored invocation and delays are unknown."
+    }
+  ],
+  "originalCommandPhaseRecovered": false,
+  "effects": {},
+  "mixEnvelopes": {
+    "87": {
+      "track": "bgm_adv_fuon03_cd2_20",
+      "origin": 573.7820625,
+      "native": "b0e06cb36dd265448a6520d27fd2d97e606fe5b4a39478489fbd209647543368",
+      "preview": "208fa305d7f7498625ae5a11c902cb6f7d4acfe02a11df278c0ad18798b8d1de",
+      "report": "fe99d0b92a3aafc117f7c3f7473f5fe451d22a690a284a8cec99a966d4a09ee0",
+      "sweep": "2fb901d7bf394289df9a0e8782096eb5dad24bd6dbc5d3b1b960a68607608e88",
+      "index": 87,
+      "fades": [
+        {
+          "plateau": 0.068167,
+          "points": [
+            [
+              603.5320625,
+              0.056396
+            ],
+            [
+              603.6570625,
+              0.05364
+            ],
+            [
+              603.7820625,
+              0.043997
+            ],
+            [
+              603.9070625,
+              0.037225
+            ],
+            [
+              604.0320625,
+              0.026781
+            ],
+            [
+              604.1570625,
+              0.018479
+            ],
+            [
+              604.2820625,
+              0.010037
+            ]
+          ],
+          "postTail": [
+            5e-06,
+            8e-06,
+            8e-06,
+            2e-06,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "slope": -0.06474714285714286,
+          "begin": 603.3982391652694,
+          "zero": 604.4510578224632,
+          "maxProportionalError": 0.04556928467691732
+        },
+        {
+          "plateau": 0.065802,
+          "points": [
+            [
+              603.5320625,
+              0.054342
+            ],
+            [
+              603.6570625,
+              0.052675
+            ],
+            [
+              603.7820625,
+              0.043271
+            ],
+            [
+              603.9070625,
+              0.036664
+            ],
+            [
+              604.0320625,
+              0.026521
+            ],
+            [
+              604.1570625,
+              0.018224
+            ],
+            [
+              604.2820625,
+              0.009773
+            ]
+          ],
+          "postTail": [
+            7e-06,
+            9e-06,
+            8e-06,
+            2e-06,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "slope": -0.062674,
+          "begin": 603.4075525642327,
+          "zero": 604.4574616174285,
+          "maxProportionalError": 0.055567677057145326
+        }
+      ],
+      "method": "Compare independent 16 kHz recordings of the supplied native and preview music to the mixed source. Use the first differences in 250 ms spans on 125 ms centers. Fit the linear segment, project it to the preceding level and zero, then check the later window for absence. The native default one-second fade fits both estimates. The exact original command is unknown."
+    }
+  },
+  "sceneId": 10290010,
+  "dataHead": "e17a046197dc9c17ac2ca879492ea36b2dddf610",
+  "batchId": "265ef494078650ca9a22",
+  "fieldCounts": {
+    "command": 1
+  }
+}

@@ -1,0 +1,594 @@
+{
+  "recordingId": "bili-capital-18",
+  "sourceFile": "18-remote-qn32.mp4",
+  "sourceSha256": "08705190ab12fc4b6cfbbfb1e1dfe30632cf5a96deb84f82f5354f8558a96f5d",
+  "findings": {
+    "59": {
+      "command": {
+        "previous": [
+          "",
+          "",
+          ""
+        ],
+        "applied": [
+          "WipeOut,\"wipe_eyeblink\",\"fade_color_black\",1",
+          "WipeIn,\"wipe_eyeblink\",\"fade_color_black\",0",
+          ""
+        ],
+        "basis": "Prepare a fully covered view first. The vendor is already visible behind the first slit. Let the native blink finish before the speech panel.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "originalCsvRecovered": false,
+  "fullSceneAccepted": false,
+  "clientPlaybackVerified": false,
+  "continuousReview": [
+    {
+      "scenarioId": 59,
+      "sourceText": "どうしたよ、兄ちゃん。急に呆けた面して",
+      "start": 765.254,
+      "end": 772.988,
+      "frameCount": 233,
+      "observed": "The first sliver at 765.821 seconds already contains the vendor. Two quick openings, the second only partially reclosing, precede the sustained reveal. The native eyelid WipeIn phase correlation is 0.971. The silent Subaru exchange on the actual branch is #80.",
+      "reviewSha256": "3e50527f83a2c51b3b6b501c86e7af0c74ef695e10add6362dd6cfa5a6a1b360",
+      "sequenceSha256": "1431bc14724cba9b8866da922ab9988c5d3f805404cf9f8bae0d0a91ecc70d50",
+      "format": "bgr24",
+      "frameBounds": [
+        5557,
+        5789
+      ],
+      "timeBase": [
+        1,
+        16000
+      ],
+      "ptsBounds": [
+        12244064,
+        12367808
+      ],
+      "frameHashes": [
+        "c9adb6271af3a8e5dad3320a3bf10f32252a3c5067459a2383658787a5a08160",
+        "b59f58df9807b3a503cb90f1b324e8dbb013b979675d3961cf00061254f09e8a"
+      ],
+      "reportSha256": "e00d793412fcff863461ecf701833b5b6ae031f7a75d8b0c10b4b2b3daebb032",
+      "supplementalChecksums": [
+        "e3e605deee11ea65e68d9297da9ce6b224f041f91404a43541f2bd4f0bfe03cb",
+        "cbefd20740ae374f5fa9ce176d06205ec28a4f802e152de60e85803d32a872ce"
+      ],
+      "affected": [
+        57,
+        58,
+        59,
+        80,
+        60
+      ],
+      "entrances": [
+        {
+          "scenarios": [
+            59
+          ],
+          "actor": "live2d/AC_kadomon01",
+          "appearance": {
+            "first": 5575,
+            "last": 5768,
+            "start": 765.854,
+            "end": 772.288,
+            "count": 194,
+            "firstChunkFrame": "18.175",
+            "lastChunkFrame": "19.068"
+          },
+          "note": "The vendor appears through the slit at the very start of the reveal.",
+          "intervalBeforeEntry": {
+            "first": 5302,
+            "last": 5574,
+            "start": 756.754,
+            "end": 765.821,
+            "count": 273,
+            "firstChunkFrame": "17.202",
+            "lastChunkFrame": "18.174"
+          }
+        },
+        {
+          "scenarios": [
+            80
+          ],
+          "actor": "live2d/AC_subaru01",
+          "appearance": {
+            "first": 5776,
+            "last": 5842,
+            "start": 772.554,
+            "end": 774.754,
+            "count": 67,
+            "firstChunkFrame": "19.076",
+            "lastChunkFrame": "19.142"
+          },
+          "note": "Subaru returns in his jacket and stares at the vendor in silence.",
+          "intervalBeforeEntry": {
+            "first": 5769,
+            "last": 5775,
+            "start": 772.321,
+            "end": 772.521,
+            "count": 7,
+            "firstChunkFrame": "19.069",
+            "lastChunkFrame": "19.075"
+          }
+        },
+        {
+          "scenarios": [
+            60
+          ],
+          "actor": "live2d/AC_kadomon01",
+          "appearance": {
+            "first": 5848,
+            "last": 5944,
+            "start": 774.954,
+            "end": 778.154,
+            "count": 97,
+            "firstChunkFrame": "19.148",
+            "lastChunkFrame": "19.244"
+          },
+          "note": "The vendor reappears and speaks.",
+          "intervalBeforeEntry": {
+            "first": 5843,
+            "last": 5847,
+            "start": 774.788,
+            "end": 774.921,
+            "count": 5,
+            "firstChunkFrame": "19.143",
+            "lastChunkFrame": "19.147"
+          }
+        }
+      ],
+      "triggerPhase": "after the location title and before the vendor speaks",
+      "previousScenarioId": 58,
+      "nextScenarioId": 80,
+      "triggerScenarioId": 59,
+      "phenomena": [
+        {
+          "first": 5563,
+          "last": 5573,
+          "start": 765.454,
+          "end": 765.788,
+          "count": 11,
+          "firstChunkFrame": "18.163",
+          "lastChunkFrame": "18.173",
+          "kind": "black",
+          "observed": "No remaining title."
+        },
+        {
+          "first": 5574,
+          "last": 5585,
+          "start": 765.821,
+          "end": 766.188,
+          "count": 12,
+          "firstChunkFrame": "18.174",
+          "lastChunkFrame": "18.185",
+          "kind": "firstOpening",
+          "observed": "Narrow sliver, widening to a clear merchant and narrowing again."
+        },
+        {
+          "first": 5586,
+          "last": 5586,
+          "start": 766.221,
+          "end": 766.221,
+          "count": 1,
+          "firstChunkFrame": "18.186",
+          "lastChunkFrame": "18.186",
+          "kind": "closed",
+          "observed": "Near black."
+        },
+        {
+          "first": 5587,
+          "last": 5599,
+          "start": 766.254,
+          "end": 766.654,
+          "count": 13,
+          "firstChunkFrame": "18.187",
+          "lastChunkFrame": "18.199",
+          "kind": "secondOpening",
+          "observed": "A second short glimpse."
+        },
+        {
+          "first": 5600,
+          "last": 5606,
+          "start": 766.688,
+          "end": 766.888,
+          "count": 7,
+          "firstChunkFrame": "18.200",
+          "lastChunkFrame": "18.206",
+          "kind": "dim",
+          "observed": "A small dark slit remains."
+        },
+        {
+          "first": 5607,
+          "last": 5658,
+          "start": 766.921,
+          "end": 768.621,
+          "count": 52,
+          "firstChunkFrame": "18.207",
+          "lastChunkFrame": "18.258",
+          "kind": "reveal",
+          "observed": "A sustained opening."
+        },
+        {
+          "first": 5659,
+          "last": 5666,
+          "start": 768.654,
+          "end": 768.888,
+          "count": 8,
+          "firstChunkFrame": "18.259",
+          "lastChunkFrame": "18.266",
+          "kind": "hold",
+          "observed": "The merchant waits in front of the orange awning."
+        },
+        {
+          "first": 5667,
+          "last": 5768,
+          "start": 768.921,
+          "end": 772.288,
+          "count": 102,
+          "firstChunkFrame": "18.267",
+          "lastChunkFrame": "19.068",
+          "kind": "merchant",
+          "observed": "The first call from the merchant."
+        },
+        {
+          "first": 5769,
+          "last": 5771,
+          "start": 772.321,
+          "end": 772.388,
+          "count": 3,
+          "firstChunkFrame": "19.069",
+          "lastChunkFrame": "19.071",
+          "kind": "vacant",
+          "observed": "Empty orange store front."
+        },
+        {
+          "first": 5772,
+          "last": 5775,
+          "start": 772.421,
+          "end": 772.521,
+          "count": 4,
+          "firstChunkFrame": "19.072",
+          "lastChunkFrame": "19.075",
+          "kind": "vacant",
+          "observed": "A different angle with the green shop front."
+        },
+        {
+          "first": 5776,
+          "last": 5789,
+          "start": 772.554,
+          "end": 772.988,
+          "count": 14,
+          "firstChunkFrame": "19.076",
+          "lastChunkFrame": "19.089",
+          "kind": "entry",
+          "observed": "Subaru appears in his jacket under a silent line."
+        }
+      ],
+      "panels": [
+        {
+          "scenarioId": 57,
+          "sourceText": "（――あ、死んだ）",
+          "sourceSpeaker": "スバル",
+          "model": "",
+          "stableKey": "s10250053-p18-at0759",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10250053/panels/57.png",
+            "sha256": "e80a8fd455741ae550a6c638daf6c08c82cfdda77c2bd4cf46a8b137ed63768e"
+          },
+          "frame": 5407,
+          "frameSha256": "0ea0e0b856f34710f77c030a96cf1479c4e1dbd26741f9e111edf4320cdc3b61",
+          "seconds": 760.254,
+          "measuredPanel": {
+            "first": 5349,
+            "last": 5417,
+            "start": 758.321,
+            "end": 760.588,
+            "count": 69,
+            "firstChunkFrame": "17.249",
+            "lastChunkFrame": "18.017"
+          }
+        },
+        {
+          "scenarioId": 58,
+          "sourceText": "――果物屋の前・昼",
+          "sourceSpeaker": "",
+          "model": "",
+          "stableKey": "s10250053-p18-at0764",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10250053/panels/58.png",
+            "sha256": "5293cc04c9aaac8766e1d424ab414abe81332518713cc35c675998b2ea9e39ff"
+          },
+          "frame": 5542,
+          "frameSha256": "0d49dc2a50966e0831116cfc7e40bec616da81666a397eb61673021761b950a8",
+          "seconds": 764.754,
+          "darkNarration": true,
+          "measuredPanel": {
+            "first": 5483,
+            "last": 5562,
+            "start": 762.788,
+            "end": 765.421,
+            "count": 80,
+            "firstChunkFrame": "18.083",
+            "lastChunkFrame": "18.162"
+          }
+        },
+        {
+          "scenarioId": 59,
+          "sourceText": "どうしたよ、兄ちゃん。急に呆けた面して",
+          "sourceSpeaker": "果物屋の店主",
+          "model": "live2d/AC_kadomon01",
+          "stableKey": "s10250053-p18-at0769",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10250053/panels/59.png",
+            "sha256": "cfe68ae9756fe9863f98ad9ab0a50aa0f7b1fc1457d795eda98a17e27241a631"
+          },
+          "frame": 5752,
+          "frameSha256": "ff8c2bc0a517b38e93f33626c1e1674920354819b0a403f880aceb28fd6bbeba",
+          "seconds": 771.754,
+          "measuredPanel": {
+            "first": 5667,
+            "last": 5768,
+            "start": 768.921,
+            "end": 772.288,
+            "count": 102,
+            "firstChunkFrame": "18.267",
+            "lastChunkFrame": "19.068"
+          }
+        },
+        {
+          "scenarioId": 80,
+          "sourceText": "――――",
+          "sourceSpeaker": "スバル",
+          "model": "live2d/AC_subaru01",
+          "stableKey": "s10250053-p18-after-59-recorded-card",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10250053/panels/80.png",
+            "sha256": "fe54ffffbe6f10cdc7ae3c01ef2c559c1dfa943cfcda34497f044846a4e788f0"
+          },
+          "frame": 5837,
+          "frameSha256": "4945f55bb9ab87378ee6ed7507ada32f8b53ace366ce8f69c43f1410174067c6",
+          "seconds": 774.588,
+          "measuredPanel": {
+            "first": 5786,
+            "last": 5842,
+            "start": 772.888,
+            "end": 774.754,
+            "count": 57,
+            "firstChunkFrame": "19.086",
+            "lastChunkFrame": "19.142"
+          }
+        },
+        {
+          "scenarioId": 60,
+          "sourceText": "おい、兄ちゃん?大丈夫か?",
+          "sourceSpeaker": "果物屋の店主",
+          "model": "live2d/AC_kadomon01",
+          "stableKey": "s10250053-p18-at0776",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10250053/panels/60.png",
+            "sha256": "d0f7a9b9cdbb928bbff094b1d2a6ce521a95252b98ab92086a67212e5bfe8b18"
+          },
+          "frame": 5932,
+          "frameSha256": "257b7bf38cf76b750fe02176e95ac63f00050044ff5d2417d37fcd196fc6e0c6",
+          "seconds": 777.754,
+          "measuredPanel": {
+            "first": 5858,
+            "last": 5944,
+            "start": 775.288,
+            "end": 778.154,
+            "count": 87,
+            "firstChunkFrame": "19.158",
+            "lastChunkFrame": "19.244"
+          }
+        }
+      ],
+      "firstFrameSha256": "c9adb6271af3a8e5dad3320a3bf10f32252a3c5067459a2383658787a5a08160",
+      "lastFrameSha256": "b59f58df9807b3a503cb90f1b324e8dbb013b979675d3961cf00061254f09e8a",
+      "candidates": [
+        "wipe_eyeblink",
+        "fade_color_black",
+        "bg/bg008a_fruitshop"
+      ],
+      "method": "Direct yuv420p native frames, non-resampled PTS and all frame hashes. Read the full ordered contact and inspect shorter native windows as needed. The light panel interval marks luma above the text box threshold and is independent of the actor. First and last readable silhouettes are manual limits within the fades, approximate to one or two frames. A held pose can span panels. The mapped cue owner and phase are visible equivalents. Authored invocation and delays are unknown."
+    }
+  ],
+  "originalCommandPhaseRecovered": false,
+  "effects": {},
+  "blinkComparison": {
+    "ranking": [
+      [
+        0.12497,
+        "wipe_eyeblink"
+      ],
+      [
+        0.13288,
+        "wipe_shutter_H"
+      ],
+      [
+        0.17875,
+        "wipe_circle"
+      ],
+      [
+        0.17908,
+        "wipe_warp"
+      ],
+      [
+        0.22278,
+        "wipe_side_R"
+      ],
+      [
+        0.22447,
+        "wipe_shutter_V"
+      ],
+      [
+        0.22552,
+        "wipe_clock_rev"
+      ],
+      [
+        0.22594,
+        "wipe_crystal"
+      ],
+      [
+        0.22703,
+        "wipe_shutter_V_rev"
+      ],
+      [
+        0.22828,
+        "wipe_side_L"
+      ],
+      [
+        0.23063,
+        "wipe_cloud"
+      ],
+      [
+        0.23066,
+        "wipe_clock"
+      ],
+      [
+        0.23177,
+        "wipe_blood"
+      ],
+      [
+        0.23437,
+        "wipe_X"
+      ],
+      [
+        0.23792,
+        "wipe_circle_rev"
+      ],
+      [
+        0.23853,
+        "wipe_warp_rev"
+      ],
+      [
+        0.24012,
+        "wipe_shutter_H_rev"
+      ]
+    ],
+    "curve": {
+      "phaseOrigin": 765.77,
+      "pearson": 0.97065,
+      "nativeProgress": [
+        1.0,
+        1.00122,
+        0.98326,
+        0.86651,
+        0.68076,
+        0.48902,
+        0.33729,
+        0.27645,
+        0.31798,
+        0.41966,
+        0.56187,
+        0.71151,
+        0.84824,
+        0.95015,
+        0.98649,
+        0.92307,
+        0.76843,
+        0.58205,
+        0.40958,
+        0.29833,
+        0.29043,
+        0.33012,
+        0.40119,
+        0.48961,
+        0.58749,
+        0.6881,
+        0.77566,
+        0.8436,
+        0.88293,
+        0.88782,
+        0.88718,
+        0.8854,
+        0.88263,
+        0.87889,
+        0.87406,
+        0.86848,
+        0.86206,
+        0.85462,
+        0.84665,
+        0.83798,
+        0.82837,
+        0.81736,
+        0.79961,
+        0.77469,
+        0.74537,
+        0.71223,
+        0.67543,
+        0.6384,
+        0.60135,
+        0.56448,
+        0.53123,
+        0.50175,
+        0.47662,
+        0.45862,
+        0.44817,
+        0.44216,
+        0.43738,
+        0.4335,
+        0.43029,
+        0.4278,
+        0.42578,
+        0.42404,
+        0.42255,
+        0.42111,
+        0.41952,
+        0.41775,
+        0.4156,
+        0.41284,
+        0.4095,
+        0.40536,
+        0.4001,
+        0.39147,
+        0.37768,
+        0.35877,
+        0.33656,
+        0.31123,
+        0.28258,
+        0.25298,
+        0.22231,
+        0.19028,
+        0.15949,
+        0.12965,
+        0.10063,
+        0.07483,
+        0.05203,
+        0.03239,
+        0.01776
+      ]
+    },
+    "mask": {
+      "path": "story_crowd_data/assets/player/wipe_eyeblink-mask.png",
+      "sha256": "ab1c5157b741d037f5796f83280a40f485412fe52dc507d2218141fad210ecaf"
+    },
+    "source": {
+      "path": "story_crowd_data/assets/player/transitions.json",
+      "sha256": "82908e75dbd4b6fcfd378ddea034344d97176f2e635794f5b9435eb709688636"
+    },
+    "report": "e3e605deee11ea65e68d9297da9ce6b224f041f91404a43541f2bd4f0bfe03cb",
+    "mode": "in",
+    "scope": "The eyelid has its own three second curve. Its nonmonotonic openings are internal to one native wipe. The recording does not determine exact command delays."
+  },
+  "advances": [
+    {
+      "interval": [
+        765.52,
+        769.0210000000001
+      ],
+      "hits": [],
+      "method": "Full pitched native cue, signed NCC and projection at 16 kHz. Gain centered on each source using peaks with NCC > 0.2 and every quarter of reference energy positive. Retain events within 28% of that median and positive quarter projections. No negative inference is drawn from the absence of a match.",
+      "cue": 24,
+      "cents": 500,
+      "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54"
+    }
+  ],
+  "sceneId": 10250053,
+  "dataHead": "13ae7f35fca20db8566df8b274d18a2470b027b8",
+  "batchId": "dc6b8e3ab5bca3eca7d7",
+  "fieldCounts": {
+    "command": 1
+  }
+}

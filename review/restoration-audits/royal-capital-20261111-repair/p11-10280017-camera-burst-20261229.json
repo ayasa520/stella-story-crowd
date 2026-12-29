@@ -1,0 +1,793 @@
+{
+  "recordingId": "bili-capital-11",
+  "sourceFile": "11 7本篇Ver拉姆 「只属于两个人的奋斗」.mp4",
+  "sourceSha256": "bbd6cb2936a937540d679b67b8a9e4f0a40e38cda0fc8c0442ff5e49bc63f876",
+  "findings": {
+    "20": {
+      "command": {
+        "previous": [
+          "",
+          "",
+          ""
+        ],
+        "applied": [
+          "",
+          "Wait,500\nQuake,\"CardQuake\"\nWait,125\nPlayFX,\"adv_ef_flash02_exposure\"\nWait,400\nSE,\"shutter02\"",
+          ""
+        ],
+        "basis": "Elsa is already present when both room walls jump. A 12-frame white exposure occludes the end of the movement. Release the shutter and first glyph together as the white starts fading.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "originalCsvRecovered": false,
+  "fullSceneAccepted": false,
+  "clientPlaybackVerified": false,
+  "continuousReview": [
+    {
+      "scenarioId": 20,
+      "sourceText": "――っ、なに！？",
+      "start": 692.056,
+      "end": 694.289,
+      "frameCount": 68,
+      "observed": "Elsa is visible before the camera flash. Both walls abruptly shift left, then all stage detail disappears in white. The whiteout is longer than the isolated effects on #5 and #51. The visible onset supports a horizontal impulse, but the hidden frames prevent assigning the complete quake curve or exact flash command count.",
+      "reviewSha256": "0caaf6c1021d5238e1750fe0ee88bb1e0ad7a967a280d8fbcc6320bb07d4c3b0",
+      "sequenceSha256": "46cff4ebd2a41b74b27dd84074fe634cee20f98c62a3774296b9f67006542f7e",
+      "format": "bgr24",
+      "frameBounds": [
+        2311,
+        2378
+      ],
+      "timeBase": [
+        1,
+        16000
+      ],
+      "ptsBounds": [
+        11072896,
+        11108624
+      ],
+      "frameHashes": [
+        "70d3e4110f98f1160d1f0cdb02b38ea34355e6e33c1d3f99821c2d405e377c75",
+        "e0704cc2134b238bd648aaf1f94385e1769f9794a8fc515d59fa6d1e66627979"
+      ],
+      "reportSha256": "47b9f5dfc40b94584e95acb05cf63fadbc8a2b495f770b8ca21374feca94313e",
+      "supplementalChecksums": [
+        "a9c38c42f4a4b8c54bf495a3c6c21a7b31c808cfa265cb20b4896922ed61ffbe"
+      ],
+      "affected": [
+        19,
+        20,
+        21
+      ],
+      "entrances": [
+        {
+          "scenarios": [
+            19
+          ],
+          "actor": "live2d/AC_subaru01",
+          "appearance": {
+            "first": 2224,
+            "last": 2315,
+            "start": 689.156,
+            "end": 692.189,
+            "count": 92,
+            "firstChunkFrame": "7.124",
+            "lastChunkFrame": "7.215"
+          },
+          "note": "Subaru enters, then makes a large shift toward the right while visible. Both walls stay separate from his gesture.",
+          "intervalBeforeEntry": {
+            "first": 2219,
+            "last": 2223,
+            "start": 688.989,
+            "end": 689.122,
+            "count": 5,
+            "firstChunkFrame": "7.119",
+            "lastChunkFrame": "7.123"
+          }
+        },
+        {
+          "scenarios": [
+            20
+          ],
+          "actor": "live2d/AC_elsa01",
+          "appearance": {
+            "first": 2321,
+            "last": 2427,
+            "start": 692.389,
+            "end": 695.922,
+            "count": 107,
+            "firstChunkFrame": "7.221",
+            "lastChunkFrame": "8.027"
+          },
+          "note": "Elsa is already present before the camera flash. After the brief shake, white occludes her and the response panel begins.",
+          "intervalBeforeEntry": {
+            "first": 2316,
+            "last": 2320,
+            "start": 692.222,
+            "end": 692.356,
+            "count": 5,
+            "firstChunkFrame": "7.216",
+            "lastChunkFrame": "7.220"
+          }
+        },
+        {
+          "scenarios": [
+            21
+          ],
+          "actor": "live2d/AC_subaru01",
+          "appearance": {
+            "first": 2432,
+            "last": 2514,
+            "start": 696.089,
+            "end": 698.822,
+            "count": 83,
+            "firstChunkFrame": "8.032",
+            "lastChunkFrame": "8.114"
+          },
+          "note": "Subaru reappears after her response.",
+          "intervalBeforeEntry": {
+            "first": 2428,
+            "last": 2431,
+            "start": 695.956,
+            "end": 696.056,
+            "count": 4,
+            "firstChunkFrame": "8.028",
+            "lastChunkFrame": "8.031"
+          }
+        }
+      ],
+      "triggerPhase": "as Elsa enters for #20 after #19 closes, before the words of #20",
+      "previousScenarioId": 19,
+      "nextScenarioId": 21,
+      "triggerScenarioId": 20,
+      "phenomena": [
+        {
+          "first": 2316,
+          "last": 2320,
+          "start": 692.222,
+          "end": 692.356,
+          "count": 5,
+          "firstChunkFrame": "7.216",
+          "lastChunkFrame": "7.220",
+          "kind": "vacant",
+          "observed": "Short actorless break."
+        },
+        {
+          "first": 2321,
+          "last": 2342,
+          "start": 692.389,
+          "end": 693.089,
+          "count": 22,
+          "firstChunkFrame": "7.221",
+          "lastChunkFrame": "7.242",
+          "kind": "entry",
+          "observed": "Elsa is already clearly visible."
+        },
+        {
+          "first": 2343,
+          "last": 2346,
+          "start": 693.122,
+          "end": 693.222,
+          "count": 4,
+          "firstChunkFrame": "7.243",
+          "lastChunkFrame": "7.246",
+          "kind": "quake",
+          "observed": "Paired upper-wall x shifts near -9,-9,-17,-17 pixels at 480 px. The independent y drift precedes this lateral impulse."
+        },
+        {
+          "first": 2347,
+          "last": 2358,
+          "start": 693.256,
+          "end": 693.622,
+          "count": 12,
+          "firstChunkFrame": "7.247",
+          "lastChunkFrame": "7.258",
+          "kind": "white",
+          "observed": "Sustained white under the UI. The first detectable glyph change is around frame 7.258."
+        },
+        {
+          "first": 2359,
+          "last": 2370,
+          "start": 693.656,
+          "end": 694.022,
+          "count": 12,
+          "firstChunkFrame": "7.259",
+          "lastChunkFrame": "7.270",
+          "kind": "recovery",
+          "observed": "Elsa and both walls reappear behind the reply."
+        }
+      ],
+      "panels": [
+        {
+          "scenarioId": 19,
+          "sourceText": "はい、チーズ、だ!!",
+          "sourceSpeaker": "スバル",
+          "model": "live2d/AC_subaru01",
+          "stableKey": "s10280017-p11-at0690",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10280017/panels/19.png",
+            "sha256": "127fc1e3af86a04d23c8b7e042aec83d901dd18ec9c8f0fe9a883b60f8ff5770"
+          },
+          "frame": 2302,
+          "frameSha256": "09397c804ae0c71745deca1881fc12e3863a960e23a0ad4591f1d687f4065a04",
+          "seconds": 691.756,
+          "measuredPanel": {
+            "first": 2236,
+            "last": 2313,
+            "start": 689.556,
+            "end": 692.122,
+            "count": 78,
+            "firstChunkFrame": "7.136",
+            "lastChunkFrame": "7.213"
+          }
+        },
+        {
+          "scenarioId": 20,
+          "sourceText": "――っ、なに！？",
+          "sourceSpeaker": "エルザ",
+          "model": "live2d/AC_elsa01",
+          "stableKey": "s10280017-p11-at0694",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10280017/panels/20.png",
+            "sha256": "070257409ce7ba3d27a8c98c7b41edc3ee0d7d3c6a85e9337ce42285b0cea6c4"
+          },
+          "frame": 2407,
+          "frameSha256": "9f104c784d58c2af7f77b90db05cf77beebb6bbca8a2f8429af363a365752710",
+          "seconds": 695.256,
+          "measuredPanel": {
+            "first": 2358,
+            "last": 2426,
+            "start": 693.622,
+            "end": 695.889,
+            "count": 69,
+            "firstChunkFrame": "7.258",
+            "lastChunkFrame": "8.026"
+          }
+        },
+        {
+          "scenarioId": 21,
+          "sourceText": "ラム、今だああぁ！",
+          "sourceSpeaker": "スバル",
+          "model": "live2d/AC_subaru01",
+          "stableKey": "s10280017-p11-at0697",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10280017/panels/21.png",
+            "sha256": "314a731cdf78cec03e62d0622385500bac27cf1a83b3227a66d6b11e9f258fca"
+          },
+          "frame": 2497,
+          "frameSha256": "47ea7e8b675283bdc13daac83c60a58701e6255df22f4a145fd1d65451deb728",
+          "seconds": 698.256,
+          "measuredPanel": {
+            "first": 2443,
+            "last": 2513,
+            "start": 696.456,
+            "end": 698.789,
+            "count": 71,
+            "firstChunkFrame": "8.043",
+            "lastChunkFrame": "8.113"
+          }
+        }
+      ],
+      "firstFrameSha256": "70d3e4110f98f1160d1f0cdb02b38ea34355e6e33c1d3f99821c2d405e377c75",
+      "lastFrameSha256": "e0704cc2134b238bd648aaf1f94385e1769f9794a8fc515d59fa6d1e66627979",
+      "candidates": [
+        "CardQuake",
+        "adv_ef_flash02"
+      ],
+      "method": "Direct yuv420p native frames, non-resampled PTS and all frame hashes. Read the full ordered contact and inspect shorter native windows as needed. The light panel interval marks luma above the text box threshold and is independent of the actor. First and last readable silhouettes are manual limits within the fades, approximate to one or two frames. A held pose can span panels. The mapped cue owner and phase are visible equivalents. Authored invocation and delays are unknown."
+    }
+  ],
+  "originalCommandPhaseRecovered": false,
+  "effects": {
+    "adv_ef_flash02": {
+      "original": {
+        "path": "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/adv_ef_flash02.prefab",
+        "sha256": "76cdfbce294b7ff4585842cf741a47e727137b9e5b60a8ef38fe4e0d50f93b3b"
+      },
+      "systems": [
+        "ef"
+      ],
+      "keepTime": 1.5,
+      "autoDestroyEnabled": true
+    },
+    "adv_ef_flash02_exposure": {
+      "parent": "adv_ef_flash02",
+      "derivedTiming": "review/restoration-audits/royal-capital-20261111-repair/capital-camera-envelopes-20261229.json",
+      "resourceSha256": "6dbca27f8febff9bb51da2ad33a3738db7e8405f057a2bd896880adc8ee70554",
+      "recorded": {
+        "key": "11-10280017-20",
+        "sourceFile": "11 7本篇Ver拉姆 「只属于两个人的奋斗」.mp4",
+        "sourceSha256": "bbd6cb2936a937540d679b67b8a9e4f0a40e38cda0fc8c0442ff5e49bc63f876",
+        "reviewSha256": "6674a2d247e17438de49d1d962973cef9091c1d659fb5b8fe0cd4a5f7782f06e",
+        "photometry": "e097b02284047acc343edfffdf37699dc468f41c1d5998bf3e7bbef7caf35f4a",
+        "sequence": "200b2c659bb05ede95af05a9fb6967325def02cf486ec49a0a9bf95090274f5f",
+        "onset": {
+          "frame": 85,
+          "pts": 11092096,
+          "sec": 693.256
+        },
+        "startOfTail": {
+          "frame": 97,
+          "pts": 11098496,
+          "sec": 693.656
+        },
+        "end": {
+          "frame": 108,
+          "pts": 11104352,
+          "sec": 694.022
+        },
+        "whiteCount": 12,
+        "preflash": [],
+        "tail": [
+          0.918994,
+          0.695889,
+          0.472622,
+          0.472622,
+          0.426607,
+          0.322523,
+          0.291994,
+          0.195027,
+          0.148753,
+          0.086486,
+          0.045596,
+          0.000357
+        ]
+      },
+      "firstGlyph": {
+        "frame": 97,
+        "pts": 11098496,
+        "sec": 693.656,
+        "glyph": "―"
+      },
+      "summary": "艾尔莎出现在白幕后，首个日文破折号与白幕开始退去同帧。"
+    }
+  },
+  "sound": {
+    "shutter02@693.87325": {
+      "part": 11,
+      "track": "f30f5b176088c654a85a4e98927ae5e9c28ad0b31a7a3ab115c183f89155a05e",
+      "sourceSha256": "bbd6cb2936a937540d679b67b8a9e4f0a40e38cda0fc8c0442ff5e49bc63f876",
+      "origin": 693.87325,
+      "anchor": 693.87325,
+      "shiftSamples": 0,
+      "index": "1b5a8d35f817fe10b523b0a69644a08efdfa2b0badcc6f69d79db2cf648c9dc9",
+      "verifier": "b23455a221fdb270445b0c141d5fdf9b0050bc080653cc9ef8913efcdffcca27",
+      "resource": {
+        "member": "LIMEOS/audio/se_adv/shutter02.wav",
+        "nativeRate": 28000,
+        "ppm": 239,
+        "nativeSha256": "acaee860148488a133e1cbacb57d0a079fb451f1d34db7b5c00b33ddc915b36f",
+        "preview": "preview/sounds/shutter02.flac",
+        "previewSha256": "50b4e3ebf8680dabf5603b777d7945f35c073f9a776edbeaccf507dcd780cff5"
+      },
+      "tail": {
+        "member": "LIMEOS/audio/se_adv/shutter01.wav",
+        "nativeRate": 28000,
+        "ppm": 239,
+        "nativeSha256": "e0de5043b566c398bd52fec0bf2a714164723f52de9d99e607a85ae1550bf647",
+        "preview": "preview/sounds/shutter01.flac",
+        "previewSha256": "65fb25636a7fcd39146fec8205f63f5fb206f7051dafb0f0ecb9134be3ad6952"
+      },
+      "verified": "c9a195664c05cde3f13c6da68ad6e8816497410baf82a1a7ae09e430b2036255",
+      "active": {
+        "fit": {
+          "origin": 693.87325,
+          "raw": [
+            0.532994,
+            0.149296
+          ],
+          "firstDifference": [
+            0.833186,
+            0.147953
+          ],
+          "bestOther": 0.17679,
+          "fifths": [
+            [
+              0.887968,
+              0.158204
+            ],
+            [
+              0.859723,
+              0.148505
+            ],
+            [
+              0.846146,
+              0.149466
+            ],
+            [
+              0.826687,
+              0.148001
+            ],
+            [
+              0.74845,
+              0.135602
+            ]
+          ],
+          "indices": [
+            0,
+            7817,
+            13453,
+            21197,
+            28643,
+            45268
+          ],
+          "quarters": [
+            [
+              0.62851,
+              0.157183
+            ],
+            [
+              0.571246,
+              0.150588
+            ],
+            [
+              0.521075,
+              0.147943
+            ],
+            [
+              0.444782,
+              0.141477
+            ]
+          ]
+        },
+        "blocks": [
+          [
+            0.0,
+            0.893145,
+            0.159984
+          ],
+          [
+            0.1,
+            0.887089,
+            0.156726
+          ],
+          [
+            0.2,
+            0.88426,
+            0.154172
+          ],
+          [
+            0.3,
+            0.859027,
+            0.150425
+          ],
+          [
+            0.4,
+            0.805336,
+            0.143127
+          ],
+          [
+            0.5,
+            0.849604,
+            0.148225
+          ],
+          [
+            0.6,
+            0.840638,
+            0.145682
+          ],
+          [
+            0.7,
+            0.838263,
+            0.146389
+          ],
+          [
+            0.8,
+            0.809693,
+            0.153406
+          ],
+          [
+            0.9,
+            0.670806,
+            0.118778
+          ],
+          [
+            1.0,
+            0.817222,
+            0.141335
+          ],
+          [
+            1.1,
+            0.786614,
+            0.156963
+          ],
+          [
+            1.2,
+            0.5373,
+            0.160254
+          ],
+          [
+            1.3,
+            0.221554,
+            0.114013
+          ]
+        ],
+        "offset": 0,
+        "complete": true
+      },
+      "models": [
+        {
+          "parity": 0,
+          "training": [
+            0.974234,
+            1.000261
+          ],
+          "withheld": [
+            0.945021,
+            0.974099
+          ]
+        },
+        {
+          "parity": 1,
+          "training": [
+            0.948181,
+            1.000254
+          ],
+          "withheld": [
+            0.965655,
+            1.032156
+          ]
+        }
+      ],
+      "aliases": [
+        [
+          -2,
+          693.6230312499999,
+          [
+            0.639935,
+            0.113166
+          ],
+          false
+        ],
+        [
+          -1,
+          693.7480625,
+          [
+            0.7273,
+            0.129153
+          ],
+          false
+        ],
+        [
+          0,
+          693.87325,
+          [
+            0.833186,
+            0.147953
+          ],
+          true
+        ],
+        [
+          1,
+          693.99828125,
+          [
+            0.780863,
+            0.131552
+          ],
+          false
+        ],
+        [
+          2,
+          694.1233125,
+          [
+            0.738953,
+            0.116898
+          ],
+          false
+        ]
+      ],
+      "residual": [
+        [
+          -1,
+          [
+            0.038762,
+            0.001998
+          ],
+          false
+        ],
+        [
+          0,
+          [
+            0.041696,
+            0.002132
+          ],
+          false
+        ],
+        [
+          1,
+          [
+            0.064167,
+            0.003265
+          ],
+          false
+        ],
+        [
+          8,
+          [
+            0.239835,
+            0.014547
+          ],
+          false
+        ]
+      ]
+    }
+  },
+  "soundMethod": "Search all five offsets spanning two shutter periods on either side of the best full-rate alignment. Require all quarters, fifths and the first twelve 100 ms derivative blocks. The last shutter embeds the single effect. Fit 2 ms codec responses to even and odd impulses separately, predict the opposite pulses and unseen tail, then check both nearby periods and the final shutter on the residual. A sole coherent shutter train remains.",
+  "shopEvents": [
+    {
+      "sourceSha256": "bbd6cb2936a937540d679b67b8a9e4f0a40e38cda0fc8c0442ff5e49bc63f876",
+      "stableKey": "s10280017-p11-at0694",
+      "kind": "cameraFlashTiming",
+      "report": "6674a2d247e17438de49d1d962973cef9091c1d659fb5b8fe0cd4a5f7782f06e",
+      "observation": "艾尔莎出现在白幕后，首个日文破折号与白幕开始退去同帧。",
+      "checks": {
+        "indexFile": "8ef6d5b26be94679a608aec4f80a8fc148805660e440417e0e8ef84921355b7d",
+        "panelFile": "ab6da2b119fcaeecb5b2c2b3691a818be3ef9f048d56244de72796c7215d2f77",
+        "sequenceFile": "200b2c659bb05ede95af05a9fb6967325def02cf486ec49a0a9bf95090274f5f",
+        "colorIndexFile": "e31a142b9527d5daf21dcb0034d55a398ca39c6cc6d373ca7b938b90888c6adc",
+        "colorStripFile": "9ff19110915ce3a722274d0b3455868be8f9cb992aa0c212f2885c0849a60113",
+        "photometryFile": "e097b02284047acc343edfffdf37699dc468f41c1d5998bf3e7bbef7caf35f4a",
+        "captionStripFile": "21e63f2657760b13d33658a118616e492ca1995a8d1fcc6d2e16a1ad64bf6ec8"
+      },
+      "range": [
+        11046752,
+        11169424
+      ],
+      "denominator": 16000,
+      "count": 231,
+      "reference": 11125152,
+      "referenceDenominator": 16000,
+      "captionY": "d6a2362da6d881b0493dee41569a08520109756182a9f17b343114d18e35a72e",
+      "firstY": "88c28d4b59b8c2cc30ece998ed56a7723a2077041db4fb960ecc95823d8f9eda",
+      "lastY": "c7b4e300a7780823e8cecf41a09ee99341f208ea575c9a9c169e19f6f60600e3"
+    }
+  ],
+  "advances": [
+    {
+      "interval": [
+        692.2,
+        696.4
+      ],
+      "hits": [
+        [
+          692.46775,
+          0.20545,
+          0.13788,
+          [
+            [
+              0.35375,
+              0.12771
+            ],
+            [
+              0.82469,
+              0.1357
+            ],
+            [
+              0.89319,
+              0.14313
+            ],
+            [
+              0.11392,
+              0.14489
+            ]
+          ]
+        ],
+        [
+          696.1829375,
+          0.20626,
+          0.14077,
+          [
+            [
+              0.32012,
+              0.13637
+            ],
+            [
+              0.72031,
+              0.14146
+            ],
+            [
+              0.59443,
+              0.1532
+            ],
+            [
+              0.10514,
+              0.13198
+            ]
+          ]
+        ]
+      ],
+      "method": "Full pitched native cue, signed NCC and projection at 16 kHz. Gain centered on each source using peaks with NCC > 0.2 and every quarter of reference energy positive. Retain events within 28% of that median and positive quarter projections. No negative inference is drawn from the absence of a match.",
+      "cue": 24,
+      "cents": 500,
+      "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54"
+    }
+  ],
+  "wallDisplacement": [
+    {
+      "scenario": 20,
+      "measurements": [
+        [
+          693.122,
+          [
+            -10,
+            6,
+            0.8599
+          ],
+          [
+            -9,
+            6,
+            0.8544
+          ],
+          "a446a3fd453ccef5a85d1079403c62d62f61b969b9bb37a00e1326670faf3a70"
+        ],
+        [
+          693.156,
+          [
+            -10,
+            6,
+            0.8599
+          ],
+          [
+            -9,
+            6,
+            0.8544
+          ],
+          "fae12442a8f0deb8404d5566e2c35ce9ac207a123436b4a5cab4687873ee0b3a"
+        ],
+        [
+          693.189,
+          [
+            -17,
+            6,
+            0.8466
+          ],
+          [
+            -17,
+            6,
+            0.8413
+          ],
+          "866b298a57e5281ec3777fa865beca3ce1ead6142acdf4e31e59d9504c68245d"
+        ],
+        [
+          693.222,
+          [
+            -17,
+            6,
+            0.8466
+          ],
+          [
+            -17,
+            6,
+            0.8413
+          ],
+          "c2fbd335151188b1ecbf2cb6f501fa07b224d4f9dff2b781b28f68cb6b8bdaa4"
+        ]
+      ],
+      "axis": "x",
+      "report": "a9c38c42f4a4b8c54bf495a3c6c21a7b31c808cfa265cb20b4896922ed61ffbe",
+      "locations": [
+        [
+          56,
+          353,
+          36,
+          105
+        ],
+        [
+          387,
+          354,
+          36,
+          105
+        ]
+      ],
+      "asset": "c7b8a7d2c0df2587204003fda085d5021c3eb97cf6ccaeb7d0691ff103258d1f",
+      "occlusion": "shutter",
+      "scope": "The two independent walls move horizontally in unison. Use the native horizontal impulse. Its exact phase and amplitude are approximate, especially through the white or yellow frames."
+    }
+  ],
+  "sceneId": 10280017,
+  "dataHead": "5718b25704a3260ce1e9c76439912a57e4830313",
+  "batchId": "0b7597a1e8552ce70291",
+  "fieldCounts": {
+    "command": 1
+  }
+}

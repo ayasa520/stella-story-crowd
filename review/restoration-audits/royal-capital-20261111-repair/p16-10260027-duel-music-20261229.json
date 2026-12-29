@@ -1,0 +1,1363 @@
+{
+  "recordingId": "bili-capital-16",
+  "sourceFile": "16 7本篇Ver威尔海姆「剑鬼、参上」.mp4",
+  "sourceSha256": "979969a8cf82d42d20b1baaf2b63b99f998ec04eec3da973a5ecc8d3677d3f44",
+  "findings": {
+    "56": {
+      "command": {
+        "previous": [
+          "",
+          "",
+          "Tap\nPlayFX,\"adv_ef_flash02\"\nWait,430\nCardOut"
+        ],
+        "applied": [
+          "",
+          "StopBGM",
+          "Tap\nPlayFX,\"adv_ef_flash02\"\nWait,430\nCardOut"
+        ],
+        "basis": "The first play fades as the narration describes the sound of the blades receding.",
+        "originalCommandPhaseRecovered": false
+      }
+    },
+    "58": {
+      "bg_music": {
+        "origin": 769.8,
+        "checks": [
+          [
+            0,
+            [
+              16,
+              32,
+              28
+            ]
+          ],
+          [
+            0,
+            [
+              16,
+              32,
+              28
+            ]
+          ]
+        ],
+        "nativeIntro": [
+          [
+            769.8,
+            0.07282,
+            0.0173
+          ],
+          [
+            769.8,
+            0.13635,
+            0.02824
+          ],
+          [
+            769.8,
+            0.23811,
+            0.04037
+          ]
+        ],
+        "previewIntro": [
+          [
+            769.8,
+            0.06911,
+            0.01638
+          ],
+          [
+            769.8,
+            0.13856,
+            0.02872
+          ],
+          [
+            769.8,
+            0.23088,
+            0.03924
+          ]
+        ],
+        "measurement": {
+          "track": "bgm_adv_fuon03_cd2_20",
+          "origin": 769.8,
+          "native": "b0e06cb36dd265448a6520d27fd2d97e606fe5b4a39478489fbd209647543368",
+          "preview": "208fa305d7f7498625ae5a11c902cb6f7d4acfe02a11df278c0ad18798b8d1de",
+          "report": "5af9346b4d180dac5d97ecac637065dd7c5f1b2518210743d6fbeba14daa3afd",
+          "sweep": "b76d710a2fb830e8069fc75d12d7bd7bcb48f80d6555519055af46652b1753d8",
+          "index": 73,
+          "fades": [
+            {
+              "plateau": 0.035574499999999995,
+              "points": [
+                [
+                  798.175,
+                  0.029997
+                ],
+                [
+                  798.3,
+                  0.026175
+                ],
+                [
+                  798.425,
+                  0.021583
+                ],
+                [
+                  798.55,
+                  0.016942
+                ],
+                [
+                  798.675,
+                  0.012857
+                ],
+                [
+                  798.8,
+                  0.008725
+                ]
+              ],
+              "postTail": [
+                3e-06,
+                5e-06,
+                4e-06,
+                2e-06,
+                3e-06,
+                2e-06,
+                1e-06
+              ],
+              "slope": -0.034504,
+              "begin": 798.0181437900919,
+              "zero": 799.0491691784526,
+              "maxProportionalError": 0.009154497369370436
+            },
+            {
+              "plateau": 0.0349345,
+              "points": [
+                [
+                  798.175,
+                  0.029231
+                ],
+                [
+                  798.3,
+                  0.025929
+                ],
+                [
+                  798.425,
+                  0.020951
+                ],
+                [
+                  798.55,
+                  0.016351
+                ],
+                [
+                  798.675,
+                  0.012388
+                ],
+                [
+                  798.8,
+                  0.008363
+                ]
+              ],
+              "postTail": [
+                2e-06,
+                6e-06,
+                4e-06,
+                2e-06,
+                3e-06,
+                1e-06,
+                1e-06
+              ],
+              "slope": -0.03418582857142857,
+              "begin": 798.0175489314424,
+              "zero": 799.0394489835944,
+              "maxProportionalError": 0.018615517884149203
+            }
+          ],
+          "method": "Compare independent 16 kHz recordings of the supplied native and preview music to the mixed source. Use the first differences in 250 ms spans on 125 ms centers. Fit the linear segment, project it to the preceding level and zero, then check the later window for absence. The native default one-second fade fits both estimates. The exact original command is unknown."
+        },
+        "reason": "Fresh playback after the silence, while the next unvoiced thought appears. Three successive four-second groups match the new phase. The prior phase is absent."
+      }
+    },
+    "63": {
+      "command": {
+        "previous": [
+          "",
+          "PlayFX,\"adv_ef_black_fade2\"",
+          "Wait,1300\nWipeOut,\"wipe_eyeblink\",\"fade_color_black\",0\nWait,250\nCardOut"
+        ],
+        "applied": [
+          "StopBGM",
+          "PlayFX,\"adv_ef_black_fade2\"",
+          "Wait,1300\nWipeOut,\"wipe_eyeblink\",\"fade_color_black\",0\nWait,250\nCardOut"
+        ],
+        "basis": "The second play fades on Elsa’s return, before the eyelid closes. Preserve both the vignette and the later blink.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "originalCsvRecovered": false,
+  "fullSceneAccepted": false,
+  "clientPlaybackVerified": false,
+  "continuousReview": [
+    {
+      "scenarioId": 50,
+      "sourceText": "あう…うあ……",
+      "start": 721.833,
+      "end": 764.667,
+      "frameCount": 1286,
+      "observed": "Seven independent intervals recover the 2.05 s cycle with 0.945 to 0.996 correlation and unwrapped phase origins 721.936 to 721.988 s. The first darkening overlaps the narrow opening. Its first separate pixel cannot be isolated from that wipe.",
+      "reviewSha256": "4d5fb4b03c48054c212b4caeae76b3e5378b7d49e9321c19eaef820a8f80ee62",
+      "sequenceSha256": "0851ebbb48cc11a43aaede19ac430ecaf87fe9ec1d9d9a5ca19c6f08e82e75f9",
+      "format": "bgr24",
+      "frameBounds": [
+        655,
+        1940
+      ],
+      "timeBase": [
+        1,
+        16000
+      ],
+      "ptsBounds": [
+        11549328,
+        12234672
+      ],
+      "frameHashes": [
+        "04feabbb2cce3efea9a63f3004616bed45f59c25e9f662e500f3698bfa8d0c2e",
+        "f28e1045a71c3d8bba0edb5e7cf32f40754e32ae5115ed935b49859d8000bbfa"
+      ],
+      "reportSha256": "1efc4a9461828d28cbe78c85a1a848cfc2fe4d076b6ba75a953fcc0a6f57636a",
+      "supplementalChecksums": [
+        "634cd9f9c0b4d820f77b4823b0bb5348765b02ec9855841140f52e50351b8a9e"
+      ],
+      "affected": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "entrances": [
+        {
+          "scenarios": [
+            49
+          ],
+          "actor": "live2d/AC_wilhelm01",
+          "appearance": {
+            "first": 490,
+            "last": 642,
+            "start": 716.333,
+            "end": 721.4,
+            "count": 153,
+            "firstChunkFrame": "1.190",
+            "lastChunkFrame": "2.042"
+          },
+          "note": "Wilhelm fades under the eyelid.",
+          "intervalBeforeEntry": {
+            "first": 485,
+            "last": 489,
+            "start": 716.167,
+            "end": 716.3,
+            "count": 5,
+            "firstChunkFrame": "1.185",
+            "lastChunkFrame": "1.189"
+          }
+        },
+        {
+          "scenarios": [
+            51
+          ],
+          "actor": "live2d/AC_elsa01",
+          "appearance": {
+            "first": 879,
+            "last": 1043,
+            "start": 729.3,
+            "end": 734.767,
+            "count": 165,
+            "firstChunkFrame": "2.279",
+            "lastChunkFrame": "3.143"
+          },
+          "note": "Elsa enters the darkened room after an empty interval.",
+          "intervalBeforeEntry": {
+            "first": 643,
+            "last": 878,
+            "start": 721.433,
+            "end": 729.267,
+            "count": 236,
+            "firstChunkFrame": "2.043",
+            "lastChunkFrame": "2.278"
+          }
+        },
+        {
+          "scenarios": [
+            52
+          ],
+          "actor": "live2d/AC_wilhelm01",
+          "appearance": {
+            "first": 1050,
+            "last": 1130,
+            "start": 735.0,
+            "end": 737.667,
+            "count": 81,
+            "firstChunkFrame": "3.150",
+            "lastChunkFrame": "3.230"
+          },
+          "note": "Wilhelm remains until the white pulse.",
+          "intervalBeforeEntry": {
+            "first": 1044,
+            "last": 1049,
+            "start": 734.8,
+            "end": 734.967,
+            "count": 6,
+            "firstChunkFrame": "3.144",
+            "lastChunkFrame": "3.149"
+          }
+        },
+        {
+          "scenarios": [
+            54
+          ],
+          "actor": "live2d/AC_elsa01",
+          "appearance": {
+            "first": 1378,
+            "last": 1555,
+            "start": 745.933,
+            "end": 751.833,
+            "count": 178,
+            "firstChunkFrame": "4.178",
+            "lastChunkFrame": "5.055"
+          },
+          "note": "Elsa enters after the thought over the dark room.",
+          "intervalBeforeEntry": {
+            "first": 1131,
+            "last": 1377,
+            "start": 737.7,
+            "end": 745.9,
+            "count": 247,
+            "firstChunkFrame": "3.231",
+            "lastChunkFrame": "4.177"
+          }
+        }
+      ],
+      "triggerPhase": "overlapping the reopening after #49 and running through the #56 exit",
+      "previousScenarioId": 49,
+      "nextScenarioId": 51,
+      "triggerScenarioId": 50,
+      "phenomena": [
+        {
+          "first": 658,
+          "last": 660,
+          "start": 721.933,
+          "end": 722.0,
+          "count": 3,
+          "firstChunkFrame": "2.058",
+          "lastChunkFrame": "2.060",
+          "kind": "clock",
+          "observed": "Phase origin near the black interval. This is an estimate from many later cycles."
+        },
+        {
+          "first": 695,
+          "last": 719,
+          "start": 723.167,
+          "end": 723.967,
+          "count": 25,
+          "firstChunkFrame": "2.095",
+          "lastChunkFrame": "2.119",
+          "kind": "reveal",
+          "observed": "The edge blend overlaps the final slit reopening, with visibly dimmed edges by 723.933 s."
+        },
+        {
+          "first": 720,
+          "last": 1917,
+          "start": 724.0,
+          "end": 763.9,
+          "count": 1198,
+          "firstChunkFrame": "2.120",
+          "lastChunkFrame": "6.117",
+          "kind": "pulse",
+          "observed": "The slow pulse continues through the speech and narration."
+        },
+        {
+          "first": 755,
+          "last": 878,
+          "start": 725.167,
+          "end": 729.267,
+          "count": 124,
+          "firstChunkFrame": "2.155",
+          "lastChunkFrame": "2.278",
+          "kind": "vacant",
+          "observed": "Empty stage below the first Subaru line."
+        },
+        {
+          "first": 1135,
+          "last": 1377,
+          "start": 737.833,
+          "end": 745.9,
+          "count": 243,
+          "firstChunkFrame": "3.235",
+          "lastChunkFrame": "4.177",
+          "kind": "vacant",
+          "observed": "Empty through the first long thought."
+        },
+        {
+          "first": 1556,
+          "last": 1917,
+          "start": 751.867,
+          "end": 763.9,
+          "count": 362,
+          "firstChunkFrame": "5.056",
+          "lastChunkFrame": "6.117",
+          "kind": "vacant",
+          "observed": "Empty through the second thought and narration."
+        }
+      ],
+      "panels": [
+        {
+          "scenarioId": 49,
+          "sourceText": "スバル殿！",
+          "sourceSpeaker": "ヴィルヘルム",
+          "model": "live2d/AC_wilhelm01",
+          "stableKey": "s10260027-p16-at0717",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/49.png",
+            "sha256": "a56ac318909049fe3be6cea18ac97ab0119fc3c495e9ed0bb2f904d3fca978a7"
+          },
+          "frame": 637,
+          "frameSha256": "0b7921c35419295e2f343ea219be8ceb1c196a4547ac38d1c066ebabf566952a",
+          "seconds": 721.233,
+          "measuredPanel": {
+            "first": 502,
+            "last": 653,
+            "start": 716.733,
+            "end": 721.767,
+            "count": 152,
+            "firstChunkFrame": "1.202",
+            "lastChunkFrame": "2.053"
+          }
+        },
+        {
+          "scenarioId": 50,
+          "sourceText": "あう…うあ……",
+          "sourceSpeaker": "スバル",
+          "model": "",
+          "stableKey": "s10260027-p16-at0727",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/50.png",
+            "sha256": "3268e4764ac2a5fcff08124ce75792936fecd448a00ec80eb9df8a38f59614ad"
+          },
+          "frame": 862,
+          "frameSha256": "987eef9d04b684ba90760c4921a286c61786cbd996d75269ffa4a81fa33caa36",
+          "seconds": 728.733,
+          "measuredPanel": {
+            "first": 811,
+            "last": 872,
+            "start": 727.033,
+            "end": 729.067,
+            "count": 62,
+            "firstChunkFrame": "2.211",
+            "lastChunkFrame": "2.272"
+          }
+        },
+        {
+          "scenarioId": 51,
+          "sourceText": "あなたがいけないのよ……？せっかくの素敵な時間に、横槍を入れるんだもの",
+          "sourceSpeaker": "エルザ",
+          "model": "live2d/AC_elsa01",
+          "stableKey": "s10260027-p16-at0730",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/51.png",
+            "sha256": "97e0458d92d1f2a2b65b734b0d2554a7de4f9861e358f69f2935559c96eb3f79"
+          },
+          "frame": 1027,
+          "frameSha256": "9bf4fbc9c1c9e7c2b22339a966379c5c206372b3ec99e73b103fe6762d052ce2",
+          "seconds": 734.233,
+          "measuredPanel": {
+            "first": 890,
+            "last": 1043,
+            "start": 729.667,
+            "end": 734.767,
+            "count": 154,
+            "firstChunkFrame": "2.290",
+            "lastChunkFrame": "3.143"
+          }
+        },
+        {
+          "scenarioId": 52,
+          "sourceText": "おのれ、腸狩り…",
+          "sourceSpeaker": "ヴィルヘルム",
+          "model": "live2d/AC_wilhelm01",
+          "stableKey": "s10260027-p16-at0736",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/52.png",
+            "sha256": "2ac804ea3667523257c28126038edc1c3230d425528dddb6d1121c8c11ab4480"
+          },
+          "frame": 1117,
+          "frameSha256": "ba25d56cc5bf76e95dfe4bcb311f0f982f2cdf80342dcfce93ef0949af81e7ce",
+          "seconds": 737.233,
+          "measuredPanel": {
+            "first": 1061,
+            "last": 1134,
+            "start": 735.367,
+            "end": 737.8,
+            "count": 74,
+            "firstChunkFrame": "3.161",
+            "lastChunkFrame": "3.234"
+          }
+        },
+        {
+          "scenarioId": 53,
+          "sourceText": "（痛い、痛い、痛い痛い、痛い痛い痛い\n痛い痛い痛い痛い痛い痛い痛い痛い痛い\n痛い痛い痛い痛い痛い痛い痛い痛い！）",
+          "sourceSpeaker": "スバル",
+          "model": "",
+          "stableKey": "s10260027-p16-at0739",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/53.png",
+            "sha256": "bba4ba12ab1518a623a589d6f3e0fe24c3a16cb8e554c911b4a10098d38a0805"
+          },
+          "frame": 1357,
+          "frameSha256": "9b3d8a7ddb54d5f11e75d51d51f4998e8c91bb630df19d204b3a59be07b82679",
+          "seconds": 745.233,
+          "measuredPanel": {
+            "first": 1153,
+            "last": 1368,
+            "start": 738.433,
+            "end": 745.6,
+            "count": 216,
+            "firstChunkFrame": "3.253",
+            "lastChunkFrame": "4.168"
+          }
+        },
+        {
+          "scenarioId": 54,
+          "sourceText": "とても素敵な赤い色……。\nさあ、戦いを再開しましょう。\nあなたの色も確認させて……",
+          "sourceSpeaker": "エルザ",
+          "model": "live2d/AC_elsa01",
+          "stableKey": "s10260027-p16-at0747",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/54.png",
+            "sha256": "d66e9381564c3e2af56d330e1f82ed283c24667aa652a6a731d119150cb6cb4a"
+          },
+          "frame": 1537,
+          "frameSha256": "bd9b0eabad3e3ad457dc00de809c37bbb8036ae26b23231a8c718c4e58a43c34",
+          "seconds": 751.233,
+          "measuredPanel": {
+            "first": 1388,
+            "last": 1555,
+            "start": 746.267,
+            "end": 751.833,
+            "count": 168,
+            "firstChunkFrame": "4.188",
+            "lastChunkFrame": "5.055"
+          }
+        },
+        {
+          "scenarioId": 55,
+          "sourceText": "（腹、血が、いっぱい出て、死ぬ？\n死ぬのか？　このまま、死ぬ？　いつ？\nいつ死ぬ？　もう死ぬ？　死ぬ死ぬ死ぬ）",
+          "sourceSpeaker": "スバル",
+          "model": "",
+          "stableKey": "s10260027-p16-at0753",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/55.png",
+            "sha256": "afc72e887f648f5176cc6e1fbb93c61f486a13f052fffd11a83930f1b362b6c9"
+          },
+          "frame": 1777,
+          "frameSha256": "8079bbbfc29beb17dcbc5c1684d9c3a9bae6ad3c50d68998c34cfd1e57f768ea",
+          "seconds": 759.233,
+          "measuredPanel": {
+            "first": 1576,
+            "last": 1789,
+            "start": 752.533,
+            "end": 759.633,
+            "count": 214,
+            "firstChunkFrame": "5.076",
+            "lastChunkFrame": "5.289"
+          }
+        },
+        {
+          "scenarioId": 56,
+          "sourceText": "エルザとヴィルヘルム、\n迸る剣戟の音が盗品蔵に響く。",
+          "sourceSpeaker": "",
+          "model": "",
+          "stableKey": "s10260027-p16-at0760",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/56.png",
+            "sha256": "98149645632a57604d0e1c44f6dd7d8b33d1d026a370b11527021a1bae99c719"
+          },
+          "frame": 1897,
+          "frameSha256": "797ac319a7f34425d1a796899ed57ff74d7ca50df4232ab8ddee69df0e323428",
+          "seconds": 763.233,
+          "darkNarration": true,
+          "measuredPanel": {
+            "first": 1794,
+            "last": 1917,
+            "start": 759.8,
+            "end": 763.9,
+            "count": 124,
+            "firstChunkFrame": "5.294",
+            "lastChunkFrame": "6.117"
+          }
+        },
+        {
+          "scenarioId": 57,
+          "sourceText": "その音がゆっくりと、遠くなる。\n遠くなっていくのが、わかる――。",
+          "sourceSpeaker": "",
+          "model": "",
+          "stableKey": "s10260027-p16-at0765",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/57.png",
+            "sha256": "2a433a76d1afa2fedea8f4bc4f5a9dc289959866807f9dd276db972cb8343564"
+          },
+          "frame": 2062,
+          "frameSha256": "819317398f3ec242af8b59fac183bd5d404fd5ac6761589a2c46db361ee94307",
+          "seconds": 768.733,
+          "darkNarration": true,
+          "measuredPanel": {
+            "first": 1943,
+            "last": 2083,
+            "start": 764.767,
+            "end": 769.433,
+            "count": 141,
+            "firstChunkFrame": "6.143",
+            "lastChunkFrame": "6.283"
+          }
+        }
+      ],
+      "firstFrameSha256": "04feabbb2cce3efea9a63f3004616bed45f59c25e9f662e500f3698bfa8d0c2e",
+      "lastFrameSha256": "f28e1045a71c3d8bba0edb5e7cf32f40754e32ae5115ed935b49859d8000bbfa",
+      "candidates": [
+        "adv_ef_black_fade",
+        "ADV_ef_black_fade1"
+      ],
+      "method": "Direct yuv420p native frames, non-resampled PTS and all frame hashes. Read the full ordered contact and inspect shorter native windows as needed. The light panel interval marks luma above the text box threshold and is independent of the actor. First and last readable silhouettes are manual limits within the fades, approximate to one or two frames. A held pose can span panels. The mapped cue owner and phase are visible equivalents. Authored invocation and delays are unknown."
+    },
+    {
+      "scenarioId": 57,
+      "sourceText": "その音がゆっくりと、遠くなる。\n遠くなっていくのが、わかる――。",
+      "start": 764.333,
+      "end": 803.833,
+      "frameCount": 1186,
+      "observed": "Seven separate quiet windows support the faster 1.367 s cycle at native speed 1.5, correlation 0.956 to 0.986. Phase origins cluster at 764.568 to 764.575 s before the thin gold line. A brief impact obscures the actual transition.",
+      "reviewSha256": "4d5fb4b03c48054c212b4caeae76b3e5378b7d49e9321c19eaef820a8f80ee62",
+      "sequenceSha256": "0851ebbb48cc11a43aaede19ac430ecaf87fe9ec1d9d9a5ca19c6f08e82e75f9",
+      "format": "bgr24",
+      "frameBounds": [
+        1930,
+        3115
+      ],
+      "timeBase": [
+        1,
+        16000
+      ],
+      "ptsBounds": [
+        12229328,
+        12861328
+      ],
+      "frameHashes": [
+        "1f2f26b815475b849f704d62b8770a6dad1f2be2c7e5716a18bd7608b4f2c5ad",
+        "d26317bd42be4e8557aa861d5435bae1d465d3afcd472312a1cc54e71b849a70"
+      ],
+      "reportSha256": "750140d635fdfd3323b3d39d3776a44c0067b910c48cb9a1eff50f37f68ff780",
+      "supplementalChecksums": [
+        "634cd9f9c0b4d820f77b4823b0bb5348765b02ec9855841140f52e50351b8a9e"
+      ],
+      "affected": [
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "entrances": [
+        {
+          "scenarios": [
+            59
+          ],
+          "actor": "live2d/AC_wilhelm01",
+          "appearance": {
+            "first": 2321,
+            "last": 2479,
+            "start": 777.367,
+            "end": 782.633,
+            "count": 159,
+            "firstChunkFrame": "7.221",
+            "lastChunkFrame": "8.079"
+          },
+          "note": "Wilhelm enters after a long empty sequence with narration.",
+          "intervalBeforeEntry": {
+            "first": 1556,
+            "last": 2320,
+            "start": 751.867,
+            "end": 777.333,
+            "count": 765,
+            "firstChunkFrame": "5.056",
+            "lastChunkFrame": "7.220"
+          }
+        },
+        {
+          "scenarios": [
+            61
+          ],
+          "actor": "live2d/AC_elsa01",
+          "appearance": {
+            "first": 2690,
+            "last": 2844,
+            "start": 789.667,
+            "end": 794.8,
+            "count": 155,
+            "firstChunkFrame": "8.290",
+            "lastChunkFrame": "9.144"
+          },
+          "note": "Elsa seen against the faster dark pulses.",
+          "intervalBeforeEntry": {
+            "first": 2480,
+            "last": 2689,
+            "start": 782.667,
+            "end": 789.633,
+            "count": 210,
+            "firstChunkFrame": "8.080",
+            "lastChunkFrame": "8.289"
+          }
+        },
+        {
+          "scenarios": [
+            62
+          ],
+          "actor": "live2d/AC_wilhelm01",
+          "appearance": {
+            "first": 2852,
+            "last": 2928,
+            "start": 795.067,
+            "end": 797.6,
+            "count": 77,
+            "firstChunkFrame": "9.152",
+            "lastChunkFrame": "9.228"
+          },
+          "note": "Wilhelm calls out.",
+          "intervalBeforeEntry": {
+            "first": 2845,
+            "last": 2851,
+            "start": 794.833,
+            "end": 795.033,
+            "count": 7,
+            "firstChunkFrame": "9.145",
+            "lastChunkFrame": "9.151"
+          }
+        },
+        {
+          "scenarios": [
+            63
+          ],
+          "actor": "live2d/AC_elsa01",
+          "appearance": {
+            "first": 2936,
+            "last": 3111,
+            "start": 797.867,
+            "end": 803.7,
+            "count": 176,
+            "firstChunkFrame": "9.236",
+            "lastChunkFrame": "10.111"
+          },
+          "note": "Elsa disappears behind the closing eyelid.",
+          "intervalBeforeEntry": {
+            "first": 2929,
+            "last": 2935,
+            "start": 797.633,
+            "end": 797.833,
+            "count": 7,
+            "firstChunkFrame": "9.229",
+            "lastChunkFrame": "9.235"
+          }
+        }
+      ],
+      "triggerPhase": "near the gold parry after #56 through the final Elsa close",
+      "previousScenarioId": 56,
+      "nextScenarioId": 58,
+      "triggerScenarioId": 57,
+      "phenomena": [
+        {
+          "first": 1936,
+          "last": 1938,
+          "start": 764.533,
+          "end": 764.6,
+          "count": 3,
+          "firstChunkFrame": "6.136",
+          "lastChunkFrame": "6.138",
+          "kind": "clock",
+          "observed": "Phase origin falls just before the streak."
+        },
+        {
+          "first": 1941,
+          "last": 1958,
+          "start": 764.7,
+          "end": 765.267,
+          "count": 18,
+          "firstChunkFrame": "6.141",
+          "lastChunkFrame": "6.158",
+          "kind": "obscured",
+          "observed": "Gold impact over a rapid change in brightness."
+        },
+        {
+          "first": 1959,
+          "last": 3053,
+          "start": 765.3,
+          "end": 801.767,
+          "count": 1095,
+          "firstChunkFrame": "6.159",
+          "lastChunkFrame": "10.053",
+          "kind": "pulse",
+          "observed": "Rapid darkening and clearing."
+        },
+        {
+          "first": 1959,
+          "last": 2320,
+          "start": 765.3,
+          "end": 777.333,
+          "count": 362,
+          "firstChunkFrame": "6.159",
+          "lastChunkFrame": "7.220",
+          "kind": "vacant",
+          "observed": "Empty under narration and the next long Subaru thought."
+        },
+        {
+          "first": 2480,
+          "last": 2689,
+          "start": 782.667,
+          "end": 789.633,
+          "count": 210,
+          "firstChunkFrame": "8.080",
+          "lastChunkFrame": "8.289",
+          "kind": "vacant",
+          "observed": "Empty on the following Subaru line."
+        },
+        {
+          "first": 3054,
+          "last": 3111,
+          "start": 801.8,
+          "end": 803.7,
+          "count": 58,
+          "firstChunkFrame": "10.054",
+          "lastChunkFrame": "10.111",
+          "kind": "closing",
+          "observed": "The last pulses overlap the eyelid."
+        }
+      ],
+      "panels": [
+        {
+          "scenarioId": 56,
+          "sourceText": "エルザとヴィルヘルム、\n迸る剣戟の音が盗品蔵に響く。",
+          "sourceSpeaker": "",
+          "model": "",
+          "stableKey": "s10260027-p16-at0760",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/56.png",
+            "sha256": "98149645632a57604d0e1c44f6dd7d8b33d1d026a370b11527021a1bae99c719"
+          },
+          "frame": 1897,
+          "frameSha256": "797ac319a7f34425d1a796899ed57ff74d7ca50df4232ab8ddee69df0e323428",
+          "seconds": 763.233,
+          "darkNarration": true,
+          "measuredPanel": {
+            "first": 1794,
+            "last": 1917,
+            "start": 759.8,
+            "end": 763.9,
+            "count": 124,
+            "firstChunkFrame": "5.294",
+            "lastChunkFrame": "6.117"
+          }
+        },
+        {
+          "scenarioId": 57,
+          "sourceText": "その音がゆっくりと、遠くなる。\n遠くなっていくのが、わかる――。",
+          "sourceSpeaker": "",
+          "model": "",
+          "stableKey": "s10260027-p16-at0765",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/57.png",
+            "sha256": "2a433a76d1afa2fedea8f4bc4f5a9dc289959866807f9dd276db972cb8343564"
+          },
+          "frame": 2062,
+          "frameSha256": "819317398f3ec242af8b59fac183bd5d404fd5ac6761589a2c46db361ee94307",
+          "seconds": 768.733,
+          "darkNarration": true,
+          "measuredPanel": {
+            "first": 1943,
+            "last": 2083,
+            "start": 764.767,
+            "end": 769.433,
+            "count": 141,
+            "firstChunkFrame": "6.143",
+            "lastChunkFrame": "6.283"
+          }
+        },
+        {
+          "scenarioId": 58,
+          "sourceText": "（いつ死ぬ、わからない怖い死がやってくる\nのが怖いいつ死ぬのか今死ぬのかもう死ぬ\nのかまだ死なない死ぬなら死ぬ死んで）",
+          "sourceSpeaker": "スバル",
+          "model": "",
+          "stableKey": "s10260027-p16-at0770",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/58.png",
+            "sha256": "33d4679f9318af8b022505f57d43fca2423e5ed1e73434b48e0b1d7fdd932a47"
+          },
+          "frame": 2302,
+          "frameSha256": "b6e61c53c5a912d29d8989d7e324598b122684a98b56c089dc06a7b146400d5c",
+          "seconds": 776.733,
+          "measuredPanel": {
+            "first": 2088,
+            "last": 2314,
+            "start": 769.6,
+            "end": 777.133,
+            "count": 227,
+            "firstChunkFrame": "6.288",
+            "lastChunkFrame": "7.214"
+          }
+        },
+        {
+          "scenarioId": 59,
+          "sourceText": "くっ……スバル殿、お気を確かに！\n想い人へ徽章を届けるのでしょう！？",
+          "sourceSpeaker": "ヴィルヘルム",
+          "model": "live2d/AC_wilhelm01",
+          "stableKey": "s10260027-p16-at0778",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/59.png",
+            "sha256": "4cad613c96de54a2992be12f3536ccf62b8dcf6405f51c35f5b4080343979212"
+          },
+          "frame": 2467,
+          "frameSha256": "b5e3eb99e6fe7a80b91d4db4aac826637e4769a6f553ad250eb260792aa98632",
+          "seconds": 782.233,
+          "measuredPanel": {
+            "first": 2332,
+            "last": 2479,
+            "start": 777.733,
+            "end": 782.633,
+            "count": 148,
+            "firstChunkFrame": "7.232",
+            "lastChunkFrame": "8.079"
+          }
+        },
+        {
+          "scenarioId": 60,
+          "sourceText": "（想い人……徽章……？\nやだ、怖い死にたくない……俺、俺は\nこんな、こんなこんなこんな――）",
+          "sourceSpeaker": "スバル",
+          "model": "",
+          "stableKey": "s10260027-p16-at0784",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/60.png",
+            "sha256": "5db7aa8b3a6752ece29c820da404ff3c9e64190403d0337a0bfcb4e4fe02e976"
+          },
+          "frame": 2662,
+          "frameSha256": "cc59d1b06fa5bd5d1471d493c42112a578baecbc6ae66be060ccde6a2a9d4ad7",
+          "seconds": 788.733,
+          "measuredPanel": {
+            "first": 2496,
+            "last": 2681,
+            "start": 783.2,
+            "end": 789.367,
+            "count": 186,
+            "firstChunkFrame": "8.096",
+            "lastChunkFrame": "8.281"
+          }
+        },
+        {
+          "scenarioId": 61,
+          "sourceText": "ゆっくり……ゆっくり、ゆっくり……。\n身体から、熱が引いていって……",
+          "sourceSpeaker": "エルザ",
+          "model": "live2d/AC_elsa01",
+          "stableKey": "s10260027-p16-at0790",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/61.png",
+            "sha256": "d996a8e454212d17336b3780250ef6f5293f201cdff499de7863dfdc3354131d"
+          },
+          "frame": 2827,
+          "frameSha256": "f16059986892a68f26d54091639271f4e1b6bf341368063b92d570614e6169b0",
+          "seconds": 794.233,
+          "measuredPanel": {
+            "first": 2701,
+            "last": 2844,
+            "start": 790.033,
+            "end": 794.8,
+            "count": 144,
+            "firstChunkFrame": "9.001",
+            "lastChunkFrame": "9.144"
+          }
+        },
+        {
+          "scenarioId": 62,
+          "sourceText": "――スバル殿！！",
+          "sourceSpeaker": "ヴィルヘルム",
+          "model": "live2d/AC_wilhelm01",
+          "stableKey": "s10260027-p16-at0796",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/62.png",
+            "sha256": "c844a87784c41a40656f24064e75bdc0e4b18f7c4a897892a848f57f5ca97f80"
+          },
+          "frame": 2917,
+          "frameSha256": "d78f96f95e07f85aabac49d33839b16e7c34015edfe5342d8ff5318f64a7429c",
+          "seconds": 797.233,
+          "measuredPanel": {
+            "first": 2862,
+            "last": 2928,
+            "start": 795.4,
+            "end": 797.6,
+            "count": 67,
+            "firstChunkFrame": "9.162",
+            "lastChunkFrame": "9.228"
+          }
+        },
+        {
+          "scenarioId": 63,
+          "sourceText": "ふっと掻き消えて、おしまい",
+          "sourceSpeaker": "エルザ",
+          "model": "live2d/AC_elsa01",
+          "stableKey": "s10260027-p16-at0799",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/63.png",
+            "sha256": "dcfc76e58d625189cc8f1969de19142fc8be19096473365edb726c683c305626"
+          },
+          "frame": 3097,
+          "frameSha256": "83ee1ff3b750c3dc534b65321b26700a68837728fa8234d01f06dbae8fa54800",
+          "seconds": 803.233,
+          "measuredPanel": {
+            "first": 2946,
+            "last": 3121,
+            "start": 798.2,
+            "end": 804.033,
+            "count": 176,
+            "firstChunkFrame": "9.246",
+            "lastChunkFrame": "10.121"
+          }
+        }
+      ],
+      "firstFrameSha256": "1f2f26b815475b849f704d62b8770a6dad1f2be2c7e5716a18bd7608b4f2c5ad",
+      "lastFrameSha256": "d26317bd42be4e8557aa861d5435bae1d465d3afcd472312a1cc54e71b849a70",
+      "candidates": [
+        "adv_ef_black_fade",
+        "ADV_ef_black_fade2"
+      ],
+      "method": "Direct yuv420p native frames, non-resampled PTS and all frame hashes. Read the full ordered contact and inspect shorter native windows as needed. The light panel interval marks luma above the text box threshold and is independent of the actor. First and last readable silhouettes are manual limits within the fades, approximate to one or two frames. A held pose can span panels. The mapped cue owner and phase are visible equivalents. Authored invocation and delays are unknown."
+    }
+  ],
+  "originalCommandPhaseRecovered": false,
+  "effects": {},
+  "advances": [
+    {
+      "interval": [
+        759.6,
+        770.1
+      ],
+      "hits": [
+        [
+          759.927875,
+          0.21838,
+          0.08936,
+          [
+            [
+              0.6591,
+              0.09351
+            ],
+            [
+              0.8307,
+              0.08754
+            ],
+            [
+              0.88611,
+              0.08725
+            ],
+            [
+              0.11249,
+              0.08917
+            ]
+          ]
+        ],
+        [
+          764.1793125,
+          0.13036,
+          0.09105,
+          [
+            [
+              0.13372,
+              0.09121
+            ],
+            [
+              0.5534,
+              0.094
+            ],
+            [
+              0.78431,
+              0.08776
+            ],
+            [
+              0.07584,
+              0.09123
+            ]
+          ]
+        ],
+        [
+          769.6955,
+          0.15796,
+          0.09014,
+          [
+            [
+              0.99657,
+              0.09102
+            ],
+            [
+              0.99654,
+              0.09089
+            ],
+            [
+              0.99676,
+              0.0903
+            ],
+            [
+              0.07821,
+              0.08836
+            ]
+          ]
+        ]
+      ],
+      "method": "Full pitched native cue, signed NCC and projection at 16 kHz. Gain centered on each source using peaks with NCC > 0.2 and every quarter of reference energy positive. Retain events within 28% of that median and positive quarter projections. No negative inference is drawn from the absence of a match.",
+      "cue": 24,
+      "cents": 500,
+      "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54"
+    },
+    {
+      "interval": [
+        797.7,
+        798.45
+      ],
+      "hits": [
+        [
+          797.8946875,
+          0.28739,
+          0.09366,
+          [
+            [
+              0.6087,
+              0.10072
+            ],
+            [
+              0.91897,
+              0.10214
+            ],
+            [
+              0.90626,
+              0.09426
+            ],
+            [
+              0.12681,
+              0.07755
+            ]
+          ]
+        ]
+      ],
+      "method": "Full pitched native cue, signed NCC and projection at 16 kHz. Gain centered on each source using peaks with NCC > 0.2 and every quarter of reference energy positive. Retain events within 28% of that median and positive quarter projections. No negative inference is drawn from the absence of a match.",
+      "cue": 24,
+      "cents": 500,
+      "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54"
+    }
+  ],
+  "mixEnvelopes": {
+    "72": {
+      "track": "bgm_adv_fuon03_cd2_20",
+      "origin": 710.4679375,
+      "native": "b0e06cb36dd265448a6520d27fd2d97e606fe5b4a39478489fbd209647543368",
+      "preview": "208fa305d7f7498625ae5a11c902cb6f7d4acfe02a11df278c0ad18798b8d1de",
+      "report": "5af9346b4d180dac5d97ecac637065dd7c5f1b2518210743d6fbeba14daa3afd",
+      "sweep": "b76d710a2fb830e8069fc75d12d7bd7bcb48f80d6555519055af46652b1753d8",
+      "index": 72,
+      "fades": [
+        {
+          "plateau": 0.034872,
+          "points": [
+            [
+              760.2179375,
+              0.02986
+            ],
+            [
+              760.3429375,
+              0.026231
+            ],
+            [
+              760.4679375,
+              0.020716
+            ],
+            [
+              760.5929375,
+              0.016016
+            ],
+            [
+              760.7179375,
+              0.011949
+            ],
+            [
+              760.8429375,
+              0.008564
+            ]
+          ],
+          "postTail": [
+            8e-06,
+            0.000128,
+            0.000105,
+            0.000317,
+            0.00037,
+            3.8e-05,
+            1.2e-05
+          ],
+          "slope": -0.035205942857142854,
+          "begin": 760.0764611150606,
+          "zero": 761.0669757035067,
+          "maxProportionalError": 0.021236303651995376
+        },
+        {
+          "plateau": 0.03383,
+          "points": [
+            [
+              760.2179375,
+              0.028752
+            ],
+            [
+              760.3429375,
+              0.025494
+            ],
+            [
+              760.4679375,
+              0.020183
+            ],
+            [
+              760.5929375,
+              0.01551
+            ],
+            [
+              760.7179375,
+              0.011654
+            ],
+            [
+              760.8429375,
+              0.008325
+            ]
+          ],
+          "postTail": [
+            8e-06,
+            0.000113,
+            8.9e-05,
+            0.000307,
+            0.000345,
+            3.4e-05,
+            1.1e-05
+          ],
+          "slope": -0.03390354285714285,
+          "begin": 760.0729533545026,
+          "zero": 761.070784175386,
+          "maxProportionalError": 0.024162549441887404
+        }
+      ],
+      "method": "Compare independent 16 kHz recordings of the supplied native and preview music to the mixed source. Use the first differences in 250 ms spans on 125 ms centers. Fit the linear segment, project it to the preceding level and zero, then check the later window for absence. The native default one-second fade fits both estimates. The exact original command is unknown."
+    },
+    "73": {
+      "track": "bgm_adv_fuon03_cd2_20",
+      "origin": 769.8,
+      "native": "b0e06cb36dd265448a6520d27fd2d97e606fe5b4a39478489fbd209647543368",
+      "preview": "208fa305d7f7498625ae5a11c902cb6f7d4acfe02a11df278c0ad18798b8d1de",
+      "report": "5af9346b4d180dac5d97ecac637065dd7c5f1b2518210743d6fbeba14daa3afd",
+      "sweep": "b76d710a2fb830e8069fc75d12d7bd7bcb48f80d6555519055af46652b1753d8",
+      "index": 73,
+      "fades": [
+        {
+          "plateau": 0.035574499999999995,
+          "points": [
+            [
+              798.175,
+              0.029997
+            ],
+            [
+              798.3,
+              0.026175
+            ],
+            [
+              798.425,
+              0.021583
+            ],
+            [
+              798.55,
+              0.016942
+            ],
+            [
+              798.675,
+              0.012857
+            ],
+            [
+              798.8,
+              0.008725
+            ]
+          ],
+          "postTail": [
+            3e-06,
+            5e-06,
+            4e-06,
+            2e-06,
+            3e-06,
+            2e-06,
+            1e-06
+          ],
+          "slope": -0.034504,
+          "begin": 798.0181437900919,
+          "zero": 799.0491691784526,
+          "maxProportionalError": 0.009154497369370436
+        },
+        {
+          "plateau": 0.0349345,
+          "points": [
+            [
+              798.175,
+              0.029231
+            ],
+            [
+              798.3,
+              0.025929
+            ],
+            [
+              798.425,
+              0.020951
+            ],
+            [
+              798.55,
+              0.016351
+            ],
+            [
+              798.675,
+              0.012388
+            ],
+            [
+              798.8,
+              0.008363
+            ]
+          ],
+          "postTail": [
+            2e-06,
+            6e-06,
+            4e-06,
+            2e-06,
+            3e-06,
+            1e-06,
+            1e-06
+          ],
+          "slope": -0.03418582857142857,
+          "begin": 798.0175489314424,
+          "zero": 799.0394489835944,
+          "maxProportionalError": 0.018615517884149203
+        }
+      ],
+      "method": "Compare independent 16 kHz recordings of the supplied native and preview music to the mixed source. Use the first differences in 250 ms spans on 125 ms centers. Fit the linear segment, project it to the preceding level and zero, then check the later window for absence. The native default one-second fade fits both estimates. The exact original command is unknown."
+    }
+  },
+  "sceneId": 10260027,
+  "dataHead": "9546563031f30b4a30e87eda96c8f96960ad8559",
+  "batchId": "dea53c0a2dee4580b696",
+  "fieldCounts": {
+    "command": 2,
+    "bg_music": 1
+  }
+}

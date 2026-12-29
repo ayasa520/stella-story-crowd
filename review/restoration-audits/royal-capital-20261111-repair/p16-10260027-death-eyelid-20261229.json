@@ -1,0 +1,619 @@
+{
+  "recordingId": "bili-capital-16",
+  "sourceFile": "16 7本篇Ver威尔海姆「剑鬼、参上」.mp4",
+  "sourceSha256": "979969a8cf82d42d20b1baaf2b63b99f998ec04eec3da973a5ecc8d3677d3f44",
+  "findings": {
+    "63": {
+      "command": {
+        "previous": [
+          "",
+          "PlayFX,\"adv_ef_black_fade2\"",
+          ""
+        ],
+        "applied": [
+          "",
+          "PlayFX,\"adv_ef_black_fade2\"",
+          "Wait,1300\nWipeOut,\"wipe_eyeblink\",\"fade_color_black\",0\nWait,250\nCardOut"
+        ],
+        "basis": "The fast pulse remains visible behind the closing eyelid. The room and Elsa disappear before the last thought. The next input comes after the thought.",
+        "originalCommandPhaseRecovered": false
+      }
+    },
+    "64": {
+      "bg_picture": {
+        "reference": {
+          "member": "LIMEOS/assets/downloadassets/assetbundle/images/adv_bg/ADV_bg001_black.png",
+          "memberSha256": "8fc79f5e2d71a3cf5cfd6c8f2ceea6f9eb529f647e7de97bd6a8b3f3f4e34274",
+          "preview": "preview/backgrounds/ADV_bg001_black.webp",
+          "previewSha256": "74f2ac733e53eefdb86663d7de754ac8b01ada54429b3d52411bc9de25e790dd"
+        },
+        "basis": "A flat black field separates the closing eyelid from the next location."
+      },
+      "command": {
+        "previous": [
+          "",
+          "",
+          ""
+        ],
+        "applied": [
+          "",
+          "WipeIn,\"wipe_eyeblink\",\"fade_color_black\",1\nWait,3200",
+          ""
+        ],
+        "basis": "Clear the mask only over black. Leave the observed pause before the final thought.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "originalCsvRecovered": false,
+  "fullSceneAccepted": false,
+  "clientPlaybackVerified": false,
+  "continuousReview": [
+    {
+      "scenarioId": 63,
+      "sourceText": "ふっと掻き消えて、おしまい",
+      "start": 801.6,
+      "end": 815.967,
+      "frameCount": 432,
+      "observed": "The faster pulsing edges continue under the closing eyelid over Elsa. The recovered phase fits the native WipeOut track at 0.926. A reply and a location caption arrive separately over black.",
+      "reviewSha256": "4d5fb4b03c48054c212b4caeae76b3e5378b7d49e9321c19eaef820a8f80ee62",
+      "sequenceSha256": "0851ebbb48cc11a43aaede19ac430ecaf87fe9ec1d9d9a5ca19c6f08e82e75f9",
+      "format": "bgr24",
+      "frameBounds": [
+        3048,
+        3479
+      ],
+      "timeBase": [
+        1,
+        16000
+      ],
+      "ptsBounds": [
+        12825600,
+        13055472
+      ],
+      "frameHashes": [
+        "86354643809139ce61bcad94026b0d324b19efa7e1047bb3002abea0f26ba32f",
+        "00de6453a05c1a057d7cc8bc4332d1b20b75b9e664cec8b12d0c24e5b8dfcbcd"
+      ],
+      "reportSha256": "61a84c1c4f7ac877853704cebc2bbe6dc749bca40c08dab0bc96af0bc8680c80",
+      "supplementalChecksums": [
+        "af23ca29f94e9b1c7337f62c9c81a134d116ea4eedd16accf70f51403804fb48",
+        "634cd9f9c0b4d820f77b4823b0bb5348765b02ec9855841140f52e50351b8a9e"
+      ],
+      "affected": [
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "entrances": [
+        {
+          "scenarios": [
+            62
+          ],
+          "actor": "live2d/AC_wilhelm01",
+          "appearance": {
+            "first": 2852,
+            "last": 2928,
+            "start": 795.067,
+            "end": 797.6,
+            "count": 77,
+            "firstChunkFrame": "9.152",
+            "lastChunkFrame": "9.228"
+          },
+          "note": "Wilhelm calls out.",
+          "intervalBeforeEntry": {
+            "first": 2845,
+            "last": 2851,
+            "start": 794.833,
+            "end": 795.033,
+            "count": 7,
+            "firstChunkFrame": "9.145",
+            "lastChunkFrame": "9.151"
+          }
+        },
+        {
+          "scenarios": [
+            63
+          ],
+          "actor": "live2d/AC_elsa01",
+          "appearance": {
+            "first": 2936,
+            "last": 3111,
+            "start": 797.867,
+            "end": 803.7,
+            "count": 176,
+            "firstChunkFrame": "9.236",
+            "lastChunkFrame": "10.111"
+          },
+          "note": "Elsa disappears behind the closing eyelid.",
+          "intervalBeforeEntry": {
+            "first": 2929,
+            "last": 2935,
+            "start": 797.633,
+            "end": 797.833,
+            "count": 7,
+            "firstChunkFrame": "9.229",
+            "lastChunkFrame": "9.235"
+          }
+        },
+        {
+          "scenarios": [
+            66
+          ],
+          "actor": "live2d/AC_kadomon01",
+          "appearance": {
+            "first": 3479,
+            "last": 3673,
+            "start": 815.967,
+            "end": 822.433,
+            "count": 195,
+            "firstChunkFrame": "11.179",
+            "lastChunkFrame": "12.073"
+          },
+          "note": "The merchant is already in place behind the opening slit.",
+          "intervalBeforeEntry": {
+            "first": 3112,
+            "last": 3478,
+            "start": 803.733,
+            "end": 815.933,
+            "count": 367,
+            "firstChunkFrame": "10.112",
+            "lastChunkFrame": "11.178"
+          }
+        }
+      ],
+      "triggerPhase": "through the end of Elsa, before the narration at the fruit stall",
+      "previousScenarioId": 62,
+      "nextScenarioId": 64,
+      "triggerScenarioId": 63,
+      "phenomena": [
+        {
+          "first": 3054,
+          "last": 3111,
+          "start": 801.8,
+          "end": 803.7,
+          "count": 58,
+          "firstChunkFrame": "10.054",
+          "lastChunkFrame": "10.111",
+          "kind": "closing",
+          "observed": "Two partial darkenings and final closure over Elsa. The last center trace is very faint."
+        },
+        {
+          "first": 3112,
+          "last": 3121,
+          "start": 803.733,
+          "end": 804.033,
+          "count": 10,
+          "firstChunkFrame": "10.112",
+          "lastChunkFrame": "10.121",
+          "kind": "covered",
+          "observed": "Her speech balloon remains."
+        },
+        {
+          "first": 3122,
+          "last": 3125,
+          "start": 804.067,
+          "end": 804.167,
+          "count": 4,
+          "firstChunkFrame": "10.122",
+          "lastChunkFrame": "10.125",
+          "kind": "exit",
+          "observed": "The pale balloon fades."
+        },
+        {
+          "first": 3126,
+          "last": 3227,
+          "start": 804.2,
+          "end": 807.567,
+          "count": 102,
+          "firstChunkFrame": "10.126",
+          "lastChunkFrame": "10.227",
+          "kind": "black",
+          "observed": "No figure or speech panel."
+        },
+        {
+          "first": 3228,
+          "last": 3303,
+          "start": 807.6,
+          "end": 810.1,
+          "count": 76,
+          "firstChunkFrame": "10.228",
+          "lastChunkFrame": "11.003",
+          "kind": "thought",
+          "observed": "Subaru in a pale balloon over black."
+        },
+        {
+          "first": 3304,
+          "last": 3383,
+          "start": 810.133,
+          "end": 812.767,
+          "count": 80,
+          "firstChunkFrame": "11.004",
+          "lastChunkFrame": "11.083",
+          "kind": "black",
+          "observed": "Empty black."
+        },
+        {
+          "first": 3384,
+          "last": 3464,
+          "start": 812.8,
+          "end": 815.467,
+          "count": 81,
+          "firstChunkFrame": "11.084",
+          "lastChunkFrame": "11.164",
+          "kind": "title",
+          "observed": "Dark narration with location and leading dash."
+        },
+        {
+          "first": 3465,
+          "last": 3478,
+          "start": 815.5,
+          "end": 815.933,
+          "count": 14,
+          "firstChunkFrame": "11.165",
+          "lastChunkFrame": "11.178",
+          "kind": "black",
+          "observed": "No text before the first slit."
+        },
+        {
+          "first": 3479,
+          "last": 3479,
+          "start": 815.967,
+          "end": 815.967,
+          "count": 1,
+          "firstChunkFrame": "11.179",
+          "lastChunkFrame": "11.179",
+          "kind": "reveal",
+          "observed": "Fruit stall and the vendor."
+        }
+      ],
+      "panels": [
+        {
+          "scenarioId": 62,
+          "sourceText": "――スバル殿！！",
+          "sourceSpeaker": "ヴィルヘルム",
+          "model": "live2d/AC_wilhelm01",
+          "stableKey": "s10260027-p16-at0796",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/62.png",
+            "sha256": "c844a87784c41a40656f24064e75bdc0e4b18f7c4a897892a848f57f5ca97f80"
+          },
+          "frame": 2917,
+          "frameSha256": "d78f96f95e07f85aabac49d33839b16e7c34015edfe5342d8ff5318f64a7429c",
+          "seconds": 797.233,
+          "measuredPanel": {
+            "first": 2862,
+            "last": 2928,
+            "start": 795.4,
+            "end": 797.6,
+            "count": 67,
+            "firstChunkFrame": "9.162",
+            "lastChunkFrame": "9.228"
+          }
+        },
+        {
+          "scenarioId": 63,
+          "sourceText": "ふっと掻き消えて、おしまい",
+          "sourceSpeaker": "エルザ",
+          "model": "live2d/AC_elsa01",
+          "stableKey": "s10260027-p16-at0799",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/63.png",
+            "sha256": "dcfc76e58d625189cc8f1969de19142fc8be19096473365edb726c683c305626"
+          },
+          "frame": 3097,
+          "frameSha256": "83ee1ff3b750c3dc534b65321b26700a68837728fa8234d01f06dbae8fa54800",
+          "seconds": 803.233,
+          "measuredPanel": {
+            "first": 2946,
+            "last": 3121,
+            "start": 798.2,
+            "end": 804.033,
+            "count": 176,
+            "firstChunkFrame": "9.246",
+            "lastChunkFrame": "10.121"
+          }
+        },
+        {
+          "scenarioId": 64,
+          "sourceText": "(あ、死んだ)",
+          "sourceSpeaker": "スバル",
+          "model": "",
+          "stableKey": "s10260027-p16-at0808",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/64.png",
+            "sha256": "97d8269171f1959078de24c9ec08eebdd83e78837b707fd31c9ffd7083c589b6"
+          },
+          "frame": 3277,
+          "frameSha256": "71ff1ba3015175e53fadd6d5e38f1135353873fbdad8611a6ffcf06e5d893a42",
+          "seconds": 809.233,
+          "measuredPanel": {
+            "first": 3231,
+            "last": 3300,
+            "start": 807.7,
+            "end": 810.0,
+            "count": 70,
+            "firstChunkFrame": "10.231",
+            "lastChunkFrame": "11.000"
+          }
+        },
+        {
+          "scenarioId": 65,
+          "sourceText": "果物屋の前・昼",
+          "sourceSpeaker": "",
+          "model": "",
+          "stableKey": "s10260027-p16-at0813",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/65.png",
+            "sha256": "c589eac611cafce0d0bdba7aeaa3923a56bacb5fb8e0903b7386018907e67ec8"
+          },
+          "frame": 3442,
+          "frameSha256": "2b3079e426cc51bed9ccbcd5cf9a69cf2cb0d765489465e5d5b85b2e7687cdad",
+          "seconds": 814.733,
+          "darkNarration": true,
+          "measuredPanel": {
+            "first": 3384,
+            "last": 3464,
+            "start": 812.8,
+            "end": 815.467,
+            "count": 81,
+            "firstChunkFrame": "11.084",
+            "lastChunkFrame": "11.164"
+          }
+        },
+        {
+          "scenarioId": 66,
+          "sourceText": "どうしたよ、兄ちゃん。急に呆けた面して",
+          "sourceSpeaker": "果物屋の店主",
+          "model": "live2d/AC_kadomon01",
+          "stableKey": "s10260027-p16-at0819",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10260027/panels/66.png",
+            "sha256": "cce44540abef14640e7fa35895e23a8b2260ae91d6aaef21487e933751e23e08"
+          },
+          "frame": 3652,
+          "frameSha256": "e85baa26d9fb098117e9ffd19876e23f7647be75accac2772ed24e90123918f4",
+          "seconds": 821.733,
+          "measuredPanel": {
+            "first": 3570,
+            "last": 3673,
+            "start": 819.0,
+            "end": 822.433,
+            "count": 104,
+            "firstChunkFrame": "11.270",
+            "lastChunkFrame": "12.073"
+          }
+        }
+      ],
+      "firstFrameSha256": "86354643809139ce61bcad94026b0d324b19efa7e1047bb3002abea0f26ba32f",
+      "lastFrameSha256": "00de6453a05c1a057d7cc8bc4332d1b20b75b9e664cec8b12d0c24e5b8dfcbcd",
+      "candidates": [
+        "wipe_eyeblink",
+        "fade_color_black"
+      ],
+      "method": "Direct yuv420p native frames, non-resampled PTS and all frame hashes. Read the full ordered contact and inspect shorter native windows as needed. The light panel interval marks luma above the text box threshold and is independent of the actor. First and last readable silhouettes are manual limits within the fades, approximate to one or two frames. A held pose can span panels. The mapped cue owner and phase are visible equivalents. Authored invocation and delays are unknown."
+    }
+  ],
+  "originalCommandPhaseRecovered": false,
+  "effects": {},
+  "blinkComparison": {
+    "ranking": [
+      [
+        0.16073,
+        "wipe_eyeblink"
+      ],
+      [
+        0.16191,
+        "wipe_circle"
+      ],
+      [
+        0.16692,
+        "wipe_shutter_H"
+      ],
+      [
+        0.18424,
+        "wipe_warp"
+      ],
+      [
+        0.20778,
+        "wipe_shutter_V_rev"
+      ],
+      [
+        0.21803,
+        "wipe_blood"
+      ],
+      [
+        0.22923,
+        "wipe_crystal"
+      ],
+      [
+        0.2311,
+        "wipe_circle_rev"
+      ],
+      [
+        0.2347,
+        "wipe_side_R"
+      ],
+      [
+        0.23521,
+        "wipe_shutter_V"
+      ],
+      [
+        0.23953,
+        "wipe_side_L"
+      ],
+      [
+        0.24238,
+        "wipe_shutter_H_rev"
+      ],
+      [
+        0.24369,
+        "wipe_clock_rev"
+      ],
+      [
+        0.2439,
+        "wipe_warp_rev"
+      ],
+      [
+        0.24434,
+        "wipe_cloud"
+      ],
+      [
+        0.24655,
+        "wipe_clock"
+      ],
+      [
+        0.25318,
+        "wipe_X"
+      ]
+    ],
+    "curve": {
+      "phaseOrigin": 800.953,
+      "pearson": 0.92573,
+      "nativeProgress": [
+        0.06973,
+        0.06585,
+        0.06626,
+        0.07682,
+        0.09662,
+        0.12418,
+        0.15541,
+        0.18867,
+        0.22253,
+        0.25256,
+        0.2774,
+        0.29503,
+        0.30198,
+        0.29949,
+        0.2913,
+        0.27924,
+        0.26445,
+        0.24771,
+        0.23135,
+        0.21618,
+        0.20317,
+        0.1944,
+        0.19076,
+        0.19565,
+        0.21078,
+        0.23421,
+        0.26501,
+        0.29937,
+        0.33621,
+        0.37471,
+        0.41064,
+        0.44321,
+        0.47121,
+        0.49102,
+        0.50163,
+        0.50193,
+        0.49914,
+        0.49544,
+        0.49096,
+        0.48626,
+        0.48149,
+        0.47679,
+        0.47272,
+        0.46942,
+        0.46711,
+        0.46621,
+        0.47042,
+        0.4846,
+        0.50671,
+        0.5358,
+        0.57178,
+        0.61128,
+        0.65406,
+        0.70027,
+        0.74593,
+        0.79117,
+        0.83604,
+        0.87664,
+        0.91311,
+        0.94507,
+        0.96939,
+        0.98586
+      ]
+    },
+    "mask": {
+      "path": "story_crowd_data/assets/player/wipe_eyeblink-mask.png",
+      "sha256": "ab1c5157b741d037f5796f83280a40f485412fe52dc507d2218141fad210ecaf"
+    },
+    "source": {
+      "path": "story_crowd_data/assets/player/transitions.json",
+      "sha256": "82908e75dbd4b6fcfd378ddea034344d97176f2e635794f5b9435eb709688636"
+    },
+    "report": "af23ca29f94e9b1c7337f62c9c81a134d116ea4eedd16accf70f51403804fb48",
+    "mode": "out",
+    "scope": "The eyelid has its own three second curve. Its nonmonotonic openings are internal to one native wipe. The recording does not determine exact command delays."
+  },
+  "advances": [
+    {
+      "interval": [
+        797.7,
+        811
+      ],
+      "hits": [
+        [
+          797.8946875,
+          0.28739,
+          0.09366,
+          [
+            [
+              0.6087,
+              0.10072
+            ],
+            [
+              0.91897,
+              0.10214
+            ],
+            [
+              0.90626,
+              0.09426
+            ],
+            [
+              0.12681,
+              0.07755
+            ]
+          ]
+        ],
+        [
+          810.3079375,
+          0.99952,
+          0.09077,
+          [
+            [
+              0.99982,
+              0.09038
+            ],
+            [
+              0.99995,
+              0.09095
+            ],
+            [
+              0.99997,
+              0.09088
+            ],
+            [
+              0.99805,
+              0.09085
+            ]
+          ]
+        ]
+      ],
+      "method": "Full pitched native cue, signed NCC and projection at 16 kHz. Gain centered on each source using peaks with NCC > 0.2 and every quarter of reference energy positive. Retain events within 28% of that median and positive quarter projections. No negative inference is drawn from the absence of a match.",
+      "cue": 24,
+      "cents": 500,
+      "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54"
+    }
+  ],
+  "sceneId": 10260027,
+  "dataHead": "2f62012e8b9fa5f25cae79480e7e499c1fb8e94e",
+  "batchId": "6a23b3d7cc5affcc2f71",
+  "fieldCounts": {
+    "command": 2,
+    "bg_picture": 1
+  }
+}

@@ -1,0 +1,743 @@
+{
+  "recordingId": "bili-capital-21",
+  "sourceFile": "21 8本篇「再会的魔女」.mp4",
+  "sourceSha256": "b3893cabaa51fd06a943f1faabcf4455af46ee1ba68fa0099a0c7e9ba0c37d4b",
+  "findings": {
+    "10": {
+      "command": {
+        "previous": [
+          "",
+          "",
+          ""
+        ],
+        "applied": [
+          "SE,\"weapon_stab01\"",
+          "",
+          "Tap\nWipeOut,\"wipe_eyeblink\",\"fade_color_black\",1\nCardOut"
+        ],
+        "basis": "The stab precedes the shocked response. The alley cuts fully to black before the wound image.",
+        "originalCommandPhaseRecovered": false
+      }
+    },
+    "11": {
+      "command": {
+        "previous": [
+          "",
+          "",
+          ""
+        ],
+        "applied": [
+          "Wait,950",
+          "WipeIn,\"wipe_eyeblink\",\"fade_color_black\",1\nSE,\"fall_down\"\nQuake,\"CardQuake\"",
+          "Tap\nWipeOut,\"wipe_eyeblink\",\"fade_color_black\",1\nCardOut"
+        ],
+        "basis": "Expose the still over black. The falling sound and a horizontal impulse precede the first printed dash. The full field goes black again before the men are visible.",
+        "originalCommandPhaseRecovered": false
+      }
+    },
+    "12": {
+      "command": {
+        "previous": [
+          "",
+          "",
+          ""
+        ],
+        "applied": [
+          "Wait,900",
+          "WipeIn,\"wipe_eyeblink\",\"fade_color_black\",1",
+          ""
+        ],
+        "basis": "The alley returns after about 1.13 seconds of black. Use no animated wipe.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "originalCsvRecovered": false,
+  "fullSceneAccepted": false,
+  "clientPlaybackVerified": false,
+  "continuousReview": [
+    {
+      "scenarioId": 11,
+      "sourceText": "―――。",
+      "start": 205.023,
+      "end": 210.356,
+      "frameCount": 161,
+      "observed": "The alley goes black briefly. The wound illustration fades in, then moves horizontally as the four-dash statement appears. At 480 px wide the matching left and right samples reach +35 and −33 px with no vertical displacement. The smallest fitted error is for a medium CardQuake. The next scene is the same alley with Chin.",
+      "reviewSha256": "9509a6fce0a948fd5117322ca3b2690c2eb3b05b86e72f3f6d6ef375d14dc30c",
+      "sequenceSha256": "0dd2a07e0637992248e38773f47927309ba92b9accbc1e9f295a7acbdd0be78f",
+      "format": "bgr24",
+      "frameBounds": [
+        300,
+        460
+      ],
+      "timeBase": [
+        1,
+        16000
+      ],
+      "ptsBounds": [
+        3280368,
+        3365696
+      ],
+      "frameHashes": [
+        "87e8a06cffa30ef3283bd1079d6d07097e563945fe51768c223680d714f6257f",
+        "5674c9488c4c008571761f95658e210686691937a368b4a50e9a2256459284ef"
+      ],
+      "reportSha256": "cec3e4c82370df472c43e922bc56f66957aa3424d3510d57fe3004bc476c1883",
+      "supplementalChecksums": [
+        "8af9d7bed62f533323d9569bae4bafe54c47313a1a536d623f83bde0260bab48",
+        "47c4297a3ff8468edddd813b75de82213bcdbf07ed8cc25aaf13283af4e7c8fa",
+        "ebbf3d885b0f414220112352f7e67f9b0d09cab38ccf33d0bc692d7b496f9938"
+      ],
+      "affected": [
+        10,
+        11,
+        12
+      ],
+      "entrances": [
+        {
+          "scenarios": [
+            9,
+            10
+          ],
+          "actor": "live2d/AC_subaru01",
+          "appearance": {
+            "first": 83,
+            "last": 302,
+            "start": 197.79,
+            "end": 205.09,
+            "count": 220,
+            "firstChunkFrame": "0.083",
+            "lastChunkFrame": "1.002"
+          },
+          "note": "Subaru enters upright and glares, then startles before disappearing.",
+          "intervalBeforeEntry": {
+            "first": 78,
+            "last": 82,
+            "start": 197.623,
+            "end": 197.756,
+            "count": 5,
+            "firstChunkFrame": "0.078",
+            "lastChunkFrame": "0.082"
+          }
+        },
+        {
+          "scenarios": [
+            12
+          ],
+          "actor": "live2d/AC_chin01",
+          "appearance": {
+            "first": 450,
+            "last": 536,
+            "start": 210.023,
+            "end": 212.89,
+            "count": 87,
+            "firstChunkFrame": "1.150",
+            "lastChunkFrame": "1.236"
+          },
+          "note": "Chin appears after the still and black interval.",
+          "intervalBeforeEntry": {
+            "first": 303,
+            "last": 449,
+            "start": 205.123,
+            "end": 209.99,
+            "count": 147,
+            "firstChunkFrame": "1.003",
+            "lastChunkFrame": "1.149"
+          }
+        }
+      ],
+      "triggerPhase": "after #10 and into #11",
+      "previousScenarioId": 10,
+      "nextScenarioId": 12,
+      "triggerScenarioId": 11,
+      "phenomena": [
+        {
+          "first": 302,
+          "last": 304,
+          "start": 205.09,
+          "end": 205.156,
+          "count": 3,
+          "firstChunkFrame": "1.002",
+          "lastChunkFrame": "1.004",
+          "kind": "exit",
+          "observed": "Subaru disappears from the alley."
+        },
+        {
+          "first": 305,
+          "last": 340,
+          "start": 205.19,
+          "end": 206.356,
+          "count": 36,
+          "firstChunkFrame": "1.005",
+          "lastChunkFrame": "1.040",
+          "kind": "black",
+          "observed": "Black field with controls remains."
+        },
+        {
+          "first": 341,
+          "last": 347,
+          "start": 206.39,
+          "end": 206.59,
+          "count": 7,
+          "firstChunkFrame": "1.041",
+          "lastChunkFrame": "1.047",
+          "kind": "pictureIn",
+          "observed": "The square view of the injured Subaru on the street fades in."
+        },
+        {
+          "first": 349,
+          "last": 358,
+          "start": 206.656,
+          "end": 206.956,
+          "count": 10,
+          "firstChunkFrame": "1.049",
+          "lastChunkFrame": "1.058",
+          "kind": "quake",
+          "observed": "Both sides of the image shift together as the text appears."
+        },
+        {
+          "first": 359,
+          "last": 409,
+          "start": 206.99,
+          "end": 208.656,
+          "count": 51,
+          "firstChunkFrame": "1.059",
+          "lastChunkFrame": "1.109",
+          "kind": "still",
+          "observed": "The injured image holds at rest."
+        },
+        {
+          "first": 410,
+          "last": 412,
+          "start": 208.69,
+          "end": 208.756,
+          "count": 3,
+          "firstChunkFrame": "1.110",
+          "lastChunkFrame": "1.112",
+          "kind": "pictureOut",
+          "observed": "The image fades."
+        },
+        {
+          "first": 413,
+          "last": 446,
+          "start": 208.79,
+          "end": 209.89,
+          "count": 34,
+          "firstChunkFrame": "1.113",
+          "lastChunkFrame": "1.146",
+          "kind": "black",
+          "observed": "The panel vanishes after the image."
+        },
+        {
+          "first": 447,
+          "last": 449,
+          "start": 209.923,
+          "end": 209.99,
+          "count": 3,
+          "firstChunkFrame": "1.147",
+          "lastChunkFrame": "1.149",
+          "kind": "empty",
+          "observed": "The dim alley returns."
+        },
+        {
+          "first": 450,
+          "last": 457,
+          "start": 210.023,
+          "end": 210.256,
+          "count": 8,
+          "firstChunkFrame": "1.150",
+          "lastChunkFrame": "1.157",
+          "kind": "entry",
+          "observed": "Chin appears."
+        }
+      ],
+      "panels": [
+        {
+          "scenarioId": 10,
+          "sourceText": "――ぇ？",
+          "sourceSpeaker": "スバル",
+          "model": "live2d/AC_subaru01",
+          "stableKey": "s10030002-p21-at0204",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10030002/panels/10.png",
+            "sha256": "bae9cab7421685337f23611d4ffbc45e04413f773c35fb06a6794e0091715032"
+          },
+          "frame": 292,
+          "frameSha256": "8f9af911858034d9159ace111700772d1fd60892521e2b3ac2467d96d49dfee4",
+          "seconds": 204.756,
+          "measuredPanel": {
+            "first": 245,
+            "last": 302,
+            "start": 203.19,
+            "end": 205.09,
+            "count": 58,
+            "firstChunkFrame": "0.245",
+            "lastChunkFrame": "1.002"
+          }
+        },
+        {
+          "scenarioId": 11,
+          "sourceText": "―――。",
+          "sourceSpeaker": "スバル",
+          "model": "",
+          "stableKey": "s10030002-p21-at0208",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10030002/panels/11.png",
+            "sha256": "55a2b0a7912df1b6e3c59ed778a0ab5a7c5d7cfbfe688cb2283a340f3296a551"
+          },
+          "frame": 397,
+          "frameSha256": "5914a3a0218526724cdd94cc205dd077718501a2aca81b0913a7cf04828d9bbe",
+          "seconds": 208.256,
+          "measuredPanel": {
+            "first": 354,
+            "last": 410,
+            "start": 206.823,
+            "end": 208.69,
+            "count": 57,
+            "firstChunkFrame": "1.054",
+            "lastChunkFrame": "1.110"
+          }
+        },
+        {
+          "scenarioId": 12,
+          "sourceText": "ああ、やっちまった……",
+          "sourceSpeaker": "痩せぎすなチンピラ",
+          "model": "live2d/AC_chin01",
+          "stableKey": "s10030002-p21-at0211",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10030002/panels/12.png",
+            "sha256": "8d335b3f331177217a8193786a026bc9dc76188e25a5b9dd833dd014fab7edc3"
+          },
+          "frame": 517,
+          "frameSha256": "2d0ca08b450a96ada92ff0679e1d361511a674284c9b22a5b93580eb01d56448",
+          "seconds": 212.256,
+          "measuredPanel": {
+            "first": 460,
+            "last": 536,
+            "start": 210.356,
+            "end": 212.89,
+            "count": 77,
+            "firstChunkFrame": "1.160",
+            "lastChunkFrame": "1.236"
+          }
+        }
+      ],
+      "firstFrameSha256": "87e8a06cffa30ef3283bd1079d6d07097e563945fe51768c223680d714f6257f",
+      "lastFrameSha256": "5674c9488c4c008571761f95658e210686691937a368b4a50e9a2256459284ef",
+      "candidates": [
+        "ADV_pic_102002",
+        "CardQuake-M"
+      ],
+      "method": "Direct yuv420p native frames, non-resampled PTS and all frame hashes. Read the full ordered contact and inspect shorter native windows as needed. The light panel interval marks luma above the text box threshold and is independent of the actor. First and last readable silhouettes are manual limits within the fades, approximate to one or two frames. A held pose can span panels. The mapped cue owner and phase are visible equivalents. Authored invocation and delays are unknown."
+    }
+  ],
+  "originalCommandPhaseRecovered": false,
+  "effects": {},
+  "stillResource": {
+    "sourceMember": "LIMEOS/assets/downloadassets/assetbundle/images/adv_pictures/ADV_pic_102002.png",
+    "sourceSha256": "1af755ab5f574c8b5f5163b17b698777a731ea0915030463fbb9eddb7a3a5a05",
+    "asset": "preview/pictures/ADV_pic_102002.webp",
+    "assetSha256": "d6a2ef66fbb2f74a580d1c741fec50c785359875c9ed47d47755f625e293d440"
+  },
+  "stillComparison": {
+    "frame": "1.090",
+    "seconds": 208.023,
+    "frameSha256": "2fc2474009d2423996ae8dc78f0926da28653abc5531753a36cf7f6d9137b4ba",
+    "visual": {
+      "path": "artifacts/ch1-20261229/subaru/timeline/10030002/wound.png",
+      "sha256": "1c5704128a71871040574cb3d0a0951d953f11b57df8b84f4f83c154026aa79c"
+    },
+    "scores": {
+      "1": 0.23195,
+      "2": 0.96908,
+      "3": 0.27583
+    }
+  },
+  "entranceEvents": [
+    {
+      "report": "763df4a58567a9f55ff593479fc47e2d9e132b392ffbc8f3edd3017e1ce11cae",
+      "method": "Source-order original recording. Frame indices are local to the indicated sequence. All observations are measured event times, not inferred script offsets.",
+      "sourceFrameCount": 160,
+      "anchor": 12,
+      "indexOwner": 12,
+      "stableKey": "s10030002-p21-at0211",
+      "recording": "bili-capital-21",
+      "sourceSha256": "b3893cabaa51fd06a943f1faabcf4455af46ee1ba68fa0099a0c7e9ba0c37d4b",
+      "references": [
+        "e821af0e648d4518eb57f00659f6c6a36e324e3f01c9d9432f26fd9e6d5484ae",
+        "879c24c3cdca37e805241b7dda74002960943e208c814d10600eccc8d041ba7f"
+      ],
+      "windows": [
+        {
+          "event": "wounded still fades to black",
+          "indices": [
+            0,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49
+          ],
+          "seconds": [
+            208.423,
+            208.656,
+            208.69,
+            208.723,
+            208.756,
+            208.79,
+            208.823,
+            208.856,
+            208.89,
+            208.923,
+            209.823,
+            209.856,
+            209.89,
+            209.923,
+            209.956,
+            209.99,
+            210.023,
+            210.056
+          ],
+          "observed": "The image of a wounded Subaru recedes to black. The alley returns at frame 45. The thin man appears in front of it at frame 48.",
+          "hashes": [
+            "81b5330e5ac3c7698a49e9c394b7042a912c86f488dc9e4be9c411e192466894",
+            "5f99fac0f5796b5269a2b361238525db471bdd22d4aefc50045bab672c0f6f7d",
+            "4c0046bdccb91446f3f57c9a508b385cc9c4ad9b2ca48beb897e3bed90d7f00f",
+            "cab8a18a757e7d77b348d8bbbb7331292b45b8d51621ddcb14449dc732b82e78",
+            "e10b2e62a2acc5b504908a1f60888d8656e8f977b48b17782b83c31e1a7c91ff",
+            "033b2b889d94c337141733a239e4b3947b019a39aab1346b9ae4021b4168b7e2",
+            "8ea27ea3782b9c54baebf3a74c484d05731fed6dced177a8ca4139b5038f296b",
+            "5fb9b1d4d7ba0ba6ed2bafe64d571cb0762e9168d7f7dad37647781c5bdf63da",
+            "4da2b5c547037cdf469b1cb41ef2cf4c0aa4ab63e473ef1c75fafce39f8cbd2a",
+            "b797e8bf38c8af7a731d82b658bbdba7c69b4cec6516b2b6435e51f63025625d",
+            "b2c836ea2a71fb2672f514e1e6310cd1d1de915967fe47708afc4232dbd3fc28",
+            "b2c836ea2a71fb2672f514e1e6310cd1d1de915967fe47708afc4232dbd3fc28",
+            "b2c836ea2a71fb2672f514e1e6310cd1d1de915967fe47708afc4232dbd3fc28",
+            "534a9412e47c820cdd49064f5c8c044accbca51bc3991543d50d6b52c0b088cd",
+            "2a9dd9c1679e7ec15ab897e6f41c4ce5d75841e21519e5ae3b722b70cfd58e4b",
+            "0b34737ff789fe307742b0b69069be352a319f27b5402c2dfe0a05cf64a6e741",
+            "7cf73e6e1cfba6eae15dc634de22b6c096a1aae7020cced85ca9daa72fd83f65",
+            "30a89fe6f4db24d5fcd30e5bd1436a5bed5808ce8ca9529bd1d5551026e95862"
+          ]
+        }
+      ]
+    }
+  ],
+  "illustrationImpulse": [
+    [
+      4.795,
+      "CardQuake-M"
+    ],
+    [
+      5.3712,
+      "CardQuake-S"
+    ],
+    [
+      5.9273,
+      "CardQuake-L"
+    ],
+    [
+      13.9493,
+      "CardQuakeMiddle-S"
+    ],
+    [
+      16.5364,
+      "CardQuakeMiddle-M"
+    ],
+    [
+      19.6882,
+      "CardQuakeMiddle-L"
+    ]
+  ],
+  "displacements": [
+    0,
+    0,
+    0,
+    -12,
+    -22,
+    -11,
+    35,
+    29,
+    -32,
+    -33,
+    -9,
+    18,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "advances": [
+    {
+      "interval": [
+        202.6,
+        209.5
+      ],
+      "hits": [
+        [
+          202.806875,
+          0.16834,
+          0.17066,
+          [
+            [
+              0.59991,
+              0.16446
+            ],
+            [
+              0.91728,
+              0.17413
+            ],
+            [
+              0.87627,
+              0.17083
+            ],
+            [
+              0.08705,
+              0.17318
+            ]
+          ]
+        ],
+        [
+          205.3255,
+          0.39044,
+          0.18188,
+          [
+            [
+              0.63909,
+              0.1783
+            ],
+            [
+              0.82702,
+              0.19529
+            ],
+            [
+              0.78645,
+              0.18321
+            ],
+            [
+              0.20709,
+              0.17073
+            ]
+          ]
+        ],
+        [
+          208.95725,
+          0.39573,
+          0.17398,
+          [
+            [
+              0.60198,
+              0.17261
+            ],
+            [
+              0.8993,
+              0.16957
+            ],
+            [
+              0.92221,
+              0.17901
+            ],
+            [
+              0.22234,
+              0.17469
+            ]
+          ]
+        ]
+      ],
+      "method": "Full pitched native cue, signed NCC and projection at 16 kHz. Gain centered on each source using peaks with NCC > 0.2 and every quarter of reference energy positive. Retain events within 28% of that median and positive quarter projections. No negative inference is drawn from the absence of a match.",
+      "cue": 24,
+      "cents": 500,
+      "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54"
+    }
+  ],
+  "sound": {
+    "weapon_stab01@202.86996875": {
+      "measurement": {
+        "key": "weapon_stab01",
+        "at": 202.86996875,
+        "previous": true,
+        "originalIndex": 3,
+        "confirmed": true,
+        "method": "isolated"
+      },
+      "resource": {
+        "member": "LIMEOS/audio/se_adv/weapon_stab01.wav",
+        "nativeRate": 24000,
+        "ppm": 55,
+        "nativeSha256": "3c2c0479c92b555f199ab6709aaff379849b5acfcb91b0103bd76bcf4722fd16",
+        "preview": "preview/sounds/weapon_stab01.flac",
+        "previewSha256": "24be86e009601671e073c65104991e8d97019d83bc18d8f246f968828101add4"
+      },
+      "unmixedFit": {
+        "origin": 202.86996875,
+        "raw": [
+          0.708059,
+          0.225583
+        ],
+        "firstDifference": [
+          0.957743,
+          0.216724
+        ],
+        "bestOther": 0.069455,
+        "fifths": [
+          [
+            0.927785,
+            0.207864
+          ],
+          [
+            0.987799,
+            0.222219
+          ],
+          [
+            0.989602,
+            0.22112
+          ],
+          [
+            0.991207,
+            0.221694
+          ],
+          [
+            0.896285,
+            0.210709
+          ]
+        ],
+        "indices": [
+          0,
+          7874,
+          9099,
+          10678,
+          13079,
+          50849
+        ],
+        "quarters": [
+          [
+            0.846022,
+            0.233007
+          ],
+          [
+            0.952296,
+            0.221778
+          ],
+          [
+            0.957399,
+            0.22156
+          ],
+          [
+            0.479371,
+            0.225982
+          ]
+        ]
+      }
+    },
+    "fall_down@206.541625": {
+      "measurement": {
+        "key": "fall_down",
+        "at": 206.541625,
+        "previous": true,
+        "originalIndex": 4,
+        "confirmed": true,
+        "method": "isolated"
+      },
+      "resource": {
+        "member": "LIMEOS/audio/se_adv/fall_down.wav",
+        "nativeRate": 22000,
+        "ppm": 173,
+        "nativeSha256": "2693fbd8718cb3b172d6e13da407768d701f7bee7fad4a268c03aa4dd5940135",
+        "preview": "preview/sounds/fall_down.flac",
+        "previewSha256": "2d578220b35a4d0c4118dfd6d9a81c60e98fe4a6c78aa7eeb0ebab3b5b68546b"
+      },
+      "unmixedFit": {
+        "origin": 206.541625,
+        "raw": [
+          0.848181,
+          0.322842
+        ],
+        "firstDifference": [
+          0.888024,
+          0.285043
+        ],
+        "bestOther": 0.04685,
+        "fifths": [
+          [
+            0.86086,
+            0.283379
+          ],
+          [
+            0.951418,
+            0.295469
+          ],
+          [
+            0.953183,
+            0.295136
+          ],
+          [
+            0.95878,
+            0.279978
+          ],
+          [
+            0.754699,
+            0.271261
+          ]
+        ],
+        "indices": [
+          0,
+          7430,
+          9408,
+          10699,
+          11420,
+          30585
+        ],
+        "quarters": [
+          [
+            0.840765,
+            0.335354
+          ],
+          [
+            0.974039,
+            0.336772
+          ],
+          [
+            0.957468,
+            0.298262
+          ],
+          [
+            0.710968,
+            0.320965
+          ]
+        ]
+      }
+    }
+  },
+  "soundSource": {
+    "inventorySha256": "68b8af91a6b1020c1246d16c859d0dc4bc6aad83dd2a4924727c59f0967d1d03",
+    "previousFitSha256": "e81df39ba791ebe92acc1f138b4ea50a9e62b15db9e3b8936026d6a019994053",
+    "repeatFitSha256": "5a3fb5236a1a4a2139f480cc25de08bbf022ad26e767c7f77634febf905a76c7",
+    "agreedCount": 4
+  },
+  "soundMethod": "Independent continuous recording and resource decoding at 32 kHz, after a separate 8/16 kHz shortlist. Calibrate sub-millisecond source-clock drift by native sample rate (ppm is diagnostic only). Check full raw and first-difference peaks, four raw-energy and five first-difference energy partitions. Each pair is signed NCC and linear gain. The preview FLAC and original clip decode identically. A waveform shared with a second cue is tested jointly. Never replay a shared transient twice.",
+  "sceneId": 10030002,
+  "dataHead": "2fc2a7f2136978a100a14e8461ed96ac58d588d3",
+  "batchId": "0a7cf7bb4092be64f9ce",
+  "fieldCounts": {
+    "command": 3
+  }
+}

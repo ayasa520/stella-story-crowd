@@ -1556,9 +1556,10 @@
                 "reason": "Only the recording-specific aliases explicitly approved in the root ledger are applied."
               },
               "rootReviewWitnessTime": null,
-              "nextStableKey": "s10020038-p12-at0808",
-              "basis": "Consecutive fixed recording anchors inside one manually identified scene.",
-              "recordingId": "bili-capital-12"
+              "nextStableKey": "s10020038-p12-silent-actor-after-7",
+              "basis": "Mimi closes the preceding panel, turns her sleeves outward and opens her eyes and mouth. The whole street oscillates for nine frames. The yellow star crosses her forehead one frame after the first displacement. The second advance brings in Elsa alone. The audio track lags the picture here. Preserve the contact relative to the actor rather than reproducing capture lag.",
+              "recordingId": "bili-capital-12",
+              "visualProof": "review/restoration-audits/royal-capital-20261111-repair/p12-10020038-forehead-impact-20261229.json"
             }
           ],
           "gainPointsRecovered": false
@@ -2124,6 +2125,18 @@
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p12-10020038-voices-20261219.json",
               "node": 8
             }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p12-10020038-first-silhouette-20261229/fields.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-12",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p12-10020038-first-silhouette-20261229.json",
+              "node": 8,
+              "originalCommandPhaseRecovered": false
+            }
           }
         ]
       }
@@ -2461,6 +2474,18 @@
               "recordingId": "bili-capital-12",
               "audit": "review/restoration-audits/royal-capital-20261111-repair/p12-10020038-mercenaries-dusk-20261229.json",
               "node": 9
+            }
+          },
+          {
+            "packet": "/home/rikka/Projects/stella/artifacts/ch1-20261229/commits/p12-10020038-first-silhouette-20261229/fields.json",
+            "fields": [
+              "command"
+            ],
+            "evidence": {
+              "recordingId": "bili-capital-12",
+              "audit": "review/restoration-audits/royal-capital-20261111-repair/p12-10020038-first-silhouette-20261229.json",
+              "node": 9,
+              "originalCommandPhaseRecovered": false
             }
           }
         ]
@@ -6238,6 +6263,94 @@
           ]
         }
       ]
+    },
+    "22": {
+      "status": "draft",
+      "nativeIdOrigin": "authored",
+      "stableKey": "s10020038-p12-silent-actor-after-7",
+      "sourceText": "",
+      "translation": "未設定",
+      "sourceSpeaker": "未設定",
+      "recordings": [
+        {
+          "segmentId": "p12-s10020038",
+          "recordingId": "bili-capital-12",
+          "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/12 6本篇「不可理解的再会」Ver蜜蜜.mp4",
+          "sourceSha256": "4f1cfc79da7623d634642d83ea7574ef4ded5cddc7798f87c4eacee334b42c13",
+          "start": 805.922,
+          "end": 806.622,
+          "sourceAnchorSeconds": 806.089,
+          "visualTime": 806.089,
+          "visualReviewer": "Independent source reviews",
+          "evidence": "review/restoration-audits/royal-capital-20261111-repair/p12-10020038-forehead-impact-20261229.json"
+        }
+      ],
+      "unknownFields": [
+        "bg_music",
+        "bg_picture",
+        "character_image",
+        "command",
+        "motion.extra",
+        "motion.face",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
+      ],
+      "issues": [
+        {
+          "code": "performance_unrecovered",
+          "severity": "warning",
+          "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+          "scenarioId": 22,
+          "fields": [
+            "bg_music",
+            "bg_picture",
+            "character_image",
+            "command",
+            "motion.extra",
+            "motion.face",
+            "native_array_order",
+            "original_command_phase",
+            "original_scenario_id",
+            "position",
+            "se",
+            "talk_chara",
+            "video",
+            "voice"
+          ]
+        }
+      ],
+      "branches": [
+        {
+          "branchId": 221,
+          "stableKey": "s10020038-p12-silent-actor-after-7-next",
+          "nativeIdOrigin": "authored",
+          "verification": "reviewed",
+          "state": "confirmed",
+          "gainPointsRecovered": false,
+          "evidence": [
+            {
+              "segmentId": "p12-s10020038",
+              "recordingId": "bili-capital-12",
+              "sourceVideo": "/home/rikka/Videos/re0/真夜黑兔_Official_王都一日游篇/12 6本篇「不可理解的再会」Ver蜜蜜.mp4",
+              "sourceSha256": "4f1cfc79da7623d634642d83ea7574ef4ded5cddc7798f87c4eacee334b42c13",
+              "start": 805.922,
+              "end": 806.622,
+              "sourceAnchorSeconds": 806.089,
+              "visualTime": 806.089,
+              "visualReviewer": "Independent source reviews",
+              "evidence": "review/restoration-audits/royal-capital-20261111-repair/p12-10020038-forehead-impact-20261229.json",
+              "nextStableKey": "s10020038-p12-at0808",
+              "basis": "Mimi closes the preceding panel, turns her sleeves outward and opens her eyes and mouth. The whole street oscillates for nine frames. The yellow star crosses her forehead one frame after the first displacement. The second advance brings in Elsa alone. The audio track lags the picture here. Preserve the contact relative to the actor rather than reproducing capture lag."
+            }
+          ]
+        }
+      ]
     }
   },
   "issues": [
@@ -6393,6 +6506,28 @@
         "se",
         "talk_chara",
         "video"
+      ]
+    },
+    {
+      "code": "performance_unrecovered",
+      "severity": "warning",
+      "message": "Unrecovered performance fields stay empty/default; this does not block a rough dialogue draft.",
+      "scenarioId": 22,
+      "fields": [
+        "bg_music",
+        "bg_picture",
+        "character_image",
+        "command",
+        "motion.extra",
+        "motion.face",
+        "native_array_order",
+        "original_command_phase",
+        "original_scenario_id",
+        "position",
+        "se",
+        "talk_chara",
+        "video",
+        "voice"
       ]
     },
     {
@@ -6730,6 +6865,11 @@
       "stableKey": "s10020038-p12-at0803",
       "scenarioId": 7,
       "order": 8129.99
+    },
+    {
+      "stableKey": "s10020038-p12-silent-actor-after-7",
+      "scenarioId": 22,
+      "order": 8154.99
     },
     {
       "stableKey": "s10020038-p12-at0808",

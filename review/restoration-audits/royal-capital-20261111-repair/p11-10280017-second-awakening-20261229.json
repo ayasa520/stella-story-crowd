@@ -1,0 +1,1129 @@
+{
+  "recordingId": "bili-capital-11",
+  "sourceFile": "11 7本篇Ver拉姆 「只属于两个人的奋斗」.mp4",
+  "sourceSha256": "bbd6cb2936a937540d679b67b8a9e4f0a40e38cda0fc8c0442ff5e49bc63f876",
+  "findings": {
+    "73": {
+      "command": {
+        "previous": [
+          "",
+          "",
+          ""
+        ],
+        "applied": [
+          "",
+          "Wait,1000",
+          "Wait,1300\nWipeOut,\"wipe_eyeblink\",\"fade_color_black\",0\nWait,700\nCardOut"
+        ],
+        "basis": "The black mask closes over the visible speech bubble with the original blink curve.",
+        "originalCommandPhaseRecovered": false
+      }
+    },
+    "74": {
+      "command": {
+        "previous": [
+          "",
+          "",
+          ""
+        ],
+        "applied": [
+          "WipeIn,\"wipe_eyeblink\",\"fade_color_black\",1",
+          "SE,\"water_splash01\"\nPlayFX,\"adv_ef_splashes\"",
+          ""
+        ],
+        "basis": "Cut directly back from black. The droplets first appear around the face and spread across the jacket just as the new speech panel opens.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "originalCsvRecovered": false,
+  "fullSceneAccepted": false,
+  "clientPlaybackVerified": false,
+  "continuousReview": [
+    {
+      "scenarioId": 73,
+      "sourceText": "もう、わけわっかんねぇ……",
+      "start": 927.955,
+      "end": 940.721,
+      "frameCount": 384,
+      "observed": "A partial darkening, slight recovery, deeper darkening and final closure occur under Subaru's light panel. The shape and timing agree with the original eyelid WipeOut (phase correlation 0.958). The retained advance-hit index brackets the whole sequence at 928.3274 and 943.2064 s, with no matching intermediate hit. The source UI shows auto active. A scripted wait is not measured directly.",
+      "reviewSha256": "0caaf6c1021d5238e1750fe0ee88bb1e0ad7a967a280d8fbcc6320bb07d4c3b0",
+      "sequenceSha256": "46cff4ebd2a41b74b27dd84074fe634cee20f98c62a3774296b9f67006542f7e",
+      "format": "bgr24",
+      "frameBounds": [
+        9388,
+        9771
+      ],
+      "timeBase": [
+        1,
+        16000
+      ],
+      "ptsBounds": [
+        14847280,
+        15051536
+      ],
+      "frameHashes": [
+        "442cf7fd55cda4c2b7a90b899016bdd4b342b43de3e29b616284c5af32187cd2",
+        "dfd721b1c85331756e579830d60f464540e714c49968d189e7191023e7c6341a"
+      ],
+      "reportSha256": "8b0f7e59410d6b5a6ce46997dafa8c3919ef7c69108e6dd88f464c1eb7012133",
+      "supplementalChecksums": [
+        "2f9231bfd56159979935598d9a1f0af996a06c0c211b2ee5113eef33fbbb6df4"
+      ],
+      "affected": [
+        72,
+        73,
+        74,
+        75
+      ],
+      "entrances": [
+        {
+          "scenarios": [
+            72
+          ],
+          "actor": "live2d/AC_kadomon01",
+          "appearance": {
+            "first": 9214,
+            "last": 9390,
+            "start": 922.155,
+            "end": 928.021,
+            "count": 177,
+            "firstChunkFrame": "30.214",
+            "lastChunkFrame": "31.090"
+          },
+          "note": "The fruit seller is already present as black opens twice and rises more slowly the final time.",
+          "intervalBeforeEntry": {
+            "first": 8793,
+            "last": 9213,
+            "start": 908.121,
+            "end": 922.121,
+            "count": 421,
+            "firstChunkFrame": "29.093",
+            "lastChunkFrame": "30.213"
+          }
+        },
+        {
+          "scenarios": [
+            73
+          ],
+          "actor": "live2d/AC_subaru01",
+          "appearance": {
+            "first": 9401,
+            "last": 9610,
+            "start": 928.388,
+            "end": 935.355,
+            "count": 210,
+            "firstChunkFrame": "31.101",
+            "lastChunkFrame": "32.010"
+          },
+          "note": "Subaru appears after the green awning replaces the first shop. An eyelid-like mask obscures him while his panel remains.",
+          "intervalBeforeEntry": {
+            "first": 9391,
+            "last": 9400,
+            "start": 928.055,
+            "end": 928.355,
+            "count": 10,
+            "firstChunkFrame": "31.091",
+            "lastChunkFrame": "31.100"
+          }
+        },
+        {
+          "scenarios": [
+            74
+          ],
+          "actor": "live2d/AC_subaru01",
+          "appearance": {
+            "first": 9769,
+            "last": 9838,
+            "start": 940.655,
+            "end": 942.955,
+            "count": 70,
+            "firstChunkFrame": "32.169",
+            "lastChunkFrame": "32.238"
+          },
+          "note": "A separate entry after black rises in front of the same awning. He opens his arms as blue drops spread across him.",
+          "intervalBeforeEntry": {
+            "first": 9611,
+            "last": 9768,
+            "start": 935.388,
+            "end": 940.621,
+            "count": 158,
+            "firstChunkFrame": "32.011",
+            "lastChunkFrame": "32.168"
+          }
+        },
+        {
+          "scenarios": [
+            75
+          ],
+          "actor": "live2d/AC_kadomon01",
+          "appearance": {
+            "first": 9845,
+            "last": 9997,
+            "start": 943.188,
+            "end": 948.255,
+            "count": 153,
+            "firstChunkFrame": "32.245",
+            "lastChunkFrame": "33.097"
+          },
+          "note": "The vendor returns in front of his original orange awning.",
+          "intervalBeforeEntry": {
+            "first": 9839,
+            "last": 9844,
+            "start": 942.988,
+            "end": 943.155,
+            "count": 6,
+            "firstChunkFrame": "32.239",
+            "lastChunkFrame": "32.244"
+          }
+        }
+      ],
+      "triggerPhase": "during the completed #73 panel, before its removal and the splash",
+      "previousScenarioId": 72,
+      "nextScenarioId": 74,
+      "triggerScenarioId": 73,
+      "phenomena": [
+        {
+          "first": 9391,
+          "last": 9400,
+          "start": 928.055,
+          "end": 928.355,
+          "count": 10,
+          "firstChunkFrame": "31.091",
+          "lastChunkFrame": "31.100",
+          "kind": "vacant",
+          "observed": "The stall changes before Subaru appears."
+        },
+        {
+          "first": 9401,
+          "last": 9555,
+          "start": 928.388,
+          "end": 933.521,
+          "count": 155,
+          "firstChunkFrame": "31.101",
+          "lastChunkFrame": "31.255",
+          "kind": "entry",
+          "observed": "Subaru becomes visible and delivers his response."
+        },
+        {
+          "first": 9556,
+          "last": 9611,
+          "start": 933.555,
+          "end": 935.388,
+          "count": 56,
+          "firstChunkFrame": "31.256",
+          "lastChunkFrame": "32.011",
+          "kind": "closing",
+          "observed": "Visible portion of the eyelid closure, with two small reversals before full black."
+        },
+        {
+          "first": 9612,
+          "last": 9638,
+          "start": 935.421,
+          "end": 936.288,
+          "count": 27,
+          "firstChunkFrame": "32.012",
+          "lastChunkFrame": "32.038",
+          "kind": "covered",
+          "observed": "Panel remains visible over a black image."
+        },
+        {
+          "first": 9639,
+          "last": 9641,
+          "start": 936.321,
+          "end": 936.388,
+          "count": 3,
+          "firstChunkFrame": "32.039",
+          "lastChunkFrame": "32.041",
+          "kind": "exit",
+          "observed": "Speech panel recedes."
+        },
+        {
+          "first": 9642,
+          "last": 9765,
+          "start": 936.421,
+          "end": 940.521,
+          "count": 124,
+          "firstChunkFrame": "32.042",
+          "lastChunkFrame": "32.165",
+          "kind": "black",
+          "observed": "Only black remains under the HUD before the green stall returns."
+        },
+        {
+          "first": 9766,
+          "last": 9768,
+          "start": 940.555,
+          "end": 940.621,
+          "count": 3,
+          "firstChunkFrame": "32.166",
+          "lastChunkFrame": "32.168",
+          "kind": "vacant",
+          "observed": "Brief view of the green backdrop before Subaru reappears."
+        }
+      ],
+      "panels": [
+        {
+          "scenarioId": 72,
+          "sourceText": "おい、兄ちゃん？ 大丈夫か？",
+          "sourceSpeaker": "果物屋の店主",
+          "model": "live2d/AC_kadomon01",
+          "stableKey": "s10280017-p11-at0926",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10280017/panels/72.png",
+            "sha256": "f0797092145acc33e2967856df41cf3c60113928bb33149c5e69f7be94922945"
+          },
+          "frame": 9382,
+          "frameSha256": "be0958cdde3ede5512595bd727c20f3c91f201c0d03e1b2b787e1efa6909c1b4",
+          "seconds": 927.755,
+          "measuredPanel": {
+            "first": 9306,
+            "last": 9391,
+            "start": 925.221,
+            "end": 928.055,
+            "count": 86,
+            "firstChunkFrame": "31.006",
+            "lastChunkFrame": "31.091"
+          }
+        },
+        {
+          "scenarioId": 73,
+          "sourceText": "もう、わけわっかんねぇ……",
+          "sourceSpeaker": "スバル",
+          "model": "live2d/AC_subaru01",
+          "stableKey": "s10280017-p11-at0930",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10280017/panels/73.png",
+            "sha256": "3ad6721c0cfcaa1c5b0837527343a3ce011b8f67c6d3f98a4767b62d29c3afd1"
+          },
+          "frame": 9622,
+          "frameSha256": "5b24246602acca9acec34ee29c97064ccf0859e5bb644a8e8488b75cdc2e0e08",
+          "seconds": 935.755,
+          "measuredPanel": {
+            "first": 9443,
+            "last": 9638,
+            "start": 929.788,
+            "end": 936.288,
+            "count": 196,
+            "firstChunkFrame": "31.143",
+            "lastChunkFrame": "32.038"
+          }
+        },
+        {
+          "scenarioId": 74,
+          "sourceText": "ひ……！",
+          "sourceSpeaker": "スバル",
+          "model": "live2d/AC_subaru01",
+          "stableKey": "s10280017-p11-at0942",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10280017/panels/74.png",
+            "sha256": "280a6850a159cd9c68bbe90f1ca7064f9b1f47a45699b3b5e96690061e6988c3"
+          },
+          "frame": 9817,
+          "frameSha256": "693f190414db583cf6c390eb7e3ae7b49bcba4c45aca42c0f685c254dc4ccf13",
+          "seconds": 942.255,
+          "measuredPanel": {
+            "first": 9783,
+            "last": 9838,
+            "start": 941.121,
+            "end": 942.955,
+            "count": 56,
+            "firstChunkFrame": "32.183",
+            "lastChunkFrame": "32.238"
+          }
+        },
+        {
+          "scenarioId": 75,
+          "sourceText": "大丈夫か、兄ちゃん。金はいらねえ。とりあえず、ほれ。水とリンガ",
+          "sourceSpeaker": "果物屋の店主",
+          "model": "live2d/AC_kadomon01",
+          "stableKey": "s10280017-p11-at0944",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10280017/panels/75.png",
+            "sha256": "d17ea0372428e8e2ebe4ef78b05acc8d4857db697839a710e68a9113dbfda370"
+          },
+          "frame": 9982,
+          "frameSha256": "ac8074e79f80e41d715c65a5a285fc056d63d1f439e316738129dd64d9a9b0b0",
+          "seconds": 947.755,
+          "measuredPanel": {
+            "first": 9855,
+            "last": 9997,
+            "start": 943.521,
+            "end": 948.255,
+            "count": 143,
+            "firstChunkFrame": "32.255",
+            "lastChunkFrame": "33.097"
+          }
+        }
+      ],
+      "firstFrameSha256": "442cf7fd55cda4c2b7a90b899016bdd4b342b43de3e29b616284c5af32187cd2",
+      "lastFrameSha256": "dfd721b1c85331756e579830d60f464540e714c49968d189e7191023e7c6341a",
+      "candidates": [
+        "wipe_eyeblink",
+        "fade_color_black"
+      ],
+      "method": "Direct yuv420p native frames, non-resampled PTS and all frame hashes. Read the full ordered contact and inspect shorter native windows as needed. The light panel interval marks luma above the text box threshold and is independent of the actor. First and last readable silhouettes are manual limits within the fades, approximate to one or two frames. A held pose can span panels. The mapped cue owner and phase are visible equivalents. Authored invocation and delays are unknown."
+    },
+    {
+      "scenarioId": 74,
+      "sourceText": "ひ……！",
+      "start": 940.521,
+      "end": 943.021,
+      "frameCount": 76,
+      "observed": "The green shop returns, followed by Subaru opening both arms. Cool clear droplets spread from his lower face and chest and scatter over both shoulders. This matches the original 14 active water layers and textures. No paired horizontal wall motion was identified.",
+      "reviewSha256": "0caaf6c1021d5238e1750fe0ee88bb1e0ad7a967a280d8fbcc6320bb07d4c3b0",
+      "sequenceSha256": "46cff4ebd2a41b74b27dd84074fe634cee20f98c62a3774296b9f67006542f7e",
+      "format": "bgr24",
+      "frameBounds": [
+        9765,
+        9840
+      ],
+      "timeBase": [
+        1,
+        16000
+      ],
+      "ptsBounds": [
+        15048336,
+        15088336
+      ],
+      "frameHashes": [
+        "2ff3b42072772156d78a9172a950f0ebe25ffbe4da4ac8523d6809f681156044",
+        "c1d99f3feafb6e4684a9a876cee1401c82f17a33128657f8bf4ba44bde4b8fe6"
+      ],
+      "reportSha256": "ef4d111d82bec59af3aefff5baccb75727e1b190444729a55e63813a6f7af82c",
+      "supplementalChecksums": [
+        "949bf5d85a6deb9aade4801ca37dc332f844307c2d7b9c7f8404a243e41c7fed",
+        "5f0bd917433f2a599e9bf465422b958a34e6447762be8d1c7f0d9911aa3799c3",
+        "90ad3533dfb039870b95f3f41432619431a55f1713f753928194d0181f9dec17"
+      ],
+      "affected": [
+        73,
+        74,
+        75
+      ],
+      "entrances": [
+        {
+          "scenarios": [
+            73
+          ],
+          "actor": "live2d/AC_subaru01",
+          "appearance": {
+            "first": 9401,
+            "last": 9610,
+            "start": 928.388,
+            "end": 935.355,
+            "count": 210,
+            "firstChunkFrame": "31.101",
+            "lastChunkFrame": "32.010"
+          },
+          "note": "Subaru appears after the green awning replaces the first shop. An eyelid-like mask obscures him while his panel remains.",
+          "intervalBeforeEntry": {
+            "first": 9391,
+            "last": 9400,
+            "start": 928.055,
+            "end": 928.355,
+            "count": 10,
+            "firstChunkFrame": "31.091",
+            "lastChunkFrame": "31.100"
+          }
+        },
+        {
+          "scenarios": [
+            74
+          ],
+          "actor": "live2d/AC_subaru01",
+          "appearance": {
+            "first": 9769,
+            "last": 9838,
+            "start": 940.655,
+            "end": 942.955,
+            "count": 70,
+            "firstChunkFrame": "32.169",
+            "lastChunkFrame": "32.238"
+          },
+          "note": "A separate entry after black rises in front of the same awning. He opens his arms as blue drops spread across him.",
+          "intervalBeforeEntry": {
+            "first": 9611,
+            "last": 9768,
+            "start": 935.388,
+            "end": 940.621,
+            "count": 158,
+            "firstChunkFrame": "32.011",
+            "lastChunkFrame": "32.168"
+          }
+        },
+        {
+          "scenarios": [
+            75
+          ],
+          "actor": "live2d/AC_kadomon01",
+          "appearance": {
+            "first": 9845,
+            "last": 9997,
+            "start": 943.188,
+            "end": 948.255,
+            "count": 153,
+            "firstChunkFrame": "32.245",
+            "lastChunkFrame": "33.097"
+          },
+          "note": "The vendor returns in front of his original orange awning.",
+          "intervalBeforeEntry": {
+            "first": 9839,
+            "last": 9844,
+            "start": 942.988,
+            "end": 943.155,
+            "count": 6,
+            "firstChunkFrame": "32.239",
+            "lastChunkFrame": "32.244"
+          }
+        }
+      ],
+      "triggerPhase": "during #74 re-entry and just ahead of the new words",
+      "previousScenarioId": 73,
+      "nextScenarioId": 75,
+      "triggerScenarioId": 74,
+      "phenomena": [
+        {
+          "first": 9769,
+          "last": 9778,
+          "start": 940.655,
+          "end": 940.955,
+          "count": 10,
+          "firstChunkFrame": "32.169",
+          "lastChunkFrame": "32.178",
+          "kind": "entry",
+          "observed": "From faint outline through widening arms."
+        },
+        {
+          "first": 9779,
+          "last": 9785,
+          "start": 940.988,
+          "end": 941.188,
+          "count": 7,
+          "firstChunkFrame": "32.179",
+          "lastChunkFrame": "32.185",
+          "kind": "splash",
+          "observed": "A small silver-blue cluster near the mouth spreads into a broad sheet over the jacket."
+        },
+        {
+          "first": 9786,
+          "last": 9798,
+          "start": 941.221,
+          "end": 941.621,
+          "count": 13,
+          "firstChunkFrame": "32.186",
+          "lastChunkFrame": "32.198",
+          "kind": "drops",
+          "observed": "Fine drops break apart and thin out at either side."
+        },
+        {
+          "first": 9799,
+          "last": 9838,
+          "start": 941.655,
+          "end": 942.955,
+          "count": 40,
+          "firstChunkFrame": "32.199",
+          "lastChunkFrame": "32.238",
+          "kind": "tail",
+          "observed": "Subaru remains after the water clears."
+        }
+      ],
+      "panels": [
+        {
+          "scenarioId": 73,
+          "sourceText": "もう、わけわっかんねぇ……",
+          "sourceSpeaker": "スバル",
+          "model": "live2d/AC_subaru01",
+          "stableKey": "s10280017-p11-at0930",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10280017/panels/73.png",
+            "sha256": "3ad6721c0cfcaa1c5b0837527343a3ce011b8f67c6d3f98a4767b62d29c3afd1"
+          },
+          "frame": 9622,
+          "frameSha256": "5b24246602acca9acec34ee29c97064ccf0859e5bb644a8e8488b75cdc2e0e08",
+          "seconds": 935.755,
+          "measuredPanel": {
+            "first": 9443,
+            "last": 9638,
+            "start": 929.788,
+            "end": 936.288,
+            "count": 196,
+            "firstChunkFrame": "31.143",
+            "lastChunkFrame": "32.038"
+          }
+        },
+        {
+          "scenarioId": 74,
+          "sourceText": "ひ……！",
+          "sourceSpeaker": "スバル",
+          "model": "live2d/AC_subaru01",
+          "stableKey": "s10280017-p11-at0942",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10280017/panels/74.png",
+            "sha256": "280a6850a159cd9c68bbe90f1ca7064f9b1f47a45699b3b5e96690061e6988c3"
+          },
+          "frame": 9817,
+          "frameSha256": "693f190414db583cf6c390eb7e3ae7b49bcba4c45aca42c0f685c254dc4ccf13",
+          "seconds": 942.255,
+          "measuredPanel": {
+            "first": 9783,
+            "last": 9838,
+            "start": 941.121,
+            "end": 942.955,
+            "count": 56,
+            "firstChunkFrame": "32.183",
+            "lastChunkFrame": "32.238"
+          }
+        },
+        {
+          "scenarioId": 75,
+          "sourceText": "大丈夫か、兄ちゃん。金はいらねえ。とりあえず、ほれ。水とリンガ",
+          "sourceSpeaker": "果物屋の店主",
+          "model": "live2d/AC_kadomon01",
+          "stableKey": "s10280017-p11-at0944",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10280017/panels/75.png",
+            "sha256": "d17ea0372428e8e2ebe4ef78b05acc8d4857db697839a710e68a9113dbfda370"
+          },
+          "frame": 9982,
+          "frameSha256": "ac8074e79f80e41d715c65a5a285fc056d63d1f439e316738129dd64d9a9b0b0",
+          "seconds": 947.755,
+          "measuredPanel": {
+            "first": 9855,
+            "last": 9997,
+            "start": 943.521,
+            "end": 948.255,
+            "count": 143,
+            "firstChunkFrame": "32.255",
+            "lastChunkFrame": "33.097"
+          }
+        }
+      ],
+      "firstFrameSha256": "2ff3b42072772156d78a9172a950f0ebe25ffbe4da4ac8523d6809f681156044",
+      "lastFrameSha256": "c1d99f3feafb6e4684a9a876cee1401c82f17a33128657f8bf4ba44bde4b8fe6",
+      "candidates": [
+        "adv_ef_splashes"
+      ],
+      "method": "Direct yuv420p native frames, non-resampled PTS and all frame hashes. Read the full ordered contact and inspect shorter native windows as needed. The light panel interval marks luma above the text box threshold and is independent of the actor. First and last readable silhouettes are manual limits within the fades, approximate to one or two frames. A held pose can span panels. The mapped cue owner and phase are visible equivalents. Authored invocation and delays are unknown."
+    }
+  ],
+  "originalCommandPhaseRecovered": false,
+  "effects": {
+    "adv_ef_splashes": {
+      "original": {
+        "path": "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/adv_ef_splashes.prefab",
+        "sha256": "1db7ff85a7e92c7c7e860909a26070fb97654e79986b19690e85a908e38e9dd3"
+      },
+      "systems": [
+        "water_03",
+        "water_02",
+        "water_02",
+        "water_01",
+        "water_01",
+        "water_03",
+        "water_03",
+        "water_01",
+        "water_02",
+        "water_03",
+        "water_01",
+        "water_01",
+        "water_03",
+        "water_02"
+      ],
+      "keepTime": 4.0,
+      "autoDestroyEnabled": true
+    }
+  },
+  "blinkComparison": {
+    "ranking": [
+      [
+        0.10946,
+        "wipe_eyeblink"
+      ],
+      [
+        0.12,
+        "wipe_shutter_H"
+      ],
+      [
+        0.16194,
+        "wipe_warp"
+      ],
+      [
+        0.17034,
+        "wipe_circle"
+      ],
+      [
+        0.21368,
+        "wipe_shutter_V"
+      ],
+      [
+        0.21435,
+        "wipe_side_R"
+      ],
+      [
+        0.21563,
+        "wipe_shutter_V_rev"
+      ],
+      [
+        0.21585,
+        "wipe_crystal"
+      ],
+      [
+        0.21723,
+        "wipe_side_L"
+      ],
+      [
+        0.22032,
+        "wipe_cloud"
+      ],
+      [
+        0.22062,
+        "wipe_blood"
+      ],
+      [
+        0.22262,
+        "wipe_clock_rev"
+      ],
+      [
+        0.22456,
+        "wipe_clock"
+      ],
+      [
+        0.23039,
+        "wipe_X"
+      ],
+      [
+        0.23151,
+        "wipe_circle_rev"
+      ],
+      [
+        0.23315,
+        "wipe_warp_rev"
+      ],
+      [
+        0.23426,
+        "wipe_shutter_H_rev"
+      ]
+    ],
+    "curve": {
+      "phaseOrigin": 932.545,
+      "pearson": 0.95826,
+      "nativeProgress": [
+        0.06614,
+        0.06572,
+        0.075,
+        0.09381,
+        0.12064,
+        0.15147,
+        0.18461,
+        0.21865,
+        0.24915,
+        0.27474,
+        0.29346,
+        0.30175,
+        0.30011,
+        0.29251,
+        0.28087,
+        0.26634,
+        0.24972,
+        0.2333,
+        0.21791,
+        0.20451,
+        0.19522,
+        0.19088,
+        0.19448,
+        0.20847,
+        0.231,
+        0.2611,
+        0.29504,
+        0.33168,
+        0.37022,
+        0.40643,
+        0.4395,
+        0.46827,
+        0.48907,
+        0.5009,
+        0.5022,
+        0.49953,
+        0.49593,
+        0.49151,
+        0.48684,
+        0.48206,
+        0.47732,
+        0.47318,
+        0.46977,
+        0.46731,
+        0.46623,
+        0.46938,
+        0.48245,
+        0.50363,
+        0.53194,
+        0.56727,
+        0.60629,
+        0.64874,
+        0.69476,
+        0.7404,
+        0.78575,
+        0.83089,
+        0.87192,
+        0.90895,
+        0.94165,
+        0.96683,
+        0.98432,
+        0.99301,
+        0.99552,
+        0.99889
+      ]
+    },
+    "mask": {
+      "path": "story_crowd_data/assets/player/wipe_eyeblink-mask.png",
+      "sha256": "ab1c5157b741d037f5796f83280a40f485412fe52dc507d2218141fad210ecaf"
+    },
+    "source": {
+      "path": "story_crowd_data/assets/player/transitions.json",
+      "sha256": "82908e75dbd4b6fcfd378ddea034344d97176f2e635794f5b9435eb709688636"
+    },
+    "report": "2f9231bfd56159979935598d9a1f0af996a06c0c211b2ee5113eef33fbbb6df4",
+    "mode": "out",
+    "scope": "The eyelid has its own three second curve. Its nonmonotonic openings are internal to one native wipe. The recording does not determine exact command delays."
+  },
+  "advances": [
+    {
+      "interval": [
+        928.177,
+        943.356
+      ],
+      "hits": [
+        [
+          928.3274375,
+          0.66318,
+          0.14085,
+          [
+            [
+              0.87366,
+              0.14405
+            ],
+            [
+              0.97093,
+              0.14397
+            ],
+            [
+              0.96812,
+              0.13756
+            ],
+            [
+              0.41379,
+              0.13788
+            ]
+          ]
+        ],
+        [
+          943.206375,
+          0.37423,
+          0.14654,
+          [
+            [
+              0.8845,
+              0.15043
+            ],
+            [
+              0.97054,
+              0.14009
+            ],
+            [
+              0.98971,
+              0.15422
+            ],
+            [
+              0.19266,
+              0.14142
+            ]
+          ]
+        ]
+      ],
+      "method": "Full pitched native cue, signed NCC and projection at 16 kHz. Gain centered on each source using peaks with NCC > 0.2 and every quarter of reference energy positive. Retain events within 28% of that median and positive quarter projections. No negative inference is drawn from the absence of a match.",
+      "cue": 24,
+      "cents": 500,
+      "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54"
+    }
+  ],
+  "nativeAnalogues": [
+    {
+      "script": "data/localization/ja-originals/skits/13001/802001.json",
+      "sha256": "9356514e6e5b26c2769192dfa5eb296234ceaaeb2eba420b072f2f923b1159d5",
+      "row": 96,
+      "commands": [
+        "",
+        "SE,\"water_splash01\"\nPlayFX,\"adv_ef_splashes\"",
+        ""
+      ],
+      "scope": "Corroborates the native grouping of these operations only. The recording determines placement and sound."
+    }
+  ],
+  "maskedTiming": {
+    "firstSpeechLead": 1.3999999999999773,
+    "panelUntilBlink": 2.756999999999948,
+    "fullBlack": {
+      "first": 9642,
+      "last": 9765,
+      "start": 936.421,
+      "end": 940.521,
+      "count": 124,
+      "firstChunkFrame": "32.042",
+      "lastChunkFrame": "32.165",
+      "kind": "black",
+      "observed": "Only black remains under the HUD before the green stall returns."
+    },
+    "visibleSubaru": {
+      "first": 9769,
+      "last": 9778,
+      "start": 940.655,
+      "end": 940.955,
+      "count": 10,
+      "firstChunkFrame": "32.169",
+      "lastChunkFrame": "32.178",
+      "kind": "entry",
+      "observed": "From faint outline through widening arms."
+    },
+    "auto": "Keep this as one continuous transition. Both recorded input sounds lie outside it. The waits reproduce approximate screen time, including the text reveal."
+  },
+  "sound": {
+    "tumble01@936.51903125": {
+      "measurement": {
+        "key": "tumble01",
+        "at": 936.51903125,
+        "previous": true,
+        "originalIndex": 36,
+        "confirmed": true,
+        "method": "isolated"
+      },
+      "resource": {
+        "member": "LIMEOS/audio/se_adv/tumble01.wav",
+        "nativeRate": 24000,
+        "ppm": 55,
+        "nativeSha256": "99bb03c0a45746b7638757566ac2db78c0c26469ea07de9d3a90f678a5954503",
+        "preview": "preview/sounds/tumble01.flac",
+        "previewSha256": "f554e7daebe32b886b0dded81fcb4befccdfa4145297432b7f74763dffa9af0f"
+      },
+      "unmixedFit": {
+        "origin": 936.51903125,
+        "raw": [
+          0.940838,
+          0.169413
+        ],
+        "firstDifference": [
+          0.863822,
+          0.144732
+        ],
+        "bestOther": 0.09716,
+        "fifths": [
+          [
+            0.906347,
+            0.153933
+          ],
+          [
+            0.893313,
+            0.143277
+          ],
+          [
+            0.910367,
+            0.141288
+          ],
+          [
+            0.838923,
+            0.133765
+          ],
+          [
+            0.79509,
+            0.151475
+          ]
+        ],
+        "indices": [
+          0,
+          1364,
+          1905,
+          2288,
+          3793,
+          11057
+        ],
+        "quarters": [
+          [
+            0.951823,
+            0.172974
+          ],
+          [
+            0.97647,
+            0.16848
+          ],
+          [
+            0.985647,
+            0.168085
+          ],
+          [
+            0.864486,
+            0.16813
+          ]
+        ]
+      }
+    },
+    "water_splash01@941.2138125": {
+      "measurement": {
+        "key": "water_splash01",
+        "at": 941.2138125,
+        "previous": true,
+        "originalIndex": 37,
+        "confirmed": true,
+        "method": "isolated"
+      },
+      "resource": {
+        "member": "LIMEOS/audio/se_adv/water_splash01.wav",
+        "nativeRate": 28000,
+        "ppm": 239,
+        "nativeSha256": "c77f006f20a5a04c3bd5eebb2118580ce4c823005ebd5520591e7fc1fb28118c",
+        "preview": "preview/sounds/water_splash01.flac",
+        "previewSha256": "687ac63d0c4f64aff2493415210f3c3054ca31adc3efb988b19a57ba384f3879"
+      },
+      "unmixedFit": {
+        "origin": 941.2138125,
+        "raw": [
+          0.490994,
+          0.259694
+        ],
+        "firstDifference": [
+          0.708107,
+          0.245532
+        ],
+        "bestOther": 0.031735,
+        "fifths": [
+          [
+            0.945078,
+            0.257007
+          ],
+          [
+            0.929293,
+            0.229235
+          ],
+          [
+            0.868306,
+            0.261464
+          ],
+          [
+            0.457226,
+            0.243115
+          ],
+          [
+            0.776852,
+            0.236857
+          ]
+        ],
+        "indices": [
+          0,
+          2191,
+          5322,
+          6567,
+          14510,
+          36033
+        ],
+        "quarters": [
+          [
+            0.932942,
+            0.256797
+          ],
+          [
+            0.662664,
+            0.267724
+          ],
+          [
+            0.381822,
+            0.265746
+          ],
+          [
+            0.395265,
+            0.248507
+          ]
+        ]
+      }
+    }
+  },
+  "soundSource": {
+    "inventorySha256": "b2aeac95da76c8d9ef5456de1042d616bce5186a477d8c7dcfa92ef5d3173b0a",
+    "previousFitSha256": "073b85fa88f1fab8183b2ae750b8115e46af94000633db5d0e4021f74fc4c125",
+    "repeatFitSha256": "bac3ec29908fc2ad5760fe0edfc29327346c624f31855b2ffa62800ae49ae8b6",
+    "agreedCount": 38
+  },
+  "soundMethod": "Independent continuous recording and resource decoding at 32 kHz, after a separate 8/16 kHz shortlist. Calibrate sub-millisecond source-clock drift by native sample rate (ppm is diagnostic only). Check full raw and first-difference peaks, four raw-energy and five first-difference energy partitions. Each pair is signed NCC and linear gain. The preview FLAC and original clip decode identically. A waveform shared with a second cue is tested jointly. Never replay a shared transient twice.",
+  "maskedInterval": {
+    "first": 9642,
+    "last": 9765,
+    "start": 936.421,
+    "end": 940.521,
+    "count": 124,
+    "firstChunkFrame": "32.042",
+    "lastChunkFrame": "32.165",
+    "kind": "black",
+    "observed": "Only black remains under the HUD before the green stall returns."
+  },
+  "sceneId": 10280017,
+  "dataHead": "5149c31f64d5853bc188b5c52d5dd8f0f9e05f5a",
+  "sourceEvidence": {
+    "visibleRoute": [
+      "s10280017-p11-at0930",
+      "s10280017-p11-stage-after-73",
+      "s10280017-p11-at0942"
+    ],
+    "nativeBlankConvention": [
+      10010001,
+      9
+    ],
+    "scope": "Keep the eyelid closed through an automatic, empty interval. A tumble is heard over the black field. The following shot reintroduces Subaru with his arms opening. No additional click.",
+    "originalCommandPhaseRecovered": false,
+    "authoredTiming": true
+  },
+  "definitions": [
+    {
+      "order": 9459.98,
+      "key": "s10280017-p11-stage-after-73",
+      "segment": "p11-s10280017",
+      "stageOnly": true,
+      "fields": {
+        "scenario_type": 2,
+        "msg_character": "未設定",
+        "msg_text": "未設定",
+        "command": [
+          "SE,\"tumble01\"",
+          "",
+          "Wait,3500\nCardOut"
+        ]
+      },
+      "start": 936.421,
+      "end": 940.521,
+      "anchor": 938.471,
+      "basis": "Keep the eyelid closed through an automatic, empty interval. A tumble is heard over the black field. The following shot reintroduces Subaru with his arms opening. No additional click."
+    }
+  ],
+  "ledgerSha256": "77537bc37422e723a5c0794d20b8d4ad04ed20d76bb895bd5f03248dad4d98fd",
+  "newPath": [
+    73,
+    97,
+    74
+  ],
+  "nativeIdOrigin": "authored",
+  "recordedBranch": 731,
+  "allocations": [
+    {
+      "row": {
+        "sceneId": 10280017,
+        "scenarioId": 97,
+        "nativeIdOrigin": "authored"
+      },
+      "branch": {
+        "sceneId": 10280017,
+        "scenarioId": 97,
+        "branchId": 971,
+        "branchType": 1,
+        "nativeIdOrigin": "authored"
+      }
+    }
+  ],
+  "retainedDocumentVerifiedByRemoval": true,
+  "batchId": "5cf142d79ecf62942e78"
+}

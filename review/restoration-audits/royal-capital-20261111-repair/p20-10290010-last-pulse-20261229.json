@@ -1,0 +1,505 @@
+{
+  "recordingId": "bili-capital-20",
+  "sourceFile": "20-remote-qn32.mp4",
+  "sourceSha256": "d80adcb3669d16b440a2863b439b35abbabc8400a701defbda07993b6b490c0c",
+  "findings": {
+    "52": {
+      "bg_picture": {
+        "reference": {
+          "member": "LIMEOS/assets/downloadassets/assetbundle/images/adv_bg/ADV_bg031b_stealshop.png",
+          "memberSha256": "be0cb9f08a752bbf06925edfd726483ebc783d745bfde9f5cd836e300022b342",
+          "preview": "preview/backgrounds/ADV_bg031b_stealshop.webp",
+          "previewSha256": "112d3091b36d6f4f69aa5c3dd878b2abf2b82c217d7bba594e4cb4da3527b6b3"
+        },
+        "basis": "Restate the unchanged room without removing Elsa. The previous looping effect must clear before the faster pulse or the two masks would compound."
+      },
+      "command": {
+        "previous": [
+          "",
+          "",
+          ""
+        ],
+        "applied": [
+          "",
+          "PlayFX,\"adv_ef_black_fade2\"",
+          ""
+        ],
+        "basis": "Use the deeper state at 1.5 times the native clip speed.",
+        "originalCommandPhaseRecovered": false
+      }
+    }
+  },
+  "originalCsvRecovered": false,
+  "fullSceneAccepted": false,
+  "clientPlaybackVerified": false,
+  "continuousReview": [
+    {
+      "scenarioId": 52,
+      "sourceText": "死んでしまいたい？",
+      "start": 602.622,
+      "end": 605.755,
+      "frameCount": 95,
+      "observed": "The best common fit gives 603.073 seconds as the fast-loop epoch and correlation 0.97517. The original 2.05 second track at speed 1.5 repeats every 1.367 seconds. Elsa remains visible without interruption as the intensity changes. The mask then clears for one unoccupied frame before black.",
+      "reviewSha256": "1e3311fa7dff8e8632bb9f8436fc7eb7959ef5dc3881abc90518c7c7ca91a8cd",
+      "sequenceSha256": "62387680bb1570653dbc2f62c21d82cc2a124b0d170c5e61dcf8515d7694e1cb",
+      "format": "bgr24",
+      "frameBounds": [
+        9078,
+        9172
+      ],
+      "timeBase": [
+        1,
+        16000
+      ],
+      "ptsBounds": [
+        9641952,
+        9692080
+      ],
+      "frameHashes": [
+        "737c4b062358315d588f17714f9d7d469dd0108482800c55ca315818b2be0a6a",
+        "216b0866f25f73cd6acac594d1f32f7895f372651f713a6b72f71eacfe00b66b"
+      ],
+      "reportSha256": "910cf28f764f8757e74606946e7e697ef97914685f4ebcd34c3b54d688176165",
+      "supplementalChecksums": [
+        "d16e074b01aa3d02db4b26a1d343df0791e1ca3f85a779eca529844e31681669",
+        "51d9ec3b196ca3986b1f316eac1e787d60c0e4ef69c9a2f686777276d8ce69a4",
+        "3505f06c42b3025eb6cfa96fd0667d1990eea45dadde515dc045c32a806e2388"
+      ],
+      "affected": [
+        50,
+        51,
+        52,
+        53
+      ],
+      "entrances": [
+        {
+          "scenarios": [
+            51,
+            52
+          ],
+          "actor": "live2d/AC_elsa01",
+          "appearance": {
+            "first": 8999,
+            "last": 9167,
+            "start": 599.988,
+            "end": 605.588,
+            "count": 169,
+            "firstChunkFrame": "29.299",
+            "lastChunkFrame": "30.167"
+          },
+          "note": "Elsa remains in place for the change to the faster rim.",
+          "intervalBeforeEntry": {
+            "first": 8891,
+            "last": 8998,
+            "start": 596.388,
+            "end": 599.955,
+            "count": 108,
+            "firstChunkFrame": "29.191",
+            "lastChunkFrame": "29.298"
+          }
+        }
+      ],
+      "triggerPhase": "on the transition to the last Elsa question",
+      "previousScenarioId": 51,
+      "nextScenarioId": 53,
+      "triggerScenarioId": 52,
+      "phenomena": [
+        {
+          "first": 9085,
+          "last": 9090,
+          "start": 602.855,
+          "end": 603.022,
+          "count": 6,
+          "firstChunkFrame": "30.085",
+          "lastChunkFrame": "30.090",
+          "kind": "slow",
+          "observed": "The earlier pulse recovers as the three questions end."
+        },
+        {
+          "first": 9091,
+          "last": 9098,
+          "start": 603.055,
+          "end": 603.288,
+          "count": 8,
+          "firstChunkFrame": "30.091",
+          "lastChunkFrame": "30.098",
+          "kind": "switch",
+          "observed": "The border deepens over a short interval with Elsa still in place."
+        },
+        {
+          "first": 9099,
+          "last": 9165,
+          "start": 603.322,
+          "end": 605.522,
+          "count": 67,
+          "firstChunkFrame": "30.099",
+          "lastChunkFrame": "30.165",
+          "kind": "fast",
+          "observed": "The faster pulse continues over the last question."
+        },
+        {
+          "first": 9166,
+          "last": 9167,
+          "start": 605.555,
+          "end": 605.588,
+          "count": 2,
+          "firstChunkFrame": "30.166",
+          "lastChunkFrame": "30.167",
+          "kind": "exit",
+          "observed": "Elsa disappears under the dark edge."
+        },
+        {
+          "first": 9168,
+          "last": 9168,
+          "start": 605.622,
+          "end": 605.622,
+          "count": 1,
+          "firstChunkFrame": "30.168",
+          "lastChunkFrame": "30.168",
+          "kind": "empty",
+          "observed": "The border is gone. The single unoccupied room differs from the earlier dim empty control by 0.3336 levels per channel."
+        },
+        {
+          "first": 9169,
+          "last": 9172,
+          "start": 605.655,
+          "end": 605.755,
+          "count": 4,
+          "firstChunkFrame": "30.169",
+          "lastChunkFrame": "30.172",
+          "kind": "black",
+          "observed": "A direct cut to black."
+        }
+      ],
+      "panels": [
+        {
+          "scenarioId": 50,
+          "sourceText": "(痛い……いや、痛くない?)",
+          "sourceSpeaker": "スバル",
+          "model": "",
+          "stableKey": "s10290010-p20-at0598",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10290010-full/panels/50.png",
+            "sha256": "a625c59e52b6b9a129dea9f5e29adbdfe6cac58e254ca0ae62621b392272c7b1"
+          },
+          "frame": 8977,
+          "frameSha256": "108bd70cd630b150f18e32b8a557659c1a3ef21bd932c23f944c507641a7267b",
+          "seconds": 599.255,
+          "measuredPanel": {
+            "first": 8909,
+            "last": 8993,
+            "start": 596.988,
+            "end": 599.788,
+            "count": 85,
+            "firstChunkFrame": "29.209",
+            "lastChunkFrame": "29.293"
+          }
+        },
+        {
+          "scenarioId": 51,
+          "sourceText": "苦しい？ 辛い？ 悲しい？",
+          "sourceSpeaker": "エルザ",
+          "model": "live2d/AC_elsa01",
+          "stableKey": "s10290010-p20-at0601",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10290010-full/panels/51.png",
+            "sha256": "0f9e11d2082aa8fd5afac9d079a44fc42844a99d538dafd02a9f62e2b212e5de"
+          },
+          "frame": 9082,
+          "frameSha256": "2cd484747021f8d064fffe1219acaea281049c9af54bbfd36f952b412863802c",
+          "seconds": 602.755,
+          "measuredPanel": {
+            "first": 9011,
+            "last": 9090,
+            "start": 600.388,
+            "end": 603.022,
+            "count": 80,
+            "firstChunkFrame": "30.011",
+            "lastChunkFrame": "30.090"
+          }
+        },
+        {
+          "scenarioId": 52,
+          "sourceText": "死んでしまいたい？",
+          "sourceSpeaker": "エルザ",
+          "model": "live2d/AC_elsa01",
+          "stableKey": "s10290010-p20-at0603p5",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10290010-full/panels/52.png",
+            "sha256": "244e099a4898ffa468776bdda4cef58706c4624d1679cd293d43e2e4a025f900"
+          },
+          "frame": 9157,
+          "frameSha256": "dc8f621ce0d6ef97727c25ad7c6dafde71d5ca1442a2c80c3af1aa3e6f94865b",
+          "seconds": 605.255,
+          "measuredPanel": {
+            "first": 9097,
+            "last": 9166,
+            "start": 603.255,
+            "end": 605.555,
+            "count": 70,
+            "firstChunkFrame": "30.097",
+            "lastChunkFrame": "30.166"
+          }
+        },
+        {
+          "scenarioId": 53,
+          "sourceText": "",
+          "sourceSpeaker": "",
+          "model": "",
+          "stableKey": "s10290010-p20-at0610",
+          "reference": {
+            "path": "artifacts/ch1-20261229/subaru/timeline/10290010-full/panels/53.png",
+            "sha256": "4d4151b10b5bc5733ba9f8225b82237144c4a52a4d1ab8dafb7f112e3091f8d8"
+          },
+          "frame": 9300,
+          "frameSha256": "c06ad7a4d38e6749f3907ce38805da62c4b679a0008036bd6c50de876787fe79",
+          "seconds": 610.022,
+          "darkNarration": true
+        }
+      ],
+      "firstFrameSha256": "737c4b062358315d588f17714f9d7d469dd0108482800c55ca315818b2be0a6a",
+      "lastFrameSha256": "216b0866f25f73cd6acac594d1f32f7895f372651f713a6b72f71eacfe00b66b",
+      "candidates": [
+        "adv_ef_black_fade",
+        "ADV_ef_black_fade2"
+      ],
+      "method": "Direct yuv420p native frames, non-resampled PTS and all frame hashes. Read the full ordered contact and inspect shorter native windows as needed. The light panel interval marks luma above the text box threshold and is independent of the actor. First and last readable silhouettes are manual limits within the fades, approximate to one or two frames. A held pose can span panels. The mapped cue owner and phase are visible equivalents. Authored invocation and delays are unknown."
+    }
+  ],
+  "originalCommandPhaseRecovered": false,
+  "effects": {},
+  "matchedCaptures": [
+    {
+      "short": "e0908b5c27906466ec4578de25a652a125bf21832527514164c260ed4b228c2b",
+      "full": "62387680bb1570653dbc2f62c21d82cc2a124b0d170c5e61dcf8515d7694e1cb",
+      "timeBase": [
+        1,
+        16000
+      ],
+      "verifiedFrames": 6300,
+      "scope": "All short-pass PTS and YUV frame hashes agree."
+    }
+  ],
+  "sharedMaskPhase": [
+    {
+      "timing": "d16e074b01aa3d02db4b26a1d343df0791e1ca3f85a779eca529844e31681669",
+      "analysis": "51d9ec3b196ca3986b1f316eac1e787d60c0e4ef69c9a2f686777276d8ce69a4",
+      "origin": 603.073,
+      "candidates": [
+        {
+          "track": "ADV_ef_black_fade2",
+          "meanCorrelation": 0.97517,
+          "globalOrigin": 603.073,
+          "windowCorrelations": [
+            0.97517
+          ],
+          "windows": [
+            [
+              52,
+              "7.102",
+              "7.160"
+            ]
+          ]
+        },
+        {
+          "track": "ADV_ef_black_fade1",
+          "meanCorrelation": 0.12961,
+          "globalOrigin": 603.3005,
+          "windowCorrelations": [
+            0.12961
+          ],
+          "windows": [
+            [
+              52,
+              "7.102",
+              "7.160"
+            ]
+          ]
+        }
+      ],
+      "limitation": "The source clock runs through each cut. The native preview clears effects with a foreground change, so reactivating the shallow or deep state can reset the phase at these boundaries."
+    }
+  ],
+  "advances": [
+    {
+      "interval": [
+        603.1,
+        606.1
+      ],
+      "hits": [
+        [
+          603.3635625,
+          0.67269,
+          0.16381,
+          [
+            [
+              0.67538,
+              0.158
+            ],
+            [
+              0.956,
+              0.15508
+            ],
+            [
+              0.98403,
+              0.16463
+            ],
+            [
+              0.49565,
+              0.17746
+            ]
+          ]
+        ],
+        [
+          605.8596875,
+          0.99133,
+          0.17291,
+          [
+            [
+              0.99409,
+              0.1737
+            ],
+            [
+              0.99159,
+              0.17222
+            ],
+            [
+              0.99155,
+              0.17179
+            ],
+            [
+              0.98813,
+              0.17392
+            ]
+          ]
+        ]
+      ],
+      "method": "Full pitched native cue, signed NCC and projection at 16 kHz. Gain centered on each source using peaks with NCC > 0.2 and every quarter of reference energy positive. Retain events within 28% of that median and positive quarter projections. No negative inference is drawn from the absence of a match.",
+      "cue": 24,
+      "cents": 500,
+      "waveSha256": "f677760fe0f2f41ae088f2c1a3a3be0c4eda847c221f356f5d5fe0e19fb82e54"
+    }
+  ],
+  "maskSource": {
+    "planSha256": "b73c3b7160bd45d250d129701b0634dfacaad9eeda6b37e6c014416194270cc4",
+    "catalogAudit": "review/restoration-audits/royal-capital-20261111-repair/capital-motion-mask-20261229.json",
+    "sourcePrefab": {
+      "path": "data/extracted_archives/original/com.sega.stella/files/AssetBundle/assets/adv_ef_black_fade.prefab",
+      "sha256": "56e150140a0834894aea647b334c6f1a28beae755f89dd71e862cbfb0abe2d99"
+    },
+    "nativeClips": {
+      "ADV_ef_black_fade2": {
+        "length": 2.049999952316284,
+        "keys": [
+          {
+            "t": 0.0,
+            "polynomial": [
+              -1.0459678173065186,
+              0.8367742896080017,
+              0.0,
+              0.6196299195289612
+            ]
+          },
+          {
+            "t": 0.5333333611488342,
+            "polynomial": [
+              1.558976173400879,
+              -1.091832160949707,
+              0.0,
+              0.6989685297012329
+            ]
+          },
+          {
+            "t": 1.0,
+            "polynomial": [
+              -0.7840966582298279,
+              0.6277575492858887,
+              -0.000512267928570509,
+              0.6196299195289612
+            ]
+          },
+          {
+            "t": 1.5333333015441895,
+            "polynomial": [
+              0.8604700565338135,
+              -0.666864275932312,
+              0.0,
+              0.6789684891700745
+            ]
+          },
+          {
+            "t": 2.049999952316284,
+            "polynomial": [
+              0.0,
+              0.0,
+              0.0,
+              0.6196299195289612
+            ]
+          }
+        ],
+        "speed": 1.5,
+        "id": "5417366768506191377"
+      },
+      "ADV_ef_black_fade1": {
+        "length": 2.049999952316284,
+        "keys": [
+          {
+            "t": 0.0,
+            "polynomial": [
+              -1.318359375,
+              1.0546876192092896,
+              0.0,
+              0.5
+            ]
+          },
+          {
+            "t": 0.5333333611488342,
+            "polynomial": [
+              1.9655784368515015,
+              -1.3764537572860718,
+              0.0,
+              0.6000000238418579
+            ]
+          },
+          {
+            "t": 1.0,
+            "polynomial": [
+              -1.056488275527954,
+              0.8456709384918213,
+              -0.000512267928570509,
+              0.5
+            ]
+          },
+          {
+            "t": 1.5333333015441895,
+            "polynomial": [
+              1.1600817441940308,
+              -0.8990632891654968,
+              0.0,
+              0.5799999833106995
+            ]
+          },
+          {
+            "t": 2.049999952316284,
+            "polynomial": [
+              0.0,
+              0.0,
+              0.0,
+              0.5
+            ]
+          }
+        ],
+        "speed": 1.0,
+        "id": "8781081990106954728"
+      }
+    },
+    "scope": "Transport the original animated black edge through the existing stage material path. These are three playback entries for one source prefab, not three separate original prefabs. The bare name includes its two-second blend from range -1. Suffixes 1 and 2 select the active states without repeating that opening blend. The native second state plays at 1.5 times speed. Each new foreground starts its own effect clock. Absolute phase across unrelated card changes and the quarter-second crossfade to the second state are not preserved."
+  },
+  "sceneId": 10290010,
+  "dataHead": "8cff6973287e0b109fd442208f3e6bed2cffe173",
+  "batchId": "313ba6ae5e90f5b1bb99",
+  "fieldCounts": {
+    "bg_picture": 1,
+    "command": 1
+  }
+}
